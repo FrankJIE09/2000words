@@ -1,0 +1,43 @@
+# Large / regenerable media
+*.mp3
+*.zip
+*.wav
+*.m4a
+
+# Whisper models & ASR scratch
+subtitles_test/
+**/data/track_srt/
+**/data/*.log
+books/**/data/track_srt/
+books/**/tracks/
+books/asr_*.log
+books/asr_*.err.log
+books/serve*.log
+books/run_asr*.ps1
+books/pack_wait*.log
+
+# Pack staging (rebuild with scripts/pack_mac.py)
+pack/
+output/
+
+# Legacy single-book audio dir & duplicates
+2000 Core English Words*/ 
+web/assets/book.mp3
+web/assets/book.seekable.mp3
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# local agent scratch
+.agents/

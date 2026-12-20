@@ -1,0 +1,6751 @@
+1
+00:00:00,000 --> 00:00:08,160
+2,000 core English words, book 2.
+
+2
+00:00:08,160 --> 00:00:12,240
+Copyright 2019, Cump is publishing, all rights reserved.
+
+3
+00:00:19,729 --> 00:00:26,729
+unit 1 travel
+
+4
+00:00:26,729 --> 00:00:31,729
+downtown
+
+5
+00:00:31,729 --> 00:00:35,729
+guidebook
+
+6
+00:00:35,729 --> 00:00:38,729
+harbour
+
+7
+00:00:38,729 --> 00:00:41,729
+lost
+
+8
+00:00:41,729 --> 00:00:45,729
+passport
+
+9
+00:00:45,729 --> 00:00:49,729
+plane
+
+10
+00:00:49,729 --> 00:00:53,729
+platform
+
+11
+00:00:53,729 --> 00:00:57,729
+railroad
+
+12
+00:00:57,729 --> 00:01:01,729
+scooter
+
+13
+00:01:01,729 --> 00:01:05,729
+sidewalk
+
+14
+00:01:05,651 --> 00:01:12,651
+Unit 1. Travel.
+
+15
+00:01:12,651 --> 00:01:15,651
+Downtown.
+
+16
+00:01:15,651 --> 00:01:21,651
+When someone is in a downtown area, the person is in the central part of a city.
+
+17
+00:01:21,651 --> 00:01:25,651
+My friend and I go to Downtown Manhattan.
+
+18
+00:01:25,651 --> 00:01:27,651
+Guidebook.
+
+19
+00:01:27,651 --> 00:01:31,651
+A guidebook is a book of information used for traveling.
+
+20
+00:01:31,651 --> 00:01:35,651
+They used the guidebook to find a museum.
+
+21
+00:01:35,651 --> 00:01:37,651
+Harbor.
+
+22
+00:01:37,651 --> 00:01:42,651
+A harbor is an area of water next to the land where boats stay.
+
+23
+00:01:42,651 --> 00:01:45,651
+You can take beautiful pictures of the harbor.
+
+24
+00:01:45,651 --> 00:01:47,651
+Lost.
+
+25
+00:01:47,651 --> 00:01:51,651
+Someone who is lost does not know where they are.
+
+26
+00:01:51,651 --> 00:01:55,651
+The man is lost and cannot find his hotel.
+
+27
+00:01:55,651 --> 00:01:57,651
+Passport.
+
+28
+00:01:57,651 --> 00:02:02,651
+A passport is a book that you need to enter and leave a country.
+
+29
+00:02:02,651 --> 00:02:06,651
+I take my passport out when I am at the airport.
+
+30
+00:02:06,651 --> 00:02:08,651
+Plane.
+
+31
+00:02:08,651 --> 00:02:13,651
+A plane is a vehicle that flies and has engines and wings.
+
+32
+00:02:13,651 --> 00:02:16,651
+We will go to Germany by plane.
+
+33
+00:02:16,651 --> 00:02:18,651
+Platform.
+
+34
+00:02:18,651 --> 00:02:21,651
+A platform is where people wait for a train.
+
+35
+00:02:21,651 --> 00:02:25,651
+Wait for the train at Platform 23.
+
+36
+00:02:25,651 --> 00:02:27,651
+Railroad.
+
+37
+00:02:27,651 --> 00:02:31,651
+A railroad is a track with rails on which trains run.
+
+38
+00:02:31,651 --> 00:02:35,651
+Let's meet at the railroad station after lunch.
+
+39
+00:02:35,651 --> 00:02:37,651
+Scooter.
+
+40
+00:02:37,651 --> 00:02:42,651
+A scooter is a small machine for driving with two wheels and an engine.
+
+41
+00:02:42,651 --> 00:02:46,651
+I drove through Rome on a scooter.
+
+42
+00:02:46,651 --> 00:02:48,651
+Sidewalk.
+
+43
+00:02:48,651 --> 00:02:53,651
+A sidewalk is a path on the side of the street for people to walk on.
+
+44
+00:02:53,651 --> 00:02:58,651
+Walking on the sidewalk is safer than walking on the street.
+
+45
+00:02:59,492 --> 00:03:04,492
+sightseeing
+
+46
+00:03:04,492 --> 00:03:08,492
+subway
+
+47
+00:03:08,492 --> 00:03:12,492
+suitcase
+
+48
+00:03:12,492 --> 00:03:15,492
+taxi
+
+49
+00:03:15,492 --> 00:03:19,492
+terminal
+
+50
+00:03:19,492 --> 00:03:23,492
+ticket
+
+51
+00:03:23,492 --> 00:03:26,492
+tour
+
+52
+00:03:26,492 --> 00:03:30,492
+tourist
+
+53
+00:03:30,492 --> 00:03:34,492
+transit
+
+54
+00:03:34,492 --> 00:03:38,492
+traveler
+
+55
+00:03:38,508 --> 00:03:40,508
+Sightseeing
+
+56
+00:03:40,508 --> 00:03:46,508
+Sightseeing is the activity of visiting famous places in an area.
+
+57
+00:03:46,508 --> 00:03:50,508
+She took pictures while sightseeing in Norway.
+
+58
+00:03:50,508 --> 00:03:52,508
+Subway
+
+59
+00:03:52,508 --> 00:03:56,508
+The subway is a system of underground trains.
+
+60
+00:03:56,508 --> 00:04:00,508
+I take the subway every morning to go to school.
+
+61
+00:04:00,508 --> 00:04:02,508
+Suitcase
+
+62
+00:04:02,508 --> 00:04:08,508
+A suitcase is a large bag for carrying your things when you travel.
+
+63
+00:04:08,508 --> 00:04:12,508
+I bought a new white suitcase for my trip.
+
+64
+00:04:12,508 --> 00:04:14,508
+Taxi
+
+65
+00:04:14,508 --> 00:04:18,508
+A taxi is a car that takes people to a place in exchange for money.
+
+66
+00:04:18,508 --> 00:04:24,508
+I like to take a taxi when I travel around a new city.
+
+67
+00:04:24,508 --> 00:04:26,508
+Terminal
+
+68
+00:04:26,508 --> 00:04:31,508
+A terminal is a building where you can get onto a plane, bus or ship.
+
+69
+00:04:31,508 --> 00:04:36,508
+The international terminal is busy during the holidays.
+
+70
+00:04:36,508 --> 00:04:38,508
+Ticket
+
+71
+00:04:38,508 --> 00:04:43,508
+A ticket is a piece of paper that shows you have paid to do something.
+
+72
+00:04:43,508 --> 00:04:47,508
+Show your tickets before getting on the plane.
+
+73
+00:04:47,508 --> 00:04:49,508
+Tour
+
+74
+00:04:49,508 --> 00:04:54,508
+A tour is a visit to and around a place, area or country.
+
+75
+00:04:54,508 --> 00:04:58,508
+The students went on a tour of the city.
+
+76
+00:04:58,508 --> 00:05:00,508
+Tourist
+
+77
+00:05:00,508 --> 00:05:04,508
+A tourist is someone who travels to a place for fun.
+
+78
+00:05:04,508 --> 00:05:09,508
+The tourist is taking a photo of the Eiffel Tower.
+
+79
+00:05:09,508 --> 00:05:11,508
+Transit
+
+80
+00:05:11,508 --> 00:05:15,508
+Transit is the system for moving people from place to place.
+
+81
+00:05:15,508 --> 00:05:19,508
+Singapore has a good transit system.
+
+82
+00:05:19,508 --> 00:05:21,508
+Traveller
+
+83
+00:05:21,508 --> 00:05:25,508
+A traveler is someone who is traveling or travels often.
+
+84
+00:05:25,508 --> 00:05:30,508
+I'm the kind of traveler who likes to plan everything.
+
+85
+00:05:31,172 --> 00:05:32,852
+A guidebook to Bangkok
+
+86
+00:05:35,972 --> 00:05:42,852
+Millions of tourists visit Bangkok, the city of angels each year. Many travelers fly to Thailand
+
+87
+00:05:42,852 --> 00:05:49,732
+by plane. Some people travel to Thailand over land by bus. Others go by ship to the harbor.
+
+88
+00:05:50,772 --> 00:05:57,812
+It is easy to travel around Bangkok. You can take a taxi or rent a scooter. Bangkok has a
+
+89
+00:05:57,812 --> 00:06:04,532
+good transit system. The subway is called the MRT. It is very clean and also cheap.
+
+90
+00:06:05,332 --> 00:06:11,892
+A ticket costs only about 50 cents in US dollars. There are many places for sightseeing.
+
+91
+00:06:12,532 --> 00:06:19,172
+If you don't like to be by yourself, you can go on a tour. You can see famous places with a group
+
+92
+00:06:19,172 --> 00:06:26,212
+and you won't get lost. The downtown area has many things to see and do. There are big
+
+93
+00:06:26,212 --> 00:06:33,332
+shopping malls and you can try delicious street food. Another nice place to see is the Grand Palace.
+
+94
+00:06:33,972 --> 00:06:42,532
+This place was built in 1782. Chatuchak Market has 15,000 shops. Try coconut ice cream and buy
+
+95
+00:06:42,532 --> 00:06:56,052
+some gifts. Bangkok is a great place to travel, have fun and learn about a new culture.
+
+96
+00:06:50,041 --> 00:06:57,041
+unit two, travel
+
+97
+00:06:57,041 --> 00:07:02,041
+adventure
+
+98
+00:07:02,041 --> 00:07:06,041
+arrive
+
+99
+00:07:06,041 --> 00:07:09,041
+away
+
+100
+00:07:09,041 --> 00:07:13,041
+camping
+
+101
+00:07:13,041 --> 00:07:17,041
+corner
+
+102
+00:07:17,041 --> 00:07:21,041
+depart
+
+103
+00:07:21,041 --> 00:07:25,041
+driver
+
+104
+00:07:25,041 --> 00:07:29,041
+helicopter
+
+105
+00:07:29,041 --> 00:07:33,041
+highway
+
+106
+00:07:33,041 --> 00:07:37,041
+motorcycle
+
+107
+00:07:36,589 --> 00:07:42,069
+Unit 2.
+
+108
+00:07:42,069 --> 00:07:45,829
+Travel.
+
+109
+00:07:45,829 --> 00:07:47,329
+Adventure.
+
+110
+00:07:47,329 --> 00:07:52,469
+An adventure is an exciting and sometimes dangerous experience.
+
+111
+00:07:52,469 --> 00:07:56,989
+He likes to go on an adventure once a year.
+
+112
+00:07:56,989 --> 00:07:58,349
+Arrive.
+
+113
+00:07:58,349 --> 00:08:01,589
+To arrive is to reach a place.
+
+114
+00:08:01,589 --> 00:08:06,549
+The family was happy to arrive home after their long trip.
+
+115
+00:08:06,549 --> 00:08:08,269
+Away.
+
+116
+00:08:08,269 --> 00:08:14,509
+Someone is away when they are not at home or near a certain place, person or thing.
+
+117
+00:08:14,509 --> 00:08:18,229
+They are going away for the weekend.
+
+118
+00:08:18,229 --> 00:08:20,069
+Camping.
+
+119
+00:08:20,069 --> 00:08:25,109
+Camping is the activity of living outdoors and sleeping in a tent.
+
+120
+00:08:25,109 --> 00:08:28,629
+She goes camping every summer.
+
+121
+00:08:28,629 --> 00:08:29,989
+Corner.
+
+122
+00:08:29,989 --> 00:08:34,669
+A corner is the place where two lines or streets meet.
+
+123
+00:08:34,669 --> 00:08:39,549
+The girls meet at the corner of Jane Street and Finch Street.
+
+124
+00:08:39,549 --> 00:08:41,269
+Depart.
+
+125
+00:08:41,269 --> 00:08:45,629
+To depart is to leave a place to go on a trip.
+
+126
+00:08:45,629 --> 00:08:49,029
+The plane departs in three hours.
+
+127
+00:08:49,029 --> 00:08:50,869
+Driver.
+
+128
+00:08:50,869 --> 00:08:56,029
+A driver is someone who drives a vehicle, such as a car or truck.
+
+129
+00:08:56,029 --> 00:08:59,269
+My uncle is a bus driver.
+
+130
+00:08:59,309 --> 00:09:01,309
+Helicopter.
+
+131
+00:09:01,309 --> 00:09:07,349
+A helicopter is a machine or vehicle that flies using long, thin blades on top of it that spin
+
+132
+00:09:07,349 --> 00:09:09,629
+very fast.
+
+133
+00:09:09,629 --> 00:09:13,389
+The helicopter flies over the city.
+
+134
+00:09:13,389 --> 00:09:15,109
+Highway.
+
+135
+00:09:15,109 --> 00:09:20,189
+A highway is a main road that connects cities and towns.
+
+136
+00:09:20,189 --> 00:09:24,949
+Driving on the highway is a fast way to get to the next city.
+
+137
+00:09:24,949 --> 00:09:26,829
+Motorcycle.
+
+138
+00:09:26,829 --> 00:09:32,029
+A motorcycle is a machine for driving with two wheels and an engine.
+
+139
+00:09:32,029 --> 00:09:34,989
+He likes to ride his motorcycle on sunny days.
+
+140
+00:09:35,773 --> 00:09:37,773
+north
+
+141
+00:09:37,773 --> 00:09:39,773
+north
+
+142
+00:09:39,773 --> 00:09:41,773
+parking
+
+143
+00:09:41,773 --> 00:09:43,773
+parking
+
+144
+00:09:43,773 --> 00:09:45,773
+passenger
+
+145
+00:09:45,773 --> 00:09:47,773
+passenger
+
+146
+00:09:47,773 --> 00:09:49,773
+south
+
+147
+00:09:49,773 --> 00:09:51,773
+south
+
+148
+00:09:51,773 --> 00:09:53,773
+stay
+
+149
+00:09:53,773 --> 00:09:55,773
+stay
+
+150
+00:09:55,773 --> 00:09:57,773
+tire
+
+151
+00:09:57,773 --> 00:09:59,773
+toward
+
+152
+00:09:59,773 --> 00:10:01,773
+toward
+
+153
+00:10:01,773 --> 00:10:03,773
+traffic
+
+154
+00:10:03,773 --> 00:10:05,773
+traffic
+
+155
+00:10:05,773 --> 00:10:07,773
+vacation
+
+156
+00:10:07,773 --> 00:10:09,773
+vacation
+
+157
+00:10:09,773 --> 00:10:11,773
+visitor
+
+158
+00:10:11,773 --> 00:10:13,773
+visitor
+
+159
+00:10:13,720 --> 00:10:15,720
+North
+
+160
+00:10:15,720 --> 00:10:20,720
+North is the direction on your left when you face the rising sun.
+
+161
+00:10:20,720 --> 00:10:23,720
+My home is north of where I am.
+
+162
+00:10:23,720 --> 00:10:25,720
+Parking
+
+163
+00:10:25,720 --> 00:10:31,720
+Parking is a place where a vehicle is put into a place where it can be left temporarily.
+
+164
+00:10:31,720 --> 00:10:35,720
+It is hard to find parking on the weekend.
+
+165
+00:10:35,720 --> 00:10:37,720
+Passenger
+
+166
+00:10:37,720 --> 00:10:45,720
+A passenger is someone who is traveling in a vehicle such as a car, bus or train and who is not driving.
+
+167
+00:10:45,720 --> 00:10:48,720
+There are many passengers on the plane.
+
+168
+00:10:48,720 --> 00:10:50,720
+South
+
+169
+00:10:50,720 --> 00:10:55,720
+South is the direction on your right when you face the rising sun.
+
+170
+00:10:55,720 --> 00:10:58,720
+The wind blew from the south.
+
+171
+00:10:58,720 --> 00:11:00,720
+Stay
+
+172
+00:11:00,720 --> 00:11:04,720
+To stay is to be at the same place for a period of time.
+
+173
+00:11:04,720 --> 00:11:07,720
+The man stays at the hotel for work.
+
+174
+00:11:07,720 --> 00:11:09,720
+Tire
+
+175
+00:11:09,720 --> 00:11:14,720
+A tire is a rubber ring filled with air that goes around a wheel.
+
+176
+00:11:14,720 --> 00:11:17,720
+He is changing the flat tire.
+
+177
+00:11:17,720 --> 00:11:19,720
+Toward
+
+178
+00:11:19,720 --> 00:11:23,720
+When you go toward something, you go in the direction of it.
+
+179
+00:11:23,720 --> 00:11:27,720
+The bus is traveling toward the tower.
+
+180
+00:11:27,720 --> 00:11:29,720
+Traffic
+
+181
+00:11:29,720 --> 00:11:33,720
+Traffic is the collection of vehicles using a road.
+
+182
+00:11:33,720 --> 00:11:36,720
+The traffic is heavy.
+
+183
+00:11:36,720 --> 00:11:38,720
+Vacation
+
+184
+00:11:38,720 --> 00:11:43,720
+A vacation is when people go somewhere to relax or travel.
+
+185
+00:11:43,720 --> 00:11:47,720
+We go to the beach for our family vacation.
+
+186
+00:11:47,720 --> 00:11:49,720
+Visitor
+
+187
+00:11:49,720 --> 00:11:53,720
+A visitor is someone who visits a person or a place.
+
+188
+00:11:53,720 --> 00:11:58,720
+My grandmother likes to have visitors at her house.
+
+189
+00:11:58,465 --> 00:12:02,465
+Let's go camping.
+
+190
+00:12:02,465 --> 00:12:06,465
+Hey, what are you doing next weekend?
+
+191
+00:12:06,465 --> 00:12:10,465
+I don't know. My parents are going to Hawaii for a vacation.
+
+192
+00:12:10,465 --> 00:12:14,465
+They're staying there for a whole month.
+
+193
+00:12:14,465 --> 00:12:18,465
+That's a long time. Do you want to go away somewhere?
+
+194
+00:12:18,465 --> 00:12:22,465
+Yeah, I want to go somewhere before summer ends.
+
+195
+00:12:22,465 --> 00:12:26,465
+Do you want to go camping with me?
+
+196
+00:12:26,465 --> 00:12:29,465
+Yeah. Where do you want to go?
+
+197
+00:12:29,465 --> 00:12:34,465
+I want to go to Pemberton. It's north of Whistler Mountain.
+
+198
+00:12:34,465 --> 00:12:37,465
+Great. How are we going to get there?
+
+199
+00:12:37,465 --> 00:12:40,465
+I bought a new motorcycle.
+
+200
+00:12:40,465 --> 00:12:43,465
+That sounds dangerous, LOL.
+
+201
+00:12:43,465 --> 00:12:47,465
+I'm a good driver. You can be my passenger.
+
+202
+00:12:47,465 --> 00:12:52,465
+That sounds like an adventure. There will be lots of traffic on the highway.
+
+203
+00:12:52,465 --> 00:12:55,465
+Can we depart early in the morning?
+
+204
+00:12:55,465 --> 00:12:59,465
+If we leave early, we will arrive in Pemberton before lunchtime.
+
+205
+00:12:59,465 --> 00:13:03,465
+Where do you live? Are you south of the library?
+
+206
+00:13:03,465 --> 00:13:07,465
+Yes, I live on the corner of Pine Street and Main Street.
+
+207
+00:13:07,465 --> 00:13:09,465
+Can you pick me up?
+
+208
+00:13:09,465 --> 00:13:13,465
+No problem. I'll be there at 7 o'clock on Saturday.
+
+209
+00:13:13,465 --> 00:13:16,465
+Great. Talk to you later.
+
+210
+00:13:16,705 --> 00:13:23,705
+unit 3 food
+
+211
+00:13:23,705 --> 00:13:26,705
+chef
+
+212
+00:13:26,705 --> 00:13:28,705
+chef
+
+213
+00:13:28,705 --> 00:13:30,705
+chili
+
+214
+00:13:30,705 --> 00:13:32,705
+chili
+
+215
+00:13:32,705 --> 00:13:34,705
+cooking
+
+216
+00:13:34,705 --> 00:13:36,705
+cracker
+
+217
+00:13:36,705 --> 00:13:38,705
+cracker
+
+218
+00:13:38,705 --> 00:13:40,705
+fried
+
+219
+00:13:40,705 --> 00:13:42,705
+fried
+
+220
+00:13:42,705 --> 00:13:44,705
+garlic
+
+221
+00:13:44,705 --> 00:13:46,705
+ginger
+
+222
+00:13:46,705 --> 00:13:48,705
+ginger
+
+223
+00:13:48,705 --> 00:13:50,705
+ham
+
+224
+00:13:50,705 --> 00:13:52,705
+ham
+
+225
+00:13:52,705 --> 00:13:54,705
+jar
+
+226
+00:13:54,705 --> 00:13:56,705
+jar
+
+227
+00:13:56,705 --> 00:13:58,705
+make
+
+228
+00:13:58,705 --> 00:14:00,705
+make
+
+229
+00:13:59,864 --> 00:14:06,864
+Unit 3. Food
+
+230
+00:14:06,864 --> 00:14:08,864
+chef
+
+231
+00:14:08,864 --> 00:14:13,864
+A chef is a person who makes food for people to eat.
+
+232
+00:14:13,864 --> 00:14:16,864
+The chef is cutting vegetables.
+
+233
+00:14:16,864 --> 00:14:18,864
+chili
+
+234
+00:14:18,864 --> 00:14:22,864
+A chili is a spicy red or green pepper.
+
+235
+00:14:22,864 --> 00:14:25,864
+I picked chilies from my garden.
+
+236
+00:14:25,864 --> 00:14:27,864
+cooking
+
+237
+00:14:27,864 --> 00:14:31,864
+Cooking is the activity of preparing food.
+
+238
+00:14:31,864 --> 00:14:35,864
+The friends enjoy cooking dinner together.
+
+239
+00:14:35,864 --> 00:14:37,864
+cracker
+
+240
+00:14:37,864 --> 00:14:41,864
+A cracker is a small dry flat piece of baked bread.
+
+241
+00:14:41,864 --> 00:14:46,864
+Many people enjoy eating crackers with cheese.
+
+242
+00:14:46,864 --> 00:14:48,864
+fried
+
+243
+00:14:48,864 --> 00:14:52,864
+When something is fried, it is cooked in hot oil.
+
+244
+00:14:52,864 --> 00:14:55,864
+She eats fried chicken for lunch.
+
+245
+00:14:55,864 --> 00:14:57,864
+garlic
+
+246
+00:14:57,864 --> 00:15:05,864
+Garlic is a vegetable with small yellowish white pieces and a very strong smell and flavor.
+
+247
+00:15:05,864 --> 00:15:08,864
+There are many ways to cook with garlic.
+
+248
+00:15:08,864 --> 00:15:10,864
+ginger
+
+249
+00:15:10,864 --> 00:15:14,864
+Ginger is the root of a plant used for cooking.
+
+250
+00:15:14,864 --> 00:15:18,864
+I would like a cup of ginger tea.
+
+251
+00:15:18,864 --> 00:15:20,864
+ham
+
+252
+00:15:20,864 --> 00:15:24,864
+Ham is meat from the upper part of a pig's back leg.
+
+253
+00:15:24,864 --> 00:15:27,864
+We are eating ham tonight.
+
+254
+00:15:27,864 --> 00:15:29,864
+jar
+
+255
+00:15:29,864 --> 00:15:33,864
+A jar is a glass container used for storing food.
+
+256
+00:15:33,864 --> 00:15:37,864
+She is putting the jam into the jar.
+
+257
+00:15:37,864 --> 00:15:39,864
+make
+
+258
+00:15:39,864 --> 00:15:43,864
+To make is to build, create or produce something.
+
+259
+00:15:43,864 --> 00:15:47,864
+Anna makes cookies with her grandmother.
+
+260
+00:15:48,102 --> 00:15:50,102
+menu
+
+261
+00:15:50,102 --> 00:15:52,102
+menu
+
+262
+00:15:52,102 --> 00:15:54,102
+noodle
+
+263
+00:15:54,102 --> 00:15:56,102
+noodle
+
+264
+00:15:56,102 --> 00:15:58,102
+oil
+
+265
+00:15:58,102 --> 00:16:00,102
+oil
+
+266
+00:16:00,102 --> 00:16:02,102
+pizza
+
+267
+00:16:02,102 --> 00:16:04,102
+sandwich
+
+268
+00:16:04,102 --> 00:16:06,102
+sandwich
+
+269
+00:16:06,102 --> 00:16:08,102
+smell
+
+270
+00:16:08,102 --> 00:16:10,102
+smell
+
+271
+00:16:10,102 --> 00:16:12,102
+steak
+
+272
+00:16:12,102 --> 00:16:14,102
+steak
+
+273
+00:16:14,102 --> 00:16:16,102
+taste
+
+274
+00:16:16,102 --> 00:16:18,102
+toast
+
+275
+00:16:18,102 --> 00:16:20,102
+yogurt
+
+276
+00:16:20,102 --> 00:16:22,102
+yogurt
+
+277
+00:16:24,224 --> 00:16:32,564
+menu. A menu is a list of food and drinks that you can order at a restaurant. He is
+
+278
+00:16:32,564 --> 00:16:39,284
+choosing what to eat from the menu. Noodle. A noodle is a thin strip of dough
+
+279
+00:16:39,284 --> 00:16:47,724
+usually made from flour and water. Let's have noodles in the soup. Oil. Oil is a
+
+280
+00:16:47,724 --> 00:16:53,844
+thick liquid that is used in cooking. The chef puts olive oil in the pan to
+
+281
+00:16:53,844 --> 00:17:02,284
+cook food. Pizza. Pizza is flat round bread topped with tomato sauce, cheese, meat
+
+282
+00:17:02,284 --> 00:17:11,524
+and vegetables. I like to eat pizza with my friends. Sandwich. A sandwich is two
+
+283
+00:17:11,524 --> 00:17:17,364
+pieces of bread with food such as meat and cheese between them. I bring a
+
+284
+00:17:17,404 --> 00:17:25,044
+sandwich to eat at school. Smell. To smell is to use your nose to notice something.
+
+285
+00:17:25,044 --> 00:17:34,284
+She is smelling the dessert. Steak. A steak is a thick flat piece of meat or fish. I
+
+286
+00:17:34,284 --> 00:17:42,684
+cut the steak into small pieces. Taste. To taste is to sense the flavor of
+
+287
+00:17:42,684 --> 00:17:51,524
+something you are eating or drinking. This honey tastes delicious. Toast. Toast is a
+
+288
+00:17:51,524 --> 00:17:57,844
+bread that has been heated to make it hot and crispy. Jeff spreads butter on his
+
+289
+00:17:57,844 --> 00:18:07,204
+toast. Yogurt. Yogurt is a food made of milk and bacteria. Yogurt is a healthy
+
+290
+00:18:07,204 --> 00:18:10,164
+breakfast choice.
+
+291
+00:18:09,256 --> 00:18:14,256
+Sign up for the cooking course.
+
+292
+00:18:14,256 --> 00:18:18,256
+Are you eating the same boring ham sandwich every day?
+
+293
+00:18:18,256 --> 00:18:21,256
+Do you want to become a better chef?
+
+294
+00:18:21,256 --> 00:18:23,256
+Join our exciting cooking course.
+
+295
+00:18:23,256 --> 00:18:26,256
+Learn how to make different kinds of food.
+
+296
+00:18:26,256 --> 00:18:29,256
+There will be 7 classes in this course.
+
+297
+00:18:29,256 --> 00:18:31,256
+Class 1
+
+298
+00:18:31,256 --> 00:18:35,256
+Make your own yogurt from just plain milk.
+
+299
+00:18:35,256 --> 00:18:37,256
+Class 2
+
+300
+00:18:37,256 --> 00:18:40,256
+Learn how to make your own bread.
+
+301
+00:18:40,256 --> 00:18:43,256
+Bring it home and have some toast for breakfast.
+
+302
+00:18:43,256 --> 00:18:45,256
+Class 3
+
+303
+00:18:45,256 --> 00:18:50,256
+Bake healthy crackers and eat them with different kinds of cheese.
+
+304
+00:18:50,256 --> 00:18:52,256
+Class 4
+
+305
+00:18:52,256 --> 00:18:56,256
+We will learn about the history of pizza while making our own.
+
+306
+00:18:56,256 --> 00:18:58,256
+Class 5
+
+307
+00:18:58,256 --> 00:19:03,256
+Learn how to make Chinese noodles with ginger, chili and garlic.
+
+308
+00:19:03,256 --> 00:19:05,256
+Class 6
+
+309
+00:19:05,256 --> 00:19:09,256
+Learn what the best oil is for cooking your fried food.
+
+310
+00:19:09,256 --> 00:19:14,256
+You will even get to take home a few jars of the oils we learn about.
+
+311
+00:19:14,256 --> 00:19:16,256
+Class 7
+
+312
+00:19:16,256 --> 00:19:20,256
+We will teach you secrets for grilling the best steak.
+
+313
+00:19:20,256 --> 00:19:23,256
+Your neighbors will smell your delicious cooking
+
+314
+00:19:23,256 --> 00:19:26,256
+and come knocking on your door for a taste.
+
+315
+00:19:26,256 --> 00:19:33,256
+For more information, visit our website at www.excitingcooking.com
+
+316
+00:19:34,350 --> 00:19:41,350
+unit four food
+
+317
+00:19:41,350 --> 00:19:45,350
+biscuit
+
+318
+00:19:45,350 --> 00:19:49,350
+cereal
+
+319
+00:19:49,350 --> 00:19:53,350
+chopsticks
+
+320
+00:19:53,350 --> 00:19:57,350
+cream
+
+321
+00:19:57,350 --> 00:20:00,350
+dessert
+
+322
+00:20:00,350 --> 00:20:04,350
+drink
+
+323
+00:20:04,350 --> 00:20:08,350
+flower
+
+324
+00:20:08,350 --> 00:20:11,350
+jelly
+
+325
+00:20:11,350 --> 00:20:15,350
+lettuce
+
+326
+00:20:15,350 --> 00:20:19,350
+lime
+
+327
+00:20:18,943 --> 00:20:25,943
+Unit 4. Food
+
+328
+00:20:25,943 --> 00:20:28,943
+Biscuit
+
+329
+00:20:28,943 --> 00:20:33,943
+A biscuit is a type of sweet, soft bread baked in small pieces.
+
+330
+00:20:33,943 --> 00:20:37,943
+The baby is eating a biscuit as a snack.
+
+331
+00:20:37,943 --> 00:20:39,943
+Cereal
+
+332
+00:20:39,943 --> 00:20:45,943
+Cereal is a popular breakfast food made from grain and eaten with milk.
+
+333
+00:20:45,943 --> 00:20:48,943
+I use a spoon to eat my cereal.
+
+334
+00:20:48,943 --> 00:20:51,943
+Chopsticks
+
+335
+00:20:51,943 --> 00:20:56,943
+Chopsticks are thin sticks used to pick up and eat food.
+
+336
+00:20:56,943 --> 00:21:00,943
+He is picking up the noodles with a pair of chopsticks.
+
+337
+00:21:00,943 --> 00:21:02,943
+Cream
+
+338
+00:21:02,943 --> 00:21:08,943
+Cream is the thick yellowish white liquid that forms on the top of milk.
+
+339
+00:21:08,943 --> 00:21:11,943
+She pours cream into her coffee.
+
+340
+00:21:11,943 --> 00:21:13,943
+Dessert
+
+341
+00:21:13,943 --> 00:21:17,943
+Dessert is sweet food eaten after a meal.
+
+342
+00:21:17,943 --> 00:21:21,943
+They are making a chocolate and cherry cake for dessert.
+
+343
+00:21:21,943 --> 00:21:23,943
+Drink
+
+344
+00:21:23,943 --> 00:21:27,943
+To drink is to take a liquid through the mouth.
+
+345
+00:21:27,943 --> 00:21:31,943
+I like to drink hot chocolate in the winter time.
+
+346
+00:21:31,943 --> 00:21:33,943
+Flour
+
+347
+00:21:33,943 --> 00:21:39,943
+Flour is a powder made from a grain that is used to make bread, cakes and pastry.
+
+348
+00:21:39,943 --> 00:21:42,943
+I use flour to make bread.
+
+349
+00:21:42,943 --> 00:21:44,943
+Jelly
+
+350
+00:21:44,943 --> 00:21:50,943
+A jelly is a sweet and soft food made with sugar and fruit juice.
+
+351
+00:21:50,943 --> 00:21:54,943
+Today's lunch is peanut butter and grape jelly sandwiches.
+
+352
+00:21:54,943 --> 00:21:56,943
+Lettuce
+
+353
+00:21:56,943 --> 00:22:01,943
+Lettuce is a plant that has large green leaves used in salads.
+
+354
+00:22:01,943 --> 00:22:05,943
+I will use this lettuce for my salad.
+
+355
+00:22:05,943 --> 00:22:07,943
+Lime
+
+356
+00:22:07,943 --> 00:22:11,943
+A lime is a small green fruit that has a sour taste.
+
+357
+00:22:11,943 --> 00:22:15,943
+Can you buy some limes at the supermarket?
+
+358
+00:22:16,407 --> 00:22:21,407
+lunchtime
+
+359
+00:22:21,407 --> 00:22:24,407
+mug
+
+360
+00:22:24,407 --> 00:22:27,407
+nut
+
+361
+00:22:27,407 --> 00:22:31,407
+omelet
+
+362
+00:22:31,407 --> 00:22:34,407
+plate
+
+363
+00:22:34,407 --> 00:22:38,407
+slice
+
+364
+00:22:38,407 --> 00:22:41,407
+straw
+
+365
+00:22:41,407 --> 00:22:44,407
+strawberry
+
+366
+00:22:44,407 --> 00:22:47,407
+strawberry
+
+367
+00:22:47,407 --> 00:22:50,407
+takeout
+
+368
+00:22:50,407 --> 00:22:54,407
+watermelon
+
+369
+00:22:53,833 --> 00:22:55,833
+Lunchtime.
+
+370
+00:22:55,833 --> 00:22:59,833
+Lunchtime is when people eat in the middle of the day.
+
+371
+00:22:59,833 --> 00:23:03,833
+The students enjoy lunchtime together.
+
+372
+00:23:03,833 --> 00:23:05,833
+Mug.
+
+373
+00:23:05,833 --> 00:23:08,833
+A mug is a large cup with a handle.
+
+374
+00:23:08,833 --> 00:23:11,833
+He is pouring coffee into his mug.
+
+375
+00:23:11,833 --> 00:23:13,833
+Nut.
+
+376
+00:23:13,833 --> 00:23:17,833
+A nut is a seed or fruit in a shell that you can eat.
+
+377
+00:23:17,833 --> 00:23:21,833
+She likes to eat nuts as a snack.
+
+378
+00:23:21,833 --> 00:23:23,833
+Omelette.
+
+379
+00:23:23,833 --> 00:23:28,833
+An omelette is a dish made from eggs that have been mixed and fried.
+
+380
+00:23:28,833 --> 00:23:32,833
+My father cooked this omelette for my breakfast.
+
+381
+00:23:32,833 --> 00:23:34,833
+Plate.
+
+382
+00:23:34,833 --> 00:23:39,833
+A plate is a flat dish that is used for eating or serving food.
+
+383
+00:23:39,833 --> 00:23:43,833
+The girl is helping her mother wash the plate.
+
+384
+00:23:43,833 --> 00:23:45,833
+Slice.
+
+385
+00:23:45,833 --> 00:23:50,833
+A slice is a small piece of food that is cut from something larger.
+
+386
+00:23:50,833 --> 00:23:54,833
+Would you like a slice of apple pie for dessert?
+
+387
+00:23:54,833 --> 00:23:56,833
+Straw.
+
+388
+00:23:56,833 --> 00:24:00,833
+A straw is a thin tube that you use for drinking through.
+
+389
+00:24:00,833 --> 00:24:04,833
+I drink my orange juice through a straw.
+
+390
+00:24:04,833 --> 00:24:06,833
+Strawberry.
+
+391
+00:24:06,833 --> 00:24:12,833
+A strawberry is a soft, juicy red fruit with a green leaf at the top.
+
+392
+00:24:12,833 --> 00:24:15,833
+We make strawberry jam every summer.
+
+393
+00:24:15,833 --> 00:24:17,833
+Takeout.
+
+394
+00:24:18,833 --> 00:24:25,833
+Takeout is food that is cooked at a restaurant and taken by a customer to be eaten at another place.
+
+395
+00:24:25,833 --> 00:24:28,833
+They are eating takeout for lunch.
+
+396
+00:24:28,833 --> 00:24:30,833
+Watermelon.
+
+397
+00:24:30,833 --> 00:24:38,833
+A watermelon is a large round fruit that has a hard green rind and is sweet, red and juicy on the inside.
+
+398
+00:24:38,833 --> 00:24:43,833
+The children are eating watermelon in their backyard.
+
+399
+00:24:43,425 --> 00:24:47,425
+Mukbang. Big Eaters.
+
+400
+00:24:47,425 --> 00:24:52,425
+I'm here with Sully. She's a mukbang celebrity. What's mukbang?
+
+401
+00:24:52,425 --> 00:24:58,425
+It's a video trend started in Korea where people video themselves eating.
+
+402
+00:24:58,425 --> 00:25:02,425
+Okay, tell me about what you do.
+
+403
+00:25:02,425 --> 00:25:08,425
+I have the best job in the world. I eat delicious food and make videos of it.
+
+404
+00:25:08,425 --> 00:25:11,425
+Oh, what do you eat?
+
+405
+00:25:11,425 --> 00:25:18,425
+Everything. Last week I made two videos. I ate five bowls of cereal, five omelets,
+
+406
+00:25:18,425 --> 00:25:23,425
+ten biscuits, and had three cups of strawberry juice for my breakfast video.
+
+407
+00:25:23,425 --> 00:25:25,425
+Eek.
+
+408
+00:25:25,425 --> 00:25:32,425
+Then for lunchtime I had six plates of tiny's takeout, twelve slices of watermelon for dessert.
+
+409
+00:25:32,425 --> 00:25:37,425
+Oh, and I had a giant mug of mocha coffee and cream.
+
+410
+00:25:37,425 --> 00:25:43,425
+Wow, that's a lot of food. What's your next video going to be of?
+
+411
+00:25:43,425 --> 00:25:46,425
+Today, I'm making a special video.
+
+412
+00:25:46,425 --> 00:25:48,425
+Oh?
+
+413
+00:25:48,425 --> 00:25:55,425
+Today's menu is a lying jello challenge, and the kicker is I have to eat it with chopsticks.
+
+414
+00:25:55,983 --> 00:26:01,983
+unit 5 body and health
+
+415
+00:26:01,983 --> 00:26:04,983
+ache
+
+416
+00:26:04,983 --> 00:26:08,983
+alive
+
+417
+00:26:08,983 --> 00:26:11,983
+bleed
+
+418
+00:26:11,983 --> 00:26:15,983
+blind
+
+419
+00:26:15,983 --> 00:26:18,983
+breath
+
+420
+00:26:18,983 --> 00:26:22,983
+condition
+
+421
+00:26:22,983 --> 00:26:26,983
+cure
+
+422
+00:26:26,983 --> 00:26:30,983
+disabled
+
+423
+00:26:30,983 --> 00:26:33,983
+disease
+
+424
+00:26:33,983 --> 00:26:37,983
+fitness
+
+425
+00:26:38,335 --> 00:26:43,375
+Unit 5.
+
+426
+00:26:43,375 --> 00:26:45,575
+Body and health.
+
+427
+00:26:45,575 --> 00:26:46,975
+Ake.
+
+428
+00:26:46,975 --> 00:26:50,615
+To ache is to have a continuous pain.
+
+429
+00:26:50,615 --> 00:26:54,255
+My tooth aches from eating too much sugar.
+
+430
+00:26:54,255 --> 00:26:56,175
+Alive.
+
+431
+00:26:56,175 --> 00:27:00,895
+When something is alive, it is living and not dead.
+
+432
+00:27:00,895 --> 00:27:04,455
+Maria feels happy to be alive.
+
+433
+00:27:04,455 --> 00:27:06,055
+Bleed.
+
+434
+00:27:06,055 --> 00:27:10,735
+To bleed is to lose blood because of a cut or injury.
+
+435
+00:27:10,735 --> 00:27:14,215
+His knee is bleeding from his fall.
+
+436
+00:27:14,215 --> 00:27:15,935
+Blind.
+
+437
+00:27:15,935 --> 00:27:19,975
+When someone is blind, they are unable to see.
+
+438
+00:27:19,975 --> 00:27:24,135
+The woman helped the blind man cross the street.
+
+439
+00:27:24,135 --> 00:27:25,895
+Breath.
+
+440
+00:27:25,895 --> 00:27:30,375
+Breath is the air that goes into and out of your lungs.
+
+441
+00:27:30,375 --> 00:27:33,735
+Eating garlic can give you bad breath.
+
+442
+00:27:33,735 --> 00:27:35,615
+Condition.
+
+443
+00:27:35,615 --> 00:27:41,095
+A condition is the particular state that something or someone is in.
+
+444
+00:27:41,095 --> 00:27:44,375
+Jane's health is in poor condition.
+
+445
+00:27:44,375 --> 00:27:46,055
+Cure.
+
+446
+00:27:46,055 --> 00:27:50,695
+To cure is to make someone with a sickness healthy again.
+
+447
+00:27:50,695 --> 00:27:54,935
+The doctor is working hard to cure the sick patient.
+
+448
+00:27:54,935 --> 00:27:56,815
+Disabled.
+
+449
+00:27:56,815 --> 00:28:03,695
+When someone is disabled, they have a condition or injury that makes it difficult to do things.
+
+450
+00:28:03,695 --> 00:28:07,135
+This building has disabled access.
+
+451
+00:28:07,135 --> 00:28:09,015
+Disease.
+
+452
+00:28:09,015 --> 00:28:13,295
+A disease is a sickness that affects a living thing.
+
+453
+00:28:13,295 --> 00:28:17,095
+The man suffers from a form of heart disease.
+
+454
+00:28:17,095 --> 00:28:18,895
+Fitness.
+
+455
+00:28:18,895 --> 00:28:23,495
+Fitness is the condition of being physically strong and healthy.
+
+456
+00:28:23,495 --> 00:28:27,415
+They jog every morning to improve their fitness.
+
+457
+00:28:27,250 --> 00:28:29,250
+habit
+
+458
+00:28:29,250 --> 00:28:31,250
+habit
+
+459
+00:28:31,250 --> 00:28:33,250
+harm
+
+460
+00:28:33,250 --> 00:28:35,250
+harm
+
+461
+00:28:35,250 --> 00:28:37,250
+heel
+
+462
+00:28:37,250 --> 00:28:39,250
+heel
+
+463
+00:28:39,250 --> 00:28:41,250
+hip
+
+464
+00:28:41,250 --> 00:28:43,250
+needle
+
+465
+00:28:43,250 --> 00:28:45,250
+needle
+
+466
+00:28:45,250 --> 00:28:47,250
+often
+
+467
+00:28:47,250 --> 00:28:49,250
+often
+
+468
+00:28:49,250 --> 00:28:51,250
+painful
+
+469
+00:28:51,250 --> 00:28:53,250
+result
+
+470
+00:28:53,250 --> 00:28:55,250
+result
+
+471
+00:28:55,250 --> 00:28:57,250
+tablet
+
+472
+00:28:57,250 --> 00:28:59,250
+tablet
+
+473
+00:28:59,250 --> 00:29:01,250
+treatment
+
+474
+00:29:01,250 --> 00:29:03,250
+treatment
+
+475
+00:29:02,852 --> 00:29:04,852
+Habit.
+
+476
+00:29:04,852 --> 00:29:08,852
+A habit is something you do often and regularly.
+
+477
+00:29:08,852 --> 00:29:11,852
+Biting your nails is a bad habit.
+
+478
+00:29:11,852 --> 00:29:13,852
+Harm.
+
+479
+00:29:13,852 --> 00:29:17,852
+To harm is to cause hurt, injury or damage.
+
+480
+00:29:17,852 --> 00:29:20,852
+Smoking harms your lungs.
+
+481
+00:29:20,852 --> 00:29:22,852
+Heal.
+
+482
+00:29:22,852 --> 00:29:25,852
+To heal is to become healthy or well again.
+
+483
+00:29:25,852 --> 00:29:29,852
+The boy is waiting for his leg to heal.
+
+484
+00:29:30,852 --> 00:29:32,852
+Hip.
+
+485
+00:29:32,852 --> 00:29:36,852
+A hip is the part of your body between your waist and legs.
+
+486
+00:29:36,852 --> 00:29:40,852
+I heard my hip exercising yesterday.
+
+487
+00:29:40,852 --> 00:29:42,852
+Needle.
+
+488
+00:29:42,852 --> 00:29:49,852
+A needle is a thin, sharp metal tube used to take blood out or to put medicine into the body.
+
+489
+00:29:49,852 --> 00:29:52,852
+He is afraid of needles.
+
+490
+00:29:52,852 --> 00:29:54,852
+Often.
+
+491
+00:29:54,852 --> 00:29:58,852
+When something happens often, it happens over and over.
+
+492
+00:29:58,852 --> 00:30:03,852
+Nick is in good shape because he exercises often.
+
+493
+00:30:03,852 --> 00:30:05,852
+Painful.
+
+494
+00:30:05,852 --> 00:30:08,852
+If something is painful, it hurts.
+
+495
+00:30:08,852 --> 00:30:12,852
+He got a painful neck injury from the car accident.
+
+496
+00:30:12,852 --> 00:30:14,852
+Result.
+
+497
+00:30:14,852 --> 00:30:20,852
+A result is the information you get from an exam, experiment or test.
+
+498
+00:30:20,852 --> 00:30:24,852
+The patient received good results in the doctor.
+
+499
+00:30:24,852 --> 00:30:26,852
+Tablet.
+
+500
+00:30:26,852 --> 00:30:29,852
+The tablet is a small round piece of medicine.
+
+501
+00:30:29,852 --> 00:30:33,852
+The doctor gave me a tablet to take for my pain.
+
+502
+00:30:33,852 --> 00:30:35,852
+Treatment.
+
+503
+00:30:35,852 --> 00:30:41,852
+Treatment is the use of medicine and exercise to make a person healthy again.
+
+504
+00:30:41,852 --> 00:30:45,852
+My father's treatment for his cancer is going well.
+
+505
+00:30:46,294 --> 00:30:52,694
+What is holistic medicine?
+
+506
+00:30:52,694 --> 00:30:56,254
+Holistic medicine is different from western medicine.
+
+507
+00:30:56,254 --> 00:31:00,854
+Holistic doctors focus on curing the person, not just the disease.
+
+508
+00:31:00,854 --> 00:31:03,934
+They want to fix the cause of the condition.
+
+509
+00:31:03,934 --> 00:31:07,134
+They believe that people can heal themselves.
+
+510
+00:31:07,134 --> 00:31:11,374
+This is why they focus on the mind and the body.
+
+511
+00:31:11,374 --> 00:31:14,654
+Holistic doctors ask their patients about their diet.
+
+512
+00:31:14,654 --> 00:31:17,814
+They believe that you are what you eat.
+
+513
+00:31:17,814 --> 00:31:23,094
+This means that if you eat healthy food, you will have a healthy mind and body.
+
+514
+00:31:23,094 --> 00:31:25,614
+They also ask about their fitness.
+
+515
+00:31:25,614 --> 00:31:29,174
+They help patients develop healthy habits.
+
+516
+00:31:29,174 --> 00:31:32,054
+There are many kinds of holistic treatments.
+
+517
+00:31:32,054 --> 00:31:34,334
+One treatment is acupuncture.
+
+518
+00:31:34,334 --> 00:31:36,894
+Thin needles are put into the skin.
+
+519
+00:31:36,894 --> 00:31:39,094
+This can help get rid of aches.
+
+520
+00:31:39,094 --> 00:31:41,534
+It can also get rid of stress.
+
+521
+00:31:41,534 --> 00:31:45,214
+It is not painful, and patients don't bleed.
+
+522
+00:31:45,214 --> 00:31:48,894
+Another treatment is using medicine made from plants.
+
+523
+00:31:48,894 --> 00:31:53,334
+Natural medicine is available as a liquid or a tablet.
+
+524
+00:31:53,334 --> 00:31:57,334
+One thing to note is that holistic medicine is not for everyone.
+
+525
+00:31:57,334 --> 00:32:01,574
+Many people often use holistic medicine with western medicine.
+
+526
+00:32:01,574 --> 00:32:03,694
+They say that they get good results.
+
+527
+00:32:04,533 --> 00:32:10,533
+Unit 6. Body and health.
+
+528
+00:32:10,533 --> 00:32:14,533
+asleep
+
+529
+00:32:14,533 --> 00:32:17,533
+belly
+
+530
+00:32:17,533 --> 00:32:21,533
+cast
+
+531
+00:32:21,533 --> 00:32:24,533
+chubby
+
+532
+00:32:24,533 --> 00:32:28,533
+clinic
+
+533
+00:32:28,533 --> 00:32:31,533
+cough
+
+534
+00:32:31,533 --> 00:32:35,533
+death
+
+535
+00:32:35,533 --> 00:32:38,533
+drug
+
+536
+00:32:38,533 --> 00:32:42,533
+emergency
+
+537
+00:32:42,533 --> 00:32:46,533
+fever
+
+538
+00:32:46,624 --> 00:32:51,764
+Unit 6.
+
+539
+00:32:51,764 --> 00:32:53,804
+Body and health.
+
+540
+00:32:53,804 --> 00:32:55,804
+A sleep.
+
+541
+00:32:55,804 --> 00:33:00,384
+When someone is asleep, they are sleeping and not awake.
+
+542
+00:33:00,384 --> 00:33:03,204
+He fell asleep watching TV.
+
+543
+00:33:03,204 --> 00:33:05,204
+Belly.
+
+544
+00:33:05,204 --> 00:33:09,064
+A belly is a cute name for the stomach.
+
+545
+00:33:09,064 --> 00:33:13,124
+My belly is full from eating takeout for lunch.
+
+546
+00:33:13,124 --> 00:33:14,824
+Cast.
+
+547
+00:33:14,824 --> 00:33:20,464
+A cast is a hard covering that is put on the body when there is a broken bone.
+
+548
+00:33:20,464 --> 00:33:25,304
+Adam broke his arm so he has to wear a cast for a month.
+
+549
+00:33:25,304 --> 00:33:26,984
+Chubby.
+
+550
+00:33:26,984 --> 00:33:31,504
+Chubby means slightly fat in a way that looks healthy.
+
+551
+00:33:31,504 --> 00:33:35,224
+Kevin was always chubby as a child.
+
+552
+00:33:35,224 --> 00:33:36,864
+Clinic.
+
+553
+00:33:36,864 --> 00:33:40,864
+A clinic is a place where people get medical help.
+
+554
+00:33:40,864 --> 00:33:44,164
+Janet took her daughter to the clinic.
+
+555
+00:33:44,164 --> 00:33:45,844
+Cough.
+
+556
+00:33:45,844 --> 00:33:51,284
+To cough is to force air through your throat with a short loud noise.
+
+557
+00:33:51,284 --> 00:33:54,404
+The man could not stop coughing.
+
+558
+00:33:54,404 --> 00:33:56,044
+Death.
+
+559
+00:33:56,044 --> 00:33:59,804
+When someone is deaf, they are unable to hear.
+
+560
+00:33:59,804 --> 00:34:04,084
+Deaf people can communicate using sign language.
+
+561
+00:34:04,084 --> 00:34:05,724
+Drug.
+
+562
+00:34:05,724 --> 00:34:09,684
+A drug is a substance used as a medicine.
+
+563
+00:34:09,684 --> 00:34:13,964
+Scientists are working on a new drug for cancer.
+
+564
+00:34:13,964 --> 00:34:16,044
+Emergency.
+
+565
+00:34:16,044 --> 00:34:21,484
+An emergency is a serious situation that needs immediate action.
+
+566
+00:34:21,484 --> 00:34:23,404
+Please call 911.
+
+567
+00:34:23,404 --> 00:34:25,924
+It's an emergency.
+
+568
+00:34:25,924 --> 00:34:27,324
+Fever.
+
+569
+00:34:27,324 --> 00:34:32,044
+A fever is a body temperature that is much higher than normal.
+
+570
+00:34:32,044 --> 00:34:33,524
+The child has a fever.
+
+571
+00:34:34,314 --> 00:34:38,314
+forehead
+
+572
+00:34:38,314 --> 00:34:42,314
+hunger
+
+573
+00:34:42,314 --> 00:34:45,314
+illness
+
+574
+00:34:45,314 --> 00:34:49,314
+muscle
+
+575
+00:34:49,314 --> 00:34:52,314
+nap
+
+576
+00:34:52,314 --> 00:34:56,314
+normal
+
+577
+00:34:56,314 --> 00:35:00,314
+operation
+
+578
+00:35:00,314 --> 00:35:04,314
+recover
+
+579
+00:35:04,314 --> 00:35:08,314
+virus
+
+580
+00:35:08,314 --> 00:35:11,314
+wait
+
+581
+00:35:11,480 --> 00:35:13,480
+Forehead.
+
+582
+00:35:13,480 --> 00:35:18,480
+A forehead is the part of the face above the eyes and below the hair.
+
+583
+00:35:18,480 --> 00:35:22,480
+Sarah is touching her forehead to see if she has a fever.
+
+584
+00:35:22,480 --> 00:35:24,480
+Hunger.
+
+585
+00:35:24,480 --> 00:35:28,480
+Hunger is the feeling you have when you need to eat.
+
+586
+00:35:28,480 --> 00:35:32,480
+She doesn't know what to eat to satisfy her hunger.
+
+587
+00:35:32,480 --> 00:35:34,480
+Illness.
+
+588
+00:35:34,480 --> 00:35:38,480
+An illness is a sickness or disease.
+
+589
+00:35:38,480 --> 00:35:43,480
+The man has a serious illness and has to stay in the hospital.
+
+590
+00:35:43,480 --> 00:35:45,480
+Muscle.
+
+591
+00:35:45,480 --> 00:35:49,480
+A muscle is body tissue that can produce movement.
+
+592
+00:35:49,480 --> 00:35:53,480
+I hurt my leg muscle while I was running.
+
+593
+00:35:53,480 --> 00:35:55,480
+Nap.
+
+594
+00:35:55,480 --> 00:35:59,480
+A nap is a short period of sleep, especially during the day.
+
+595
+00:35:59,480 --> 00:36:03,480
+She is taking a nap before she does her homework.
+
+596
+00:36:03,480 --> 00:36:05,480
+Normal.
+
+597
+00:36:05,480 --> 00:36:10,480
+When something is normal, it is usual or ordinary.
+
+598
+00:36:10,480 --> 00:36:14,480
+It is normal to feel tired after exercising.
+
+599
+00:36:14,480 --> 00:36:16,480
+Operation.
+
+600
+00:36:16,480 --> 00:36:23,480
+An operation is an occasion when a doctor cuts someone's body to remove or fix a part of it.
+
+601
+00:36:23,480 --> 00:36:27,480
+The doctors prepare for a long operation.
+
+602
+00:36:27,480 --> 00:36:29,480
+Recover.
+
+603
+00:36:29,480 --> 00:36:34,480
+To recover is to become healthy after being sick or having an injury.
+
+604
+00:36:34,480 --> 00:36:38,480
+The man is recovering from an operation.
+
+605
+00:36:38,480 --> 00:36:40,480
+Virus.
+
+606
+00:36:40,480 --> 00:36:45,480
+A virus is a very small organism that causes a disease and spreads.
+
+607
+00:36:45,480 --> 00:36:50,480
+The scientist is studying a new virus that is killing birds.
+
+608
+00:36:50,480 --> 00:36:52,480
+Weight.
+
+609
+00:36:52,480 --> 00:36:56,480
+Weight is a measurement of how heavy something is.
+
+610
+00:36:56,480 --> 00:36:59,480
+My father needs to lose weight.
+
+611
+00:36:59,639 --> 00:37:03,639
+A terrible cough.
+
+612
+00:37:03,639 --> 00:37:07,639
+Hi, doctor. Thanks for seeing me today.
+
+613
+00:37:07,639 --> 00:37:11,639
+Hello, Lucy. What brings you to the clinic today?
+
+614
+00:37:11,639 --> 00:37:18,639
+Well, I have a terrible cough. My chest hurts and I can't fall asleep at night.
+
+615
+00:37:18,639 --> 00:37:25,639
+Hmm, it looks like you've lost some weight. How does your belly feel? Do you feel hunger?
+
+616
+00:37:25,639 --> 00:37:31,639
+I'm eating well, but my stomach muscles are sore. It really hurts to move.
+
+617
+00:37:31,639 --> 00:37:40,639
+That's probably from all the coughing. Let me feel your forehead. You don't have a fever. Let me check your heartbeat now.
+
+618
+00:37:40,639 --> 00:37:44,639
+Well, it sounds normal. You might have a virus.
+
+619
+00:37:44,639 --> 00:37:52,639
+A virus? Do I have an illness? Do I need to go to the emergency room? Do I need to have an operation?
+
+620
+00:37:52,639 --> 00:38:03,639
+Don't worry, Lucy. I don't think it's that serious. I suggest you go home, take these drugs and take a nap. You will recover in no time.
+
+621
+00:38:03,639 --> 00:38:09,639
+Thanks so much, doctor. I already feel a little better after seeing you.
+
+622
+00:38:09,639 --> 00:38:13,639
+Come and see me if your condition gets worse. Bye now.
+
+623
+00:38:14,464 --> 00:38:21,464
+unit 7 work
+
+624
+00:38:21,464 --> 00:38:26,464
+agency
+
+625
+00:38:26,464 --> 00:38:29,464
+baker
+
+626
+00:38:29,464 --> 00:38:33,464
+career
+
+627
+00:38:33,464 --> 00:38:36,464
+company
+
+628
+00:38:36,464 --> 00:38:40,464
+department
+
+629
+00:38:40,464 --> 00:38:44,464
+designer
+
+630
+00:38:44,464 --> 00:38:48,464
+employer
+
+631
+00:38:48,464 --> 00:38:51,464
+industry
+
+632
+00:38:51,464 --> 00:38:56,464
+librarian
+
+633
+00:38:56,464 --> 00:39:00,464
+manager
+
+634
+00:39:00,204 --> 00:39:07,204
+Unit 7. Work
+
+635
+00:39:07,204 --> 00:39:10,204
+Agency
+
+636
+00:39:10,204 --> 00:39:15,204
+An agency is a business that provides a particular service.
+
+637
+00:39:15,204 --> 00:39:19,204
+I bought my flight tickets at the travel agency.
+
+638
+00:39:19,204 --> 00:39:21,204
+Baker
+
+639
+00:39:21,204 --> 00:39:25,204
+A baker is someone who bakes bread and cakes.
+
+640
+00:39:25,204 --> 00:39:29,204
+The baker sells a lot of bread at his bakery.
+
+641
+00:39:29,204 --> 00:39:31,204
+Career
+
+642
+00:39:31,204 --> 00:39:35,204
+A career is a job that someone does for a long time.
+
+643
+00:39:35,204 --> 00:39:39,204
+She enjoys her career as a high school counselor.
+
+644
+00:39:39,204 --> 00:39:41,204
+Company
+
+645
+00:39:41,204 --> 00:39:47,204
+A company is an organization that makes, buys, and sells something for money.
+
+646
+00:39:47,204 --> 00:39:50,204
+Greg works at a software company.
+
+647
+00:39:50,204 --> 00:39:52,204
+Department
+
+648
+00:39:52,204 --> 00:39:56,204
+A department is one part of an organization.
+
+649
+00:39:56,204 --> 00:40:00,204
+My aunt is working in the accounting department.
+
+650
+00:40:00,204 --> 00:40:02,204
+Designer
+
+651
+00:40:02,204 --> 00:40:07,204
+A designer is someone who plans how something new will look and be made.
+
+652
+00:40:07,204 --> 00:40:11,204
+The designers work together to choose a color.
+
+653
+00:40:11,204 --> 00:40:13,204
+Employer
+
+654
+00:40:13,204 --> 00:40:18,204
+An employer is a person or organization that employs people.
+
+655
+00:40:18,204 --> 00:40:22,204
+She was sent to China by her employer.
+
+656
+00:40:22,204 --> 00:40:24,204
+Industry
+
+657
+00:40:24,204 --> 00:40:29,204
+An industry is the people and activities involved in one type of business.
+
+658
+00:40:29,204 --> 00:40:34,204
+The automobile industry is growing each year.
+
+659
+00:40:34,204 --> 00:40:36,204
+Librarian
+
+660
+00:40:36,204 --> 00:40:40,204
+A librarian is someone who works in a library.
+
+661
+00:40:40,204 --> 00:40:43,204
+The librarian is putting away the books.
+
+662
+00:40:43,204 --> 00:40:45,204
+Manager
+
+663
+00:40:45,204 --> 00:40:51,204
+A manager is someone who is in charge of an organization, a department, or a team.
+
+664
+00:40:51,204 --> 00:40:55,204
+The manager of the department led the meeting.
+
+665
+00:40:55,957 --> 00:40:56,957
+Opportunity
+
+666
+00:40:57,957 --> 00:40:58,957
+Opportunity
+
+667
+00:40:59,957 --> 00:41:00,957
+Organization
+
+668
+00:41:01,957 --> 00:41:02,957
+Organization
+
+669
+00:41:03,957 --> 00:41:04,957
+Professional
+
+670
+00:41:05,957 --> 00:41:06,957
+Professional
+
+671
+00:41:07,957 --> 00:41:08,957
+Professor
+
+672
+00:41:09,957 --> 00:41:10,957
+Professor
+
+673
+00:41:11,957 --> 00:41:12,957
+salary
+
+674
+00:41:13,957 --> 00:41:14,957
+salary
+
+675
+00:41:15,957 --> 00:41:16,957
+secretary
+
+676
+00:41:17,957 --> 00:41:18,957
+secretary
+
+677
+00:41:19,957 --> 00:41:20,957
+staff
+
+678
+00:41:21,957 --> 00:41:22,957
+staff
+
+679
+00:41:23,957 --> 00:41:24,957
+trade
+
+680
+00:41:25,957 --> 00:41:26,957
+trade
+
+681
+00:41:27,957 --> 00:41:28,957
+training
+
+682
+00:41:29,957 --> 00:41:30,957
+training
+
+683
+00:41:31,957 --> 00:41:32,957
+writer
+
+684
+00:41:33,957 --> 00:41:34,957
+writer
+
+685
+00:41:34,494 --> 00:41:36,494
+Opportunity
+
+686
+00:41:36,494 --> 00:41:43,494
+An opportunity is a time when a particular situation makes it possible to do something.
+
+687
+00:41:43,494 --> 00:41:48,494
+The university graduate is excited about new job opportunities.
+
+688
+00:41:48,494 --> 00:41:50,494
+Organization
+
+689
+00:41:50,494 --> 00:41:56,494
+An organization is a company or group formed for a particular purpose.
+
+690
+00:41:56,494 --> 00:42:00,494
+They work for an organization that helps the elderly.
+
+691
+00:42:00,494 --> 00:42:02,494
+Professional
+
+692
+00:42:02,494 --> 00:42:09,494
+When someone is a professional, they have special training or education to be paid for what they do.
+
+693
+00:42:09,494 --> 00:42:13,494
+My dream is to become a professional singer.
+
+694
+00:42:13,494 --> 00:42:15,494
+Professor
+
+695
+00:42:15,494 --> 00:42:20,494
+A professor is someone who teaches at a college or university.
+
+696
+00:42:20,494 --> 00:42:23,494
+The professor teaches chemistry.
+
+697
+00:42:23,494 --> 00:42:25,494
+Salary
+
+698
+00:42:25,494 --> 00:42:30,494
+A salary is an amount of money that employees receive for doing their job.
+
+699
+00:42:30,494 --> 00:42:35,494
+She received a 10% salary increase for her hard work.
+
+700
+00:42:35,494 --> 00:42:37,494
+Secretary
+
+701
+00:42:37,494 --> 00:42:45,494
+A secretary is someone whose job is to handle communication, letters and records for another person in an office.
+
+702
+00:42:45,494 --> 00:42:49,494
+The secretary answers the phone and takes a message.
+
+703
+00:42:49,494 --> 00:42:51,494
+Staff
+
+704
+00:42:51,494 --> 00:42:56,494
+Staff is a group of people who work for an organization or business.
+
+705
+00:42:56,494 --> 00:43:01,494
+The staff are having a meeting before they open the restaurant.
+
+706
+00:43:01,494 --> 00:43:03,494
+Trade
+
+707
+00:43:03,494 --> 00:43:07,494
+To trade is to buy and sell goods or services.
+
+708
+00:43:07,494 --> 00:43:11,494
+The ship is used to trade oil between the countries.
+
+709
+00:43:11,494 --> 00:43:13,494
+Training
+
+710
+00:43:13,494 --> 00:43:19,494
+Training is a process of learning the skills you need to do a particular job or activity.
+
+711
+00:43:19,494 --> 00:43:23,494
+All new employees have to receive a week of training.
+
+712
+00:43:23,494 --> 00:43:25,494
+Writer
+
+713
+00:43:25,494 --> 00:43:31,494
+A writer is someone who writes books, poems, stories and articles.
+
+714
+00:43:31,494 --> 00:43:34,494
+Jonathan wants to become a writer.
+
+715
+00:43:34,851 --> 00:43:45,351
+Study at Brighton Career College from admissions at brightoncareer.com to
+
+716
+00:43:45,351 --> 00:43:53,291
+point high school, point high at students.point.edu. Dear students, are you
+
+717
+00:43:53,291 --> 00:43:58,131
+looking for a change? Are you looking for a new career? Do you want a job with a
+
+718
+00:43:58,131 --> 00:44:04,331
+good salary? Do you need special job training? Yes, then Brighton Career
+
+719
+00:44:04,331 --> 00:44:09,771
+College is the school for you. Build job skills and gain opportunities for a new
+
+720
+00:44:09,771 --> 00:44:15,851
+career. We have many departments and our professors are experienced. If you are
+
+721
+00:44:15,851 --> 00:44:20,411
+good with your hands, you can study carpentry or plumbing. If you want to
+
+722
+00:44:20,411 --> 00:44:25,931
+work indoors, you can take courses to become a secretary or a librarian. If you
+
+723
+00:44:25,931 --> 00:44:31,051
+like cooking, we have a great course for you to become a professional baker. If
+
+724
+00:44:31,051 --> 00:44:37,051
+you are creative, we have courses for designers and writers. At Brighton Career
+
+725
+00:44:37,051 --> 00:44:43,411
+College, we have a network of job agencies, employers, and organizations. This is to
+
+726
+00:44:43,411 --> 00:44:48,371
+make sure our students graduate with a job waiting for them. Come to our
+
+727
+00:44:48,371 --> 00:44:54,171
+information session on July 5th at noon. You can meet our wonderful staff. They
+
+728
+00:44:54,171 --> 00:45:02,171
+will answer any questions you may have. We are at 35127 Morgan Way.
+
+729
+00:45:01,300 --> 00:45:22,300
+Unit 8, work, advertise, advertise, athlete, athlete, benefit, benefit, business, business,
+
+730
+00:45:22,300 --> 00:45:37,300
+deal, detective, director, duty,
+
+731
+00:45:37,300 --> 00:45:41,300
+firefighter,
+
+732
+00:45:41,300 --> 00:45:45,300
+journalist,
+
+733
+00:45:45,841 --> 00:45:52,841
+Unit 8, Work
+
+734
+00:45:52,841 --> 00:45:55,841
+Advertise
+
+735
+00:45:55,841 --> 00:46:01,841
+To advertise is to tell the public about a product or a service in order to sell it.
+
+736
+00:46:01,841 --> 00:46:05,841
+He advertises his business on the internet.
+
+737
+00:46:05,841 --> 00:46:07,841
+Athlete
+
+738
+00:46:07,841 --> 00:46:11,841
+An athlete is someone who is trained in sports.
+
+739
+00:46:11,841 --> 00:46:14,841
+William is a professional athlete.
+
+740
+00:46:14,841 --> 00:46:16,841
+Benefit
+
+741
+00:46:16,841 --> 00:46:20,841
+A benefit is a good or helpful result or effect.
+
+742
+00:46:20,841 --> 00:46:26,841
+One of the benefits of studying at a university is preparing for a career.
+
+743
+00:46:26,841 --> 00:46:28,841
+Business
+
+744
+00:46:28,841 --> 00:46:34,841
+A business is a particular company that buys and sells goods and services.
+
+745
+00:46:34,841 --> 00:46:38,841
+Janice runs her own clothing business from her home.
+
+746
+00:46:38,841 --> 00:46:40,841
+Deal
+
+747
+00:46:40,841 --> 00:46:43,841
+A deal is an agreement, especially in business.
+
+748
+00:46:43,841 --> 00:46:47,841
+Alan was happy to make a business deal.
+
+749
+00:46:47,841 --> 00:46:49,841
+Detective
+
+750
+00:46:49,841 --> 00:46:54,841
+A detective is someone whose job is to find information about a crime.
+
+751
+00:46:54,841 --> 00:46:58,841
+The detectives are trying to find the criminal.
+
+752
+00:46:58,841 --> 00:47:00,841
+Director
+
+753
+00:47:00,841 --> 00:47:07,841
+A director is someone who tells actors and other people in a movie or theater production what to do.
+
+754
+00:47:07,841 --> 00:47:11,841
+The director talked to the camera woman before filming.
+
+755
+00:47:11,841 --> 00:47:13,841
+Duty
+
+756
+00:47:13,841 --> 00:47:17,841
+A duty is a particular job that has been given to you.
+
+757
+00:47:17,841 --> 00:47:21,841
+It is a police officer's duty to protect people.
+
+758
+00:47:21,841 --> 00:47:23,841
+Firefighter
+
+759
+00:47:23,841 --> 00:47:28,841
+A firefighter is someone who works to put out fires.
+
+760
+00:47:28,841 --> 00:47:32,841
+The firefighter fought the wildfire in the forest.
+
+761
+00:47:32,841 --> 00:47:34,841
+Journalist
+
+762
+00:47:34,841 --> 00:47:38,841
+A journalist is someone who writes news stories.
+
+763
+00:47:38,841 --> 00:47:42,841
+The journalist stayed up all night to finish her story.
+
+764
+00:47:43,409 --> 00:47:47,409
+lawyer
+
+765
+00:47:47,409 --> 00:47:50,409
+mayor
+
+766
+00:47:50,409 --> 00:47:54,409
+mechanic
+
+767
+00:47:54,409 --> 00:47:58,409
+musician
+
+768
+00:47:58,409 --> 00:48:01,409
+pilot
+
+769
+00:48:01,409 --> 00:48:05,409
+pirate
+
+770
+00:48:05,409 --> 00:48:09,409
+reporter
+
+771
+00:48:09,409 --> 00:48:12,409
+salesman
+
+772
+00:48:12,409 --> 00:48:16,409
+senior
+
+773
+00:48:16,409 --> 00:48:20,409
+veterinarian
+
+774
+00:48:21,382 --> 00:48:30,382
+A lawyer is someone whose job is to give advice about the law and speak for their client in court.
+
+775
+00:48:30,382 --> 00:48:34,382
+The lawyer spoke to the judge after the trial.
+
+776
+00:48:34,382 --> 00:48:41,382
+A mayor is someone who is elected to be the leader who governs a town or city.
+
+777
+00:48:41,382 --> 00:48:45,382
+The mayor is giving an interview on TV.
+
+778
+00:48:45,382 --> 00:48:50,382
+A mechanic is someone who repairs machines
+
+779
+00:48:50,382 --> 00:48:53,382
+and keeps them running properly.
+
+780
+00:48:53,382 --> 00:48:57,382
+The mechanic is looking for the problem in the engine.
+
+781
+00:48:57,382 --> 00:48:59,382
+Musician
+
+782
+00:48:59,382 --> 00:49:03,382
+A musician is someone who writes, sings or plays music.
+
+783
+00:49:03,382 --> 00:49:08,382
+The talented musician is making music in his studio.
+
+784
+00:49:08,382 --> 00:49:10,382
+Pilot
+
+785
+00:49:10,382 --> 00:49:14,382
+A pilot is someone who flies an airplane or helicopter.
+
+786
+00:49:14,382 --> 00:49:17,382
+Kelly is training to become a pilot.
+
+787
+00:49:17,382 --> 00:49:19,382
+Pirate
+
+788
+00:49:19,382 --> 00:49:24,382
+A pirate is someone who attacks and steals from a ship at sea.
+
+789
+00:49:24,382 --> 00:49:27,382
+The children are pretending to be pirates.
+
+790
+00:49:27,382 --> 00:49:29,382
+Reporter
+
+791
+00:49:29,382 --> 00:49:38,382
+A reporter is someone who tells people the news by any form of media, such as TV, radio, newspaper or the internet.
+
+792
+00:49:38,382 --> 00:49:42,382
+The reporter is interviewing a businessman.
+
+793
+00:49:42,382 --> 00:49:44,382
+Salesman
+
+794
+00:49:44,382 --> 00:49:48,382
+A salesman is a man whose job is to sell things.
+
+795
+00:49:48,382 --> 00:49:52,382
+The car salesman is showing the couple the price.
+
+796
+00:49:52,382 --> 00:49:54,382
+Senior
+
+797
+00:49:54,382 --> 00:50:00,382
+When someone is senior they have a more important job or position than other people.
+
+798
+00:50:00,382 --> 00:50:04,382
+The new employee is learning from the senior manager.
+
+799
+00:50:04,382 --> 00:50:06,382
+Veterinarian
+
+800
+00:50:06,382 --> 00:50:12,382
+A veterinarian is someone whose job is to give medical care to animals.
+
+801
+00:50:12,382 --> 00:50:17,382
+He loves animals, so he is a good veterinarian.
+
+802
+00:50:17,382 --> 00:50:22,382
+Music
+
+803
+00:50:22,382 --> 00:50:27,382
+Music
+
+804
+00:50:27,382 --> 00:50:32,382
+Music
+
+805
+00:50:32,382 --> 00:50:37,382
+Music
+
+806
+00:50:37,382 --> 00:50:42,382
+Music
+
+807
+00:50:42,382 --> 00:50:46,382
+Music
+
+808
+00:50:17,621 --> 00:50:21,621
+Career counselor
+
+809
+00:50:21,621 --> 00:50:27,621
+I'm applying to universities, so I want to discuss my career options.
+
+810
+00:50:27,621 --> 00:50:30,621
+Okay, so what would you like to do?
+
+811
+00:50:30,621 --> 00:50:38,621
+I don't want a 9-5 job. My father is the mayor. He has many duties, but it's not very exciting.
+
+812
+00:50:38,621 --> 00:50:43,621
+My brother is a musician, but I don't think his job is stable.
+
+813
+00:50:43,621 --> 00:50:50,621
+Your English grade is very high. Do you like writing? How about becoming a journalist?
+
+814
+00:50:50,621 --> 00:50:53,621
+I don't want an office job.
+
+815
+00:50:53,621 --> 00:51:03,621
+Reporters, salesmen and pilots travel around for work, or if you want to be more active, how about a firefighter or professional athlete?
+
+816
+00:51:03,621 --> 00:51:06,621
+I don't know if those jobs are for me.
+
+817
+00:51:06,621 --> 00:51:11,621
+Hmm, I see that you volunteer at the animal shelter on the weekends.
+
+818
+00:51:11,621 --> 00:51:18,621
+Yes, I love animals, but I don't want to become a veterinarian because I'm not good at science.
+
+819
+00:51:18,621 --> 00:51:24,621
+Since you like animals, what about a pet detective? They look for missing pets.
+
+820
+00:51:24,621 --> 00:51:29,621
+My friend started her own business. She gets a lot of business deals without advertising.
+
+821
+00:51:29,621 --> 00:51:33,621
+That sounds interesting. I'll look into that.
+
+822
+00:51:34,453 --> 00:51:39,453
+Unit 9.
+
+823
+00:51:39,453 --> 00:51:41,453
+Communication.
+
+824
+00:51:41,453 --> 00:51:43,453
+Clearly.
+
+825
+00:51:43,453 --> 00:51:45,453
+Clearly.
+
+826
+00:51:45,453 --> 00:51:47,453
+Comment.
+
+827
+00:51:47,453 --> 00:51:49,453
+Comment.
+
+828
+00:51:49,453 --> 00:51:51,453
+Context.
+
+829
+00:51:51,453 --> 00:51:53,453
+Context.
+
+830
+00:51:53,453 --> 00:51:55,453
+Conversation.
+
+831
+00:51:55,453 --> 00:51:57,453
+Conversation.
+
+832
+00:51:57,453 --> 00:51:59,453
+Detail.
+
+833
+00:51:59,453 --> 00:52:01,453
+Detail.
+
+834
+00:52:01,453 --> 00:52:03,453
+Diary.
+
+835
+00:52:03,453 --> 00:52:05,453
+Diary.
+
+836
+00:52:05,453 --> 00:52:07,453
+Document.
+
+837
+00:52:07,453 --> 00:52:09,453
+Document.
+
+838
+00:52:09,453 --> 00:52:11,453
+Explanation.
+
+839
+00:52:11,453 --> 00:52:13,453
+Explanation.
+
+840
+00:52:13,453 --> 00:52:15,453
+Internet.
+
+841
+00:52:15,453 --> 00:52:17,453
+Internet.
+
+842
+00:52:17,453 --> 00:52:19,453
+List.
+
+843
+00:52:19,453 --> 00:52:21,453
+List.
+
+844
+00:52:20,505 --> 00:52:25,925
+Unit 9.
+
+845
+00:52:25,925 --> 00:52:30,965
+Communication Clearly
+
+846
+00:52:30,965 --> 00:52:36,525
+When something is done clearly, it is easy to hear, see or understand.
+
+847
+00:52:36,525 --> 00:52:41,325
+A news reporter needs to speak clearly to the audience.
+
+848
+00:52:41,325 --> 00:52:42,485
+Comment
+
+849
+00:52:42,485 --> 00:52:47,725
+A comment is a spoken or written statement that expresses an opinion.
+
+850
+00:52:47,725 --> 00:52:51,085
+He is reading comments about the article.
+
+851
+00:52:51,085 --> 00:52:53,585
+Context
+
+852
+00:52:53,585 --> 00:52:58,585
+Context is the group of words that are used to help to explain the meaning.
+
+853
+00:52:58,585 --> 00:53:04,245
+He is using the new word in context to help them understand.
+
+854
+00:53:04,245 --> 00:53:05,565
+Conversation
+
+855
+00:53:05,565 --> 00:53:10,045
+A conversation is a talk between two or more people.
+
+856
+00:53:10,045 --> 00:53:14,885
+The two friends are having a conversation about a book.
+
+857
+00:53:14,885 --> 00:53:16,185
+Detail
+
+858
+00:53:16,185 --> 00:53:21,065
+A detail is one of many facts or pieces of information.
+
+859
+00:53:21,065 --> 00:53:25,365
+They are talking about the details of their group project.
+
+860
+00:53:25,365 --> 00:53:27,165
+Diary
+
+861
+00:53:27,165 --> 00:53:32,905
+A diary is a book in which you write your experiences and thoughts each day.
+
+862
+00:53:32,905 --> 00:53:36,505
+Melissa writes in her diary every night.
+
+863
+00:53:36,505 --> 00:53:38,345
+Document
+
+864
+00:53:38,345 --> 00:53:43,505
+A document is an official paper that gives information about something.
+
+865
+00:53:43,505 --> 00:53:47,825
+They are looking at the bank documents before signing them.
+
+866
+00:53:47,825 --> 00:53:49,945
+Explanation
+
+867
+00:53:49,945 --> 00:53:56,065
+An explanation is the detail or reason that someone gives to make something clear.
+
+868
+00:53:56,065 --> 00:54:00,805
+The doctor is giving an explanation about how to be healthy.
+
+869
+00:54:00,805 --> 00:54:02,525
+Internet
+
+870
+00:54:02,525 --> 00:54:07,385
+The internet is a system that connects computers throughout the world.
+
+871
+00:54:07,385 --> 00:54:11,665
+The boy is searching for information on the internet.
+
+872
+00:54:11,665 --> 00:54:13,365
+List
+
+873
+00:54:13,365 --> 00:54:18,045
+A list is a series of names, words or numbers.
+
+874
+00:54:18,045 --> 00:54:22,045
+She is writing a list of what she needs to prepare for the presentation.
+
+875
+00:54:22,817 --> 00:54:24,817
+meaning
+
+876
+00:54:24,817 --> 00:54:26,817
+meaning
+
+877
+00:54:26,817 --> 00:54:28,817
+news
+
+878
+00:54:28,817 --> 00:54:30,817
+news
+
+879
+00:54:30,817 --> 00:54:32,817
+note
+
+880
+00:54:32,817 --> 00:54:34,817
+note
+
+881
+00:54:34,817 --> 00:54:36,817
+notebook
+
+882
+00:54:36,817 --> 00:54:38,817
+problem
+
+883
+00:54:38,817 --> 00:54:40,817
+problem
+
+884
+00:54:40,817 --> 00:54:42,817
+repeat
+
+885
+00:54:42,817 --> 00:54:44,817
+repeat
+
+886
+00:54:44,817 --> 00:54:46,817
+shout
+
+887
+00:54:46,817 --> 00:54:48,817
+shout
+
+888
+00:54:48,817 --> 00:54:50,817
+show
+
+889
+00:54:50,817 --> 00:54:52,817
+speak
+
+890
+00:54:52,817 --> 00:54:54,817
+speak
+
+891
+00:54:54,817 --> 00:54:56,817
+write
+
+892
+00:54:56,817 --> 00:54:58,817
+write
+
+893
+00:54:58,626 --> 00:55:07,866
+meaning. A meaning is the idea that is represented by words or phrases. Mr. Trent is teaching
+
+894
+00:55:07,866 --> 00:55:15,406
+us the meaning of rhymes. News. News is new information about something that has happened
+
+895
+00:55:15,406 --> 00:55:23,986
+recently. They received very good news. Note. A note is a short piece of writing that
+
+896
+00:55:23,986 --> 00:55:30,306
+is used to help someone remember something. My mother always leaves me a note with my lunch.
+
+897
+00:55:30,306 --> 00:55:38,826
+Notebook. A notebook is a book with blank pages that is used for writing notes. The
+
+898
+00:55:38,826 --> 00:55:45,906
+woman is writing down information in her notebook. Problem. A problem is something
+
+899
+00:55:45,906 --> 00:55:54,066
+that is difficult to handle. Dennis is dealing with a problem at work. Repeat. To
+
+900
+00:55:54,066 --> 00:56:02,666
+repeat is to say something again. The girl is repeating after the teacher. Shout. To
+
+901
+00:56:02,666 --> 00:56:11,306
+shout is to say something very loudly. He is shouting because he is upset. Show. To
+
+902
+00:56:11,306 --> 00:56:16,786
+show is to let someone look at something. The man is showing his smartphone to the
+
+903
+00:56:16,786 --> 00:56:23,786
+salesman. Speak. To speak is to say words in order to express thoughts and
+
+904
+00:56:23,786 --> 00:56:32,386
+opinions. Patrick is speaking to the group about his work experience. Write. To write
+
+905
+00:56:32,386 --> 00:56:38,146
+is to form letters or numbers on a surface with a pen or pencil. Betty is
+
+906
+00:56:38,146 --> 00:56:40,666
+writing a story in her journal for homework.
+
+907
+00:56:42,507 --> 00:56:43,547
+Language Learning
+
+908
+00:56:46,587 --> 00:56:52,507
+Polyglots are people who speak many languages. Here are a few ways they learn new languages.
+
+909
+00:56:53,627 --> 00:56:57,387
+These methods are for people who like to write. Each day,
+
+910
+00:56:57,387 --> 00:57:00,827
+polyglots write in a diary using the language they are learning.
+
+911
+00:57:01,547 --> 00:57:04,267
+They can also write a list of new words in a notebook.
+
+912
+00:57:04,987 --> 00:57:10,347
+They can write the meanings with examples. Also, they can leave notes around the house
+
+913
+00:57:10,347 --> 00:57:15,707
+with new phrases. They can include explanations about how to use the phrases.
+
+914
+00:57:16,987 --> 00:57:21,307
+For people who learn by watching and listening, the internet is a great resource.
+
+915
+00:57:22,107 --> 00:57:25,387
+They can watch the news or TV shows in the new language.
+
+916
+00:57:26,027 --> 00:57:30,427
+They can also have conversations with other language learners using video chat.
+
+917
+00:57:31,947 --> 00:57:34,987
+Shadowing is an interesting way to learn a new language.
+
+918
+00:57:35,547 --> 00:57:40,427
+You go outside, listen to the language using headphones, and go for a walk.
+
+919
+00:57:41,227 --> 00:57:44,507
+The important part is you have to repeat everything you hear.
+
+920
+00:57:45,147 --> 00:57:47,787
+You have to shout it out loudly and clearly.
+
+921
+00:57:48,507 --> 00:57:52,027
+One problem any language learners face is feeling embarrassed.
+
+922
+00:57:52,747 --> 00:57:56,027
+By shadowing, you get used to people looking at you.
+
+923
+00:57:56,894 --> 00:58:03,894
+Unit 10 communication
+
+924
+00:58:03,894 --> 00:58:06,894
+bow
+
+925
+00:58:06,894 --> 00:58:07,894
+bow
+
+926
+00:58:07,894 --> 00:58:09,894
+envelope
+
+927
+00:58:09,894 --> 00:58:11,894
+envelope
+
+928
+00:58:11,894 --> 00:58:13,894
+forget
+
+929
+00:58:13,894 --> 00:58:14,894
+forget
+
+930
+00:58:14,894 --> 00:58:16,894
+fully
+
+931
+00:58:16,894 --> 00:58:18,894
+fully
+
+932
+00:58:18,894 --> 00:58:19,894
+greet
+
+933
+00:58:19,894 --> 00:58:21,894
+greet
+
+934
+00:58:21,894 --> 00:58:23,894
+handwriting
+
+935
+00:58:23,894 --> 00:58:25,894
+handwriting
+
+936
+00:58:25,894 --> 00:58:27,894
+ink
+
+937
+00:58:27,894 --> 00:58:28,894
+ink
+
+938
+00:58:28,894 --> 00:58:30,894
+invite
+
+939
+00:58:30,894 --> 00:58:32,894
+invite
+
+940
+00:58:32,894 --> 00:58:34,894
+joke
+
+941
+00:58:34,894 --> 00:58:36,894
+joke
+
+942
+00:58:36,894 --> 00:58:38,894
+maybe
+
+943
+00:58:38,894 --> 00:58:40,894
+maybe
+
+944
+00:58:40,392 --> 00:58:47,392
+Unit 10. Communication
+
+945
+00:58:47,392 --> 00:58:50,392
+bow
+
+946
+00:58:50,392 --> 00:58:55,392
+To bow is to bend forward at the neck or waist as a form of greeting.
+
+947
+00:58:55,392 --> 00:58:58,392
+In Asia, it is polite to bow.
+
+948
+00:58:58,392 --> 00:59:00,392
+envelope
+
+949
+00:59:00,392 --> 00:59:04,392
+An envelope is a flat paper container for a letter.
+
+950
+00:59:04,392 --> 00:59:08,392
+I am putting a letter in an envelope.
+
+951
+00:59:08,392 --> 00:59:10,392
+forget
+
+952
+00:59:10,392 --> 00:59:14,392
+To forget is to be unable to think of or remember something.
+
+953
+00:59:14,392 --> 00:59:18,392
+Jake forgot how to say hello in German.
+
+954
+00:59:18,392 --> 00:59:20,392
+fully
+
+955
+00:59:20,392 --> 00:59:24,392
+When something is fully done, it is completely done.
+
+956
+00:59:24,392 --> 00:59:28,392
+Rachel wants to become a fully qualified teacher.
+
+957
+00:59:28,392 --> 00:59:30,392
+greet
+
+958
+00:59:30,392 --> 00:59:35,392
+To greet is to meet someone with friendly and polite words or actions.
+
+959
+00:59:35,392 --> 00:59:39,392
+They are greeting each other with a hug.
+
+960
+00:59:39,392 --> 00:59:41,392
+handwriting
+
+961
+00:59:41,392 --> 00:59:45,392
+Handwriting is the way a person's writing looks.
+
+962
+00:59:45,392 --> 00:59:48,392
+The child is practicing his handwriting.
+
+963
+00:59:48,392 --> 00:59:50,392
+ink
+
+964
+00:59:50,392 --> 00:59:54,392
+Ink is a colored liquid that is used for writing and drawing.
+
+965
+00:59:54,392 --> 00:59:58,392
+I enjoy writing with a pen and ink.
+
+966
+00:59:58,392 --> 01:00:00,392
+invite
+
+967
+01:00:00,392 --> 01:00:04,392
+To invite is to request that someone attend a scheduled event.
+
+968
+01:00:04,392 --> 01:00:08,392
+The Hansen family invited us for dinner.
+
+969
+01:00:08,392 --> 01:00:10,392
+joke
+
+970
+01:00:10,392 --> 01:00:14,392
+A joke is something that someone says to make people laugh.
+
+971
+01:00:14,392 --> 01:00:18,392
+They are laughing at their friend's funny joke.
+
+972
+01:00:18,392 --> 01:00:20,392
+maybe
+
+973
+01:00:20,392 --> 01:00:25,392
+Maybe is used to show something is possible but not certain.
+
+974
+01:00:25,392 --> 01:00:29,392
+There were maybe 100 people at the conference.
+
+975
+01:00:29,392 --> 01:00:33,392
+Thank you for watching.
+
+976
+01:00:29,490 --> 01:00:31,490
+meeting
+
+977
+01:00:31,490 --> 01:00:33,490
+meeting
+
+978
+01:00:33,490 --> 01:00:35,490
+message
+
+979
+01:00:35,490 --> 01:00:37,490
+message
+
+980
+01:00:37,490 --> 01:00:39,490
+postcard
+
+981
+01:00:39,490 --> 01:00:41,490
+postcard
+
+982
+01:00:41,490 --> 01:00:43,490
+print
+
+983
+01:00:43,490 --> 01:00:45,490
+print
+
+984
+01:00:45,490 --> 01:00:47,490
+sorry
+
+985
+01:00:47,490 --> 01:00:49,490
+sorry
+
+986
+01:00:49,490 --> 01:00:51,490
+stamp
+
+987
+01:00:51,490 --> 01:00:53,490
+stamp
+
+988
+01:00:53,490 --> 01:00:55,490
+sure
+
+989
+01:00:55,490 --> 01:00:57,490
+talk
+
+990
+01:00:57,490 --> 01:00:59,490
+tell
+
+991
+01:00:59,490 --> 01:01:01,490
+tell
+
+992
+01:01:01,490 --> 01:01:03,490
+welcome
+
+993
+01:01:03,490 --> 01:01:05,490
+welcome
+
+994
+01:01:05,560 --> 01:01:07,560
+Meeting
+
+995
+01:01:07,560 --> 01:01:11,560
+A meeting is a gathering of people for a particular purpose.
+
+996
+01:01:11,560 --> 01:01:15,560
+Our team has a meeting every Monday morning.
+
+997
+01:01:15,560 --> 01:01:17,560
+Message
+
+998
+01:01:17,560 --> 01:01:22,560
+A message is a piece of information that is sent or given to someone.
+
+999
+01:01:22,560 --> 01:01:26,560
+Eric is excited to receive a message from a friend.
+
+1000
+01:01:26,560 --> 01:01:28,560
+Postcard
+
+1001
+01:01:28,560 --> 01:01:36,560
+A postcard is a card often with a photo or picture on one side that can be sent without an envelope.
+
+1002
+01:01:36,560 --> 01:01:40,560
+The woman is buying a postcard to send to a friend.
+
+1003
+01:01:40,560 --> 01:01:42,560
+Print
+
+1004
+01:01:42,560 --> 01:01:48,560
+To print is to put words or images on paper using ink and a machine.
+
+1005
+01:01:48,560 --> 01:01:51,560
+I am printing the document.
+
+1006
+01:01:51,560 --> 01:01:53,560
+Sorry
+
+1007
+01:01:53,560 --> 01:01:57,560
+When someone is sorry they feel sorrow or regret.
+
+1008
+01:01:57,560 --> 01:02:01,560
+Jane is sorry for spilling coffee on a customer.
+
+1009
+01:02:01,560 --> 01:02:03,560
+Stamp
+
+1010
+01:02:03,560 --> 01:02:09,560
+A stamp is a small piece of paper with glue on it that is used to mail a letter.
+
+1011
+01:02:09,560 --> 01:02:13,560
+She is sticking the stamp onto the envelope.
+
+1012
+01:02:13,560 --> 01:02:15,560
+Sure
+
+1013
+01:02:15,560 --> 01:02:19,560
+When someone is sure they have no doubt about something.
+
+1014
+01:02:19,560 --> 01:02:24,560
+Make sure you put a period at the end of each sentence you write.
+
+1015
+01:02:24,560 --> 01:02:26,560
+Talk
+
+1016
+01:02:26,560 --> 01:02:32,560
+To talk is to say words in order to express your thoughts, feelings and opinions.
+
+1017
+01:02:32,560 --> 01:02:35,560
+The teacher is talking to the little boy.
+
+1018
+01:02:35,560 --> 01:02:37,560
+Tell
+
+1019
+01:02:37,560 --> 01:02:40,560
+To tell is to say something to someone.
+
+1020
+01:02:40,560 --> 01:02:44,560
+Betty is telling a secret to her daughter.
+
+1021
+01:02:44,560 --> 01:02:46,560
+Welcome
+
+1022
+01:02:46,560 --> 01:02:49,560
+To welcome is to greet in a warm and friendly way.
+
+1023
+01:02:49,560 --> 01:02:53,560
+My friend is welcoming me into her home.
+
+1024
+01:02:53,560 --> 01:02:55,560
+A
+
+1025
+01:02:55,560 --> 01:02:57,560
+A
+
+1026
+01:02:57,560 --> 01:02:59,560
+A
+
+1027
+01:02:59,560 --> 01:03:01,560
+A
+
+1028
+01:03:01,560 --> 01:03:03,560
+A
+
+1029
+01:03:03,560 --> 01:03:05,560
+A
+
+1030
+01:03:05,560 --> 01:03:07,560
+A
+
+1031
+01:03:07,560 --> 01:03:09,560
+A
+
+1032
+01:03:09,560 --> 01:03:11,560
+A
+
+1033
+01:03:11,560 --> 01:03:13,560
+A
+
+1034
+01:03:13,560 --> 01:03:15,560
+A
+
+1035
+01:03:15,560 --> 01:03:17,560
+A
+
+1036
+01:03:17,560 --> 01:03:19,560
+A
+
+1037
+01:03:19,560 --> 01:03:21,560
+A
+
+1038
+01:02:53,668 --> 01:03:06,028
+Hi, Susan. Can you guess where I am? Look at the photo and the stamp. That's right.
+
+1039
+01:03:06,028 --> 01:03:12,428
+I'm writing this postcard to you from Italy. I'm sorry about my messy handwriting. I'm
+
+1040
+01:03:12,428 --> 01:03:20,788
+trying my best to write neatly. I'm in a beautiful town called Positano. I'm learning Italian
+
+1041
+01:03:20,788 --> 01:03:27,148
+here. I study in a language class for four hours each day. They have special classes
+
+1042
+01:03:27,148 --> 01:03:34,668
+for history, music and art too. Sometimes we go hiking together. The people here are
+
+1043
+01:03:34,668 --> 01:03:42,068
+so friendly and welcoming. They always help me and I never feel lonely. Last night, I
+
+1044
+01:03:42,068 --> 01:03:47,748
+was invited to an Italian home for dinner. I was so nervous that I forgot how to greet
+
+1045
+01:03:47,748 --> 01:03:54,628
+someone in Italian. I couldn't fully understand everything, but they were very nice and welcomed
+
+1046
+01:03:54,628 --> 01:04:02,068
+me warmly. We talked about my classes and my friends and family. I told them about you.
+
+1047
+01:04:02,068 --> 01:04:08,228
+I talked about how you love to tell funny jokes. You should come visit me. I'm sure
+
+1048
+01:04:08,228 --> 01:04:15,828
+you will love it here. Maybe you can come during spring break. Right back from Jen.
+
+1049
+01:04:16,911 --> 01:04:23,911
+Unit 11, Education
+
+1050
+01:04:24,911 --> 01:04:28,911
+Academy
+
+1051
+01:04:28,911 --> 01:04:31,911
+Campus
+
+1052
+01:04:31,911 --> 01:04:35,911
+Childhood
+
+1053
+01:04:35,911 --> 01:04:38,911
+Course
+
+1054
+01:04:38,911 --> 01:04:42,911
+Crayon
+
+1055
+01:04:42,911 --> 01:04:46,911
+Difficulty
+
+1056
+01:04:46,911 --> 01:04:50,911
+Eraser
+
+1057
+01:04:50,911 --> 01:04:53,911
+Gym
+
+1058
+01:04:53,911 --> 01:04:57,911
+Kindergarten
+
+1059
+01:04:57,911 --> 01:05:01,911
+Learn
+
+1060
+01:05:02,234 --> 01:05:08,234
+Unit 11, Education
+
+1061
+01:05:08,234 --> 01:05:12,234
+Academy
+
+1062
+01:05:12,234 --> 01:05:17,234
+An academy is a school that provides training in subjects or skills.
+
+1063
+01:05:17,234 --> 01:05:22,234
+Lisa is taking piano lessons at a music academy.
+
+1064
+01:05:22,234 --> 01:05:24,234
+Campus
+
+1065
+01:05:24,234 --> 01:05:30,234
+A campus is the area and buildings around a school, university or college.
+
+1066
+01:05:30,234 --> 01:05:34,234
+The students enjoy meeting on campus.
+
+1067
+01:05:34,234 --> 01:05:36,234
+Childhood
+
+1068
+01:05:36,234 --> 01:05:40,234
+Childhood is the period of time when someone is a child.
+
+1069
+01:05:40,234 --> 01:05:44,234
+His childhood dream was to become a famous athlete.
+
+1070
+01:05:44,234 --> 01:05:46,234
+Course
+
+1071
+01:05:46,234 --> 01:05:52,234
+A course is a series of classes about a particular subject in a school.
+
+1072
+01:05:52,234 --> 01:05:54,234
+They are taking a computer course.
+
+1073
+01:05:54,234 --> 01:05:56,234
+Crayon
+
+1074
+01:05:56,234 --> 01:06:00,234
+A crayon is a stick of colored wax that is used for drawing.
+
+1075
+01:06:00,234 --> 01:06:04,234
+The little girl is drawing with crayons.
+
+1076
+01:06:04,234 --> 01:06:06,234
+Difficulty
+
+1077
+01:06:06,234 --> 01:06:10,234
+A difficulty is something that is not easy to do or to deal with.
+
+1078
+01:06:10,234 --> 01:06:14,234
+Chris is having difficulties with his assignment.
+
+1079
+01:06:14,234 --> 01:06:16,234
+Eraser
+
+1080
+01:06:16,234 --> 01:06:24,234
+An eraser is a small piece of rubber that is used to remove something you have written or drawn on paper.
+
+1081
+01:06:24,234 --> 01:06:28,234
+He is using an eraser to erase his writing.
+
+1082
+01:06:28,234 --> 01:06:30,234
+Gym
+
+1083
+01:06:30,234 --> 01:06:34,234
+A gym is a building or room with equipment for doing exercises.
+
+1084
+01:06:34,234 --> 01:06:38,234
+The students are playing basketball in the gym.
+
+1085
+01:06:38,234 --> 01:06:40,234
+Kindergarten
+
+1086
+01:06:40,234 --> 01:06:44,234
+Kindergarten is a school or class for very young children.
+
+1087
+01:06:44,234 --> 01:06:48,234
+Mike is a student in kindergarten.
+
+1088
+01:06:48,234 --> 01:06:50,234
+Learn
+
+1089
+01:06:50,234 --> 01:06:56,234
+To learn is to gain knowledge or skill by studying, practicing and experiencing something.
+
+1090
+01:06:56,234 --> 01:07:00,234
+Beth is learning French online.
+
+1091
+01:07:00,740 --> 01:07:02,740
+lecture
+
+1092
+01:07:02,740 --> 01:07:04,740
+lecture
+
+1093
+01:07:04,740 --> 01:07:06,740
+marker
+
+1094
+01:07:06,740 --> 01:07:08,740
+marker
+
+1095
+01:07:08,740 --> 01:07:10,740
+purpose
+
+1096
+01:07:10,740 --> 01:07:12,740
+purpose
+
+1097
+01:07:12,740 --> 01:07:14,740
+rank
+
+1098
+01:07:14,740 --> 01:07:16,740
+student
+
+1099
+01:07:16,740 --> 01:07:18,740
+student
+
+1100
+01:07:18,740 --> 01:07:20,740
+teach
+
+1101
+01:07:20,740 --> 01:07:22,740
+teach
+
+1102
+01:07:22,740 --> 01:07:24,740
+understand
+
+1103
+01:07:24,740 --> 01:07:26,740
+understand
+
+1104
+01:07:26,740 --> 01:07:28,740
+university
+
+1105
+01:07:28,740 --> 01:07:30,740
+university
+
+1106
+01:07:30,740 --> 01:07:32,740
+vocabulary
+
+1107
+01:07:32,740 --> 01:07:34,740
+vocabulary
+
+1108
+01:07:34,740 --> 01:07:36,740
+whiteboard
+
+1109
+01:07:36,740 --> 01:07:38,740
+whiteboard
+
+1110
+01:07:39,365 --> 01:07:41,365
+lecture
+
+1111
+01:07:41,365 --> 01:07:47,365
+A lecture is a talk given to a group of people to teach them about a subject.
+
+1112
+01:07:47,365 --> 01:07:51,365
+The students are taking notes during the lecture.
+
+1113
+01:07:51,365 --> 01:07:53,365
+marker
+
+1114
+01:07:53,365 --> 01:07:57,365
+A marker is a type of pen that makes wide lines.
+
+1115
+01:07:57,365 --> 01:08:00,365
+The teacher is writing with a marker.
+
+1116
+01:08:00,365 --> 01:08:02,365
+purpose
+
+1117
+01:08:02,365 --> 01:08:06,365
+A purpose is the reason why something is done or used.
+
+1118
+01:08:06,365 --> 01:08:10,365
+The purpose of studying is to gain knowledge.
+
+1119
+01:08:10,365 --> 01:08:12,365
+rank
+
+1120
+01:08:12,365 --> 01:08:21,365
+To rank is to place something or someone in a particular position on a list for reasons such as quality, ability or size.
+
+1121
+01:08:21,365 --> 01:08:24,365
+He is ranked first in the world.
+
+1122
+01:08:24,365 --> 01:08:26,365
+student
+
+1123
+01:08:26,365 --> 01:08:30,365
+A student is a person who is learning at a school.
+
+1124
+01:08:30,365 --> 01:08:33,365
+They are second-year medical students.
+
+1125
+01:08:33,365 --> 01:08:35,365
+teach
+
+1126
+01:08:35,365 --> 01:08:39,365
+To teach is to show or explain how to do something.
+
+1127
+01:08:39,365 --> 01:08:43,365
+Kathy is teaching math to her class.
+
+1128
+01:08:43,365 --> 01:08:45,365
+understand
+
+1129
+01:08:45,365 --> 01:08:50,365
+To understand is to know why or how something happens or works.
+
+1130
+01:08:50,365 --> 01:08:54,365
+I don't understand how to do this homework.
+
+1131
+01:08:54,365 --> 01:08:56,365
+university
+
+1132
+01:08:56,365 --> 01:09:02,365
+A university is a school where students study at a high level to get a degree.
+
+1133
+01:09:02,365 --> 01:09:06,365
+She wants to go to university to study biology.
+
+1134
+01:09:06,365 --> 01:09:09,365
+vocabulary
+
+1135
+01:09:09,365 --> 01:09:13,365
+Vocabulary is all the words in a particular language.
+
+1136
+01:09:13,365 --> 01:09:18,365
+I like to make a list of new vocabulary words every week.
+
+1137
+01:09:18,365 --> 01:09:20,365
+whiteboard
+
+1138
+01:09:20,365 --> 01:09:25,365
+A whiteboard is a large board that can be written on with special markers.
+
+1139
+01:09:25,365 --> 01:09:30,365
+The professor is drawing a diagram on the whiteboard.
+
+1140
+01:09:30,365 --> 01:09:32,365
+I love whiteboards.
+
+1141
+01:09:32,365 --> 01:09:37,365
+Itекim
+
+1142
+01:09:37,365 --> 01:09:41,365
+If a teacher is drawing a whiteboard, it is important to care.
+
+1143
+01:09:41,365 --> 01:09:42,365
+and
+
+1144
+01:09:42,365 --> 01:09:46,365
+If the teacher is drawing a whiteboard, it is important to care.
+
+1145
+01:09:46,365 --> 01:09:48,365
+you
+
+1146
+01:09:48,365 --> 01:09:50,365
+test
+
+1147
+01:09:50,365 --> 01:09:52,065
+Jake
+
+1148
+01:09:52,065 --> 01:09:56,365
+You got an squid and it says L.
+
+1149
+01:09:56,365 --> 01:09:59,365
+It is called pen yoga.
+
+1150
+01:09:30,130 --> 01:09:39,370
+The Gaokao The Gaokao is China's university entrance exam.
+
+1151
+01:09:39,370 --> 01:09:44,770
+The purpose of this exam is to determine which university a student will go to.
+
+1152
+01:09:44,770 --> 01:09:48,610
+Each year, millions of students take the Gaokao.
+
+1153
+01:09:48,610 --> 01:09:53,450
+The exam takes place over two days and it is nine hours long.
+
+1154
+01:09:53,450 --> 01:09:56,250
+The exam is the key to their future.
+
+1155
+01:09:56,250 --> 01:09:59,330
+In China, universities are ranked.
+
+1156
+01:09:59,330 --> 01:10:02,810
+Students who get high scores go to good universities.
+
+1157
+01:10:02,810 --> 01:10:07,250
+And students who graduate from good universities get good jobs.
+
+1158
+01:10:07,250 --> 01:10:09,450
+Good jobs mean a high salary.
+
+1159
+01:10:09,450 --> 01:10:12,850
+A high salary means a good life.
+
+1160
+01:10:12,850 --> 01:10:17,890
+In terms of the difficulty level, the Gaokao is very hard.
+
+1161
+01:10:17,890 --> 01:10:20,170
+Students go to special academies.
+
+1162
+01:10:20,170 --> 01:10:23,690
+These academies are known as cram schools.
+
+1163
+01:10:23,690 --> 01:10:25,850
+Students attend many lectures.
+
+1164
+01:10:25,850 --> 01:10:29,410
+They learn many subjects like English and math.
+
+1165
+01:10:29,410 --> 01:10:34,010
+Highly trained instructors teach special Gaokao courses.
+
+1166
+01:10:34,010 --> 01:10:37,010
+Students study how to get high scores.
+
+1167
+01:10:37,010 --> 01:10:41,290
+Now, students start preparing as early as kindergarten.
+
+1168
+01:10:41,290 --> 01:10:45,130
+Many say that preparing for the Gaokao begins at birth.
+
+1169
+01:10:45,130 --> 01:10:50,250
+Instead of coloring with crayons, children are memorizing vocabulary.
+
+1170
+01:10:50,250 --> 01:10:54,130
+This means that from childhood, students are under a lot of stress.
+
+1171
+01:10:54,990 --> 01:11:00,990
+Unit 12. Education
+
+1172
+01:11:00,990 --> 01:11:02,990
+Blackboard
+
+1173
+01:11:02,990 --> 01:11:04,990
+Blackboard
+
+1174
+01:11:04,990 --> 01:11:06,990
+Cafeteria
+
+1175
+01:11:06,990 --> 01:11:08,990
+Cafeteria
+
+1176
+01:11:08,990 --> 01:11:10,990
+Chalk
+
+1177
+01:11:10,990 --> 01:11:12,990
+Chalk
+
+1178
+01:11:12,990 --> 01:11:14,990
+Check
+
+1179
+01:11:14,990 --> 01:11:16,990
+Check
+
+1180
+01:11:16,990 --> 01:11:18,990
+Classmate
+
+1181
+01:11:18,990 --> 01:11:20,990
+Club
+
+1182
+01:11:20,990 --> 01:11:22,990
+Club
+
+1183
+01:11:22,990 --> 01:11:24,990
+Dictionary
+
+1184
+01:11:24,990 --> 01:11:26,990
+Dictionary
+
+1185
+01:11:26,990 --> 01:11:28,990
+Homework
+
+1186
+01:11:28,990 --> 01:11:30,990
+Homework
+
+1187
+01:11:30,990 --> 01:11:32,990
+Junior
+
+1188
+01:11:32,990 --> 01:11:34,990
+Junior
+
+1189
+01:11:34,990 --> 01:11:36,990
+Line
+
+1190
+01:11:36,990 --> 01:11:38,990
+Line
+
+1191
+01:11:37,758 --> 01:11:42,758
+Unit 12.
+
+1192
+01:11:42,758 --> 01:11:44,758
+Education.
+
+1193
+01:11:44,758 --> 01:11:46,758
+Blackboard.
+
+1194
+01:11:46,758 --> 01:11:52,758
+A blackboard is a smooth, dark surface that is used for writing on with chalk in a classroom.
+
+1195
+01:11:52,758 --> 01:11:56,758
+A boy is solving math questions on the blackboard.
+
+1196
+01:11:56,758 --> 01:11:58,758
+Cafeteria.
+
+1197
+01:11:58,758 --> 01:12:05,758
+A cafeteria is a place where people get food at a counter and carry it to a table to eat.
+
+1198
+01:12:05,758 --> 01:12:09,758
+Friends are eating lunch together in the cafeteria.
+
+1199
+01:12:09,758 --> 01:12:11,758
+Chalk.
+
+1200
+01:12:11,758 --> 01:12:16,758
+Chalk is white or colored sticks used for writing and drawing.
+
+1201
+01:12:16,758 --> 01:12:19,758
+The kindergarten student is drawing with chalk.
+
+1202
+01:12:19,758 --> 01:12:21,758
+Check.
+
+1203
+01:12:21,758 --> 01:12:25,758
+To check is to make sure something is correct.
+
+1204
+01:12:25,758 --> 01:12:28,758
+The teacher is checking Tom's notebook.
+
+1205
+01:12:28,758 --> 01:12:30,758
+Classmate.
+
+1206
+01:12:30,758 --> 01:12:33,758
+A classmate is a member of the same class.
+
+1207
+01:12:33,758 --> 01:12:37,758
+My classmates are helping me finish my workbook questions.
+
+1208
+01:12:37,758 --> 01:12:39,758
+Club.
+
+1209
+01:12:39,758 --> 01:12:44,758
+A club is a group of people who meet to participate in an activity.
+
+1210
+01:12:44,758 --> 01:12:48,758
+The boys are part of an after-school soccer club.
+
+1211
+01:12:48,758 --> 01:12:50,758
+Dictionary.
+
+1212
+01:12:50,758 --> 01:12:57,758
+A dictionary is a book that contains a list of words in alphabetical order with their meanings.
+
+1213
+01:12:57,758 --> 01:13:00,758
+Ron is looking up words in a dictionary.
+
+1214
+01:13:00,758 --> 01:13:02,758
+Homework.
+
+1215
+01:13:02,758 --> 01:13:07,758
+Homework is work that a student is given to do at home.
+
+1216
+01:13:07,758 --> 01:13:11,758
+Kelly's father is helping her with her English homework.
+
+1217
+01:13:11,758 --> 01:13:13,758
+Junior.
+
+1218
+01:13:13,758 --> 01:13:17,758
+When someone is junior, they are in a younger group.
+
+1219
+01:13:17,758 --> 01:13:20,758
+They are enjoying Junior Science Club.
+
+1220
+01:13:20,758 --> 01:13:22,758
+Line.
+
+1221
+01:13:22,758 --> 01:13:26,758
+A line is a long narrow mark on a surface.
+
+1222
+01:13:26,758 --> 01:13:30,758
+She is drawing a line with a ruler.
+
+1223
+01:13:30,296 --> 01:13:32,296
+mistake
+
+1224
+01:13:32,296 --> 01:13:34,296
+mistake
+
+1225
+01:13:34,296 --> 01:13:36,296
+PE
+
+1226
+01:13:36,296 --> 01:13:38,296
+PE
+
+1227
+01:13:38,296 --> 01:13:40,296
+practice
+
+1228
+01:13:40,296 --> 01:13:42,296
+practice
+
+1229
+01:13:42,296 --> 01:13:44,296
+principle
+
+1230
+01:13:44,296 --> 01:13:46,296
+principle
+
+1231
+01:13:46,296 --> 01:13:48,296
+quiz
+
+1232
+01:13:48,296 --> 01:13:50,296
+quiz
+
+1233
+01:13:50,296 --> 01:13:52,296
+remember
+
+1234
+01:13:52,296 --> 01:13:54,296
+remember
+
+1235
+01:13:54,296 --> 01:13:56,296
+scissors
+
+1236
+01:13:56,296 --> 01:13:58,296
+scissors
+
+1237
+01:13:58,296 --> 01:14:00,296
+study
+
+1238
+01:14:00,296 --> 01:14:02,296
+tape
+
+1239
+01:14:02,296 --> 01:14:04,296
+tape
+
+1240
+01:14:04,296 --> 01:14:06,296
+textbook
+
+1241
+01:14:06,296 --> 01:14:08,296
+textbook
+
+1242
+01:14:07,722 --> 01:14:14,482
+A mistake is something that is not correct.
+
+1243
+01:14:14,482 --> 01:14:18,802
+Mr. Miller is fixing the student's mistake.
+
+1244
+01:14:18,802 --> 01:14:19,802
+PE.
+
+1245
+01:14:19,802 --> 01:14:27,602
+PE, physical education, is a sports and exercise class taught as a subject at school.
+
+1246
+01:14:27,602 --> 01:14:31,322
+We are playing basketball in PE.
+
+1247
+01:14:31,322 --> 01:14:32,722
+Practice.
+
+1248
+01:14:32,722 --> 01:14:38,842
+To practice is to do something again and again in order to become better at it.
+
+1249
+01:14:38,842 --> 01:14:42,802
+The students are practicing a song together.
+
+1250
+01:14:42,802 --> 01:14:44,122
+Principal.
+
+1251
+01:14:44,122 --> 01:14:48,082
+A principal is the person in charge of a school.
+
+1252
+01:14:48,082 --> 01:14:52,402
+The principal is meeting with the new student and her mother.
+
+1253
+01:14:52,402 --> 01:14:53,402
+Quiz.
+
+1254
+01:14:53,402 --> 01:14:57,082
+A quiz is a short test.
+
+1255
+01:14:57,082 --> 01:15:00,162
+They are taking a biology quiz.
+
+1256
+01:15:00,162 --> 01:15:02,002
+Remember.
+
+1257
+01:15:02,002 --> 01:15:07,282
+To remember is to have or keep an image or idea in your mind.
+
+1258
+01:15:07,282 --> 01:15:11,042
+She is trying to remember what she'd studied today.
+
+1259
+01:15:11,042 --> 01:15:13,402
+Scissors.
+
+1260
+01:15:13,402 --> 01:15:18,162
+Scissors are a tool used for cutting items such as paper and cloth.
+
+1261
+01:15:18,162 --> 01:15:22,562
+The girl is cutting a piece of paper with scissors.
+
+1262
+01:15:22,562 --> 01:15:24,002
+Study.
+
+1263
+01:15:24,002 --> 01:15:29,762
+To study is to read, memorize facts, attend school, and do work in order to learn about
+
+1264
+01:15:29,762 --> 01:15:31,762
+a subject.
+
+1265
+01:15:31,762 --> 01:15:36,442
+Alice is studying her notes in the library after class.
+
+1266
+01:15:36,442 --> 01:15:37,602
+Tape.
+
+1267
+01:15:37,602 --> 01:15:43,802
+A tape is a long, narrow piece of sticky material used to stick things together.
+
+1268
+01:15:43,802 --> 01:15:48,402
+I'm using tape to pack my box of books.
+
+1269
+01:15:48,402 --> 01:15:49,402
+Textbook.
+
+1270
+01:15:49,402 --> 01:15:55,042
+A textbook is a book about a particular subject written for students.
+
+1271
+01:15:55,042 --> 01:15:57,922
+John is reading his textbook while eating lunch.
+
+1272
+01:15:58,722 --> 01:16:02,722
+After School Chat
+
+1273
+01:16:02,722 --> 01:16:07,722
+Hey, I didn't see you in PE. Where were you?
+
+1274
+01:16:07,722 --> 01:16:13,722
+I was at the dentist's office. I missed math class too. What's for homework?
+
+1275
+01:16:13,722 --> 01:16:17,722
+We have to do pages 46 to 50.
+
+1276
+01:16:17,722 --> 01:16:21,722
+My favorite, not I hate algebra.
+
+1277
+01:16:21,722 --> 01:16:26,722
+FYI, we have a quiz on Friday, so study chapter 6.
+
+1278
+01:16:26,722 --> 01:16:29,722
+I'm going to fail it.
+
+1279
+01:16:29,722 --> 01:16:32,722
+Just practice the questions in the textbook.
+
+1280
+01:16:32,722 --> 01:16:35,722
+Okay, I'll do that.
+
+1281
+01:16:35,722 --> 01:16:38,722
+By the way, do you remember Sarah?
+
+1282
+01:16:38,722 --> 01:16:42,722
+No, was she our classmate in history class?
+
+1283
+01:16:42,722 --> 01:16:52,722
+No, that's Nancy. Sarah was a junior member in French club. Anyway, she got in trouble and got sent to the principal's office.
+
+1284
+01:16:52,722 --> 01:16:54,722
+What did she do?
+
+1285
+01:16:54,722 --> 01:17:02,722
+Well, she got into a fight in the cafeteria. This girl took her dictionary by mistake, so she got really upset.
+
+1286
+01:17:02,722 --> 01:17:06,722
+She started yelling at her, and that's how the fight started.
+
+1287
+01:17:06,722 --> 01:17:11,722
+Yikes. Well, I hope they cleared up the misunderstanding.
+
+1288
+01:17:11,722 --> 01:17:17,722
+Oh, got to go. My violin teacher is here. Thanks for letting me know about the quiz.
+
+1289
+01:17:17,722 --> 01:17:20,722
+No problem. See you tomorrow.
+
+1290
+01:17:20,871 --> 01:17:27,871
+Unit 13. Emotions
+
+1291
+01:17:27,871 --> 01:17:31,871
+ashamed
+
+1292
+01:17:31,871 --> 01:17:35,871
+astonished
+
+1293
+01:17:35,871 --> 01:17:39,871
+careless
+
+1294
+01:17:39,871 --> 01:17:42,871
+clever
+
+1295
+01:17:42,871 --> 01:17:48,871
+congratulations
+
+1296
+01:17:48,871 --> 01:17:52,871
+creative
+
+1297
+01:17:52,871 --> 01:17:56,871
+emotional
+
+1298
+01:17:56,871 --> 01:17:59,871
+fool
+
+1299
+01:17:59,871 --> 01:18:03,871
+happiness
+
+1300
+01:18:03,871 --> 01:18:07,871
+helpful
+
+1301
+01:18:07,706 --> 01:18:15,706
+Unit 13. Emotions
+
+1302
+01:18:15,706 --> 01:18:17,706
+Ashamed
+
+1303
+01:18:17,706 --> 01:18:21,706
+When someone is ashamed, they feel shame or guilt.
+
+1304
+01:18:21,706 --> 01:18:25,706
+Paul is ashamed because he failed his test.
+
+1305
+01:18:25,706 --> 01:18:27,706
+Astonish
+
+1306
+01:18:27,706 --> 01:18:33,706
+To astonish someone is to cause a feeling of great wonder or surprise.
+
+1307
+01:18:33,706 --> 01:18:37,706
+The results of the contest astonished them.
+
+1308
+01:18:37,706 --> 01:18:39,706
+Careless
+
+1309
+01:18:39,706 --> 01:18:44,706
+When someone is careless, they are not paying enough attention to what they are doing.
+
+1310
+01:18:44,706 --> 01:18:48,706
+I was careless and spilled my drink on the floor.
+
+1311
+01:18:48,706 --> 01:18:50,706
+Clever
+
+1312
+01:18:50,706 --> 01:18:55,706
+When someone is clever, they are intelligent and able to learn things quickly.
+
+1313
+01:18:55,706 --> 01:19:00,706
+The clever child likes to spend time in the library.
+
+1314
+01:19:00,706 --> 01:19:02,706
+Congratulations
+
+1315
+01:19:02,706 --> 01:19:07,706
+Congratulations is a message meaning you are happy for someone.
+
+1316
+01:19:07,706 --> 01:19:11,706
+We said congratulations to each other as we hugged.
+
+1317
+01:19:11,706 --> 01:19:13,706
+Creative
+
+1318
+01:19:13,706 --> 01:19:19,706
+When someone is creative, they can make new things or think of new ideas.
+
+1319
+01:19:19,706 --> 01:19:23,706
+The creative group of people is designing a new product.
+
+1320
+01:19:23,706 --> 01:19:25,706
+Emotional
+
+1321
+01:19:25,706 --> 01:19:30,706
+When someone is emotional, they are easily upset or excited.
+
+1322
+01:19:30,706 --> 01:19:34,706
+The sad movie is making them very emotional.
+
+1323
+01:19:34,706 --> 01:19:36,706
+Fool
+
+1324
+01:19:36,706 --> 01:19:39,706
+A fool is a stupid or silly person.
+
+1325
+01:19:39,706 --> 01:19:43,706
+Fred felt like a fool because he couldn't get up.
+
+1326
+01:19:43,706 --> 01:19:45,706
+Happiness
+
+1327
+01:19:45,706 --> 01:19:48,706
+Happiness is the state of being happy.
+
+1328
+01:19:48,706 --> 01:19:52,706
+The couple found happiness together.
+
+1329
+01:19:52,706 --> 01:19:54,706
+Helpful
+
+1330
+01:19:54,706 --> 01:19:58,706
+When someone is helpful, they are willing to help or are useful.
+
+1331
+01:19:58,706 --> 01:20:04,706
+A helpful man at the tourist office gave me some tips on places to visit.
+
+1332
+01:20:05,273 --> 01:20:07,273
+lazy
+
+1333
+01:20:07,273 --> 01:20:09,273
+lazy
+
+1334
+01:20:09,273 --> 01:20:11,273
+lovely
+
+1335
+01:20:11,273 --> 01:20:13,273
+lovely
+
+1336
+01:20:13,273 --> 01:20:15,273
+pleased
+
+1337
+01:20:15,273 --> 01:20:17,273
+pleased
+
+1338
+01:20:17,273 --> 01:20:19,273
+powerful
+
+1339
+01:20:19,273 --> 01:20:21,273
+powerful
+
+1340
+01:20:21,273 --> 01:20:23,273
+scary
+
+1341
+01:20:23,273 --> 01:20:25,273
+scary
+
+1342
+01:20:25,273 --> 01:20:27,273
+serious
+
+1343
+01:20:27,273 --> 01:20:29,273
+serious
+
+1344
+01:20:29,273 --> 01:20:31,273
+silly
+
+1345
+01:20:31,273 --> 01:20:33,273
+silly
+
+1346
+01:20:33,273 --> 01:20:35,273
+stupid
+
+1347
+01:20:35,273 --> 01:20:37,273
+surprised
+
+1348
+01:20:37,273 --> 01:20:39,273
+surprised
+
+1349
+01:20:39,273 --> 01:20:41,273
+talent
+
+1350
+01:20:41,273 --> 01:20:43,273
+talent
+
+1351
+01:20:43,690 --> 01:20:45,690
+lazy
+
+1352
+01:20:45,690 --> 01:20:50,690
+When someone is lazy, they do not work hard or they are inactive.
+
+1353
+01:20:50,690 --> 01:20:54,690
+Peter likes to be lazy on the weekends.
+
+1354
+01:20:54,690 --> 01:20:56,690
+lovely
+
+1355
+01:20:56,690 --> 01:21:01,690
+When something is lovely, it is pleasant, enjoyable or beautiful.
+
+1356
+01:21:01,690 --> 01:21:05,690
+The children are having a lovely time with their grandmother.
+
+1357
+01:21:05,690 --> 01:21:07,690
+pleased
+
+1358
+01:21:07,690 --> 01:21:11,690
+When someone is pleased, they are happy or satisfied.
+
+1359
+01:21:11,690 --> 01:21:15,690
+The student is very pleased with his grades.
+
+1360
+01:21:15,690 --> 01:21:17,690
+powerful
+
+1361
+01:21:17,690 --> 01:21:22,690
+When someone is powerful, they are able to control and influence people.
+
+1362
+01:21:22,690 --> 01:21:26,690
+The mayor of our city is a powerful man.
+
+1363
+01:21:26,690 --> 01:21:28,690
+scary
+
+1364
+01:21:28,690 --> 01:21:32,690
+When something is scary, it causes fear.
+
+1365
+01:21:32,690 --> 01:21:36,690
+They are reading scary stories in the dark.
+
+1366
+01:21:36,690 --> 01:21:38,690
+serious
+
+1367
+01:21:38,690 --> 01:21:43,690
+When someone is serious, they are not joking or intending to be funny.
+
+1368
+01:21:43,690 --> 01:21:47,690
+My parents are having a serious conversation.
+
+1369
+01:21:47,690 --> 01:21:49,690
+silly
+
+1370
+01:21:49,690 --> 01:21:54,690
+When someone is silly, they are not being logical or showing thought.
+
+1371
+01:21:54,690 --> 01:21:59,690
+My brother made a silly mistake and left his keys in the car.
+
+1372
+01:21:59,690 --> 01:22:01,690
+stupid
+
+1373
+01:22:01,690 --> 01:22:05,690
+When someone is stupid, they are not intelligent.
+
+1374
+01:22:05,690 --> 01:22:09,690
+Ken is known to do stupid things sometimes.
+
+1375
+01:22:09,690 --> 01:22:11,690
+surprised
+
+1376
+01:22:11,690 --> 01:22:16,690
+When someone is surprised, they did not expect something to happen.
+
+1377
+01:22:16,690 --> 01:22:19,690
+Their boss surprised them with good news.
+
+1378
+01:22:19,690 --> 01:22:21,690
+talent
+
+1379
+01:22:21,690 --> 01:22:26,690
+Talent is a special ability that allows someone to do something well.
+
+1380
+01:22:26,690 --> 01:22:30,690
+Jenny's talent surprised her mother.
+
+1381
+01:22:31,506 --> 01:22:32,306
+A surprise.
+
+1382
+01:22:35,506 --> 01:22:41,186
+Congratulations! Happy birthday, Janice, but why do you look sad?
+
+1383
+01:22:42,466 --> 01:22:47,586
+I'm a little emotional because somehow Ben forgot that it's my birthday today.
+
+1384
+01:22:48,866 --> 01:22:53,266
+Are you a complete fool? How could you forget that when I reminded you?
+
+1385
+01:22:53,506 --> 01:23:01,506
+No, I'm not stupid. By the way, how was your personality test, Laura? I was very pleased with it.
+
+1386
+01:23:02,066 --> 01:23:07,346
+According to the result, I'm very clever, creative, and a man of many talents.
+
+1387
+01:23:08,546 --> 01:23:13,346
+You can't be serious. Those aren't based on science. Besides,
+
+1388
+01:23:13,346 --> 01:23:15,826
+you forgot about our best friend's birthday.
+
+1389
+01:23:17,106 --> 01:23:18,706
+How was your test, Janice?
+
+1390
+01:23:18,946 --> 01:23:27,186
+The test results astonished me. Actually, I'm ashamed because it said that I'm lazy and careless.
+
+1391
+01:23:28,466 --> 01:23:34,546
+Oh, don't be silly. I'm surprised you believe that. You're a very helpful and lovely person.
+
+1392
+01:23:35,986 --> 01:23:36,946
+Surprise!
+
+1393
+01:23:38,306 --> 01:23:42,066
+Happy birthday, Janice. I didn't forget that it's your birthday.
+
+1394
+01:23:42,626 --> 01:23:47,186
+My results were correct. I'm clever, creative, and I'm a great friend.
+
+1395
+01:23:48,264 --> 01:23:54,264
+Unit 14. Emotions.
+
+1396
+01:23:54,264 --> 01:23:58,264
+Attitude. Attitude.
+
+1397
+01:23:58,264 --> 01:24:02,264
+Attract. Attract.
+
+1398
+01:24:02,264 --> 01:24:06,264
+Background. Background.
+
+1399
+01:24:06,264 --> 01:24:09,264
+Boring. Boring.
+
+1400
+01:24:09,264 --> 01:24:13,264
+Bother. Bother.
+
+1401
+01:24:13,264 --> 01:24:16,264
+Calm. Calm.
+
+1402
+01:24:16,264 --> 01:24:20,264
+Careful. Careful.
+
+1403
+01:24:20,264 --> 01:24:24,264
+Cheerful. Cheerful.
+
+1404
+01:24:24,264 --> 01:24:28,264
+Enjoyable. Enjoyable.
+
+1405
+01:24:28,264 --> 01:24:32,264
+Excitement. Excitement.
+
+1406
+01:24:32,883 --> 01:24:38,323
+Unit 14.
+
+1407
+01:24:38,323 --> 01:24:40,323
+Emotions.
+
+1408
+01:24:40,323 --> 01:24:42,083
+Attitude.
+
+1409
+01:24:42,083 --> 01:24:46,723
+Attitude is the way you think and feel about someone or something.
+
+1410
+01:24:46,723 --> 01:24:51,563
+The teacher is unhappy with Stacey's bad attitude.
+
+1411
+01:24:51,563 --> 01:24:52,863
+Attract.
+
+1412
+01:24:52,863 --> 01:24:58,563
+To attract is to cause someone to like or be interested in something.
+
+1413
+01:24:58,563 --> 01:25:02,843
+Tourists are attracted by the country's beautiful beaches.
+
+1414
+01:25:03,843 --> 01:25:08,843
+A person's background is their education, family and experiences.
+
+1415
+01:25:15,843 --> 01:25:19,843
+When something is boring, it is dull and uninteresting.
+
+1416
+01:25:24,843 --> 01:25:29,843
+To bother someone is to cause someone to feel troubled, worried or concerned.
+
+1417
+01:25:33,843 --> 01:25:35,843
+Calm.
+
+1418
+01:25:41,843 --> 01:25:45,843
+The woman feels calm on top of the mountain.
+
+1419
+01:25:45,843 --> 01:25:47,843
+Careful.
+
+1420
+01:25:52,843 --> 01:25:56,843
+It is important to be careful while you drive.
+
+1421
+01:25:56,843 --> 01:25:58,843
+Cheerful.
+
+1422
+01:26:02,843 --> 01:26:06,843
+Curtis's grandfather is always cheerful.
+
+1423
+01:26:06,843 --> 01:26:08,843
+Enjoyable.
+
+1424
+01:26:08,843 --> 01:26:12,843
+When something is enjoyable, it makes you feel happy.
+
+1425
+01:26:12,843 --> 01:26:16,843
+Family dinners are an enjoyable time.
+
+1426
+01:26:16,843 --> 01:26:18,843
+Excitement.
+
+1427
+01:26:18,843 --> 01:26:23,843
+Excitement is a feeling of eagerness, enthusiasm and interest.
+
+1428
+01:26:23,843 --> 01:26:27,843
+There is a lot of excitement at the game.
+
+1429
+01:26:27,741 --> 01:26:31,741
+feeling
+
+1430
+01:26:31,741 --> 01:26:35,741
+gentle
+
+1431
+01:26:35,741 --> 01:26:39,741
+happily
+
+1432
+01:26:39,741 --> 01:26:43,741
+interested
+
+1433
+01:26:43,741 --> 01:26:47,741
+lucky
+
+1434
+01:26:47,741 --> 01:26:51,741
+noisy
+
+1435
+01:26:51,741 --> 01:26:55,741
+peaceful
+
+1436
+01:26:55,741 --> 01:26:59,741
+realize
+
+1437
+01:26:59,741 --> 01:27:03,741
+scared
+
+1438
+01:27:03,741 --> 01:27:07,741
+wish
+
+1439
+01:27:05,714 --> 01:27:07,714
+Feeling.
+
+1440
+01:27:07,714 --> 01:27:11,714
+A feeling is an emotional state or reaction.
+
+1441
+01:27:11,714 --> 01:27:15,714
+The feeling of sadness is too much for Andy.
+
+1442
+01:27:15,714 --> 01:27:17,714
+Gentle.
+
+1443
+01:27:17,714 --> 01:27:23,714
+When someone is gentle, they are kind and careful not to upset or hurt anyone.
+
+1444
+01:27:23,714 --> 01:27:27,714
+She is being gentle with the dog.
+
+1445
+01:27:27,714 --> 01:27:29,714
+Happily.
+
+1446
+01:27:29,714 --> 01:27:33,714
+When something is done happily, it is done in a happy way.
+
+1447
+01:27:33,714 --> 01:27:37,714
+The woman is happily baking in her kitchen.
+
+1448
+01:27:37,714 --> 01:27:39,714
+Interested.
+
+1449
+01:27:39,714 --> 01:27:44,714
+When someone is interested, they want to pay attention to something.
+
+1450
+01:27:44,714 --> 01:27:47,714
+They are interested in learning yoga.
+
+1451
+01:27:47,714 --> 01:27:49,714
+Lucky.
+
+1452
+01:27:49,714 --> 01:27:54,714
+When someone is lucky, good things happen to them by chance.
+
+1453
+01:27:54,714 --> 01:27:58,714
+The lucky winner received a cash prize.
+
+1454
+01:27:58,714 --> 01:28:00,714
+Noisy.
+
+1455
+01:28:00,714 --> 01:28:06,714
+When something is noisy, it makes a lot of noise or it is an unpleasant noise.
+
+1456
+01:28:06,714 --> 01:28:10,714
+I can't hear you because it is too noisy.
+
+1457
+01:28:10,714 --> 01:28:12,714
+Peaceful.
+
+1458
+01:28:12,714 --> 01:28:16,714
+When something is peaceful, it is quiet and calm.
+
+1459
+01:28:16,714 --> 01:28:20,714
+I go to a peaceful park when I feel nervous.
+
+1460
+01:28:20,714 --> 01:28:22,714
+Realize.
+
+1461
+01:28:22,714 --> 01:28:27,714
+To realize is to understand or become aware of something.
+
+1462
+01:28:27,714 --> 01:28:32,714
+Sally only realized her mistake the next day.
+
+1463
+01:28:32,714 --> 01:28:34,714
+Scared.
+
+1464
+01:28:34,714 --> 01:28:39,714
+When someone is scared, they are afraid, nervous or frightened.
+
+1465
+01:28:39,714 --> 01:28:42,714
+Lawrence is scared of the dark.
+
+1466
+01:28:42,714 --> 01:28:44,714
+Wish.
+
+1467
+01:28:44,714 --> 01:28:48,714
+To wish is to want something to be true or to happen.
+
+1468
+01:28:48,714 --> 01:28:51,714
+I wish that I could go on a trip.
+
+1469
+01:28:51,527 --> 01:28:57,607
+Join our workshop!
+
+1470
+01:28:57,607 --> 01:29:01,607
+The world today is noisy and full of excitement.
+
+1471
+01:29:01,607 --> 01:29:04,847
+Life is not boring, but it is stressful.
+
+1472
+01:29:04,847 --> 01:29:11,067
+So many people are now realizing that they want to live a peaceful life and be happy.
+
+1473
+01:29:11,067 --> 01:29:15,727
+The first step is self-care, which means taking care of yourself.
+
+1474
+01:29:15,727 --> 01:29:21,847
+You may be scared that others will think it's selfish, but you need to change this attitude.
+
+1475
+01:29:21,847 --> 01:29:27,367
+If you take care of yourself, you will be happier and attract other happy people.
+
+1476
+01:29:27,367 --> 01:29:31,847
+So, are you interested in learning about self-care?
+
+1477
+01:29:31,847 --> 01:29:36,287
+Join us for an enjoyable workshop this Saturday at 1 PM.
+
+1478
+01:29:36,287 --> 01:29:39,607
+It will be at the Pine Tree Wellness Center.
+
+1479
+01:29:39,607 --> 01:29:41,487
+You will learn how to...
+
+1480
+01:29:41,487 --> 01:29:45,127
+Pay attention and listen to your own feelings.
+
+1481
+01:29:45,127 --> 01:29:48,247
+Be more loving and gentle with yourself.
+
+1482
+01:29:48,247 --> 01:29:50,607
+Feel calm and relaxed.
+
+1483
+01:29:50,607 --> 01:29:53,727
+The workshop will be led by Maria Lee.
+
+1484
+01:29:53,727 --> 01:29:56,687
+She is a wellness coach and educator.
+
+1485
+01:29:56,687 --> 01:30:00,567
+She has a background in psychology and mental health.
+
+1486
+01:30:00,567 --> 01:30:09,927
+If you have any questions, call 555-558-4689 and we will happily answer them for you.
+
+1487
+01:30:10,862 --> 01:30:16,862
+unit fifteen, life
+
+1488
+01:30:16,862 --> 01:30:20,862
+average
+
+1489
+01:30:20,862 --> 01:30:24,862
+beautiful
+
+1490
+01:30:24,862 --> 01:30:27,862
+bride
+
+1491
+01:30:27,862 --> 01:30:31,862
+brother
+
+1492
+01:30:31,862 --> 01:30:34,862
+clap
+
+1493
+01:30:34,862 --> 01:30:38,862
+couple
+
+1494
+01:30:38,862 --> 01:30:41,862
+cousin
+
+1495
+01:30:41,862 --> 01:30:45,862
+elegant
+
+1496
+01:30:45,862 --> 01:30:49,862
+engagement
+
+1497
+01:30:49,862 --> 01:30:53,862
+forever
+
+1498
+01:30:53,995 --> 01:30:59,995
+Unit 15. Life.
+
+1499
+01:30:59,995 --> 01:31:01,995
+Average.
+
+1500
+01:31:01,995 --> 01:31:06,995
+An average is a standard or level that is considered to be usual.
+
+1501
+01:31:06,995 --> 01:31:11,995
+The average age to get married in North America is 30.
+
+1502
+01:31:11,995 --> 01:31:13,995
+Beautiful.
+
+1503
+01:31:13,995 --> 01:31:17,995
+When something is beautiful, it is very attractive or pleasant.
+
+1504
+01:31:17,995 --> 01:31:22,995
+Teresa is trying on a beautiful red dress.
+
+1505
+01:31:22,995 --> 01:31:24,995
+Bride.
+
+1506
+01:31:24,995 --> 01:31:27,995
+A bride is a woman who is getting married.
+
+1507
+01:31:27,995 --> 01:31:31,995
+The bride is getting ready for her big day.
+
+1508
+01:31:31,995 --> 01:31:33,995
+Brother.
+
+1509
+01:31:33,995 --> 01:31:37,995
+A brother is a boy or man who has the same parents as you.
+
+1510
+01:31:37,995 --> 01:31:41,995
+The brothers enjoy playing with each other.
+
+1511
+01:31:41,995 --> 01:31:43,995
+Clap.
+
+1512
+01:31:43,995 --> 01:31:50,995
+To clap is to hit your hands together several times to show appreciation or enjoyment.
+
+1513
+01:31:50,995 --> 01:31:53,995
+Clapped after the wedding ceremony.
+
+1514
+01:31:53,995 --> 01:31:55,995
+Couple.
+
+1515
+01:31:55,995 --> 01:32:00,995
+A couple is two people who are in a marriage or romantic relationship.
+
+1516
+01:32:00,995 --> 01:32:05,995
+The couple is fighting about not spending enough time together.
+
+1517
+01:32:05,995 --> 01:32:07,995
+Cousin.
+
+1518
+01:32:07,995 --> 01:32:11,995
+A cousin is a child of your aunt or uncle.
+
+1519
+01:32:11,995 --> 01:32:14,995
+My cousins and I are very close.
+
+1520
+01:32:14,995 --> 01:32:16,995
+Elegant.
+
+1521
+01:32:16,995 --> 01:32:21,995
+When something or someone is elegant, it is stylish and attractive.
+
+1522
+01:32:21,995 --> 01:32:25,995
+My aunt is a very elegant woman.
+
+1523
+01:32:25,995 --> 01:32:27,995
+Engagement.
+
+1524
+01:32:27,995 --> 01:32:31,995
+An engagement is an agreement to be married.
+
+1525
+01:32:31,995 --> 01:32:35,995
+Jeremy is surprising her with an engagement ring.
+
+1526
+01:32:35,995 --> 01:32:37,995
+Forever.
+
+1527
+01:32:37,995 --> 01:32:44,995
+When something will happen or continue forever, it will continue for an endless amount of time.
+
+1528
+01:32:44,995 --> 01:32:49,995
+Some people want to live forever, but it is impossible to do.
+
+1529
+01:32:49,947 --> 01:32:51,947
+girlfriend
+
+1530
+01:32:51,947 --> 01:32:53,947
+girlfriend
+
+1531
+01:32:53,947 --> 01:32:55,947
+gown
+
+1532
+01:32:55,947 --> 01:32:57,947
+gown
+
+1533
+01:32:57,947 --> 01:32:59,947
+kiss
+
+1534
+01:32:59,947 --> 01:33:01,947
+kiss
+
+1535
+01:33:01,947 --> 01:33:03,947
+marry
+
+1536
+01:33:03,947 --> 01:33:05,947
+marry
+
+1537
+01:33:05,947 --> 01:33:07,947
+marry
+
+1538
+01:33:07,947 --> 01:33:09,947
+nephew
+
+1539
+01:33:09,947 --> 01:33:11,947
+nephew
+
+1540
+01:33:11,947 --> 01:33:13,947
+party
+
+1541
+01:33:13,947 --> 01:33:15,947
+party
+
+1542
+01:33:15,947 --> 01:33:17,947
+sister
+
+1543
+01:33:17,947 --> 01:33:19,947
+sister
+
+1544
+01:33:19,947 --> 01:33:21,947
+stepbrother
+
+1545
+01:33:21,947 --> 01:33:23,947
+stepbrother
+
+1546
+01:33:23,947 --> 01:33:25,947
+white
+
+1547
+01:33:25,947 --> 01:33:27,947
+white
+
+1548
+01:33:27,321 --> 01:33:35,481
+A girlfriend is a woman with whom someone is in a romantic relationship.
+
+1549
+01:33:35,481 --> 01:33:39,521
+He is asking his girlfriend to be his wife.
+
+1550
+01:33:39,521 --> 01:33:46,561
+A gown is a long, formal dress that a woman wears for a special event.
+
+1551
+01:33:46,561 --> 01:33:57,121
+To kiss is to touch the lips or face of another person with your lips, as a greeting or to
+
+1552
+01:33:57,121 --> 01:33:59,081
+show love.
+
+1553
+01:33:59,081 --> 01:34:02,281
+She is kissing her son goodnight.
+
+1554
+01:34:02,281 --> 01:34:04,081
+Mary
+
+1555
+01:34:04,081 --> 01:34:08,721
+To marry is to legally become a husband or wife of someone.
+
+1556
+01:34:08,721 --> 01:34:11,721
+Pam married her best friend.
+
+1557
+01:34:11,721 --> 01:34:13,641
+Mary
+
+1558
+01:34:13,641 --> 01:34:17,641
+When something is Mary, it is cheerful and lively.
+
+1559
+01:34:17,641 --> 01:34:20,721
+I heard their Mary laughter.
+
+1560
+01:34:20,721 --> 01:34:22,441
+Nephew
+
+1561
+01:34:22,441 --> 01:34:26,641
+A nephew is the son of your brother or sister.
+
+1562
+01:34:26,641 --> 01:34:30,201
+The woman is taking her nephews on a trip.
+
+1563
+01:34:30,201 --> 01:34:31,841
+Party
+
+1564
+01:34:31,841 --> 01:34:36,161
+A party is a social event where people enjoy themselves.
+
+1565
+01:34:36,161 --> 01:34:40,361
+I want to have a party outside for my wedding.
+
+1566
+01:34:40,361 --> 01:34:42,081
+Sister
+
+1567
+01:34:42,081 --> 01:34:47,241
+A sister is a girl or woman who has the same parents as you.
+
+1568
+01:34:47,241 --> 01:34:50,361
+Luke loves his little sister.
+
+1569
+01:34:50,361 --> 01:34:52,361
+Stepbrother
+
+1570
+01:34:52,361 --> 01:34:57,121
+A stepbrother is the son of your stepmother or stepfather.
+
+1571
+01:34:57,121 --> 01:35:01,841
+Annie is teaching her stepbrother how to use a smartphone.
+
+1572
+01:35:01,841 --> 01:35:03,441
+White
+
+1573
+01:35:03,441 --> 01:35:08,321
+When something is white, it has the color of fresh snow or milk.
+
+1574
+01:35:08,321 --> 01:35:11,521
+Nick is wearing a clean white shirt.
+
+1575
+01:35:12,192 --> 01:35:13,872
+My first traditional wedding
+
+1576
+01:35:16,992 --> 01:35:22,352
+My friend Urjan married his girlfriend Pavan. Their families are from India,
+
+1577
+01:35:22,352 --> 01:35:27,792
+so they had a traditional Indian wedding. Indian weddings last an average of three days.
+
+1578
+01:35:28,912 --> 01:35:32,912
+Day 1 The first night was the engagement party,
+
+1579
+01:35:32,912 --> 01:35:38,592
+at which the families exchanged gifts. There was a big meal followed by a night of dancing.
+
+1580
+01:35:38,752 --> 01:35:43,952
+Day 2 The second night was the mendee ceremony.
+
+1581
+01:35:44,672 --> 01:35:49,552
+Pavan and her female family members and friends got their hands painted with henna.
+
+1582
+01:35:50,272 --> 01:35:56,992
+Henna is an ink made from a plant. Pavan's mother and sister gave her a gift of gold bracelets to
+
+1583
+01:35:56,992 --> 01:36:03,392
+wear at the wedding ceremony. Day 3 The wedding ceremony was this morning.
+
+1584
+01:36:04,192 --> 01:36:08,912
+Pavan was such a beautiful bride. She wore a red Indian wedding gown.
+
+1585
+01:36:09,632 --> 01:36:14,512
+It had a lot of beads and embroidery. During the ceremony, her father,
+
+1586
+01:36:14,512 --> 01:36:18,112
+brother, nephews and male cousins walked with her to Urjun.
+
+1587
+01:36:19,392 --> 01:36:24,672
+The wedding reception was in the evening. The guests wore elegant Indian outfits.
+
+1588
+01:36:24,672 --> 01:36:31,232
+The reception was a lot of fun. There was a lot of delicious Indian food and we danced all night long.
+
+1589
+01:36:31,232 --> 01:36:36,512
+I wish the newlywed couple a life of happiness forever.
+
+1590
+01:36:36,613 --> 01:36:43,613
+unit 16 life
+
+1591
+01:36:43,613 --> 01:36:47,613
+aged
+
+1592
+01:36:47,613 --> 01:36:51,613
+anniversary
+
+1593
+01:36:51,613 --> 01:36:55,613
+annual
+
+1594
+01:36:55,613 --> 01:36:59,613
+companion
+
+1595
+01:36:59,613 --> 01:37:03,613
+divorce
+
+1596
+01:37:03,613 --> 01:37:08,613
+extraordinary
+
+1597
+01:37:08,613 --> 01:37:12,613
+father-in-law
+
+1598
+01:37:12,613 --> 01:37:15,613
+gender
+
+1599
+01:37:15,613 --> 01:37:19,613
+grandparent
+
+1600
+01:37:19,613 --> 01:37:23,613
+hug
+
+1601
+01:37:23,630 --> 01:37:28,630
+Unit 16.
+
+1602
+01:37:28,630 --> 01:37:31,630
+Life.
+
+1603
+01:37:31,630 --> 01:37:33,630
+Aged.
+
+1604
+01:37:33,630 --> 01:37:37,630
+When someone is aged, they are very old.
+
+1605
+01:37:37,630 --> 01:37:41,630
+The aged man is using a cane to walk.
+
+1606
+01:37:41,630 --> 01:37:43,630
+Anniversary.
+
+1607
+01:37:43,630 --> 01:37:49,630
+An anniversary is a day on which an important event happened in a previous year.
+
+1608
+01:37:49,630 --> 01:37:53,630
+They are celebrating their 50th wedding anniversary.
+
+1609
+01:37:53,630 --> 01:37:55,630
+Annual.
+
+1610
+01:37:55,630 --> 01:37:59,630
+When something is annual, it happens once a year.
+
+1611
+01:37:59,630 --> 01:38:04,630
+The international company has an annual meeting every February.
+
+1612
+01:38:04,630 --> 01:38:06,630
+Companion.
+
+1613
+01:38:06,630 --> 01:38:11,630
+A companion is someone with whom you spend a lot of time or go somewhere.
+
+1614
+01:38:11,630 --> 01:38:15,630
+The women have been close companions since childhood.
+
+1615
+01:38:15,630 --> 01:38:17,630
+Divorce.
+
+1616
+01:38:17,630 --> 01:38:21,630
+A divorce is the ending of a marriage by a legal process.
+
+1617
+01:38:21,630 --> 01:38:26,630
+The child is sad because his parents are getting a divorce.
+
+1618
+01:38:26,630 --> 01:38:28,630
+Extraordinary.
+
+1619
+01:38:28,630 --> 01:38:34,630
+When something is extraordinary, it is very special, unusual or strange.
+
+1620
+01:38:34,630 --> 01:38:38,630
+Jill is telling us about her extraordinary trip.
+
+1621
+01:38:38,630 --> 01:38:40,630
+Father-in-law.
+
+1622
+01:38:40,630 --> 01:38:44,630
+A father-in-law is the father of your husband or wife.
+
+1623
+01:38:44,630 --> 01:38:48,630
+Glenn is sharing some good news with his father-in-law.
+
+1624
+01:38:48,630 --> 01:38:50,630
+Gender.
+
+1625
+01:38:50,630 --> 01:38:53,630
+Gender is the state of being male or female.
+
+1626
+01:38:53,630 --> 01:38:57,630
+They are finding out the gender of their baby.
+
+1627
+01:38:57,630 --> 01:38:59,630
+Grandparent.
+
+1628
+01:38:59,630 --> 01:39:03,630
+A grandparent is a parent of your mother or father.
+
+1629
+01:39:03,630 --> 01:39:07,630
+Lily is spending time with her grandparents.
+
+1630
+01:39:07,630 --> 01:39:09,630
+Hug.
+
+1631
+01:39:09,630 --> 01:39:14,630
+To hug is to put your arms around someone to show love or friendship.
+
+1632
+01:39:14,630 --> 01:39:18,630
+The friends are hugging each other warmly.
+
+1633
+01:39:18,539 --> 01:39:22,539
+marriage
+
+1634
+01:39:22,539 --> 01:39:26,539
+newborn
+
+1635
+01:39:26,539 --> 01:39:30,539
+niece
+
+1636
+01:39:30,539 --> 01:39:34,539
+pure
+
+1637
+01:39:34,539 --> 01:39:38,539
+refuse
+
+1638
+01:39:38,539 --> 01:39:42,539
+reveal
+
+1639
+01:39:42,539 --> 01:39:46,539
+seek
+
+1640
+01:39:46,539 --> 01:39:50,539
+spouse
+
+1641
+01:39:50,539 --> 01:39:54,539
+twin
+
+1642
+01:39:54,539 --> 01:39:58,539
+widow
+
+1643
+01:39:55,939 --> 01:40:02,939
+Marriage is a long-term relationship between a husband and a wife.
+
+1644
+01:40:02,939 --> 01:40:05,939
+They have a happy marriage.
+
+1645
+01:40:05,939 --> 01:40:07,939
+Newborn
+
+1646
+01:40:07,939 --> 01:40:11,939
+When someone is a newborn, they are recently born.
+
+1647
+01:40:11,939 --> 01:40:15,939
+The father is holding his newborn son,
+
+1648
+01:40:15,939 --> 01:40:17,939
+niece.
+
+1649
+01:40:17,939 --> 01:40:20,939
+A niece is the daughter of your brother or sister.
+
+1650
+01:40:20,939 --> 01:40:24,939
+My niece and I are laughing together.
+
+1651
+01:40:24,939 --> 01:40:26,939
+Pure
+
+1652
+01:40:26,939 --> 01:40:30,939
+When something is pure, it is not mixed with anything else.
+
+1653
+01:40:30,939 --> 01:40:34,939
+My husband gave me a pure gold ring.
+
+1654
+01:40:34,939 --> 01:40:36,939
+Refuse
+
+1655
+01:40:36,939 --> 01:40:40,939
+To refuse is to say that you will not accept something.
+
+1656
+01:40:40,939 --> 01:40:45,939
+My daughter refuses to eat any vegetables during family dinner.
+
+1657
+01:40:45,939 --> 01:40:47,939
+Reveal
+
+1658
+01:40:47,939 --> 01:40:50,939
+To reveal is to make something known.
+
+1659
+01:40:50,939 --> 01:40:54,939
+The woman is revealing a secret to her friend.
+
+1660
+01:40:54,939 --> 01:40:56,939
+Seek
+
+1661
+01:40:56,939 --> 01:41:00,939
+To seek is to search for or try to find something.
+
+1662
+01:41:00,939 --> 01:41:03,939
+Justin is seeking a new job.
+
+1663
+01:41:03,939 --> 01:41:05,939
+Spouse
+
+1664
+01:41:05,939 --> 01:41:08,939
+A spouse is a husband or a wife.
+
+1665
+01:41:08,939 --> 01:41:12,939
+I went on a trip with my friends and their spouses.
+
+1666
+01:41:12,939 --> 01:41:14,939
+Twin
+
+1667
+01:41:14,939 --> 01:41:19,939
+A twin is one of two babies that are born at the same time to the same mother.
+
+1668
+01:41:20,939 --> 01:41:23,939
+Erica and Kate are twin sisters.
+
+1669
+01:41:23,939 --> 01:41:25,939
+Widow
+
+1670
+01:41:25,939 --> 01:41:30,939
+A widow is a woman whose husband has died and who has not married again.
+
+1671
+01:41:30,939 --> 01:41:34,939
+Leah lost her husband and is now a widow.
+
+1672
+01:41:36,770 --> 01:41:37,890
+How's your family?
+
+1673
+01:41:41,010 --> 01:41:44,130
+Hi, Linda. I haven't seen you in such a long time.
+
+1674
+01:41:45,410 --> 01:41:49,570
+Hi, Harvey. Let me give you a hug. You didn't come to the annual
+
+1675
+01:41:49,570 --> 01:41:52,610
+university gathering. How have you and Ann been?
+
+1676
+01:41:53,730 --> 01:41:56,690
+We've been busy because we have a newborn baby boy.
+
+1677
+01:41:58,130 --> 01:42:03,010
+Congratulations. The twins must be excited to have a baby brother,
+
+1678
+01:42:03,010 --> 01:42:07,090
+but they are still young. It must be hard to take care of them and the baby.
+
+1679
+01:42:08,370 --> 01:42:13,250
+Yes, it's hard. Luckily, Ann's niece likes to come over and play with them,
+
+1680
+01:42:13,250 --> 01:42:17,410
+and also Mrs. Green, the widow across the street, helps us a lot too.
+
+1681
+01:42:18,610 --> 01:42:22,850
+That's good. Oh, I bumped into your father-in-law last week.
+
+1682
+01:42:22,850 --> 01:42:26,370
+He said they just celebrated their 50th wedding anniversary.
+
+1683
+01:42:27,490 --> 01:42:31,090
+Yes, they did. True love is so extraordinary.
+
+1684
+01:42:31,090 --> 01:42:32,770
+Are you seeking to get married?
+
+1685
+01:42:33,810 --> 01:42:37,490
+I refuse to get married. I know marriage can be a great thing,
+
+1686
+01:42:37,490 --> 01:42:43,890
+but at the same time, it can be difficult. That's why I'd rather have a pet instead of a spouse.
+
+1687
+01:42:43,890 --> 01:42:45,330
+Pets are great companions.
+
+1688
+01:42:47,330 --> 01:42:49,330
+I guess that's true.

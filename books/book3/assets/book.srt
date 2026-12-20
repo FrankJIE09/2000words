@@ -1,0 +1,6631 @@
+1
+00:00:00,000 --> 00:00:08,000
+2,000 core English words, hook 3.
+
+2
+00:00:08,000 --> 00:00:12,000
+Copyright 2020, CUP is publishing, All rights reserved.
+
+3
+00:00:19,729 --> 00:00:31,569
+Copyright 2019 Compass Publishing, All Rights Reserved.
+
+4
+00:00:39,459 --> 00:00:45,459
+Unit 1. Technology
+
+5
+00:00:46,459 --> 00:00:50,459
+battery
+
+6
+00:00:50,459 --> 00:00:54,459
+cell phone
+
+7
+00:00:54,459 --> 00:00:57,459
+click
+
+8
+00:00:57,459 --> 00:01:01,459
+computer
+
+9
+00:01:01,459 --> 00:01:05,459
+current
+
+10
+00:01:05,459 --> 00:01:08,459
+development
+
+11
+00:01:08,459 --> 00:01:12,459
+file
+
+12
+00:01:12,459 --> 00:01:16,459
+improve
+
+13
+00:01:16,459 --> 00:01:20,459
+keyboard
+
+14
+00:01:20,459 --> 00:01:24,459
+laptop
+
+15
+00:01:24,781 --> 00:01:31,781
+Unit 1. Technology.
+
+16
+00:01:31,781 --> 00:01:34,781
+Battery.
+
+17
+00:01:34,781 --> 00:01:40,781
+A battery is an object that provides a supply of electricity for something such as a toy.
+
+18
+00:01:40,781 --> 00:01:44,781
+The toy is powered by three batteries.
+
+19
+00:01:44,781 --> 00:01:46,781
+Cell phone.
+
+20
+00:01:46,781 --> 00:01:51,781
+A cell phone is a telephone that people can carry and use outside.
+
+21
+00:01:51,781 --> 00:01:54,781
+She is talking on her cell phone.
+
+22
+00:01:54,781 --> 00:01:56,781
+Click.
+
+23
+00:01:56,781 --> 00:02:00,781
+To click is to press a button on a mouse or other device.
+
+24
+00:02:00,781 --> 00:02:04,781
+She clicked the OK button with the mouse.
+
+25
+00:02:04,781 --> 00:02:06,781
+Computer.
+
+26
+00:02:06,781 --> 00:02:12,781
+A computer is an electronic machine that is used to store and sort information.
+
+27
+00:02:12,781 --> 00:02:16,781
+The students are learning how to use a computer.
+
+28
+00:02:16,781 --> 00:02:18,781
+Current.
+
+29
+00:02:18,781 --> 00:02:22,781
+Current means happening or existing now.
+
+30
+00:02:22,781 --> 00:02:26,781
+The current time is 7.02 a.m.
+
+31
+00:02:26,781 --> 00:02:28,781
+Development.
+
+32
+00:02:28,781 --> 00:02:34,781
+Development is the gradual growth of something so that it becomes more advanced or stronger.
+
+33
+00:02:34,781 --> 00:02:39,781
+The product development project is a year behind schedule.
+
+34
+00:02:39,781 --> 00:02:41,781
+File.
+
+35
+00:02:41,781 --> 00:02:46,781
+A file is a collection of computer data that forms a single unit.
+
+36
+00:02:46,781 --> 00:02:50,781
+You should save the file once you finish your work.
+
+37
+00:02:50,781 --> 00:02:52,781
+Improve.
+
+38
+00:02:52,781 --> 00:02:55,781
+To improve something is to make it better.
+
+39
+00:02:55,781 --> 00:03:00,781
+The class is for students who want to improve their creativity.
+
+40
+00:03:00,781 --> 00:03:02,781
+Keyboard.
+
+41
+00:03:02,781 --> 00:03:07,781
+A keyboard is the set of keys for operating a computer or typewriter.
+
+42
+00:03:07,781 --> 00:03:11,781
+She is typing on the computer keyboard.
+
+43
+00:03:11,781 --> 00:03:13,781
+Laptop.
+
+44
+00:03:13,781 --> 00:03:17,781
+Laptop is a portable computer that can work with a battery.
+
+45
+00:03:17,781 --> 00:03:21,781
+He uses a laptop for work when he travels.
+
+46
+00:03:22,271 --> 00:03:26,271
+machine
+
+47
+00:03:26,271 --> 00:03:30,271
+online
+
+48
+00:03:30,271 --> 00:03:34,271
+plug
+
+49
+00:03:34,271 --> 00:03:38,271
+printer
+
+50
+00:03:38,271 --> 00:03:42,271
+speaker
+
+51
+00:03:42,271 --> 00:03:46,271
+switch
+
+52
+00:03:46,271 --> 00:03:50,271
+technique
+
+53
+00:03:50,271 --> 00:03:54,271
+telephone
+
+54
+00:03:54,271 --> 00:03:58,271
+update
+
+55
+00:03:58,271 --> 00:04:02,271
+website
+
+56
+00:04:00,218 --> 00:04:02,218
+Machine
+
+57
+00:04:02,218 --> 00:04:08,218
+A machine is a piece of equipment with moving parts that uses power to do work.
+
+58
+00:04:08,218 --> 00:04:12,218
+He is fixing the broken coffee machine.
+
+59
+00:04:12,218 --> 00:04:14,218
+Online
+
+60
+00:04:14,218 --> 00:04:20,218
+Online means to be connected to a computer, a computer network, or the internet.
+
+61
+00:04:20,218 --> 00:04:24,218
+Most people use online banking to pay their bills.
+
+62
+00:04:24,218 --> 00:04:26,218
+Plug
+
+63
+00:04:26,218 --> 00:04:32,218
+A plug is an object used for connecting a piece of equipment to an electricity supply.
+
+64
+00:04:32,218 --> 00:04:36,218
+The plug goes into the electrical socket.
+
+65
+00:04:36,218 --> 00:04:38,218
+Printer
+
+66
+00:04:38,218 --> 00:04:43,218
+A printer is a machine that is used for printing documents or photographs.
+
+67
+00:04:43,218 --> 00:04:47,218
+I bought a new printer for my home office.
+
+68
+00:04:47,218 --> 00:04:49,218
+Speaker
+
+69
+00:04:49,218 --> 00:04:53,218
+A speaker is an electronic machine that produces sound.
+
+70
+00:04:53,218 --> 00:04:57,218
+I bought a new speaker for my stereo system.
+
+71
+00:04:57,218 --> 00:04:59,218
+Switch
+
+72
+00:04:59,218 --> 00:05:04,218
+A switch is a device that you press to turn something on and off.
+
+73
+00:05:04,218 --> 00:05:08,218
+Use the switch to turn the light on or off.
+
+74
+00:05:08,218 --> 00:05:10,218
+Technique
+
+75
+00:05:10,218 --> 00:05:15,218
+A technique is a way of doing something by using special knowledge or skills.
+
+76
+00:05:15,218 --> 00:05:19,218
+I learned some new techniques from her.
+
+77
+00:05:19,218 --> 00:05:21,218
+Telephone
+
+78
+00:05:21,218 --> 00:05:28,218
+Telephone is the electrical system of communication that you use to talk to someone else in a different place.
+
+79
+00:05:28,218 --> 00:05:32,218
+They are talking to customers on the telephone.
+
+80
+00:05:32,218 --> 00:05:34,218
+Update
+
+81
+00:05:34,218 --> 00:05:39,218
+To update something is to change it by including the most recent information.
+
+82
+00:05:39,218 --> 00:05:44,218
+We updated the website with our new events and schedule.
+
+83
+00:05:44,218 --> 00:05:46,218
+Website
+
+84
+00:05:46,218 --> 00:05:53,218
+Website is a collection of computer documents connected to the Internet, where a company or a person puts information.
+
+85
+00:05:53,218 --> 00:05:58,218
+The company's website makes it easy to do online shopping.
+
+86
+00:05:58,281 --> 00:06:03,001
+Foldable Smartphones
+
+87
+00:06:03,001 --> 00:06:06,441
+In the past, cell phones were big and heavy.
+
+88
+00:06:06,441 --> 00:06:09,721
+In the future, telephones will still be big.
+
+89
+00:06:09,721 --> 00:06:15,001
+The good news is that people will be able to fold them in half to make them smaller.
+
+90
+00:06:15,001 --> 00:06:18,761
+The foldable phone is now in development.
+
+91
+00:06:18,761 --> 00:06:23,241
+One company has come up with a smartphone and tablet in one.
+
+92
+00:06:23,241 --> 00:06:28,841
+This device can fold down to the size of a regular cell phone to make it pocket size.
+
+93
+00:06:28,841 --> 00:06:33,961
+The foldable phone has a larger screen, keyboard, and high quality speakers.
+
+94
+00:06:33,961 --> 00:06:36,441
+This makes it easy to use.
+
+95
+00:06:36,441 --> 00:06:41,881
+The flexible display can go from smartphone to tablet just by unfolding it.
+
+96
+00:06:41,881 --> 00:06:47,561
+The interior screen is so big that it can run three different apps at the same time.
+
+97
+00:06:47,561 --> 00:06:52,201
+People can watch a video, talk about it, and browse websites online.
+
+98
+00:06:52,201 --> 00:06:57,481
+There are also two batteries inside the phone, one on each side.
+
+99
+00:06:57,481 --> 00:07:01,401
+Many companies have been looking for ways to improve smartphones.
+
+100
+00:07:01,401 --> 00:07:05,801
+The foldable phone is unlike anything else that has come before it.
+
+101
+00:07:05,801 --> 00:07:11,401
+This powerful machine is a smartphone, computer, and camera all in one.
+
+102
+00:07:11,401 --> 00:07:15,001
+There is a current race to get foldable phones on the market,
+
+103
+00:07:15,001 --> 00:07:19,081
+but we'll have to wait and see how well these new smartphones work.
+
+104
+00:07:19,081 --> 00:07:25,961
+If people like them, maybe one day we will be able to fold and even stretch our phones.
+
+105
+00:07:25,955 --> 00:07:33,955
+Unit 2. Technology
+
+106
+00:07:33,955 --> 00:07:37,955
+access
+
+107
+00:07:37,955 --> 00:07:41,955
+chat
+
+108
+00:07:41,955 --> 00:07:45,955
+device
+
+109
+00:07:45,955 --> 00:07:49,955
+digital
+
+110
+00:07:49,955 --> 00:07:53,955
+display
+
+111
+00:07:53,955 --> 00:07:57,955
+dot
+
+112
+00:07:57,955 --> 00:08:01,955
+electric
+
+113
+00:08:01,955 --> 00:08:05,955
+electricity
+
+114
+00:08:05,955 --> 00:08:09,955
+energy
+
+115
+00:08:09,955 --> 00:08:13,955
+information
+
+116
+00:08:13,806 --> 00:08:20,806
+Unit 2, Technology.
+
+117
+00:08:20,806 --> 00:08:23,806
+Access.
+
+118
+00:08:23,806 --> 00:08:28,806
+Access is a way of being able to use or get something.
+
+119
+00:08:28,806 --> 00:08:32,806
+We have internet access in the school library.
+
+120
+00:08:32,806 --> 00:08:34,806
+Chat.
+
+121
+00:08:34,806 --> 00:08:38,806
+To chat is to talk to someone in a casual way.
+
+122
+00:08:38,806 --> 00:08:43,806
+They are chatting about their weekend plans on an online messenger.
+
+123
+00:08:43,806 --> 00:08:45,806
+Device.
+
+124
+00:08:45,806 --> 00:08:50,806
+A device is a piece of equipment that has been made to do a particular job.
+
+125
+00:08:50,806 --> 00:08:55,806
+A smartphone is a device that can access the internet.
+
+126
+00:08:55,806 --> 00:08:57,806
+Digital.
+
+127
+00:08:57,806 --> 00:09:02,806
+Digital means using or characterized by computer technology.
+
+128
+00:09:02,806 --> 00:09:07,806
+In this digital world, the internet is part of our everyday lives.
+
+129
+00:09:07,806 --> 00:09:09,806
+Display.
+
+130
+00:09:09,806 --> 00:09:13,806
+To display something is to put it where people can see it.
+
+131
+00:09:13,806 --> 00:09:17,806
+The new laptops are displayed at the store.
+
+132
+00:09:17,806 --> 00:09:19,806
+Dot.
+
+133
+00:09:19,806 --> 00:09:22,806
+A dot is a small round mark.
+
+134
+00:09:22,806 --> 00:09:28,806
+Most website addresses start with and finish with www.com.
+
+135
+00:09:28,806 --> 00:09:30,806
+Electric.
+
+136
+00:09:30,806 --> 00:09:34,806
+Electric means of or relating to electricity.
+
+137
+00:09:34,806 --> 00:09:38,806
+He is good at playing the electric guitar.
+
+138
+00:09:38,806 --> 00:09:40,806
+Electricity.
+
+139
+00:09:40,806 --> 00:09:46,806
+Electricity is a form of power that is used to operate machines and lights.
+
+140
+00:09:46,806 --> 00:09:50,806
+The lights are powered by electricity.
+
+141
+00:09:50,806 --> 00:09:52,806
+Energy.
+
+142
+00:09:52,806 --> 00:09:57,806
+Energy is the power that is used to operate machines and provide light and heat.
+
+143
+00:09:57,806 --> 00:10:02,806
+To save energy, turn off the lights when leaving the house.
+
+144
+00:10:02,806 --> 00:10:04,806
+Information.
+
+145
+00:10:04,806 --> 00:10:09,806
+Information is facts or details about someone or something.
+
+146
+00:10:09,806 --> 00:10:14,806
+For more information, check out the company's website.
+
+147
+00:10:14,762 --> 00:10:16,762
+innovation
+
+148
+00:10:16,762 --> 00:10:18,762
+innovation
+
+149
+00:10:18,762 --> 00:10:20,762
+link
+
+150
+00:10:20,762 --> 00:10:22,762
+link
+
+151
+00:10:22,762 --> 00:10:24,762
+load
+
+152
+00:10:24,762 --> 00:10:26,762
+load
+
+153
+00:10:26,762 --> 00:10:28,762
+memory
+
+154
+00:10:28,762 --> 00:10:30,762
+memory
+
+155
+00:10:30,762 --> 00:10:32,762
+off
+
+156
+00:10:32,762 --> 00:10:34,762
+screen
+
+157
+00:10:34,762 --> 00:10:36,762
+screen
+
+158
+00:10:36,762 --> 00:10:38,762
+search
+
+159
+00:10:38,762 --> 00:10:40,762
+search
+
+160
+00:10:40,762 --> 00:10:44,762
+software
+
+161
+00:10:44,762 --> 00:10:48,762
+technology
+
+162
+00:10:48,762 --> 00:10:50,762
+user
+
+163
+00:10:50,762 --> 00:10:52,762
+user
+
+164
+00:10:52,527 --> 00:10:54,527
+Innovation.
+
+165
+00:10:54,527 --> 00:10:59,527
+Innovation is a new idea, device or way of doing something.
+
+166
+00:10:59,527 --> 00:11:03,527
+She is coming up with innovations to save energy.
+
+167
+00:11:03,527 --> 00:11:05,527
+Link.
+
+168
+00:11:05,527 --> 00:11:10,527
+To link is to join or connect two or more things together.
+
+169
+00:11:10,527 --> 00:11:14,527
+Everyone in the company is linked through email.
+
+170
+00:11:14,527 --> 00:11:16,527
+Load.
+
+171
+00:11:16,527 --> 00:11:21,527
+To load something is to cause a program or file to become available for use
+
+172
+00:11:21,527 --> 00:11:24,527
+or display on a computer.
+
+173
+00:11:24,527 --> 00:11:27,527
+Please wait for the program to load.
+
+174
+00:11:27,527 --> 00:11:29,527
+Memory.
+
+175
+00:11:29,527 --> 00:11:34,527
+Memory is the part of a computer that stores information.
+
+176
+00:11:34,527 --> 00:11:38,527
+Use this device to get more memory on your computer.
+
+177
+00:11:38,527 --> 00:11:40,527
+Off.
+
+178
+00:11:40,527 --> 00:11:44,527
+Off means not to be switched on or connected.
+
+179
+00:11:44,527 --> 00:11:48,527
+Turn off the television if you are not watching it.
+
+180
+00:11:48,527 --> 00:11:50,527
+Screen.
+
+181
+00:11:50,527 --> 00:11:57,527
+A screen is a flat surface on which you see images, such as on a television or computer.
+
+182
+00:11:57,527 --> 00:12:01,527
+The screen in the movie theater is very big.
+
+183
+00:12:01,527 --> 00:12:03,527
+Search.
+
+184
+00:12:03,527 --> 00:12:07,527
+To search means to look carefully for someone or something.
+
+185
+00:12:07,527 --> 00:12:11,527
+I search the website for more information.
+
+186
+00:12:11,527 --> 00:12:13,527
+Software.
+
+187
+00:12:13,527 --> 00:12:19,527
+Software is a program that runs on a computer and performs certain functions.
+
+188
+00:12:19,527 --> 00:12:23,527
+He is installing software on his computer.
+
+189
+00:12:23,527 --> 00:12:25,527
+Technology.
+
+190
+00:12:25,527 --> 00:12:31,527
+Technology is the use of science to invent useful things or to solve problems.
+
+191
+00:12:31,527 --> 00:12:36,527
+Doctors need medical technology to save people's lives.
+
+192
+00:12:36,527 --> 00:12:38,527
+User.
+
+193
+00:12:38,527 --> 00:12:42,527
+A user is a person that uses or operates something.
+
+194
+00:12:42,527 --> 00:12:46,527
+The class has many computer users.
+
+195
+00:12:46,527 --> 00:12:48,527
+Thank you for watching.
+
+196
+00:12:46,837 --> 00:12:52,077
+Screen time.
+
+197
+00:12:52,077 --> 00:12:58,197
+Did you know that users spend more time on mobile devices than they do watching TV?
+
+198
+00:12:58,197 --> 00:12:59,197
+No way.
+
+199
+00:12:59,197 --> 00:13:04,077
+Well, we do spend a lot of time looking at our phone screens.
+
+200
+00:13:04,077 --> 00:13:07,397
+It must use up a lot of energy.
+
+201
+00:13:07,397 --> 00:13:08,897
+It's true.
+
+202
+00:13:08,897 --> 00:13:10,837
+Technology is a big part of our lives.
+
+203
+00:13:10,837 --> 00:13:16,397
+In fact, the average American spends 4.7 hours on their smartphone every day.
+
+204
+00:13:16,397 --> 00:13:19,997
+Wow, that is a lot of time.
+
+205
+00:13:19,997 --> 00:13:22,317
+Do they ever turn their phones off?
+
+206
+00:13:22,317 --> 00:13:26,077
+It's so easy to access information online.
+
+207
+00:13:26,077 --> 00:13:30,797
+It's displayed all over the internet, so it's not surprising that people are on their phones
+
+208
+00:13:30,797 --> 00:13:31,797
+24-7.
+
+209
+00:13:31,797 --> 00:13:35,317
+It's also so easy to chat.
+
+210
+00:13:35,317 --> 00:13:39,317
+You know, texting is so popular nowadays.
+
+211
+00:13:39,317 --> 00:13:44,557
+It's one of the best innovations in digital communication, if you ask me.
+
+212
+00:13:44,557 --> 00:13:48,237
+You only say that because you don't like calling people.
+
+213
+00:13:48,237 --> 00:13:50,877
+Yeah, you're right.
+
+214
+00:13:50,877 --> 00:13:52,917
+Smartphones make everything simple.
+
+215
+00:13:52,917 --> 00:13:54,917
+Search anything, click, send.
+
+216
+00:13:54,917 --> 00:13:57,037
+I'm too busy to call anyone.
+
+217
+00:13:57,037 --> 00:14:00,397
+That's why you always text me.
+
+218
+00:14:00,397 --> 00:14:03,557
+Oh, I found a link to a cool website.
+
+219
+00:14:03,557 --> 00:14:04,557
+It is loading.
+
+220
+00:14:04,557 --> 00:14:06,077
+Here, take my phone.
+
+221
+00:14:06,077 --> 00:14:08,997
+Uh-oh, I dropped it.
+
+222
+00:14:08,997 --> 00:14:11,317
+I'm sorry, the screen cracked.
+
+223
+00:14:12,322 --> 00:14:17,322
+Unit 3.
+
+224
+00:14:17,322 --> 00:14:20,322
+Technology.
+
+225
+00:14:20,322 --> 00:14:22,322
+Automatic.
+
+226
+00:14:22,322 --> 00:14:24,322
+Automatic.
+
+227
+00:14:24,322 --> 00:14:26,322
+Code.
+
+228
+00:14:26,322 --> 00:14:28,322
+Code.
+
+229
+00:14:28,322 --> 00:14:30,322
+Connection.
+
+230
+00:14:30,322 --> 00:14:32,322
+Connection.
+
+231
+00:14:32,322 --> 00:14:34,322
+Data.
+
+232
+00:14:34,322 --> 00:14:36,322
+Data.
+
+233
+00:14:36,322 --> 00:14:38,322
+Disk.
+
+234
+00:14:38,322 --> 00:14:40,322
+Disk.
+
+235
+00:14:40,322 --> 00:14:42,322
+Equipment.
+
+236
+00:14:42,322 --> 00:14:44,322
+Error.
+
+237
+00:14:44,322 --> 00:14:46,322
+Error.
+
+238
+00:14:46,322 --> 00:14:48,322
+Function.
+
+239
+00:14:48,322 --> 00:14:50,322
+Function.
+
+240
+00:14:50,322 --> 00:14:52,322
+Year.
+
+241
+00:14:52,322 --> 00:14:54,322
+Gear.
+
+242
+00:14:54,322 --> 00:14:56,322
+Generate.
+
+243
+00:14:56,322 --> 00:14:58,322
+Generate.
+
+244
+00:14:57,462 --> 00:15:03,462
+Unit 3. Technology
+
+245
+00:15:03,462 --> 00:15:07,462
+Automatic
+
+246
+00:15:07,462 --> 00:15:11,462
+Automatic means working or operating by itself.
+
+247
+00:15:11,462 --> 00:15:16,462
+Most trains have automatic doors. Code.
+
+248
+00:15:16,462 --> 00:15:21,462
+A code is a set of instructions that tell a computer what to do.
+
+249
+00:15:21,462 --> 00:15:25,462
+They are working on the code for a new software program.
+
+250
+00:15:26,462 --> 00:15:28,462
+Connection
+
+251
+00:15:28,462 --> 00:15:35,462
+A connection is something that allows you to become connected, such as to a system or network.
+
+252
+00:15:35,462 --> 00:15:39,462
+She lost her internet connection when she went outside.
+
+253
+00:15:39,462 --> 00:15:41,462
+Data
+
+254
+00:15:41,462 --> 00:15:46,462
+Data is information that is produced or stored by a computer.
+
+255
+00:15:46,462 --> 00:15:49,462
+They are collecting data for research.
+
+256
+00:15:49,462 --> 00:15:51,462
+Disk
+
+257
+00:15:51,462 --> 00:15:56,462
+A disk is a flat, thin, round object that is used to store information.
+
+258
+00:15:56,462 --> 00:16:01,462
+It's easy to insert the disk into the computer CD drive.
+
+259
+00:16:01,462 --> 00:16:03,462
+Equipment
+
+260
+00:16:03,462 --> 00:16:08,462
+Equipment is supplies or tools needed for a special purpose.
+
+261
+00:16:08,462 --> 00:16:11,462
+Photographers need a lot of equipment.
+
+262
+00:16:11,462 --> 00:16:13,462
+Error
+
+263
+00:16:13,462 --> 00:16:20,462
+An error is a mistake, especially one that causes problems or affects the result of something.
+
+264
+00:16:20,462 --> 00:16:23,462
+The website had many critical errors.
+
+265
+00:16:23,462 --> 00:16:25,462
+Function
+
+266
+00:16:25,462 --> 00:16:29,462
+A function is a special purpose or duty.
+
+267
+00:16:29,462 --> 00:16:34,462
+There are functions on the watch, such as text messaging and answering calls.
+
+268
+00:16:34,462 --> 00:16:36,462
+Gear
+
+269
+00:16:36,462 --> 00:16:43,462
+A gear is a machinery in a vehicle that turns engine power into movement forwards or backwards.
+
+270
+00:16:43,462 --> 00:16:48,462
+Changing gears allows the car to go faster or slower.
+
+271
+00:16:48,462 --> 00:16:50,462
+Generate
+
+272
+00:16:50,462 --> 00:16:54,462
+To generate something is to produce or create it.
+
+273
+00:16:54,462 --> 00:16:59,462
+There are many ways to generate energy and make electricity.
+
+274
+00:16:59,852 --> 00:17:01,852
+hardware
+
+275
+00:17:01,852 --> 00:17:03,852
+hardware
+
+276
+00:17:03,852 --> 00:17:05,852
+network
+
+277
+00:17:05,852 --> 00:17:07,852
+network
+
+278
+00:17:07,852 --> 00:17:09,852
+nuclear
+
+279
+00:17:09,852 --> 00:17:11,852
+nuclear
+
+280
+00:17:11,852 --> 00:17:13,852
+procedure
+
+281
+00:17:13,852 --> 00:17:15,852
+procedure
+
+282
+00:17:15,852 --> 00:17:17,852
+pump
+
+283
+00:17:17,852 --> 00:17:19,852
+pump
+
+284
+00:17:19,852 --> 00:17:21,852
+storage
+
+285
+00:17:21,852 --> 00:17:23,852
+storage
+
+286
+00:17:23,852 --> 00:17:25,852
+technical
+
+287
+00:17:25,852 --> 00:17:27,852
+technical
+
+288
+00:17:27,852 --> 00:17:29,852
+unit
+
+289
+00:17:29,852 --> 00:17:31,852
+virtual
+
+290
+00:17:31,852 --> 00:17:33,852
+virtual
+
+291
+00:17:33,852 --> 00:17:35,852
+volume
+
+292
+00:17:35,852 --> 00:17:37,852
+volume
+
+293
+00:17:38,164 --> 00:17:40,164
+Hardware
+
+294
+00:17:40,164 --> 00:17:44,164
+Hardware is the electronic parts of a computer system.
+
+295
+00:17:44,164 --> 00:17:48,164
+Tom is fixing the computer's hardware.
+
+296
+00:17:48,164 --> 00:17:50,164
+Network
+
+297
+00:17:50,164 --> 00:17:56,164
+A network is a system of computers that are connected to one or more other computers.
+
+298
+00:17:56,164 --> 00:18:01,164
+The office network allows users to share files and software.
+
+299
+00:18:01,164 --> 00:18:03,164
+Nuclear
+
+300
+00:18:03,164 --> 00:18:10,164
+Nuclear means relating to energy produced by changing the structure of the central part of an atom.
+
+301
+00:18:10,164 --> 00:18:14,164
+We live near a nuclear power station.
+
+302
+00:18:14,164 --> 00:18:16,164
+Procedure
+
+303
+00:18:16,164 --> 00:18:20,164
+A procedure is a series of steps for doing something.
+
+304
+00:18:20,164 --> 00:18:24,164
+Installing a car battery is a simple procedure.
+
+305
+00:18:24,164 --> 00:18:26,164
+Pump
+
+306
+00:18:26,164 --> 00:18:32,164
+A pump is a device that forces liquid, air or gas into or out of something.
+
+307
+00:18:32,164 --> 00:18:36,164
+He is using a pump to put air in the car tire.
+
+308
+00:18:36,164 --> 00:18:38,164
+Storage
+
+309
+00:18:38,164 --> 00:18:43,164
+Storage is space for keeping information on a computer.
+
+310
+00:18:43,164 --> 00:18:48,164
+You can add to the computer's storage by using an external hard drive.
+
+311
+00:18:48,164 --> 00:18:50,164
+Technical
+
+312
+00:18:50,164 --> 00:18:55,164
+Technical means having to do with science or industrial work.
+
+313
+00:18:55,164 --> 00:19:01,164
+If you're having problems with your internet connection, you can contact technical support.
+
+314
+00:19:01,164 --> 00:19:03,164
+Unit
+
+315
+00:19:03,164 --> 00:19:08,164
+A unit is a part of a machine or system that has a particular use.
+
+316
+00:19:08,164 --> 00:19:12,164
+The building has several air conditioning units.
+
+317
+00:19:12,164 --> 00:19:14,164
+Virtual
+
+318
+00:19:14,164 --> 00:19:18,164
+Virtual means occurring on computers or on the internet.
+
+319
+00:19:18,164 --> 00:19:23,164
+In recent years, virtual shopping has become popular.
+
+320
+00:19:23,164 --> 00:19:25,164
+Volume
+
+321
+00:19:25,164 --> 00:19:30,164
+Volume is the amount of sound that is produced by electronic devices.
+
+322
+00:19:30,164 --> 00:19:35,164
+Turn the volume down or you will hurt your ears.
+
+323
+00:19:34,819 --> 00:19:36,819
+Virtual Reality
+
+324
+00:19:38,979 --> 00:19:41,219
+Hey, Alan. What are you up to?
+
+325
+00:19:42,299 --> 00:19:47,499
+Hi Dave. I'm going to play Virtual Reality VR. Do you want to play too?
+
+326
+00:19:48,579 --> 00:19:50,979
+So what exactly is VR?
+
+327
+00:19:52,099 --> 00:19:57,179
+It's an artificial environment that is created with a mix of interactive hardware and software
+
+328
+00:19:58,259 --> 00:20:04,019
+Basically a computer creates images and sounds which change as a person interacts with them
+
+329
+00:20:04,939 --> 00:20:09,459
+Wow, it sounds like you need technical knowledge to know how to work it
+
+330
+00:20:10,419 --> 00:20:18,259
+No, not at all. The only VR unit you really need to understand is the headset. You don't need any other special equipment
+
+331
+00:20:19,219 --> 00:20:21,859
+What's the function of the VR headset?
+
+332
+00:20:23,099 --> 00:20:28,699
+Inside each headset is a series of sensors, eye displays, lenses and display screens
+
+333
+00:20:29,539 --> 00:20:33,339
+Together, these generate the images you see through the headset
+
+334
+00:20:33,899 --> 00:20:39,899
+Interesting. Do you need a disk or connection to the internet to play VR?
+
+335
+00:20:40,899 --> 00:20:45,899
+For some VR gaming, you need the internet network to download the app on your smartphone
+
+336
+00:20:46,579 --> 00:20:52,579
+If your smartphone has a lot of storage, you should be fine to run the app without getting an error message
+
+337
+00:20:53,499 --> 00:21:00,699
+Cool. Is there a procedure I should follow to start playing VR? It doesn't sound like it's an automatic game
+
+338
+00:21:01,699 --> 00:21:03,699
+Why don't you come over and I'll show you?
+
+339
+00:21:05,139 --> 00:21:07,139
+Sounds great
+
+340
+00:21:07,211 --> 00:21:15,211
+Unit 4 Arts and Media
+
+341
+00:21:15,211 --> 00:21:20,211
+Biography
+
+342
+00:21:20,211 --> 00:21:24,211
+Celebrity
+
+343
+00:21:24,211 --> 00:21:28,211
+Comedy
+
+344
+00:21:28,211 --> 00:21:32,211
+Download
+
+345
+00:21:32,211 --> 00:21:36,211
+Episode
+
+346
+00:21:36,211 --> 00:21:39,211
+Item
+
+347
+00:21:39,211 --> 00:21:43,211
+Orchestra
+
+348
+00:21:43,211 --> 00:21:47,211
+Passage
+
+349
+00:21:47,211 --> 00:21:51,211
+Performance
+
+350
+00:21:51,211 --> 00:21:56,211
+Performer
+
+351
+00:21:55,817 --> 00:22:02,817
+Unit 4 Arts and Media
+
+352
+00:22:02,817 --> 00:22:05,817
+Biography
+
+353
+00:22:05,817 --> 00:22:10,817
+A biography is the written story of a person's life.
+
+354
+00:22:10,817 --> 00:22:14,817
+She is reading a biography about Walt Disney.
+
+355
+00:22:14,817 --> 00:22:16,817
+Celebrity
+
+356
+00:22:16,817 --> 00:22:20,817
+A celebrity is someone who is famous.
+
+357
+00:22:20,817 --> 00:22:24,817
+She is a celebrity who appears in many movies.
+
+358
+00:22:24,817 --> 00:22:26,817
+Comedy
+
+359
+00:22:26,817 --> 00:22:32,817
+A comedy is a play, movie, story or television show that is funny.
+
+360
+00:22:32,817 --> 00:22:36,817
+They are watching a comedy in the movie theater.
+
+361
+00:22:36,817 --> 00:22:38,817
+Download
+
+362
+00:22:38,817 --> 00:22:44,817
+To download is to copy a file or program from one computer system to another.
+
+363
+00:22:44,817 --> 00:22:48,817
+He is downloading new software onto his smartphone.
+
+364
+00:22:48,817 --> 00:22:50,817
+Episode
+
+365
+00:22:50,817 --> 00:22:56,817
+An episode is a television or radio show that is one part of a series.
+
+366
+00:22:56,817 --> 00:23:00,817
+They are watching an episode of their favorite TV show.
+
+367
+00:23:00,817 --> 00:23:02,817
+Item
+
+368
+00:23:02,817 --> 00:23:06,817
+An item is an individual thing.
+
+369
+00:23:06,817 --> 00:23:11,817
+The museum has over 3,000 items of historical interest.
+
+370
+00:23:11,817 --> 00:23:13,817
+Orchestra
+
+371
+00:23:13,817 --> 00:23:19,817
+An orchestra is a group of musicians who play instruments and perform together.
+
+372
+00:23:19,817 --> 00:23:23,817
+The orchestra is playing classical music.
+
+373
+00:23:23,817 --> 00:23:25,817
+Passage
+
+374
+00:23:25,817 --> 00:23:30,817
+A passage is a section of a book, poem or speech.
+
+375
+00:23:30,817 --> 00:23:34,817
+She is highlighting an important passage in the book.
+
+376
+00:23:34,817 --> 00:23:36,817
+Performance
+
+377
+00:23:36,817 --> 00:23:42,817
+A performance is an activity that a person or group does to entertain an audience.
+
+378
+00:23:42,817 --> 00:23:46,817
+The boy's performance in the school play was excellent.
+
+379
+00:23:46,817 --> 00:23:48,817
+Performer
+
+380
+00:23:48,817 --> 00:23:54,817
+A performer is a person who acts, sings or dances for an audience.
+
+381
+00:23:54,817 --> 00:23:58,817
+All of the musicians in the band are great performers.
+
+382
+00:23:58,937 --> 00:24:21,657
+poem, poem, poetry, poetry, publish, publish, release, release, rhythm, rhythm, scene, scene, series,
+
+383
+00:24:21,657 --> 00:24:34,817
+series, shot, shot, statue, statue, whistle, whistle.
+
+384
+00:24:36,076 --> 00:24:44,636
+poem a poem is a piece of writing often with each line ending in rhyme he is writing a poem
+
+385
+00:24:44,636 --> 00:24:54,716
+about his parents poetry poetry refers to poems as a form of writing she is studying poetry for
+
+386
+00:24:54,716 --> 00:25:02,876
+her english class publish to publish something is to prepare and produce written works for sale
+
+387
+00:25:03,836 --> 00:25:12,396
+the newspaper is published daily release to release something is to allow it to be shown
+
+388
+00:25:12,396 --> 00:25:21,836
+sold or published the singer will release her new song this week rhythm a rhythm is a regular
+
+389
+00:25:21,836 --> 00:25:28,396
+repeated pattern of sounds or movements they are dancing to the rhythm of the hip hop music
+
+390
+00:25:28,716 --> 00:25:38,396
+scene a scene is a part of an act in a movie or play the cartoon's opening scene is very funny
+
+391
+00:25:38,396 --> 00:25:47,356
+series a series is a set of books articles or stories that involve the same group of characters
+
+392
+00:25:47,356 --> 00:25:57,756
+or the same subject harry potter is a popular series of books by writer jk rolling shot a shot
+
+393
+00:25:57,756 --> 00:26:05,036
+is a part of a movie that is filmed by one camera without stopping the tv shows opening shot is of
+
+394
+00:26:05,036 --> 00:26:15,276
+the city statue a statue is an object that is made from stone or metal the statue of liberty is in
+
+395
+00:26:15,276 --> 00:26:23,916
+new york city whistle to whistle is to make a high sound by blowing air through your lips or teeth
+
+396
+00:26:23,916 --> 00:26:30,076
+she is whistling to the tune of her favorite song
+
+397
+00:26:29,552 --> 00:26:35,392
+JK Rowling
+
+398
+00:26:35,392 --> 00:26:40,392
+Writer JK Rowling was born in 1965 in England.
+
+399
+00:26:40,392 --> 00:26:43,552
+Rowling read a lot of books when she was growing up.
+
+400
+00:26:43,552 --> 00:26:46,472
+She also wrote her own stories.
+
+401
+00:26:46,472 --> 00:26:51,512
+Even though Rowling was a good writer, she never expected to one day become a celebrity
+
+402
+00:26:51,512 --> 00:26:54,032
+for her stories.
+
+403
+00:26:54,032 --> 00:26:59,992
+As an adult, Rowling imagined an entire magical world of witches and wizards.
+
+404
+00:26:59,992 --> 00:27:04,032
+This world would one day become the Harry Potter series.
+
+405
+00:27:04,032 --> 00:27:10,192
+However, Rowling had to overcome a lot of hard times and rejections before her first
+
+406
+00:27:10,192 --> 00:27:13,072
+Harry Potter novel was published.
+
+407
+00:27:13,072 --> 00:27:18,392
+She eventually sold the novel to a publishing company called Bloomsbury.
+
+408
+00:27:18,392 --> 00:27:22,952
+Soon after, it was finally released to the public.
+
+409
+00:27:22,952 --> 00:27:28,312
+At the time, Rowling didn't realize Harry Potter would go on to become one of the most
+
+410
+00:27:28,312 --> 00:27:31,352
+famous book series ever.
+
+411
+00:27:31,352 --> 00:27:34,312
+The series was made into popular movies.
+
+412
+00:27:34,312 --> 00:27:38,832
+It also inspired scenes in other movies and TV episodes.
+
+413
+00:27:38,832 --> 00:27:45,472
+Harry Potter even inspired performances in plays, passages in books, poems, orchestras
+
+414
+00:27:45,472 --> 00:27:47,592
+and biographies.
+
+415
+00:27:47,592 --> 00:27:53,752
+The well-known Harry Potter characters soon appeared on items such as clothing, toys,
+
+416
+00:27:53,752 --> 00:27:55,752
+statues and games.
+
+417
+00:27:55,752 --> 00:28:01,952
+Nowadays, you can download the movies or e-books onto your electronic devices.
+
+418
+00:28:01,952 --> 00:28:07,792
+It's no wonder that JK Rowling became the UK's best-selling living writer.
+
+419
+00:28:07,792 --> 00:28:13,992
+She even became the first person ever to make $1 billion by writing books.
+
+420
+00:28:14,870 --> 00:28:20,870
+Unit 5. Arts and Media.
+
+421
+00:28:20,870 --> 00:28:24,870
+Amuse. Amuse.
+
+422
+00:28:24,870 --> 00:28:28,870
+Audience. Audience.
+
+423
+00:28:28,870 --> 00:28:31,870
+Author. Author.
+
+424
+00:28:31,870 --> 00:28:35,870
+Ballet. Ballet.
+
+425
+00:28:35,870 --> 00:28:39,870
+Broadcast. Broadcast.
+
+426
+00:28:39,870 --> 00:28:43,870
+Capture. Capture.
+
+427
+00:28:43,870 --> 00:28:47,870
+Commercial. Commercial.
+
+428
+00:28:47,870 --> 00:28:51,870
+Conduct. Conduct.
+
+429
+00:28:51,870 --> 00:28:55,870
+Craft. Craft.
+
+430
+00:28:55,870 --> 00:28:59,870
+Dramatic. Dramatic.
+
+431
+00:28:59,933 --> 00:29:06,933
+Unit 5. Arts and Media
+
+432
+00:29:06,933 --> 00:29:09,933
+Amuse
+
+433
+00:29:09,933 --> 00:29:13,933
+To amuse is to entertain in a pleasant way.
+
+434
+00:29:13,933 --> 00:29:17,933
+They are very amused by the funny video.
+
+435
+00:29:17,933 --> 00:29:19,933
+Audience
+
+436
+00:29:19,933 --> 00:29:25,933
+An audience is a group of people who gather together to watch or listen to something.
+
+437
+00:29:25,933 --> 00:29:28,933
+The audience is watching the rock concert.
+
+438
+00:29:28,933 --> 00:29:30,933
+Author
+
+439
+00:29:30,933 --> 00:29:36,933
+An author is the writer of a book, play, story or other written work.
+
+440
+00:29:36,933 --> 00:29:40,933
+The young author has written two books of poetry.
+
+441
+00:29:40,933 --> 00:29:42,933
+Ballet
+
+442
+00:29:42,933 --> 00:29:47,933
+Ballet is a form of dance that uses exact graceful movements.
+
+443
+00:29:47,933 --> 00:29:51,933
+The ballet dancers are very graceful.
+
+444
+00:29:51,933 --> 00:29:53,933
+Broadcast
+
+445
+00:29:53,933 --> 00:29:59,933
+To broadcast is to send out programs over radio or television.
+
+446
+00:29:59,933 --> 00:30:04,933
+The station broadcasts the sports news every night at 6 p.m.
+
+447
+00:30:04,933 --> 00:30:06,933
+Capture
+
+448
+00:30:06,933 --> 00:30:11,933
+To capture is to get and hold someone's attention or interest.
+
+449
+00:30:11,933 --> 00:30:15,933
+The soccer game captured the attention of the crowd.
+
+450
+00:30:15,933 --> 00:30:17,933
+Commercial
+
+451
+00:30:17,933 --> 00:30:22,933
+A commercial is an advertisement on radio or television.
+
+452
+00:30:22,933 --> 00:30:27,933
+There are many commercials during an episode of the TV show.
+
+453
+00:30:27,933 --> 00:30:29,933
+Conduct
+
+454
+00:30:29,933 --> 00:30:34,933
+To conduct something is to direct the performance of musicians or singers.
+
+455
+00:30:34,933 --> 00:30:37,933
+He is conducting the orchestra.
+
+456
+00:30:37,933 --> 00:30:39,933
+Craft
+
+457
+00:30:39,933 --> 00:30:44,933
+A craft is an activity making things that requires skill.
+
+458
+00:30:44,933 --> 00:30:48,933
+The artisan is performing the craft of carpentry.
+
+459
+00:30:48,933 --> 00:30:50,933
+Dramatic
+
+460
+00:30:50,933 --> 00:30:54,933
+Dramatic means exciting and impressive.
+
+461
+00:30:54,933 --> 00:30:58,933
+She can't stop reading the dramatic story.
+
+462
+00:30:58,830 --> 00:31:00,830
+addition
+
+463
+00:31:00,830 --> 00:31:02,830
+edition
+
+464
+00:31:02,830 --> 00:31:04,830
+expression
+
+465
+00:31:04,830 --> 00:31:06,830
+expression
+
+466
+00:31:06,830 --> 00:31:08,830
+fame
+
+467
+00:31:08,830 --> 00:31:10,830
+fame
+
+468
+00:31:10,830 --> 00:31:12,830
+horror
+
+469
+00:31:12,830 --> 00:31:14,830
+horror
+
+470
+00:31:14,830 --> 00:31:16,830
+humor
+
+471
+00:31:16,830 --> 00:31:18,830
+humor
+
+472
+00:31:18,830 --> 00:31:20,830
+media
+
+473
+00:31:20,830 --> 00:31:22,830
+media
+
+474
+00:31:22,830 --> 00:31:24,830
+plot
+
+475
+00:31:24,830 --> 00:31:26,830
+plot
+
+476
+00:31:26,830 --> 00:31:28,830
+publication
+
+477
+00:31:28,830 --> 00:31:30,830
+publicity
+
+478
+00:31:30,830 --> 00:31:32,830
+publicity
+
+479
+00:31:32,830 --> 00:31:34,830
+tone
+
+480
+00:31:34,830 --> 00:31:36,830
+tone
+
+481
+00:31:38,080 --> 00:31:47,200
+An edition is a particular version of a book, magazine or newspaper that is printed at one
+
+482
+00:31:47,200 --> 00:31:49,160
+time.
+
+483
+00:31:49,160 --> 00:31:53,920
+These editions of the books are hundreds of years old.
+
+484
+00:31:53,920 --> 00:31:57,600
+Expression Expression is the act of showing your thoughts
+
+485
+00:31:57,600 --> 00:32:00,040
+or feelings.
+
+486
+00:32:00,040 --> 00:32:03,440
+Dance is a form of creative expression.
+
+487
+00:32:03,440 --> 00:32:08,060
+Fame Fame is the condition of being known or recognized
+
+488
+00:32:08,060 --> 00:32:10,460
+by many people.
+
+489
+00:32:10,460 --> 00:32:13,820
+She found fame as a singer.
+
+490
+00:32:13,820 --> 00:32:18,620
+Horror Horror is a genre of movie, book, etc. that
+
+491
+00:32:18,620 --> 00:32:21,540
+is designed to scare people.
+
+492
+00:32:21,540 --> 00:32:25,620
+The girl hit her face during the horror movie.
+
+493
+00:32:25,620 --> 00:32:31,220
+Humor Humor is a funny or amusing quality.
+
+494
+00:32:31,220 --> 00:32:35,020
+Everyone likes the humor of Bill's stories.
+
+495
+00:32:35,020 --> 00:32:38,860
+Media Media is the main way that large numbers
+
+496
+00:32:38,860 --> 00:32:43,260
+of people receive information and entertainment.
+
+497
+00:32:43,260 --> 00:32:47,420
+A lot of people access media on the internet.
+
+498
+00:32:47,420 --> 00:32:51,580
+Plot The plot is a series of events that form the
+
+499
+00:32:51,580 --> 00:32:54,900
+story in a novel or movie.
+
+500
+00:32:54,900 --> 00:32:59,220
+The plot of the book was long and boring.
+
+501
+00:32:59,220 --> 00:33:02,900
+Publication Publication is the act of printing a book
+
+502
+00:33:02,900 --> 00:33:07,460
+or magazine and making it available to the public.
+
+503
+00:33:07,460 --> 00:33:12,420
+He is excited about the publication of his first novel.
+
+504
+00:33:12,420 --> 00:33:16,620
+Publicity Publicity is attention that is given to someone
+
+505
+00:33:16,620 --> 00:33:21,780
+or something by newspapers, magazines or television.
+
+506
+00:33:21,780 --> 00:33:25,460
+The new novel received a lot of publicity.
+
+507
+00:33:25,460 --> 00:33:30,580
+Tone Tone is the attitude or mood that an author expresses
+
+508
+00:33:30,580 --> 00:33:32,980
+in a piece of writing.
+
+509
+00:33:32,980 --> 00:33:35,140
+The tone of the letter was very friendly.
+
+510
+00:33:36,039 --> 00:33:38,039
+Stage fright
+
+511
+00:33:40,039 --> 00:33:42,039
+People and situations
+
+512
+00:33:43,039 --> 00:33:47,039
+Stage fright can affect those who are new to being in front of an audience.
+
+513
+00:33:48,039 --> 00:33:52,039
+It can also affect those who have captured the attention of audiences for many years.
+
+514
+00:33:53,039 --> 00:33:57,039
+Stage fright affects people with fame, such as actors and musicians.
+
+515
+00:33:58,039 --> 00:34:02,039
+It also affects those who receive a lot of publicity or media attention.
+
+516
+00:34:02,039 --> 00:34:06,039
+Even those who have mastered their craft get stage fright.
+
+517
+00:34:07,039 --> 00:34:08,039
+Effects
+
+518
+00:34:09,039 --> 00:34:13,039
+Someone might start to experience anxiety when they are about to be in front of an audience.
+
+519
+00:34:14,039 --> 00:34:17,039
+Many symptoms are caused by being scared or nervous.
+
+520
+00:34:18,039 --> 00:34:24,039
+According to one author, stage fright can cause sweaty hands, shaky hands and legs, and a dry mouth.
+
+521
+00:34:25,039 --> 00:34:28,039
+This makes it hard to have the right tone when speaking.
+
+522
+00:34:28,039 --> 00:34:33,039
+It's very difficult to give expression to your ideas if you're too afraid to speak.
+
+523
+00:34:34,039 --> 00:34:40,039
+One edition of a publication states that stage fright even causes part of your eyes to become larger.
+
+524
+00:34:41,039 --> 00:34:45,039
+This makes it hard to read anything up close, such as lines for a commercial.
+
+525
+00:34:46,039 --> 00:34:47,039
+Treatment
+
+526
+00:34:48,039 --> 00:34:52,039
+You can overcome stage fright by practicing ways to calm your mind and body.
+
+527
+00:34:53,039 --> 00:34:57,039
+Also, eating healthy meals and limiting your intake of sugar can help.
+
+528
+00:34:58,039 --> 00:35:01,039
+Think of your audience as your friends, not your enemies.
+
+529
+00:35:02,039 --> 00:35:04,039
+Make eye contact with them and smile.
+
+530
+00:35:05,039 --> 00:35:07,039
+Show them your humor, but not in a dramatic way.
+
+531
+00:35:08,039 --> 00:35:12,039
+Remember to give up trying to be perfect and just be yourself.
+
+532
+00:35:12,861 --> 00:35:19,861
+unit six, money
+
+533
+00:35:19,861 --> 00:35:23,861
+bill
+
+534
+00:35:23,861 --> 00:35:27,861
+borrow
+
+535
+00:35:27,861 --> 00:35:30,861
+budget
+
+536
+00:35:30,861 --> 00:35:34,861
+buy
+
+537
+00:35:34,861 --> 00:35:38,861
+cash
+
+538
+00:35:38,861 --> 00:35:41,861
+scent
+
+539
+00:35:41,861 --> 00:35:45,861
+currency
+
+540
+00:35:45,861 --> 00:35:48,861
+debt
+
+541
+00:35:48,861 --> 00:35:51,861
+dollar
+
+542
+00:35:51,861 --> 00:35:55,861
+earn
+
+543
+00:35:56,568 --> 00:36:01,568
+Unit 6.
+
+544
+00:36:01,568 --> 00:36:03,568
+Money.
+
+545
+00:36:03,568 --> 00:36:05,568
+Bill.
+
+546
+00:36:05,568 --> 00:36:09,568
+A bill is a request for payment of money owed.
+
+547
+00:36:09,568 --> 00:36:13,568
+People often use online banking to pay their bills.
+
+548
+00:36:13,568 --> 00:36:15,568
+Borrow.
+
+549
+00:36:15,568 --> 00:36:20,568
+To borrow is to take something with the promise to return or replace it.
+
+550
+00:36:20,568 --> 00:36:25,568
+Some people need to borrow money from the bank to pay for things.
+
+551
+00:36:25,568 --> 00:36:27,568
+Budget.
+
+552
+00:36:27,568 --> 00:36:31,568
+A budget is the amount of money that you have available to spend.
+
+553
+00:36:31,568 --> 00:36:35,568
+She is figuring out her budget for the year.
+
+554
+00:36:35,568 --> 00:36:37,568
+Buy.
+
+555
+00:36:37,568 --> 00:36:41,568
+To buy is to get something by paying money for it.
+
+556
+00:36:41,568 --> 00:36:44,568
+They want to buy a new house.
+
+557
+00:36:44,568 --> 00:36:46,568
+Cash.
+
+558
+00:36:46,568 --> 00:36:50,568
+Cash is money in the form of coins or bills.
+
+559
+00:36:50,568 --> 00:36:53,568
+The machine only accepts cash.
+
+560
+00:36:53,568 --> 00:36:55,568
+Sent.
+
+561
+00:36:55,568 --> 00:37:00,568
+A sent is a unit of money that is equal to 1% of a dollar.
+
+562
+00:37:00,568 --> 00:37:03,568
+A dime is worth 10 cents.
+
+563
+00:37:03,568 --> 00:37:05,568
+Currency.
+
+564
+00:37:05,568 --> 00:37:09,568
+Currency is the money that a country uses.
+
+565
+00:37:09,568 --> 00:37:12,568
+There are many currencies in the world.
+
+566
+00:37:12,568 --> 00:37:14,568
+Debt.
+
+567
+00:37:14,568 --> 00:37:18,568
+Debt is an amount of money that you owe to a person or bank.
+
+568
+00:37:18,568 --> 00:37:22,568
+She is having trouble paying off her debt.
+
+569
+00:37:22,568 --> 00:37:24,568
+Dollar.
+
+570
+00:37:24,568 --> 00:37:29,568
+A dollar is a basic unit of money that is equal to 100 cents.
+
+571
+00:37:29,568 --> 00:37:34,568
+The dollar is used in countries such as Canada and the US.
+
+572
+00:37:34,568 --> 00:37:36,568
+Earn.
+
+573
+00:37:36,568 --> 00:37:40,568
+To earn is to get money for work you have done.
+
+574
+00:37:40,568 --> 00:37:45,568
+She doesn't earn a lot of money, but she likes working here.
+
+575
+00:37:45,066 --> 00:37:49,066
+economic
+
+576
+00:37:49,066 --> 00:37:53,066
+exchange
+
+577
+00:37:53,066 --> 00:37:57,066
+income
+
+578
+00:37:57,066 --> 00:38:01,066
+insurance
+
+579
+00:38:01,066 --> 00:38:05,066
+loss
+
+580
+00:38:05,066 --> 00:38:09,066
+pay
+
+581
+00:38:09,066 --> 00:38:13,066
+pound
+
+582
+00:38:13,066 --> 00:38:17,066
+save
+
+583
+00:38:17,066 --> 00:38:21,066
+spend
+
+584
+00:38:21,066 --> 00:38:25,066
+wallet
+
+585
+00:38:23,300 --> 00:38:29,300
+Economic Economic means, concerned with the organization
+
+586
+00:38:29,300 --> 00:38:35,660
+of the money, industry and trade, of a country, region or society.
+
+587
+00:38:35,660 --> 00:38:40,740
+The charts show the country's current economic growth.
+
+588
+00:38:40,740 --> 00:38:44,680
+Exchange To exchange is to give something and receive
+
+589
+00:38:44,680 --> 00:38:47,180
+something in return.
+
+590
+00:38:47,180 --> 00:38:52,980
+He exchanged his money for the currency of the country he was traveling to.
+
+591
+00:38:52,980 --> 00:38:57,260
+Income Income is money someone gets for work or from
+
+592
+00:38:57,260 --> 00:38:59,340
+a business.
+
+593
+00:38:59,340 --> 00:39:03,660
+Farming is my dad's main source of income.
+
+594
+00:39:03,660 --> 00:39:08,740
+Insurance Insurance is protection against certain accidents
+
+595
+00:39:08,740 --> 00:39:13,140
+that is provided by a company in return for a fee.
+
+596
+00:39:13,140 --> 00:39:17,020
+The damage may be covered by your house insurance.
+
+597
+00:39:17,020 --> 00:39:21,900
+Loss A loss is a situation in which more money is spent
+
+598
+00:39:21,900 --> 00:39:24,860
+than earned or received.
+
+599
+00:39:24,860 --> 00:39:29,300
+The company's losses for the year were very high.
+
+600
+00:39:29,300 --> 00:39:35,300
+Pay To pay is to give money in order to buy something.
+
+601
+00:39:35,300 --> 00:39:38,660
+Most people pay for things by credit card.
+
+602
+00:39:38,660 --> 00:39:43,340
+Pound A pound is a basic unit of money in the UK
+
+603
+00:39:43,340 --> 00:39:46,100
+and some other countries.
+
+604
+00:39:46,100 --> 00:39:49,940
+The Queen of England is on the £1 coin.
+
+605
+00:39:49,940 --> 00:39:54,220
+Save To save is to keep money instead of spending
+
+606
+00:39:54,220 --> 00:39:56,020
+it.
+
+607
+00:39:56,020 --> 00:39:59,460
+She is saving for a new car.
+
+608
+00:39:59,460 --> 00:40:04,700
+Spend To spend is to use money to pay for something.
+
+609
+00:40:04,700 --> 00:40:09,300
+She spends a lot on clothes and other items.
+
+610
+00:40:09,300 --> 00:40:13,700
+Wallet A wallet is a small folding case that holds
+
+611
+00:40:13,700 --> 00:40:15,180
+money.
+
+612
+00:40:15,180 --> 00:40:17,420
+The wallet has several credit cards in it.
+
+613
+00:40:19,247 --> 00:40:20,127
+Paper Money
+
+614
+00:40:23,407 --> 00:40:29,887
+Most people think about cash all the time. Maybe they are on a budget, or maybe they are trying
+
+615
+00:40:29,887 --> 00:40:36,607
+to get out of debt. All around the world, people are earning, spending, and saving money in all of
+
+616
+00:40:36,607 --> 00:40:43,887
+its forms, dollars and cents, and currencies. Nowadays, we often buy things and pay for them
+
+617
+00:40:43,887 --> 00:40:51,087
+with credit or debit cards. Even so, when someone opens their wallet, it's always nice to see some
+
+618
+00:40:51,087 --> 00:40:58,847
+bills ready to be spent. However, what they don't realize is that while paper money is a popular
+
+619
+00:40:58,847 --> 00:41:08,687
+choice of currency, it isn't actually paper. It's made up of 75% cotton and 25% linen. These
+
+620
+00:41:08,687 --> 00:41:16,447
+materials give money the feel of paper, while also making it very strong. Today, U.S. currency can
+
+621
+00:41:16,447 --> 00:41:23,967
+be folded about 4,000 times. Some countries such as the U.K. have released currency that doesn't
+
+622
+00:41:23,967 --> 00:41:32,367
+tear. It's made of plastic instead of cotton and linen. So, for instance, notes such as 10 pounds
+
+623
+00:41:32,367 --> 00:41:36,367
+can go through a laundry rush or be borrowed countless times
+
+624
+00:41:36,367 --> 00:41:43,327
+without showing any signs of wear. These bills are protected to last longer. This keeps your
+
+625
+00:41:43,327 --> 00:41:50,847
+cash safe. There are also all different colors, designs, and sizes. This makes paper money much
+
+626
+00:41:50,847 --> 00:41:54,847
+more interesting than any other type of currency.
+
+627
+00:41:54,953 --> 00:42:02,953
+unit seven, money
+
+628
+00:42:02,953 --> 00:42:06,953
+account
+
+629
+00:42:06,953 --> 00:42:10,953
+award
+
+630
+00:42:10,953 --> 00:42:14,953
+balance
+
+631
+00:42:14,953 --> 00:42:18,953
+charge
+
+632
+00:42:18,953 --> 00:42:22,953
+cost
+
+633
+00:42:22,953 --> 00:42:26,953
+deposit
+
+634
+00:42:26,953 --> 00:42:30,953
+economy
+
+635
+00:42:30,953 --> 00:42:34,953
+fair
+
+636
+00:42:34,953 --> 00:42:38,953
+fee
+
+637
+00:42:38,953 --> 00:42:42,953
+financial
+
+638
+00:42:42,152 --> 00:42:48,392
+Unit 7.
+
+639
+00:42:48,392 --> 00:42:52,392
+Money.
+
+640
+00:42:52,392 --> 00:42:53,752
+Account.
+
+641
+00:42:53,752 --> 00:42:58,632
+An account is an arrangement in which a bank looks after your money.
+
+642
+00:42:58,632 --> 00:43:03,112
+He is checking how much money is in his bank account.
+
+643
+00:43:03,112 --> 00:43:04,612
+Award.
+
+644
+00:43:04,612 --> 00:43:09,432
+To award something is to give a reward or prize to someone.
+
+645
+00:43:09,432 --> 00:43:14,632
+The college awards certificates to students with high grades.
+
+646
+00:43:14,632 --> 00:43:16,632
+Balance.
+
+647
+00:43:16,632 --> 00:43:20,712
+A balance is the amount of money in a bank account.
+
+648
+00:43:20,712 --> 00:43:25,112
+She is surprised to see that her bank balance is so low.
+
+649
+00:43:25,112 --> 00:43:26,952
+Charge.
+
+650
+00:43:26,952 --> 00:43:32,392
+To charge is to ask for money in return for a service or activity.
+
+651
+00:43:32,392 --> 00:43:36,312
+The cafe charges $4 for a coffee.
+
+652
+00:43:36,312 --> 00:43:38,072
+Cost.
+
+653
+00:43:38,072 --> 00:43:41,112
+The cost is the price of something.
+
+654
+00:43:41,112 --> 00:43:45,672
+The cost of a taxi ride depends on the distance traveled.
+
+655
+00:43:45,672 --> 00:43:47,512
+Deposit.
+
+656
+00:43:47,512 --> 00:43:51,432
+To deposit is to put money in a bank account.
+
+657
+00:43:51,432 --> 00:43:55,272
+She is depositing cash into her bank account.
+
+658
+00:43:55,272 --> 00:43:57,192
+Economy.
+
+659
+00:43:57,192 --> 00:44:04,152
+An economy is the system by which a country's trade, industry and money are organized.
+
+660
+00:44:04,152 --> 00:44:08,632
+An increase in tourism will help the town's economy.
+
+661
+00:44:08,632 --> 00:44:10,312
+Fair.
+
+662
+00:44:10,312 --> 00:44:17,672
+A fair is the money paid to travel on public transportation, bus, subway, train.
+
+663
+00:44:17,672 --> 00:44:21,592
+You can use your bus card to pay the fare.
+
+664
+00:44:21,592 --> 00:44:23,192
+Fee.
+
+665
+00:44:23,192 --> 00:44:27,352
+A fee is an amount of money that you pay to do something.
+
+666
+00:44:27,352 --> 00:44:32,392
+You will be charged a 2% fee for using your credit card.
+
+667
+00:44:32,392 --> 00:44:34,232
+Financial.
+
+668
+00:44:34,232 --> 00:44:38,552
+Financial means relating to or involving money.
+
+669
+00:44:38,552 --> 00:44:42,552
+They are having financial problems.
+
+670
+00:44:41,571 --> 00:44:43,571
+loan
+
+671
+00:44:43,571 --> 00:44:45,571
+loan
+
+672
+00:44:45,571 --> 00:44:47,571
+owe
+
+673
+00:44:47,571 --> 00:44:49,571
+owe
+
+674
+00:44:49,571 --> 00:44:51,571
+rate
+
+675
+00:44:51,571 --> 00:44:53,571
+rate
+
+676
+00:44:53,571 --> 00:44:55,571
+sum
+
+677
+00:44:55,571 --> 00:44:57,571
+sum
+
+678
+00:44:57,571 --> 00:44:59,571
+tax
+
+679
+00:44:59,571 --> 00:45:01,571
+tax
+
+680
+00:45:01,571 --> 00:45:03,571
+valuable
+
+681
+00:45:03,571 --> 00:45:05,571
+value
+
+682
+00:45:05,571 --> 00:45:07,571
+value
+
+683
+00:45:07,571 --> 00:45:09,571
+wage
+
+684
+00:45:09,571 --> 00:45:11,571
+wage
+
+685
+00:45:11,571 --> 00:45:13,571
+wealth
+
+686
+00:45:13,571 --> 00:45:15,571
+wealth
+
+687
+00:45:15,571 --> 00:45:17,571
+worth
+
+688
+00:45:17,571 --> 00:45:19,571
+worth
+
+689
+00:45:18,658 --> 00:45:20,658
+loan
+
+690
+00:45:20,658 --> 00:45:26,658
+A loan is an amount of money that a person or business borrows, especially from a bank.
+
+691
+00:45:26,658 --> 00:45:30,658
+I got a loan from the bank to help buy a new car.
+
+692
+00:45:30,658 --> 00:45:32,658
+O
+
+693
+00:45:32,658 --> 00:45:38,658
+To O is to need to give someone back money that they have lent you.
+
+694
+00:45:38,658 --> 00:45:41,658
+My brother owes me $20.
+
+695
+00:45:41,658 --> 00:45:43,658
+Rate
+
+696
+00:45:43,658 --> 00:45:47,658
+A rate is an amount of money that is paid or charged.
+
+697
+00:45:47,658 --> 00:45:52,658
+The hotel's rates start at $75 per night.
+
+698
+00:45:52,658 --> 00:45:54,658
+Sum
+
+699
+00:45:54,658 --> 00:45:57,658
+A sum is an amount of money.
+
+700
+00:45:57,658 --> 00:46:01,658
+He is putting a small sum of money into his wallet.
+
+701
+00:46:01,658 --> 00:46:03,658
+Tax
+
+702
+00:46:03,658 --> 00:46:08,658
+A tax is an amount of money that you have to pay to the government.
+
+703
+00:46:08,658 --> 00:46:12,658
+They have to pay taxes according to their income.
+
+704
+00:46:12,658 --> 00:46:14,658
+Valuable
+
+705
+00:46:14,658 --> 00:46:18,658
+Valuable means having worth or merit.
+
+706
+00:46:18,658 --> 00:46:21,658
+This is a very valuable ring.
+
+707
+00:46:21,658 --> 00:46:23,658
+Value
+
+708
+00:46:23,658 --> 00:46:27,658
+Value means the amount of money that something is worth.
+
+709
+00:46:27,658 --> 00:46:31,658
+She is wondering about the value of the painting.
+
+710
+00:46:31,658 --> 00:46:33,658
+Wage
+
+711
+00:46:33,658 --> 00:46:37,658
+A wage is the amount of money you earn for working.
+
+712
+00:46:37,658 --> 00:46:42,658
+She gets an hourly wage of $18 per hour.
+
+713
+00:46:42,658 --> 00:46:44,658
+Wealth
+
+714
+00:46:44,658 --> 00:46:48,658
+Wealth means a large amount of money and possessions.
+
+715
+00:46:48,658 --> 00:46:53,658
+People with a lot of wealth can afford expensive things.
+
+716
+00:46:53,658 --> 00:46:55,658
+Worth
+
+717
+00:46:55,658 --> 00:46:59,658
+Worth is used to indicate the value of something.
+
+718
+00:46:59,658 --> 00:47:03,658
+His new car is worth a lot of money.
+
+719
+00:47:04,159 --> 00:47:12,159
+Unique bills Money counterfeiters are criminals who make
+
+720
+00:47:12,159 --> 00:47:19,599
+fake money. Fake money has no value, but it can be used to buy valuable things. Counterfeiters
+
+721
+00:47:19,599 --> 00:47:25,199
+can use fake money to create a large amount of wealth from nothing. But this isn't good
+
+722
+00:47:25,199 --> 00:47:31,799
+for anyone. It's not fair to people who work for their wages. It also damages a country's
+
+723
+00:47:32,279 --> 00:47:39,479
+economy. Every country needs a financial plan to run smoothly. To do this, they need to know what
+
+724
+00:47:39,479 --> 00:47:45,399
+their currency is worth. Different countries have different ways of determining this. Some
+
+725
+00:47:45,399 --> 00:47:51,079
+currencies are valued by gold or silver reserves. Other countries use fiat money,
+
+726
+00:47:51,719 --> 00:47:57,879
+money backed by a country's government. But when extra money suddenly appears in a country,
+
+727
+00:47:57,879 --> 00:48:04,119
+it damages the currency's value. This situation can lead to inflation and might even lead to
+
+728
+00:48:04,119 --> 00:48:11,639
+increased taxes. It might even spike interest rates on bank loans. So how do governments avoid this?
+
+729
+00:48:12,999 --> 00:48:18,359
+Governments have many methods to stop counterfeiting. For example, in the US,
+
+730
+00:48:18,359 --> 00:48:25,399
+all bills use special prints, engravings, paper, and ink. These features make the cost of producing
+
+731
+00:48:25,399 --> 00:48:31,639
+fake bills and the difficulty very high. US counterfeiters are also punished severely.
+
+732
+00:48:32,359 --> 00:48:38,279
+A US counterfeiter can be charged with 25 years in prison and a fine of $250,000.
+
+733
+00:48:39,399 --> 00:48:42,439
+A big fee for a quick buck.
+
+734
+00:48:42,336 --> 00:48:50,336
+unit 8 buildings
+
+735
+00:48:50,336 --> 00:48:54,336
+cabin
+
+736
+00:48:54,336 --> 00:48:58,336
+cottage
+
+737
+00:48:58,336 --> 00:49:02,336
+dust
+
+738
+00:49:02,336 --> 00:49:06,336
+facility
+
+739
+00:49:06,336 --> 00:49:10,336
+faucet
+
+740
+00:49:10,336 --> 00:49:14,336
+fountain
+
+741
+00:49:14,336 --> 00:49:18,336
+frame
+
+742
+00:49:18,336 --> 00:49:21,336
+heat
+
+743
+00:49:21,336 --> 00:49:24,336
+heater
+
+744
+00:49:24,336 --> 00:49:28,336
+hut
+
+745
+00:49:28,206 --> 00:49:36,206
+Unit 8. Buildings
+
+746
+00:49:36,206 --> 00:49:39,206
+cabin
+
+747
+00:49:39,206 --> 00:49:44,206
+A cabin is a small, simple house made of wood in a remote area.
+
+748
+00:49:44,206 --> 00:49:49,206
+The cabin is in the woods. Cottage
+
+749
+00:49:49,206 --> 00:49:54,206
+A cottage is a small house, especially one in the country.
+
+750
+00:49:54,206 --> 00:49:59,206
+The cottage is by the lake. Dust
+
+751
+00:49:59,206 --> 00:50:05,206
+Dust is very small pieces of dirt that cover surfaces inside buildings.
+
+752
+00:50:05,206 --> 00:50:11,206
+She is cleaning the dust off the table. Facility
+
+753
+00:50:11,206 --> 00:50:16,206
+A facility is a building made or used for a particular activity.
+
+754
+00:50:16,206 --> 00:50:23,206
+The sports facility has a soccer field and a football field. Faucet
+
+755
+00:50:23,206 --> 00:50:29,206
+A faucet is a device that is used to control the flow of water from a pipe.
+
+756
+00:50:29,206 --> 00:50:33,206
+Turn off the faucet when you are done using it.
+
+757
+00:50:33,206 --> 00:50:35,206
+Fountain
+
+758
+00:50:35,206 --> 00:50:40,206
+A fountain is a device that sends a stream of water into the air.
+
+759
+00:50:40,206 --> 00:50:44,206
+The fountain is in the middle of the park.
+
+760
+00:50:44,206 --> 00:50:46,206
+Frame
+
+761
+00:50:46,206 --> 00:50:51,206
+A frame is the part that supports and forms the basic shape of something.
+
+762
+00:50:51,206 --> 00:50:54,206
+The frame of the house is finished.
+
+763
+00:50:54,206 --> 00:50:56,206
+Heat
+
+764
+00:50:56,206 --> 00:51:01,206
+Heat is the system that is used to provide warmth to a room.
+
+765
+00:51:01,206 --> 00:51:05,206
+The heat is broken, so the house is very cold.
+
+766
+00:51:05,206 --> 00:51:07,206
+Heater
+
+767
+00:51:07,206 --> 00:51:12,206
+A heater is a machine for making air or water hotter.
+
+768
+00:51:12,206 --> 00:51:15,206
+She is keeping warm by the heater.
+
+769
+00:51:15,206 --> 00:51:17,206
+Hud
+
+770
+00:51:17,206 --> 00:51:21,206
+A hut is a small and simple house or shelter.
+
+771
+00:51:21,206 --> 00:51:25,206
+There are many colorful huts on the beach.
+
+772
+00:51:24,810 --> 00:51:26,810
+lab
+
+773
+00:51:26,810 --> 00:51:28,810
+lab
+
+774
+00:51:28,810 --> 00:51:30,810
+ladder
+
+775
+00:51:30,810 --> 00:51:32,810
+ladder
+
+776
+00:51:32,810 --> 00:51:34,810
+palace
+
+777
+00:51:34,810 --> 00:51:36,810
+palace
+
+778
+00:51:36,810 --> 00:51:38,810
+property
+
+779
+00:51:38,810 --> 00:51:40,810
+property
+
+780
+00:51:40,810 --> 00:51:42,810
+rug
+
+781
+00:51:42,810 --> 00:51:44,810
+rug
+
+782
+00:51:44,810 --> 00:51:46,810
+ruin
+
+783
+00:51:46,810 --> 00:51:48,810
+ruin
+
+784
+00:51:48,810 --> 00:51:50,810
+shelter
+
+785
+00:51:50,810 --> 00:51:52,810
+shelter
+
+786
+00:51:52,810 --> 00:51:54,810
+string
+
+787
+00:51:54,810 --> 00:51:56,810
+structure
+
+788
+00:51:56,810 --> 00:51:58,810
+structure
+
+789
+00:51:58,810 --> 00:52:00,810
+yard
+
+790
+00:52:00,810 --> 00:52:02,810
+yard
+
+791
+00:52:03,356 --> 00:52:05,356
+Lab.
+
+792
+00:52:05,356 --> 00:52:10,356
+A lab is a special room or building where scientists do tests.
+
+793
+00:52:10,356 --> 00:52:14,356
+He is doing experiments in the lab.
+
+794
+00:52:14,356 --> 00:52:16,356
+Ladder.
+
+795
+00:52:16,356 --> 00:52:21,356
+A ladder is a piece of equipment that is used for climbing to reach high places.
+
+796
+00:52:21,356 --> 00:52:24,356
+She is climbing up the ladder.
+
+797
+00:52:24,356 --> 00:52:26,356
+Palace.
+
+798
+00:52:26,356 --> 00:52:31,356
+A palace is the official home of a king, queen or president.
+
+799
+00:52:31,356 --> 00:52:35,356
+The Queen of England lives in Buckingham Palace.
+
+800
+00:52:35,356 --> 00:52:37,356
+Property.
+
+801
+00:52:37,356 --> 00:52:42,356
+Property is something that is owned by a person or business.
+
+802
+00:52:42,356 --> 00:52:47,356
+The new rule states that we cannot smoke on school property.
+
+803
+00:52:47,356 --> 00:52:49,356
+Rug.
+
+804
+00:52:49,356 --> 00:52:54,356
+A rug is a piece of thick material used to cover part of a floor.
+
+805
+00:52:54,356 --> 00:52:58,356
+There is a large rug on the floor of the room.
+
+806
+00:52:58,356 --> 00:53:00,356
+Ruin.
+
+807
+00:53:00,356 --> 00:53:04,356
+To ruin means to destroy something completely.
+
+808
+00:53:04,356 --> 00:53:08,356
+The house was ruined in the fire.
+
+809
+00:53:08,356 --> 00:53:10,356
+Shelter.
+
+810
+00:53:10,356 --> 00:53:15,356
+A shelter is a structure that covers or protects people or things.
+
+811
+00:53:15,356 --> 00:53:20,356
+There are many bus shelters located around the city.
+
+812
+00:53:20,356 --> 00:53:22,356
+String.
+
+813
+00:53:22,356 --> 00:53:26,356
+A string is a long thin piece of twisted thread.
+
+814
+00:53:26,356 --> 00:53:29,356
+That string is long.
+
+815
+00:53:29,356 --> 00:53:31,356
+Structure.
+
+816
+00:53:31,356 --> 00:53:37,356
+A structure is a thing made up of a number of parts joined together in a certain way.
+
+817
+00:53:37,356 --> 00:53:41,356
+The bridge is a huge structure made of steel.
+
+818
+00:53:41,356 --> 00:53:43,356
+Yard.
+
+819
+00:53:43,356 --> 00:53:48,356
+A yard is an open area next to a house or other building.
+
+820
+00:53:48,356 --> 00:53:53,356
+There are many trees and flowers in the yard.
+
+821
+00:53:54,587 --> 00:53:55,867
+Diverse Houses
+
+822
+00:53:58,987 --> 00:54:05,307
+People are always deciding what a home is to them. To many people, a home is a structure
+
+823
+00:54:05,307 --> 00:54:11,547
+which makes up a property. To others, a home is a hidden cave, a cottage by a lake,
+
+824
+00:54:11,547 --> 00:54:18,267
+or even a beautiful palace. Many different types of houses are located all over the world.
+
+825
+00:54:18,347 --> 00:54:20,347
+Round Homes
+
+826
+00:54:21,547 --> 00:54:27,387
+In South Africa, round huts are built from natural materials. They are often made from
+
+827
+00:54:27,387 --> 00:54:32,747
+stone and mud. The roof is tree leaves that are tied to poles with grass string.
+
+828
+00:54:34,027 --> 00:54:35,067
+Stilt Houses
+
+829
+00:54:36,267 --> 00:54:42,507
+In Cambodia, there are houses on stilts. These homes are raised up on pieces of wood
+
+830
+00:54:42,587 --> 00:54:48,667
+to protect them from being ruined during heavy rains. The roofs are on an angle to allow
+
+831
+00:54:48,667 --> 00:54:55,707
+rainwater to stream down without damaging the frame of the house. People who live in stilt houses
+
+832
+00:54:55,707 --> 00:55:01,067
+use ladders or stairs to get into their home. Underground Houses
+
+833
+00:55:02,347 --> 00:55:08,987
+In some parts of Australia, special shelters are built beneath the ground. These underground homes
+
+834
+00:55:08,987 --> 00:55:13,867
+act as a relief from the summer heat and dust storms. Igloos
+
+835
+00:55:15,147 --> 00:55:22,347
+In Canada and Alaska, igloos are about the size of a cabin. However, they are made entirely of
+
+836
+00:55:22,347 --> 00:55:30,667
+snow. These icy homes keep people warm by blocking strong winds. Inside, there aren't any heaters,
+
+837
+00:55:30,667 --> 00:55:35,627
+but there's a small fire to keep warm. There are also thick rugs on the floor.
+
+838
+00:55:36,808 --> 00:55:43,808
+Unit 9. Buildings
+
+839
+00:55:43,808 --> 00:55:48,808
+altogether
+
+840
+00:55:48,808 --> 00:55:52,808
+brick
+
+841
+00:55:52,808 --> 00:55:55,808
+candle
+
+842
+00:55:55,808 --> 00:55:59,808
+closet
+
+843
+00:55:59,808 --> 00:56:03,808
+column
+
+844
+00:56:03,808 --> 00:56:07,808
+concrete
+
+845
+00:56:07,808 --> 00:56:11,808
+condo
+
+846
+00:56:11,808 --> 00:56:15,808
+construction
+
+847
+00:56:15,808 --> 00:56:19,808
+counter
+
+848
+00:56:19,808 --> 00:56:23,808
+decoration
+
+849
+00:56:23,955 --> 00:56:30,955
+Unit 9. Buildings
+
+850
+00:56:30,955 --> 00:56:33,955
+All together
+
+851
+00:56:33,955 --> 00:56:37,955
+All together means completely or in every way.
+
+852
+00:56:37,955 --> 00:56:43,955
+Eventually, they chose an altogether different house design.
+
+853
+00:56:43,955 --> 00:56:45,955
+Brick
+
+854
+00:56:45,955 --> 00:56:50,955
+A brick is a hard block of baked clay used as a building material.
+
+855
+00:56:50,955 --> 00:56:54,955
+He is building a wall made of bricks.
+
+856
+00:56:54,955 --> 00:56:56,955
+Candle
+
+857
+00:56:56,955 --> 00:57:02,955
+A candle is a stick of wax with a string that you burn to give light.
+
+858
+00:57:02,955 --> 00:57:06,955
+There are a few candles burning in the room.
+
+859
+00:57:06,955 --> 00:57:08,955
+Closet
+
+860
+00:57:08,955 --> 00:57:13,955
+A closet is a cabinet in a room that holds clothes or other things.
+
+861
+00:57:13,955 --> 00:57:17,955
+His closet is very neat and tidy.
+
+862
+00:57:17,955 --> 00:57:19,955
+Column
+
+863
+00:57:19,955 --> 00:57:26,955
+A column is a long post made of steel or stone that is used as a support in a building.
+
+864
+00:57:26,955 --> 00:57:31,955
+The old building is supported by stone columns.
+
+865
+00:57:31,955 --> 00:57:33,955
+Concrete
+
+866
+00:57:33,955 --> 00:57:37,955
+Concrete is a hard building material made by cement.
+
+867
+00:57:37,955 --> 00:57:42,955
+The worker is using concrete to build the structure.
+
+868
+00:57:42,955 --> 00:57:44,955
+Condo
+
+869
+00:57:44,955 --> 00:57:52,955
+A condo, condominium, is an apartment building in which each apartment is owned by the person living in it.
+
+870
+00:57:52,955 --> 00:57:56,955
+Most of the condos in the building have a balcony.
+
+871
+00:57:56,955 --> 00:57:58,955
+Construction
+
+872
+00:57:58,955 --> 00:58:02,955
+Construction is the act or process of building something.
+
+873
+00:58:02,955 --> 00:58:06,955
+Construction of the new bridge has started.
+
+874
+00:58:06,955 --> 00:58:08,955
+Counter
+
+875
+00:58:08,955 --> 00:58:13,955
+A counter is a long flat table where customers are served.
+
+876
+00:58:13,955 --> 00:58:18,955
+The woman behind the counter works in the coffee shop.
+
+877
+00:58:18,955 --> 00:58:20,955
+Decoration
+
+878
+00:58:20,955 --> 00:58:26,955
+A decoration is something used to make an object or place more attractive.
+
+879
+00:58:26,955 --> 00:58:31,955
+The room is filled with many Christmas decorations.
+
+880
+00:58:32,078 --> 00:58:34,078
+feature
+
+881
+00:58:34,078 --> 00:58:36,078
+feature
+
+882
+00:58:36,078 --> 00:58:38,078
+fence
+
+883
+00:58:38,078 --> 00:58:40,078
+fence
+
+884
+00:58:40,078 --> 00:58:42,078
+hammer
+
+885
+00:58:42,078 --> 00:58:44,078
+hammer
+
+886
+00:58:44,078 --> 00:58:46,078
+household
+
+887
+00:58:46,078 --> 00:58:48,078
+household
+
+888
+00:58:48,078 --> 00:58:50,078
+interior
+
+889
+00:58:50,078 --> 00:58:52,078
+interior
+
+890
+00:58:52,078 --> 00:58:54,078
+lamp
+
+891
+00:58:54,078 --> 00:58:56,078
+lamp
+
+892
+00:58:56,078 --> 00:58:58,078
+locate
+
+893
+00:58:58,078 --> 00:59:00,078
+monument
+
+894
+00:59:00,078 --> 00:59:02,078
+monument
+
+895
+00:59:02,078 --> 00:59:04,078
+resident
+
+896
+00:59:04,078 --> 00:59:06,078
+resident
+
+897
+00:59:06,078 --> 00:59:08,078
+studio
+
+898
+00:59:08,078 --> 00:59:10,078
+studio
+
+899
+00:59:10,468 --> 00:59:12,468
+Feature
+
+900
+00:59:12,468 --> 00:59:19,468
+A feature is a part of something that you notice because it seems important, interesting or typical.
+
+901
+00:59:19,468 --> 00:59:25,468
+An interesting feature of the city is its colorful buildings.
+
+902
+00:59:25,468 --> 00:59:27,468
+Fence
+
+903
+00:59:27,468 --> 00:59:33,468
+A fence is a structure like a wall built outdoors, usually of wood or metal.
+
+904
+00:59:33,468 --> 00:59:37,468
+We have a wooden fence around our yard.
+
+905
+00:59:37,468 --> 00:59:39,468
+Hammer
+
+906
+00:59:39,468 --> 00:59:44,468
+A hammer is a tool with a heavy metal part on a long handle.
+
+907
+00:59:44,468 --> 00:59:48,468
+A hammer is used for hitting nails into wood.
+
+908
+00:59:48,468 --> 00:59:50,468
+Household
+
+909
+00:59:50,468 --> 00:59:54,468
+A household is a home and the people who live in it.
+
+910
+00:59:54,468 --> 01:00:00,468
+My household chores are cleaning my room and walking the dog.
+
+911
+01:00:00,468 --> 01:00:02,468
+Interior
+
+912
+01:00:02,468 --> 01:00:07,468
+The interior is the inner part or inside of something.
+
+913
+01:00:07,468 --> 01:00:11,468
+The old hotel still has its classic interior.
+
+914
+01:00:11,468 --> 01:00:13,468
+Lamp
+
+915
+01:00:13,468 --> 01:00:17,468
+A lamp is a device that produces light.
+
+916
+01:00:17,468 --> 01:00:20,468
+She is studying by the lamp.
+
+917
+01:00:20,468 --> 01:00:22,468
+Locate
+
+918
+01:00:22,468 --> 01:00:27,468
+To locate is to put or build something in a particular place.
+
+919
+01:00:27,468 --> 01:00:32,468
+The restaurant is located in the central part of the city.
+
+920
+01:00:32,468 --> 01:00:34,468
+Monument
+
+921
+01:00:34,468 --> 01:00:39,468
+Monument is a building or statue that honors a person or event.
+
+922
+01:00:39,468 --> 01:00:45,468
+Most researchers now agree that the pyramids were monuments for the dead.
+
+923
+01:00:45,468 --> 01:00:47,468
+Resident
+
+924
+01:00:47,468 --> 01:00:51,468
+A resident is someone who lives in a particular place.
+
+925
+01:00:51,468 --> 01:00:56,468
+The new residents are moving into their apartment.
+
+926
+01:00:56,468 --> 01:00:58,468
+Studio
+
+927
+01:00:58,468 --> 01:01:04,468
+A studio is a small apartment that has a main room, a small kitchen, and a bathroom.
+
+928
+01:01:04,468 --> 01:01:08,468
+Studios are big enough for one person to live in.
+
+929
+01:01:09,053 --> 01:01:12,773
+The Pyramids of Giza
+
+930
+01:01:12,773 --> 01:01:16,893
+The Pyramids of Giza are located near the city of Cairo.
+
+931
+01:01:16,893 --> 01:01:20,893
+They were created about 4,500 years ago.
+
+932
+01:01:20,893 --> 01:01:27,213
+To prepare for life after death, Egypt's rulers built pyramid tombs for themselves.
+
+933
+01:01:27,213 --> 01:01:30,613
+These tombs are now known as monuments to the dead.
+
+934
+01:01:30,613 --> 01:01:35,333
+How these pyramids were built is one of Egypt's biggest mysteries.
+
+935
+01:01:35,333 --> 01:01:40,213
+Even today, scientists can't be sure how construction of the pyramids happened.
+
+936
+01:01:40,213 --> 01:01:45,253
+How the pyramids are still standing is an altogether different mystery.
+
+937
+01:01:45,253 --> 01:01:47,973
+Exterior of the Pyramids
+
+938
+01:01:47,973 --> 01:01:52,533
+Each of the three pyramids was built using millions of concrete blocks.
+
+939
+01:01:52,533 --> 01:01:56,453
+Similar in shape to bricks, these blocks were heavy.
+
+940
+01:01:56,453 --> 01:02:00,973
+Each weighed an average of 2.5 to 15 metric tons.
+
+941
+01:02:00,973 --> 01:02:04,373
+No tools such as hammers were used to build them.
+
+942
+01:02:04,373 --> 01:02:10,253
+Instead, ramps were used to haul and position the blocks as the pyramid grew taller.
+
+943
+01:02:10,253 --> 01:02:13,173
+And they all became incredibly tall.
+
+944
+01:02:13,173 --> 01:02:17,893
+The Great Pyramid rises about 481 feet above ground.
+
+945
+01:02:17,893 --> 01:02:22,973
+Today, even without any decoration, the pyramids inspire wonder.
+
+946
+01:02:22,973 --> 01:02:27,253
+When they were first completed, they were covered in white limestone.
+
+947
+01:02:27,253 --> 01:02:32,493
+This would have made the exterior shine brightly, like a burning candle.
+
+948
+01:02:32,493 --> 01:02:35,173
+Interior of the Pyramids
+
+949
+01:02:35,173 --> 01:02:41,053
+The interior of the pyramids is mostly made up of passages, columns, and a burial chamber.
+
+950
+01:02:41,053 --> 01:02:46,413
+Here, the king, the main resident of the pyramid, was laid to rest after death.
+
+951
+01:02:46,413 --> 01:02:49,773
+No other royal household members were buried here.
+
+952
+01:02:49,773 --> 01:02:55,333
+Other features of the interior include tomb art, inscriptions, and text.
+
+953
+01:02:55,127 --> 01:03:03,127
+unit 10 body and health
+
+954
+01:03:03,127 --> 01:03:07,127
+ankle
+
+955
+01:03:07,127 --> 01:03:11,127
+breathe
+
+956
+01:03:11,127 --> 01:03:15,127
+cancer
+
+957
+01:03:15,127 --> 01:03:18,127
+cell
+
+958
+01:03:18,127 --> 01:03:22,127
+chest
+
+959
+01:03:22,127 --> 01:03:26,127
+flu
+
+960
+01:03:26,127 --> 01:03:30,127
+funeral
+
+961
+01:03:30,127 --> 01:03:33,127
+gene
+
+962
+01:03:33,127 --> 01:03:37,127
+heel
+
+963
+01:03:37,127 --> 01:03:41,127
+lung
+
+964
+01:03:40,424 --> 01:03:45,164
+Unit 10.
+
+965
+01:03:45,164 --> 01:03:49,664
+Body and Health.
+
+966
+01:03:49,664 --> 01:03:55,704
+An ankle is the joint between your foot and your leg.
+
+967
+01:03:55,704 --> 01:03:59,664
+She hurt her ankle when she was running.
+
+968
+01:03:59,664 --> 01:04:01,024
+Breathe.
+
+969
+01:04:01,024 --> 01:04:06,384
+To breathe is to move air into and out of your lungs.
+
+970
+01:04:06,384 --> 01:04:11,024
+Cancer is a good way to relax and breathe deeply.
+
+971
+01:04:11,024 --> 01:04:12,904
+Cancer.
+
+972
+01:04:12,904 --> 01:04:18,264
+Cancer is a serious disease caused by cells that are not normal.
+
+973
+01:04:18,264 --> 01:04:22,664
+She is at the hospital getting treatment for cancer.
+
+974
+01:04:22,664 --> 01:04:23,664
+Cell.
+
+975
+01:04:23,664 --> 01:04:29,984
+A cell is a very small living thing that makes up every part of your body.
+
+976
+01:04:29,984 --> 01:04:35,904
+The major types of blood cells are red blood cells and white blood cells.
+
+977
+01:04:35,904 --> 01:04:37,784
+Chest.
+
+978
+01:04:37,784 --> 01:04:43,024
+The chest is the front part of your body between your neck and your stomach.
+
+979
+01:04:43,024 --> 01:04:46,744
+The man has a pain in his chest.
+
+980
+01:04:46,744 --> 01:04:48,384
+Flu.
+
+981
+01:04:48,384 --> 01:04:53,064
+The flu is a common illness that makes you feel tired and weak.
+
+982
+01:04:53,064 --> 01:04:56,384
+The whole family has the flu.
+
+983
+01:04:56,384 --> 01:04:57,384
+Funeral.
+
+984
+01:04:57,384 --> 01:05:02,704
+A funeral is a ceremony held for a dead person.
+
+985
+01:05:02,704 --> 01:05:06,504
+Many family members attended the funeral.
+
+986
+01:05:06,504 --> 01:05:07,504
+Gene.
+
+987
+01:05:07,504 --> 01:05:13,824
+A gene is a part of a cell that controls or influences the appearance or growth of a living
+
+988
+01:05:13,824 --> 01:05:14,824
+thing.
+
+989
+01:05:14,824 --> 01:05:21,824
+A gene causes eye color to be passed down from parent to child.
+
+990
+01:05:21,824 --> 01:05:22,824
+Heel.
+
+991
+01:05:22,824 --> 01:05:27,104
+A heel is the curved back part of your foot.
+
+992
+01:05:27,104 --> 01:05:30,864
+The woman's shoe gave her a sore heel.
+
+993
+01:05:30,864 --> 01:05:31,864
+Lung.
+
+994
+01:05:32,544 --> 01:05:37,744
+A lung is one of the two organs in your body that you breathe with.
+
+995
+01:05:37,744 --> 01:05:41,504
+The doctor is checking an x-ray of the person's lungs.
+
+996
+01:05:42,292 --> 01:05:46,292
+obesity
+
+997
+01:05:46,292 --> 01:05:50,292
+pregnant
+
+998
+01:05:50,292 --> 01:05:54,292
+skull
+
+999
+01:05:54,292 --> 01:05:58,292
+surgery
+
+1000
+01:05:58,292 --> 01:06:02,292
+tension
+
+1001
+01:06:02,292 --> 01:06:06,292
+thigh
+
+1002
+01:06:06,292 --> 01:06:10,292
+throat
+
+1003
+01:06:10,292 --> 01:06:14,292
+waist
+
+1004
+01:06:14,292 --> 01:06:18,292
+wound
+
+1005
+01:06:18,292 --> 01:06:22,292
+wrist
+
+1006
+01:06:20,213 --> 01:06:28,213
+Obesity is a condition in which someone is too fat in an unhealthy way.
+
+1007
+01:06:28,213 --> 01:06:32,213
+Eating too much junk food can lead to obesity.
+
+1008
+01:06:32,213 --> 01:06:39,213
+Pregnant means having one or more babies growing within a mother's body.
+
+1009
+01:06:39,213 --> 01:06:45,213
+The mother is pregnant with her second child, skull.
+
+1010
+01:06:45,213 --> 01:06:50,213
+A skull is the framework of bones forming the head.
+
+1011
+01:06:50,213 --> 01:06:55,213
+Scientists found a human skull during their research.
+
+1012
+01:06:55,213 --> 01:06:57,213
+Surgery
+
+1013
+01:06:57,213 --> 01:07:03,213
+Surgery is medical treatment in which a doctor cuts open someone's body.
+
+1014
+01:07:03,213 --> 01:07:08,213
+He is in surgery to repair a torn muscle in his leg.
+
+1015
+01:07:08,213 --> 01:07:10,213
+Tension
+
+1016
+01:07:10,213 --> 01:07:16,213
+Tension is a feeling of anxiety and stress that makes it impossible to relax.
+
+1017
+01:07:16,213 --> 01:07:20,213
+Swimming is a great way to relieve tension.
+
+1018
+01:07:20,213 --> 01:07:22,213
+Thigh
+
+1019
+01:07:22,213 --> 01:07:26,213
+The thigh is the part of your leg above the knee.
+
+1020
+01:07:26,213 --> 01:07:31,213
+He pulled a muscle in his thigh while he was exercising.
+
+1021
+01:07:31,213 --> 01:07:33,213
+Throat
+
+1022
+01:07:33,213 --> 01:07:37,213
+The throat is at the back of your mouth, inside your neck.
+
+1023
+01:07:37,213 --> 01:07:41,213
+His sore throat makes swallowing very painful.
+
+1024
+01:07:41,213 --> 01:07:43,213
+Waste
+
+1025
+01:07:43,213 --> 01:07:50,213
+A waste is the area of the body just above the belly button, going all the way around the body.
+
+1026
+01:07:50,213 --> 01:07:54,213
+He is wearing a belt around his waist.
+
+1027
+01:07:54,213 --> 01:07:56,213
+Wound
+
+1028
+01:07:56,213 --> 01:08:01,213
+A wound is an injury in which your skin or flesh is damaged.
+
+1029
+01:08:01,213 --> 01:08:05,213
+The doctor is putting a bandage on the boy's wound.
+
+1030
+01:08:05,213 --> 01:08:07,213
+Wrist
+
+1031
+01:08:07,213 --> 01:08:12,213
+A wrist is the part of your body where your hand joins your arm.
+
+1032
+01:08:12,213 --> 01:08:16,213
+She is wearing a new watch on her wrist.
+
+1033
+01:08:16,009 --> 01:08:20,009
+Want to talk?
+
+1034
+01:08:20,009 --> 01:08:24,009
+Hey, Mark, can you do me a favor?
+
+1035
+01:08:24,009 --> 01:08:26,009
+What's up, Sarah?
+
+1036
+01:08:26,009 --> 01:08:31,009
+I can't go to school tomorrow. Can you pick up the homework for me?
+
+1037
+01:08:31,009 --> 01:08:36,009
+Sure. Are you sick? I heard the flu is going around.
+
+1038
+01:08:36,009 --> 01:08:43,009
+Me? No, my aunt passed away. I have to go to her funeral.
+
+1039
+01:08:43,009 --> 01:08:47,009
+Sorry to hear that. How did she go?
+
+1040
+01:08:47,009 --> 01:08:52,009
+Well, she had lung cancer which spread into her throat.
+
+1041
+01:08:52,009 --> 01:08:56,009
+That's terrible. Are you okay?
+
+1042
+01:08:56,009 --> 01:08:58,009
+Yeah.
+
+1043
+01:08:58,009 --> 01:09:00,009
+Want to talk about it?
+
+1044
+01:09:00,009 --> 01:09:07,009
+Um, yeah, sure. We kind of saw it coming and she was in a lot of pain.
+
+1045
+01:09:07,009 --> 01:09:13,009
+They found her cancer a few years ago, actually. My aunt suffered from obesity.
+
+1046
+01:09:13,009 --> 01:09:18,009
+One day she fell in the shower and broke her wrist and ankle.
+
+1047
+01:09:18,009 --> 01:09:20,009
+Oh no!
+
+1048
+01:09:20,009 --> 01:09:30,009
+She said she hurt all over. She complained about her waist and thighs hurting after the fall, so she kept going back to the hospital.
+
+1049
+01:09:30,009 --> 01:09:32,009
+I see.
+
+1050
+01:09:32,009 --> 01:09:40,009
+They did some tests and found that she had a high white blood cell count. Then they found a tumor in her lungs.
+
+1051
+01:09:40,009 --> 01:09:43,009
+That sounds terrifying.
+
+1052
+01:09:43,009 --> 01:09:52,009
+She had surgery and got better for a while, but last month she started having trouble breathing and she had chest pains.
+
+1053
+01:09:52,009 --> 01:09:58,009
+Wow. Sorry to hear that. Is there anything else I can do to help?
+
+1054
+01:09:58,009 --> 01:10:01,009
+No, but thanks for listening.
+
+1055
+01:10:01,009 --> 01:10:04,009
+No problem.
+
+1056
+01:10:04,403 --> 01:10:12,403
+unit 11 body and health
+
+1057
+01:10:12,403 --> 01:10:16,403
+badly
+
+1058
+01:10:16,403 --> 01:10:20,403
+buttock
+
+1059
+01:10:20,403 --> 01:10:24,403
+car sick
+
+1060
+01:10:24,403 --> 01:10:28,403
+depression
+
+1061
+01:10:28,403 --> 01:10:32,403
+disorder
+
+1062
+01:10:32,403 --> 01:10:36,403
+entire
+
+1063
+01:10:36,403 --> 01:10:39,403
+faint
+
+1064
+01:10:39,403 --> 01:10:43,403
+grave
+
+1065
+01:10:43,403 --> 01:10:46,403
+growth
+
+1066
+01:10:46,403 --> 01:10:50,403
+infection
+
+1067
+01:10:50,950 --> 01:10:58,950
+Unit 11, Body and Health
+
+1068
+01:10:58,950 --> 01:11:01,950
+Badly
+
+1069
+01:11:01,950 --> 01:11:05,950
+Badly means not well in a bad way.
+
+1070
+01:11:05,950 --> 01:11:08,950
+The girl hurt her ankle badly.
+
+1071
+01:11:08,950 --> 01:11:10,950
+Buttock
+
+1072
+01:11:10,950 --> 01:11:14,950
+The buttock is the part of your body that you sit on.
+
+1073
+01:11:14,950 --> 01:11:17,950
+The mother is cleaning the baby's buttock.
+
+1074
+01:11:17,950 --> 01:11:19,950
+Carcic
+
+1075
+01:11:19,950 --> 01:11:24,950
+Carcic means feeling sick because you are traveling in a car.
+
+1076
+01:11:24,950 --> 01:11:27,950
+The child is feeling carcic.
+
+1077
+01:11:27,950 --> 01:11:29,950
+Depression
+
+1078
+01:11:29,950 --> 01:11:34,950
+Depression is the mood of unhappiness that can last a long time.
+
+1079
+01:11:34,950 --> 01:11:39,950
+The man suffered from depression after losing his job.
+
+1080
+01:11:39,950 --> 01:11:41,950
+Disorder
+
+1081
+01:11:41,950 --> 01:11:47,950
+A disorder is a physical or mental condition that is not normal or healthy.
+
+1082
+01:11:47,950 --> 01:11:50,950
+Acne is a common skin disorder.
+
+1083
+01:11:50,950 --> 01:11:52,950
+Entire
+
+1084
+01:11:52,950 --> 01:11:58,950
+Entire means including everything, every one or every part.
+
+1085
+01:11:58,950 --> 01:12:01,950
+His entire body is under water.
+
+1086
+01:12:01,950 --> 01:12:03,950
+Faint
+
+1087
+01:12:03,950 --> 01:12:07,950
+To faint is to become unconscious for a short time.
+
+1088
+01:12:07,950 --> 01:12:12,950
+The woman almost fainted after her exercise class.
+
+1089
+01:12:12,950 --> 01:12:14,950
+Grave
+
+1090
+01:12:14,950 --> 01:12:18,950
+A grave is a place in the ground where a dead body is buried.
+
+1091
+01:12:18,950 --> 01:12:23,950
+During the funeral, she put flowers on the grave.
+
+1092
+01:12:23,950 --> 01:12:25,950
+Growth
+
+1093
+01:12:25,950 --> 01:12:29,950
+Growth is the process of growing physically.
+
+1094
+01:12:29,950 --> 01:12:32,950
+She is measuring her friend's growth.
+
+1095
+01:12:32,950 --> 01:12:34,950
+Infection
+
+1096
+01:12:34,950 --> 01:12:39,950
+An infection is a disease caused by germs that enter the body.
+
+1097
+01:12:39,950 --> 01:12:44,950
+The doctor is checking the girl's throat infection.
+
+1098
+01:12:44,921 --> 01:12:48,921
+injury
+
+1099
+01:12:48,921 --> 01:12:52,921
+internal
+
+1100
+01:12:52,921 --> 01:12:56,921
+joint
+
+1101
+01:12:56,921 --> 01:13:00,921
+medical
+
+1102
+01:13:00,921 --> 01:13:04,921
+naked
+
+1103
+01:13:04,921 --> 01:13:08,921
+physician
+
+1104
+01:13:08,921 --> 01:13:12,921
+sneeze
+
+1105
+01:13:12,921 --> 01:13:16,921
+starve
+
+1106
+01:13:16,921 --> 01:13:20,921
+survive
+
+1107
+01:13:20,921 --> 01:13:24,921
+sweat
+
+1108
+01:13:24,921 --> 01:13:28,921
+sweat
+
+1109
+01:13:28,921 --> 01:13:32,921
+sweat
+
+1110
+01:13:32,921 --> 01:13:36,921
+sweat
+
+1111
+01:13:23,702 --> 01:13:29,342
+Injury An injury is physical damage done to a part
+
+1112
+01:13:29,342 --> 01:13:31,822
+of a person's body.
+
+1113
+01:13:31,822 --> 01:13:36,302
+He has a knee injury from playing soccer.
+
+1114
+01:13:36,302 --> 01:13:42,302
+Internal Internal means located on the inside of your body.
+
+1115
+01:13:42,302 --> 01:13:48,302
+Your internal organs are things like your heart, lungs and brain.
+
+1116
+01:13:48,302 --> 01:13:52,062
+Joint A joint is a point where two bones meet in
+
+1117
+01:13:52,062 --> 01:13:53,862
+the body.
+
+1118
+01:13:53,862 --> 01:13:57,542
+He has pain in his elbow joint.
+
+1119
+01:13:57,542 --> 01:14:01,342
+Medical Medical means relating to medicine and the
+
+1120
+01:14:01,342 --> 01:14:04,462
+treatment of disease or injury.
+
+1121
+01:14:04,462 --> 01:14:09,462
+The medical students are learning to become doctors.
+
+1122
+01:14:09,462 --> 01:14:14,462
+Naked Naked means not wearing any clothes.
+
+1123
+01:14:14,462 --> 01:14:18,902
+The naked child is going to take a bath.
+
+1124
+01:14:19,702 --> 01:14:23,702
+A physician is a doctor, especially one who practices
+
+1125
+01:14:23,702 --> 01:14:25,702
+general medicine.
+
+1126
+01:14:25,702 --> 01:14:29,702
+The physician is speaking to an older patient.
+
+1127
+01:14:29,702 --> 01:14:34,702
+Sneeze To sneeze is to suddenly force air out through
+
+1128
+01:14:34,702 --> 01:14:36,702
+your nose and mouth.
+
+1129
+01:14:36,702 --> 01:14:40,702
+The sick couple can't stop sneezing.
+
+1130
+01:14:40,702 --> 01:14:46,702
+Starve To starve is to suffer or die from lack of food.
+
+1131
+01:14:46,702 --> 01:14:50,702
+There are many starving children in the world.
+
+1132
+01:14:50,702 --> 01:14:56,702
+Survive To survive is to continue to live or exist.
+
+1133
+01:14:56,702 --> 01:15:00,702
+Luckily, she survived the car accident.
+
+1134
+01:15:00,702 --> 01:15:04,702
+Sweat To sweat is to produce a clear liquid from your
+
+1135
+01:15:04,702 --> 01:15:07,702
+skin when you are hot or nervous.
+
+1136
+01:15:07,702 --> 01:15:11,702
+He sweats a lot when it's hot outside.
+
+1137
+01:15:12,201 --> 01:15:16,201
+A long journey.
+
+1138
+01:15:16,201 --> 01:15:21,201
+Ugh, I feel sick. Can we stop somewhere?
+
+1139
+01:15:21,201 --> 01:15:31,201
+Oh, you probably have motion sickness. It happens when your brain receives signals from the motion-sensing parts of your body.
+
+1140
+01:15:31,201 --> 01:15:34,201
+Motion-sensing parts?
+
+1141
+01:15:34,201 --> 01:15:40,201
+We learned about this in class. It's the inner ears, the eyes, and nerves.
+
+1142
+01:15:40,201 --> 01:15:45,201
+Usually, all three internal areas respond to motion.
+
+1143
+01:15:45,201 --> 01:15:55,201
+Right. However, when the signals they receive and send are mixed up, the brain activates a response that can make you feel sick.
+
+1144
+01:15:55,201 --> 01:16:00,201
+One common type of motion sickness is feeling car sick.
+
+1145
+01:16:00,201 --> 01:16:07,201
+Yes, it happens when your inner ear senses motion, but your eyes and joints do not.
+
+1146
+01:16:07,201 --> 01:16:16,201
+You may feel like you are going to faint. You may even start to sweat or vomit. Your entire body will feel really bad.
+
+1147
+01:16:16,201 --> 01:16:21,201
+You might have to see a physician or seek medical help.
+
+1148
+01:16:21,201 --> 01:16:23,201
+Oh no!
+
+1149
+01:16:23,201 --> 01:16:34,201
+Don't scare him. Motion sickness isn't considered a disorder. It also won't cause bodily infections or injuries. Try closing your eyes.
+
+1150
+01:16:34,201 --> 01:16:42,201
+Also, don't starve yourself, but try not to eat or drink anything. You are less likely to vomit that way.
+
+1151
+01:16:42,201 --> 01:16:44,201
+Alright, Mom.
+
+1152
+01:16:44,201 --> 01:16:52,201
+Here, son, take these pills or chew some raw ginger. It will help you survive this long car journey.
+
+1153
+01:16:52,411 --> 01:16:58,411
+Unit 12. Emotions
+
+1154
+01:16:58,411 --> 01:17:00,411
+confuse
+
+1155
+01:17:00,411 --> 01:17:02,411
+confuse
+
+1156
+01:17:02,411 --> 01:17:04,411
+content
+
+1157
+01:17:04,411 --> 01:17:06,411
+content
+
+1158
+01:17:06,411 --> 01:17:08,411
+delight
+
+1159
+01:17:08,411 --> 01:17:10,411
+delight
+
+1160
+01:17:10,411 --> 01:17:12,411
+eager
+
+1161
+01:17:12,411 --> 01:17:14,411
+eager
+
+1162
+01:17:14,411 --> 01:17:16,411
+generous
+
+1163
+01:17:16,411 --> 01:17:18,411
+generous
+
+1164
+01:17:18,411 --> 01:17:20,411
+grateful
+
+1165
+01:17:20,411 --> 01:17:22,411
+grateful
+
+1166
+01:17:22,411 --> 01:17:24,411
+hero
+
+1167
+01:17:24,411 --> 01:17:26,411
+hero
+
+1168
+01:17:26,411 --> 01:17:28,411
+imagination
+
+1169
+01:17:28,411 --> 01:17:30,411
+imagination
+
+1170
+01:17:30,411 --> 01:17:32,411
+judge
+
+1171
+01:17:32,411 --> 01:17:34,411
+judge
+
+1172
+01:17:34,411 --> 01:17:36,411
+mood
+
+1173
+01:17:36,411 --> 01:17:38,411
+mood
+
+1174
+01:17:37,708 --> 01:17:46,548
+Unit 12. Emotions. Confuse.
+
+1175
+01:17:46,548 --> 01:17:53,188
+To confuse is to cause somebody to be unable to think clearly or understand something.
+
+1176
+01:17:53,188 --> 01:17:59,108
+She is confused by the complicated map. Content.
+
+1177
+01:17:59,108 --> 01:18:05,308
+Content means pleased and satisfied. She feels the most content when she's reading
+
+1178
+01:18:05,308 --> 01:18:08,588
+a book. Delight.
+
+1179
+01:18:08,588 --> 01:18:12,388
+Delight is a strong feeling of happiness.
+
+1180
+01:18:12,388 --> 01:18:18,508
+She felt delight when she played with the puppies. Eager.
+
+1181
+01:18:18,508 --> 01:18:23,228
+Eager means very excited and interested about something.
+
+1182
+01:18:23,228 --> 01:18:29,588
+The eager fans waited for the game to start. Generous.
+
+1183
+01:18:29,588 --> 01:18:33,388
+Generous means willing to give or share.
+
+1184
+01:18:33,388 --> 01:18:38,668
+The generous man often shares his wealth with the homeless.
+
+1185
+01:18:38,668 --> 01:18:40,508
+Grateful.
+
+1186
+01:18:40,508 --> 01:18:44,388
+Grateful means feeling or showing thanks.
+
+1187
+01:18:44,388 --> 01:18:50,388
+The older woman was very grateful for receiving help with her groceries.
+
+1188
+01:18:50,388 --> 01:18:52,188
+Hero.
+
+1189
+01:18:52,188 --> 01:18:57,388
+A hero is a person who is brave and often looked up to by others.
+
+1190
+01:18:57,388 --> 01:19:02,988
+Firefighters are heroes for risking their lives to save others.
+
+1191
+01:19:03,068 --> 01:19:05,348
+Imagination.
+
+1192
+01:19:05,348 --> 01:19:10,868
+Imagination is the ability to form pictures or ideas in your mind.
+
+1193
+01:19:10,868 --> 01:19:17,148
+The boy is using his imagination to pretend that he can fly to the moon.
+
+1194
+01:19:17,148 --> 01:19:18,908
+Judge.
+
+1195
+01:19:18,908 --> 01:19:23,908
+To judge is to form an opinion about something or someone.
+
+1196
+01:19:23,908 --> 01:19:27,828
+You should never judge people by how they look.
+
+1197
+01:19:27,828 --> 01:19:29,668
+Mood.
+
+1198
+01:19:29,748 --> 01:19:33,828
+A mood is the way you feel at a particular time.
+
+1199
+01:19:33,828 --> 01:19:38,308
+Listening to music always puts her in a good mood.
+
+1200
+01:19:38,064 --> 01:19:42,064
+patient
+
+1201
+01:19:42,064 --> 01:19:46,064
+pleasure
+
+1202
+01:19:46,064 --> 01:19:49,064
+proud
+
+1203
+01:19:49,064 --> 01:19:53,064
+regret
+
+1204
+01:19:53,064 --> 01:19:57,064
+reliable
+
+1205
+01:19:57,064 --> 01:20:01,064
+selfish
+
+1206
+01:20:01,064 --> 01:20:05,064
+shocking
+
+1207
+01:20:05,064 --> 01:20:09,064
+steady
+
+1208
+01:20:09,064 --> 01:20:13,064
+suffer
+
+1209
+01:20:13,064 --> 01:20:16,064
+violent
+
+1210
+01:20:16,741 --> 01:20:18,741
+Patient.
+
+1211
+01:20:18,741 --> 01:20:24,741
+Patient means being able to remain calm and not become easily annoyed.
+
+1212
+01:20:24,741 --> 01:20:28,741
+The teacher is known for being patient with his students.
+
+1213
+01:20:28,741 --> 01:20:30,741
+Pleasure.
+
+1214
+01:20:30,741 --> 01:20:34,741
+Pleasure is a feeling of happiness, delight or joy.
+
+1215
+01:20:34,741 --> 01:20:38,741
+She gets a lot of pleasure from painting.
+
+1216
+01:20:38,741 --> 01:20:40,741
+Proud.
+
+1217
+01:20:40,741 --> 01:20:46,741
+Proud means pleased and satisfied about someone or something that you own or have done.
+
+1218
+01:20:46,741 --> 01:20:52,741
+He is proud of himself for graduating from a top university.
+
+1219
+01:20:52,741 --> 01:20:54,741
+Regret.
+
+1220
+01:20:54,741 --> 01:21:00,741
+To regret is to feel sad or sorry about something that you did or did not do.
+
+1221
+01:21:00,741 --> 01:21:04,741
+If you don't travel now, you might regret it one day.
+
+1222
+01:21:04,741 --> 01:21:06,741
+Reliable.
+
+1223
+01:21:06,741 --> 01:21:12,741
+Reliable means being able to be trusted to do or provide what is needed.
+
+1224
+01:21:12,741 --> 01:21:16,741
+The family only hires reliable babysitters.
+
+1225
+01:21:16,741 --> 01:21:18,741
+Selfish.
+
+1226
+01:21:18,741 --> 01:21:24,741
+Selfish means caring only about yourself and not about other people.
+
+1227
+01:21:24,741 --> 01:21:28,741
+The girl is getting in trouble for her selfish behavior.
+
+1228
+01:21:28,741 --> 01:21:30,741
+Shocking.
+
+1229
+01:21:30,741 --> 01:21:38,741
+Shocking means very surprising, upsetting and difficult to believe.
+
+1230
+01:21:38,741 --> 01:21:42,741
+The couple just received shocking news about their friend.
+
+1231
+01:21:42,741 --> 01:21:44,741
+Steady.
+
+1232
+01:21:44,741 --> 01:21:48,741
+Steady means not nervous or excited.
+
+1233
+01:21:48,741 --> 01:21:52,741
+Her voice was calm and steady during her speech.
+
+1234
+01:21:52,741 --> 01:21:54,741
+Suffer.
+
+1235
+01:21:54,741 --> 01:21:58,741
+To suffer is to experience physical or mental pain.
+
+1236
+01:21:58,741 --> 01:22:04,741
+The athletes were suffering after the 4 hour practice session.
+
+1237
+01:22:04,741 --> 01:22:06,741
+Violent.
+
+1238
+01:22:06,741 --> 01:22:10,741
+Violent means very forceful or intense.
+
+1239
+01:22:10,741 --> 01:22:16,741
+She felt sad when her parents got into a violent argument.
+
+1240
+01:22:17,615 --> 01:22:18,735
+Mental Disorders
+
+1241
+01:22:21,775 --> 01:22:28,735
+In the 1950s, doctors created the DSM. The DSM is a manual of mental disorders.
+
+1242
+01:22:29,375 --> 01:22:36,655
+The manual lists 374 different disorders. It also includes recommendations on how to judge
+
+1243
+01:22:36,655 --> 01:22:42,175
+if a patient is suffering from a mental disorder. Let's look at two such disorders.
+
+1244
+01:22:42,175 --> 01:22:50,175
+Borderline Personality Disorder, BPD. This is a mental illness where a person's mood and
+
+1245
+01:22:50,175 --> 01:22:56,575
+behavior can dramatically change. People with BPD have problems controlling their emotions.
+
+1246
+01:22:57,535 --> 01:23:04,495
+People with BPD can appear generous, grateful and reliable one moment and selfish, angry and
+
+1247
+01:23:04,495 --> 01:23:11,455
+violent the next. This type of behavior often confuses people. It makes it difficult for patients
+
+1248
+01:23:11,455 --> 01:23:17,215
+to keep steady relationships or jobs. Narcissistic Personality Disorder
+
+1249
+01:23:18,335 --> 01:23:24,255
+Narcissists have an exaggerated sense of themselves. They are extremely proud. Their
+
+1250
+01:23:24,255 --> 01:23:29,775
+imaginations make them believe they are heroes. They experience great delight in being in the
+
+1251
+01:23:29,775 --> 01:23:35,615
+spotlight and are eager to promote themselves. It's not shocking to hear that people don't
+
+1252
+01:23:35,615 --> 01:23:41,855
+take great pleasure in being with a narcissist. Narcissists sometimes regret their bad behavior.
+
+1253
+01:23:42,975 --> 01:23:49,055
+This can cause mood swings and can lead to depression. The DSM has been criticized for its
+
+1254
+01:23:49,055 --> 01:23:56,815
+content. Many believe the definitions of disorders are too broad. Another criticism is that behaviors
+
+1255
+01:23:56,815 --> 01:24:00,015
+can often be misinterpreted. What do you think?
+
+1256
+01:24:00,748 --> 01:24:07,748
+Unit 13. Emotions
+
+1257
+01:24:07,748 --> 01:24:12,748
+caring
+
+1258
+01:24:12,748 --> 01:24:16,748
+courage
+
+1259
+01:24:16,748 --> 01:24:20,748
+desire
+
+1260
+01:24:20,748 --> 01:24:23,748
+doubt
+
+1261
+01:24:23,748 --> 01:24:27,748
+emotion
+
+1262
+01:24:27,748 --> 01:24:31,748
+envy
+
+1263
+01:24:31,748 --> 01:24:34,748
+faith
+
+1264
+01:24:34,748 --> 01:24:38,748
+force
+
+1265
+01:24:38,748 --> 01:24:41,748
+frank
+
+1266
+01:24:41,748 --> 01:24:45,748
+freedom
+
+1267
+01:24:45,784 --> 01:24:52,784
+Unit 13, Emotions
+
+1268
+01:24:52,784 --> 01:24:55,784
+Caring
+
+1269
+01:24:55,784 --> 01:25:01,784
+Caring means thinking about what other people need or want and trying to help them.
+
+1270
+01:25:01,784 --> 01:25:05,784
+She has a very kind and caring grandmother.
+
+1271
+01:25:05,784 --> 01:25:07,784
+Courage
+
+1272
+01:25:07,784 --> 01:25:13,784
+Courage is the ability to do something that you know is difficult or dangerous.
+
+1273
+01:25:13,784 --> 01:25:17,784
+She showed a lot of courage throughout her illness.
+
+1274
+01:25:17,784 --> 01:25:19,784
+Desire
+
+1275
+01:25:19,784 --> 01:25:23,784
+Desire is a strong hope or wish.
+
+1276
+01:25:23,784 --> 01:25:28,784
+He has always had a desire to travel around the world.
+
+1277
+01:25:28,784 --> 01:25:30,784
+Doubt
+
+1278
+01:25:30,784 --> 01:25:35,784
+Doubt is a feeling of being uncertain or unsure about something.
+
+1279
+01:25:35,784 --> 01:25:39,784
+There is no doubt that smoking is bad for your health.
+
+1280
+01:25:39,784 --> 01:25:41,784
+Emotion
+
+1281
+01:25:41,784 --> 01:25:47,784
+Emotion is a strong feeling such as joy, hatred or fear.
+
+1282
+01:25:47,784 --> 01:25:51,784
+They felt many emotions when the baby was born.
+
+1283
+01:25:51,784 --> 01:25:53,784
+Envy
+
+1284
+01:25:53,784 --> 01:25:58,784
+Envy is the feeling of wanting to have what someone else has.
+
+1285
+01:25:58,784 --> 01:26:02,784
+They looked at the fashionable girl with envy.
+
+1286
+01:26:02,784 --> 01:26:04,784
+Faith
+
+1287
+01:26:04,784 --> 01:26:08,784
+Faith is a strong belief or trust in someone or something.
+
+1288
+01:26:08,784 --> 01:26:13,784
+The teacher has faith that her students will pass their exams.
+
+1289
+01:26:13,784 --> 01:26:15,784
+Force
+
+1290
+01:26:15,784 --> 01:26:21,784
+To force is to make someone do something that he or she does not want to do.
+
+1291
+01:26:21,784 --> 01:26:25,784
+Some people have to force themselves to exercise.
+
+1292
+01:26:25,784 --> 01:26:27,784
+Frank
+
+1293
+01:26:27,784 --> 01:26:30,784
+Frank means honest and truthful.
+
+1294
+01:26:30,784 --> 01:26:35,784
+The author is writing a Frank story about his childhood.
+
+1295
+01:26:35,784 --> 01:26:37,784
+Freedom
+
+1296
+01:26:37,784 --> 01:26:41,784
+Freedom is the right to do or say what you want.
+
+1297
+01:26:41,784 --> 01:26:46,784
+In most countries, people have the freedom to vote.
+
+1298
+01:26:46,923 --> 01:26:48,923
+honor
+
+1299
+01:26:48,923 --> 01:26:50,923
+honor
+
+1300
+01:26:50,923 --> 01:26:52,923
+mental
+
+1301
+01:26:52,923 --> 01:26:54,923
+mental
+
+1302
+01:26:54,923 --> 01:26:56,923
+misery
+
+1303
+01:26:56,923 --> 01:26:58,923
+misery
+
+1304
+01:26:58,923 --> 01:27:00,923
+offense
+
+1305
+01:27:00,923 --> 01:27:02,923
+offense
+
+1306
+01:27:02,923 --> 01:27:04,923
+reputation
+
+1307
+01:27:04,923 --> 01:27:06,923
+reputation
+
+1308
+01:27:06,923 --> 01:27:08,923
+shocked
+
+1309
+01:27:08,923 --> 01:27:10,923
+shocked
+
+1310
+01:27:10,923 --> 01:27:12,923
+stress
+
+1311
+01:27:12,923 --> 01:27:14,923
+stress
+
+1312
+01:27:14,923 --> 01:27:16,923
+stressful
+
+1313
+01:27:16,923 --> 01:27:18,923
+strict
+
+1314
+01:27:18,923 --> 01:27:20,923
+strict
+
+1315
+01:27:20,923 --> 01:27:22,923
+truly
+
+1316
+01:27:22,923 --> 01:27:24,923
+truly
+
+1317
+01:27:25,652 --> 01:27:27,652
+Honour
+
+1318
+01:27:27,652 --> 01:27:31,652
+Honour is a type of respect or promise.
+
+1319
+01:27:31,652 --> 01:27:35,652
+It was an honour to be invited to the ceremony.
+
+1320
+01:27:35,652 --> 01:27:37,652
+Mental
+
+1321
+01:27:37,652 --> 01:27:41,652
+Mental means connected with or happening in the mind.
+
+1322
+01:27:41,652 --> 01:27:47,652
+They have a mental image of what they want their new home to look like.
+
+1323
+01:27:47,652 --> 01:27:49,652
+Misery
+
+1324
+01:27:49,652 --> 01:27:53,652
+Misery is extreme suffering or unhappiness.
+
+1325
+01:27:53,652 --> 01:27:57,652
+His misery is caused by being very poor.
+
+1326
+01:27:57,652 --> 01:27:59,652
+Offense
+
+1327
+01:27:59,652 --> 01:28:05,652
+An offence is something that causes a person to be hurt, angry or upset.
+
+1328
+01:28:05,652 --> 01:28:09,652
+Their bad language was an offence to the girl.
+
+1329
+01:28:09,652 --> 01:28:11,652
+Reputation
+
+1330
+01:28:11,652 --> 01:28:17,652
+Reputation is the common opinion that people have about someone or something.
+
+1331
+01:28:17,652 --> 01:28:22,652
+The teacher has a reputation for being kind and fair.
+
+1332
+01:28:22,652 --> 01:28:24,652
+Shocked
+
+1333
+01:28:24,652 --> 01:28:28,652
+Shocked means feeling surprised and upset by something.
+
+1334
+01:28:28,652 --> 01:28:32,652
+They were shocked to hear the surprising news.
+
+1335
+01:28:32,652 --> 01:28:34,652
+Stress
+
+1336
+01:28:34,652 --> 01:28:40,652
+Stress is pressure or worry caused by the problems in somebody's life.
+
+1337
+01:28:40,652 --> 01:28:44,652
+Most students feel stress during exams.
+
+1338
+01:28:44,652 --> 01:28:46,652
+Stressful
+
+1339
+01:28:46,652 --> 01:28:50,652
+Stressful means causing worry or anxiety.
+
+1340
+01:28:50,652 --> 01:28:54,652
+He had a very stressful day at work.
+
+1341
+01:28:54,652 --> 01:28:56,652
+Strict
+
+1342
+01:28:56,652 --> 01:29:02,652
+Strict means demanding that people follow rules or behave in a certain way.
+
+1343
+01:29:02,652 --> 01:29:06,652
+Some children grow up with very strict parents.
+
+1344
+01:29:06,652 --> 01:29:08,652
+Truly
+
+1345
+01:29:08,652 --> 01:29:12,652
+Truly means in an honest manner.
+
+1346
+01:29:12,652 --> 01:29:16,652
+His paintings are truly original.
+
+1347
+01:29:17,507 --> 01:29:19,827
+Coping with high expectations
+
+1348
+01:29:21,027 --> 01:29:22,067
+Dear Diary
+
+1349
+01:29:23,267 --> 01:29:29,987
+Ah, I find high school very stressful. I was also shocked to hear that my classmate
+
+1350
+01:29:29,987 --> 01:29:34,227
+is suffering from depression. I hope she gets the mental help that she needs.
+
+1351
+01:29:35,427 --> 01:29:41,107
+Anyway, all I feel lately is stress. It feels like there's a lot of pressure on us.
+
+1352
+01:29:41,667 --> 01:29:45,827
+Most of my teachers are very strict. They have high expectations.
+
+1353
+01:29:46,547 --> 01:29:50,467
+Sometimes I doubt I can ever finish all the assignments that are due.
+
+1354
+01:29:51,267 --> 01:29:56,787
+As a result, my emotions are affected. I want to do well in my classes,
+
+1355
+01:29:56,787 --> 01:30:00,227
+but I feel overwhelmed with all that I have to accomplish.
+
+1356
+01:30:01,507 --> 01:30:06,547
+To be frank, I fear that I might fail if I don't force myself to do it all.
+
+1357
+01:30:07,187 --> 01:30:14,547
+This causes even more stress. Oh my god! I envy those who can handle high expectations.
+
+1358
+01:30:14,547 --> 01:30:18,307
+It's my one desire to cope with pressure as easily as they do.
+
+1359
+01:30:19,587 --> 01:30:25,427
+The good news is that one of my teachers has a reputation for understanding student issues,
+
+1360
+01:30:25,427 --> 01:30:31,267
+so I got her advice. Her tips gave me the courage to not give up when things get hard.
+
+1361
+01:30:32,387 --> 01:30:33,427
+Tips to remember
+
+1362
+01:30:34,707 --> 01:30:39,827
+1. Work toward long-term goals but plan for short-term ones.
+
+1363
+01:30:41,107 --> 01:30:44,147
+2. Have faith you will excel.
+
+1364
+01:30:44,627 --> 01:30:46,307
+Even if you have failed before.
+
+1365
+01:30:47,507 --> 01:30:51,507
+3. Celebrate even the small successes.
+
+1366
+01:30:52,867 --> 01:30:56,947
+4. Be satisfied with your personal best.
+
+1367
+01:30:58,147 --> 01:31:14,387
+5. Focus on moving forward, not on what has happened in the past.
+
+1368
+01:31:04,941 --> 01:31:11,941
+Unit 14, superstitions
+
+1369
+01:31:11,941 --> 01:31:15,941
+coffin
+
+1370
+01:31:15,941 --> 01:31:19,941
+costume
+
+1371
+01:31:19,941 --> 01:31:22,941
+creed
+
+1372
+01:31:22,941 --> 01:31:26,941
+creepy
+
+1373
+01:31:26,941 --> 01:31:29,941
+dead
+
+1374
+01:31:29,941 --> 01:31:33,941
+gloomy
+
+1375
+01:31:33,941 --> 01:31:37,941
+graveyard
+
+1376
+01:31:37,941 --> 01:31:41,941
+haunted
+
+1377
+01:31:41,941 --> 01:31:44,941
+myth
+
+1378
+01:31:44,941 --> 01:31:48,941
+prey
+
+1379
+01:31:48,622 --> 01:32:00,942
+unit 14 superstitions coffin a coffin is a long box in which a person who has
+
+1380
+01:32:00,942 --> 01:32:09,782
+died is buried they are carrying the coffin at the funeral costume a costume
+
+1381
+01:32:09,782 --> 01:32:15,222
+is clothing worn by someone to make them look like something else they are
+
+1382
+01:32:15,222 --> 01:32:22,662
+wearing costumes for Halloween creed a creed is a set of beliefs held by a
+
+1383
+01:32:22,662 --> 01:32:28,702
+person or group belief in life after death is part of the creed of many
+
+1384
+01:32:28,702 --> 01:32:37,542
+religions creepy creepy means causing people to feel nervous and afraid she
+
+1385
+01:32:37,542 --> 01:32:45,182
+is telling her sister a creepy ghost story dead dead means no longer
+
+1386
+01:32:45,182 --> 01:32:53,822
+alive she is paying her respects to her dead grandmother gloomy gloomy means
+
+1387
+01:32:53,822 --> 01:33:03,342
+causing a sad or dreary feeling it is a wet and gloomy day graveyard a graveyard
+
+1388
+01:33:03,342 --> 01:33:09,062
+is an area of ground where people are buried the graveyard has been in our
+
+1389
+01:33:09,062 --> 01:33:16,502
+town for hundreds of years haunted haunted means lived in or visited by
+
+1390
+01:33:16,502 --> 01:33:25,142
+ghosts people stay away from the old haunted house myth a myth is a story
+
+1391
+01:33:25,142 --> 01:33:31,342
+that many people believe but which is not true there are many Greek myths about
+
+1392
+01:33:31,342 --> 01:33:38,942
+ancient gods and heroes pray to pray is to speak to a god in order to
+
+1393
+01:33:38,942 --> 01:33:45,462
+ask for help or to give thanks let us pray for peace
+
+1394
+01:33:44,731 --> 01:33:48,731
+religion
+
+1395
+01:33:48,731 --> 01:33:52,731
+ritual
+
+1396
+01:33:52,731 --> 01:33:56,731
+sorrow
+
+1397
+01:33:56,731 --> 01:34:00,731
+spooky
+
+1398
+01:34:00,731 --> 01:34:04,731
+tomb
+
+1399
+01:34:04,731 --> 01:34:08,731
+voodoo
+
+1400
+01:34:08,731 --> 01:34:12,731
+unlucky
+
+1401
+01:34:12,731 --> 01:34:16,731
+wolf
+
+1402
+01:34:16,731 --> 01:34:20,731
+witch
+
+1403
+01:34:20,731 --> 01:34:24,731
+worship
+
+1404
+01:34:23,355 --> 01:34:30,355
+Religion Religion is the belief in a god or a group of gods.
+
+1405
+01:34:30,355 --> 01:34:34,355
+The Muslim woman is studying her religion of Islam.
+
+1406
+01:34:34,355 --> 01:34:45,355
+Ritual A ritual is a series of actions that are always performed in the same way, especially as part of a religious ceremony.
+
+1407
+01:34:45,355 --> 01:34:48,355
+The priest will perform the ritual.
+
+1408
+01:34:48,355 --> 01:34:54,355
+Sorrow
+
+1409
+01:34:54,355 --> 01:34:58,355
+The boy felt a lot of sorrow when his dog died.
+
+1410
+01:34:58,355 --> 01:35:00,355
+Spooky
+
+1411
+01:35:00,355 --> 01:35:04,355
+Spooky means strange and frightening.
+
+1412
+01:35:04,355 --> 01:35:08,355
+The girls had trouble watching the spooky movie.
+
+1413
+01:35:08,355 --> 01:35:10,355
+Tomb
+
+1414
+01:35:10,355 --> 01:35:16,355
+A tomb is a structure above or below the ground where a dead person is buried.
+
+1415
+01:35:16,355 --> 01:35:20,355
+Some ancient tombs are where kings and queens are buried.
+
+1416
+01:35:20,355 --> 01:35:22,355
+Voodoo
+
+1417
+01:35:22,355 --> 01:35:28,355
+Voodoo is magical beliefs and practices that are a form of religion.
+
+1418
+01:35:28,355 --> 01:35:33,355
+Some Voodoo rituals involve dolls and other objects.
+
+1419
+01:35:33,355 --> 01:35:35,355
+Unlucky
+
+1420
+01:35:35,355 --> 01:35:38,355
+Unlucky means causing bad luck.
+
+1421
+01:35:38,355 --> 01:35:43,355
+Some people think the number 13 is unlucky.
+
+1422
+01:35:43,355 --> 01:35:45,355
+Werewolf
+
+1423
+01:35:45,355 --> 01:35:51,355
+A werewolf is a person who changes into a wolf every month when there's a full moon.
+
+1424
+01:35:51,355 --> 01:35:55,355
+He dressed up as a werewolf for Halloween.
+
+1425
+01:35:55,355 --> 01:35:57,355
+Witch
+
+1426
+01:35:57,355 --> 01:36:01,355
+A witch is a woman who is thought to have magic powers.
+
+1427
+01:36:01,355 --> 01:36:05,355
+The witch is casting a powerful spell.
+
+1428
+01:36:05,355 --> 01:36:07,355
+Worship
+
+1429
+01:36:07,355 --> 01:36:11,355
+To worship is to show love and respect for a god.
+
+1430
+01:36:11,355 --> 01:36:16,355
+They are worshiping their god by praying.
+
+1431
+01:36:16,258 --> 01:36:18,258
+Halloween night.
+
+1432
+01:36:18,258 --> 01:36:24,258
+Trick or treat. Come on, let's go to the party. Where is your costume?
+
+1433
+01:36:24,258 --> 01:36:28,258
+Wait, I'll dress up as a witch.
+
+1434
+01:36:28,258 --> 01:36:32,258
+I'll go to the party as a werewolf.
+
+1435
+01:36:32,258 --> 01:36:34,258
+I'll be a zombie.
+
+1436
+01:36:34,258 --> 01:36:44,258
+Oh, zombies are creepy. They are dead people who are able to move because of magic, according to some religions.
+
+1437
+01:36:44,258 --> 01:36:55,258
+Well, according to voodoo belief and legend, a spell can enter a dead body, return it to life, and then control its actions.
+
+1438
+01:36:55,258 --> 01:36:59,258
+Some say zombies eat human brains.
+
+1439
+01:36:59,258 --> 01:37:04,258
+Yuck! I hope I never actually see one.
+
+1440
+01:37:04,258 --> 01:37:09,258
+Let's go through the graveyard. It's a shortcut to the party.
+
+1441
+01:37:09,258 --> 01:37:17,258
+That graveyard is spooky at night. Some people say it's haunted by ghosts.
+
+1442
+01:37:17,258 --> 01:37:28,258
+Oh, maybe we'll see one. The graveyard is gloomy during the day and creepy at night. It's full of old tombs and coffins.
+
+1443
+01:37:28,258 --> 01:37:32,258
+It's a perfect place to be on Halloween.
+
+1444
+01:37:32,258 --> 01:37:40,258
+Uh, it's really spooky here right now. What was that? Did you hear something?
+
+1445
+01:37:40,258 --> 01:37:44,258
+I heard a strange noise, too.
+
+1446
+01:37:44,258 --> 01:37:48,258
+I think I just saw a ghost. Run!
+
+1447
+01:37:47,998 --> 01:37:54,998
+Unit 15, Superstitions
+
+1448
+01:37:54,998 --> 01:37:58,998
+Angel
+
+1449
+01:37:58,998 --> 01:38:02,998
+Appearance
+
+1450
+01:38:02,998 --> 01:38:06,998
+Beast
+
+1451
+01:38:06,998 --> 01:38:09,998
+Crawl
+
+1452
+01:38:09,998 --> 01:38:13,998
+Crescent
+
+1453
+01:38:13,998 --> 01:38:16,998
+Elf
+
+1454
+01:38:16,998 --> 01:38:20,998
+Evil
+
+1455
+01:38:20,998 --> 01:38:23,998
+Fairy
+
+1456
+01:38:23,998 --> 01:38:27,998
+False
+
+1457
+01:38:27,998 --> 01:38:31,998
+Ghost
+
+1458
+01:38:31,861 --> 01:38:38,861
+Unit 15, Superstitions
+
+1459
+01:38:38,861 --> 01:38:40,861
+Angel
+
+1460
+01:38:40,861 --> 01:38:45,861
+An angel is a spiritual creature who is God's servant in heaven.
+
+1461
+01:38:45,861 --> 01:38:49,861
+Angels are often shown as people with wings.
+
+1462
+01:38:49,861 --> 01:38:51,861
+Appearance
+
+1463
+01:38:51,861 --> 01:38:55,861
+Appearance is the way someone or something looks.
+
+1464
+01:38:55,861 --> 01:39:00,861
+They changed their appearance by putting on costumes.
+
+1465
+01:39:00,861 --> 01:39:02,861
+Beast
+
+1466
+01:39:02,861 --> 01:39:08,861
+A beast is a wild animal that is large, dangerous or unusual.
+
+1467
+01:39:08,861 --> 01:39:12,861
+The wild beast lives in the forest.
+
+1468
+01:39:12,861 --> 01:39:14,861
+Crawl
+
+1469
+01:39:14,861 --> 01:39:19,861
+To crawl is to move along with one's body close to the ground.
+
+1470
+01:39:19,861 --> 01:39:23,861
+The creepy spider is crawling across the wall.
+
+1471
+01:39:23,861 --> 01:39:25,861
+Crescent
+
+1472
+01:39:25,861 --> 01:39:31,861
+A crescent is a curved shape that is wider in the middle and pointed at each end.
+
+1473
+01:39:31,861 --> 01:39:36,861
+The moon is shaped like a crescent in the night sky.
+
+1474
+01:39:36,861 --> 01:39:38,861
+Elf
+
+1475
+01:39:38,861 --> 01:39:45,861
+An elf is an imaginary creature in stories that has pointed ears and magical powers.
+
+1476
+01:39:45,861 --> 01:39:49,861
+The elf is carrying a book of magical spells.
+
+1477
+01:39:49,861 --> 01:39:51,861
+Evil
+
+1478
+01:39:51,861 --> 01:39:55,861
+Evil means enjoying harming others.
+
+1479
+01:39:55,861 --> 01:40:00,861
+People say that the haunted house is full of evil spirits.
+
+1480
+01:40:00,861 --> 01:40:02,861
+Fairy
+
+1481
+01:40:02,861 --> 01:40:08,861
+A fairy is an imaginary creature that looks like a small person with wings.
+
+1482
+01:40:08,861 --> 01:40:12,861
+The little girl is dressed as a fairy.
+
+1483
+01:40:12,861 --> 01:40:14,861
+False
+
+1484
+01:40:14,861 --> 01:40:18,861
+Something false means completely untrue.
+
+1485
+01:40:18,861 --> 01:40:22,861
+It is a false statement to say the world is flat.
+
+1486
+01:40:22,861 --> 01:40:24,861
+Ghost
+
+1487
+01:40:24,861 --> 01:40:28,861
+A ghost is a spirit of a person who has died.
+
+1488
+01:40:28,861 --> 01:40:32,861
+He is dressed as a ghost for Halloween.
+
+1489
+01:40:33,104 --> 01:40:35,104
+horn
+
+1490
+01:40:35,104 --> 01:40:37,104
+horn
+
+1491
+01:40:37,104 --> 01:40:39,104
+hunt
+
+1492
+01:40:39,104 --> 01:40:41,104
+hunt
+
+1493
+01:40:41,104 --> 01:40:43,104
+image
+
+1494
+01:40:43,104 --> 01:40:45,104
+image
+
+1495
+01:40:45,104 --> 01:40:47,104
+invisible
+
+1496
+01:40:47,104 --> 01:40:49,104
+invisible
+
+1497
+01:40:49,104 --> 01:40:51,104
+legend
+
+1498
+01:40:51,104 --> 01:40:53,104
+legend
+
+1499
+01:40:53,104 --> 01:40:55,104
+luck
+
+1500
+01:40:55,104 --> 01:40:57,104
+mermaid
+
+1501
+01:40:57,104 --> 01:40:59,104
+mermaid
+
+1502
+01:40:59,104 --> 01:41:01,104
+mysterious
+
+1503
+01:41:01,104 --> 01:41:03,104
+mysterious
+
+1504
+01:41:03,104 --> 01:41:05,104
+mythical
+
+1505
+01:41:05,104 --> 01:41:07,104
+mythical
+
+1506
+01:41:07,104 --> 01:41:09,104
+unicorn
+
+1507
+01:41:09,104 --> 01:41:11,104
+unicorn
+
+1508
+01:41:11,729 --> 01:41:17,169
+Horn A horn is the hard pointed thing on the head
+
+1509
+01:41:17,169 --> 01:41:19,369
+of some animals.
+
+1510
+01:41:19,369 --> 01:41:23,489
+I've never heard of a horse with a horn.
+
+1511
+01:41:23,489 --> 01:41:27,809
+Hunt To hunt means to chase animals in order to catch
+
+1512
+01:41:27,809 --> 01:41:29,849
+or kill them.
+
+1513
+01:41:29,849 --> 01:41:34,409
+I was hunted by a ghost in my dreams.
+
+1514
+01:41:34,409 --> 01:41:41,689
+Image An image is a picture of a person or an idea of how someone or something is.
+
+1515
+01:41:41,929 --> 01:41:46,649
+She has an image in her mind of traveling in space.
+
+1516
+01:41:46,649 --> 01:41:52,209
+Invisible Invisible means cannot be seen.
+
+1517
+01:41:52,209 --> 01:41:56,929
+The boy has special powers that make him invisible.
+
+1518
+01:41:56,929 --> 01:42:02,169
+Legend A legend is an old story about people and events
+
+1519
+01:42:02,169 --> 01:42:04,729
+that may not be true.
+
+1520
+01:42:04,729 --> 01:42:10,049
+In the legend, only the king can pull the sword out of the rock.
+
+1521
+01:42:10,049 --> 01:42:14,569
+Luck Luck is a thing that happens to a person because
+
+1522
+01:42:14,569 --> 01:42:16,729
+of chance.
+
+1523
+01:42:16,729 --> 01:42:20,969
+She had some bad luck when she stepped in some gum.
+
+1524
+01:42:20,969 --> 01:42:25,289
+Mermaid A mermaid is a mythical sea creature that has
+
+1525
+01:42:25,289 --> 01:42:31,129
+a woman's head and body and a fish's tail instead of legs.
+
+1526
+01:42:31,129 --> 01:42:34,329
+The girl is dressed as a mermaid.
+
+1527
+01:42:34,329 --> 01:42:39,609
+Mysterious Mysterious means strange, unknown or
+
+1528
+01:42:39,609 --> 01:42:42,569
+difficult to understand.
+
+1529
+01:42:42,569 --> 01:42:47,569
+We discovered a mysterious tomb built of stone.
+
+1530
+01:42:47,569 --> 01:42:51,689
+Mythical Mythical means from a story that most people
+
+1531
+01:42:51,689 --> 01:42:54,249
+think is not true.
+
+1532
+01:42:54,249 --> 01:43:01,089
+The mythical story is about a king elf who lives in the forest.
+
+1533
+01:43:01,089 --> 01:43:05,169
+Unicorn A unicorn is an animal that looks like a white
+
+1534
+01:43:05,169 --> 01:43:09,929
+horse with a long straight horn on its head.
+
+1535
+01:43:09,929 --> 01:43:12,649
+Unicorns appear in some imaginary stories.
+
+1536
+01:43:14,505 --> 01:43:15,705
+Are mermaids real?
+
+1537
+01:43:18,985 --> 01:43:24,105
+Most of our planet is covered by water, so it's no wonder that centuries ago,
+
+1538
+01:43:24,105 --> 01:43:28,265
+the oceans were thought to hide mysterious creatures, including mermaids.
+
+1539
+01:43:29,145 --> 01:43:33,865
+These mythical beings are the marine version of the half-human, half-animal legends.
+
+1540
+01:43:34,825 --> 01:43:40,265
+One legend described the appearance of mermaids. It said a mermaid looks like a woman who has
+
+1541
+01:43:40,345 --> 01:43:46,585
+a fish's tail instead of legs. Similar to the unicorn, a mythical beast with a horn growing
+
+1542
+01:43:46,585 --> 01:43:53,385
+out of its head, the mermaid is an imaginary figure. They only exist in stories, but where did
+
+1543
+01:43:53,385 --> 01:44:00,185
+these stories come from? Some scientists believe that sightings of ocean animals such as manatees
+
+1544
+01:44:00,185 --> 01:44:05,625
+might have inspired mermaid legends. These animals have flat crescent-shaped tails.
+
+1545
+01:44:06,185 --> 01:44:12,905
+They also have two flippers that look like arms. Manatees don't look exactly like mermaids,
+
+1546
+01:44:12,905 --> 01:44:18,665
+but many sightings were from far away. Parts of their bodies were invisible under the water.
+
+1547
+01:44:19,305 --> 01:44:25,625
+This made identifying a creature very difficult, especially at sunset. This caused reports of
+
+1548
+01:44:25,625 --> 01:44:30,585
+mermaid sightings to be made. Of course, these reports would have been false.
+
+1549
+01:44:31,545 --> 01:44:36,585
+Now we know that it's impossible to hunt for a mermaid. You cannot prove they exist.
+
+1550
+01:44:37,385 --> 01:44:44,585
+But with any luck, like elves and fairies, mermaids will continue to fascinate us in books and movies.
+
+1551
+01:44:44,868 --> 01:44:51,868
+unit 16 animals
+
+1552
+01:44:51,868 --> 01:44:56,868
+beak
+
+1553
+01:44:56,868 --> 01:44:59,868
+breed
+
+1554
+01:44:59,868 --> 01:45:03,868
+cattle
+
+1555
+01:45:03,868 --> 01:45:06,868
+claw
+
+1556
+01:45:06,868 --> 01:45:10,868
+crab
+
+1557
+01:45:10,868 --> 01:45:14,868
+creature
+
+1558
+01:45:14,868 --> 01:45:18,868
+extinct
+
+1559
+01:45:18,868 --> 01:45:21,868
+feather
+
+1560
+01:45:21,868 --> 01:45:25,868
+hatch
+
+1561
+01:45:25,868 --> 01:45:29,868
+jellyfish
+
+1562
+01:45:29,799 --> 01:45:34,799
+Unit 16.
+
+1563
+01:45:34,799 --> 01:45:36,799
+Animals.
+
+1564
+01:45:36,799 --> 01:45:39,799
+Beak.
+
+1565
+01:45:39,799 --> 01:45:43,799
+A beak is the hard pointed mouth of a bird.
+
+1566
+01:45:43,799 --> 01:45:48,799
+A toucan is a tropical bird with a large beak.
+
+1567
+01:45:48,799 --> 01:45:50,799
+Breed.
+
+1568
+01:45:50,799 --> 01:45:54,799
+To breed is to mate in order to have babies.
+
+1569
+01:45:54,799 --> 01:45:59,799
+Many bird species like the blackbird breed in the spring.
+
+1570
+01:45:59,799 --> 01:46:01,799
+Cattle.
+
+1571
+01:46:01,799 --> 01:46:06,799
+Cattle are large mammals raised on farms for their milk or meat.
+
+1572
+01:46:06,799 --> 01:46:09,799
+The cattle are grazing in the field.
+
+1573
+01:46:09,799 --> 01:46:11,799
+Claw.
+
+1574
+01:46:11,799 --> 01:46:17,799
+A claw is a sharp curved part on the toe of an animal or bird.
+
+1575
+01:46:17,799 --> 01:46:20,799
+Bears have very sharp claws.
+
+1576
+01:46:20,799 --> 01:46:22,799
+Crab.
+
+1577
+01:46:22,799 --> 01:46:29,799
+A crab is a sea animal that has a hard shell, eight legs and two large claws.
+
+1578
+01:46:29,799 --> 01:46:32,799
+The crab is walking along the beach.
+
+1579
+01:46:32,799 --> 01:46:34,799
+Creature.
+
+1580
+01:46:34,799 --> 01:46:41,799
+A creature is anything that is living such as an animal, fish or insect.
+
+1581
+01:46:41,799 --> 01:46:46,799
+There are many wild creatures such as gorillas in the jungle.
+
+1582
+01:46:46,799 --> 01:46:48,799
+Extinct.
+
+1583
+01:46:48,799 --> 01:46:54,799
+Extinct means that a type of animal or plant does not exist anymore.
+
+1584
+01:46:54,799 --> 01:47:00,799
+Dinosaurs have been extinct for about 65 million years.
+
+1585
+01:47:00,799 --> 01:47:02,799
+Feather.
+
+1586
+01:47:02,799 --> 01:47:07,799
+A feather is one of the light soft parts that cover a bird's body.
+
+1587
+01:47:07,799 --> 01:47:12,799
+The peacock has very long bright blue and green feathers.
+
+1588
+01:47:12,799 --> 01:47:14,799
+Hatch.
+
+1589
+01:47:14,799 --> 01:47:18,799
+Two hatches to be born by coming out of an egg.
+
+1590
+01:47:18,799 --> 01:47:22,799
+The chick hatched out of its egg this morning.
+
+1591
+01:47:22,799 --> 01:47:24,799
+Jellyfish.
+
+1592
+01:47:24,799 --> 01:47:31,799
+A jellyfish is a sea animal that has a round, transparent body and can sting you.
+
+1593
+01:47:31,799 --> 01:47:35,799
+Most kinds of jellyfish live in the ocean.
+
+1594
+01:47:36,385 --> 01:47:38,385
+leopard
+
+1595
+01:47:38,385 --> 01:47:40,385
+leopard
+
+1596
+01:47:40,385 --> 01:47:42,385
+paw
+
+1597
+01:47:42,385 --> 01:47:44,385
+paw
+
+1598
+01:47:44,385 --> 01:47:46,385
+reindeer
+
+1599
+01:47:46,385 --> 01:47:48,385
+reindeer
+
+1600
+01:47:48,385 --> 01:47:50,385
+roar
+
+1601
+01:47:50,385 --> 01:47:52,385
+roar
+
+1602
+01:47:52,385 --> 01:47:54,385
+tail
+
+1603
+01:47:54,385 --> 01:47:56,385
+tail
+
+1604
+01:47:56,385 --> 01:47:58,385
+turtle
+
+1605
+01:47:58,385 --> 01:48:00,385
+wildlife
+
+1606
+01:48:00,385 --> 01:48:02,385
+wildlife
+
+1607
+01:48:02,385 --> 01:48:04,385
+wolf
+
+1608
+01:48:04,385 --> 01:48:06,385
+wolf
+
+1609
+01:48:06,385 --> 01:48:08,385
+worm
+
+1610
+01:48:08,385 --> 01:48:10,385
+worm
+
+1611
+01:48:10,385 --> 01:48:12,385
+zookeeper
+
+1612
+01:48:12,385 --> 01:48:14,385
+zookeeper
+
+1613
+01:48:14,514 --> 01:48:16,514
+Leopard
+
+1614
+01:48:16,514 --> 01:48:22,514
+A leopard is a large animal with yellow fur and black spots.
+
+1615
+01:48:22,514 --> 01:48:25,514
+Leopards live in Asia and Africa.
+
+1616
+01:48:25,514 --> 01:48:27,514
+Paw
+
+1617
+01:48:27,514 --> 01:48:32,514
+A paw is an animal's foot that has nails or claws.
+
+1618
+01:48:32,514 --> 01:48:35,514
+The cat is licking its paw.
+
+1619
+01:48:35,514 --> 01:48:37,514
+Reindeer
+
+1620
+01:48:37,514 --> 01:48:42,514
+A reindeer is a large deer with long, wide antlers.
+
+1621
+01:48:42,514 --> 01:48:47,514
+Reindeer live in cold northern regions of the world.
+
+1622
+01:48:47,514 --> 01:48:49,514
+Roar
+
+1623
+01:48:49,514 --> 01:48:53,514
+To roar is to make a deep, very loud noise.
+
+1624
+01:48:53,514 --> 01:48:57,514
+The lion's roar was very loud.
+
+1625
+01:48:57,514 --> 01:48:59,514
+Tail
+
+1626
+01:48:59,514 --> 01:49:04,514
+A tail is a part at the back of an animal's body that can move.
+
+1627
+01:49:04,514 --> 01:49:08,514
+Our dog wags his tail when he's happy.
+
+1628
+01:49:08,514 --> 01:49:10,514
+Turtle
+
+1629
+01:49:10,514 --> 01:49:15,514
+A turtle is a reptile with a soft body covered by a hard shell.
+
+1630
+01:49:15,514 --> 01:49:19,514
+Turtles live in water or on land.
+
+1631
+01:49:19,514 --> 01:49:21,514
+Wildlife
+
+1632
+01:49:21,514 --> 01:49:27,514
+Wildlife refers to animals and insects that live in a natural environment.
+
+1633
+01:49:27,514 --> 01:49:34,514
+There's a lot of wildlife in Africa such as elephants, lions and leopards.
+
+1634
+01:49:34,514 --> 01:49:36,514
+Wolf
+
+1635
+01:49:36,514 --> 01:49:43,514
+A wolf is a wild animal that is similar to a dog and that often hunts in groups.
+
+1636
+01:49:43,514 --> 01:49:48,514
+A wolf often hunts for food with other wolves.
+
+1637
+01:49:48,514 --> 01:49:50,514
+Worm
+
+1638
+01:49:50,514 --> 01:49:55,514
+A worm is a long, thin creature with no bones and no legs.
+
+1639
+01:49:55,514 --> 01:50:00,514
+Worms live in soil and are often found in gardens.
+
+1640
+01:50:00,514 --> 01:50:02,514
+Zookeeper
+
+1641
+01:50:02,514 --> 01:50:07,514
+A zookeeper is a person who takes care of the animals in a zoo.
+
+1642
+01:50:07,514 --> 01:50:12,514
+The zookeeper is feeding the penguins at the zoo.
+
+1643
+01:50:13,459 --> 01:50:14,419
+The Reports
+
+1644
+01:50:17,619 --> 01:50:20,979
+Hey guys, have you started the report on extinct animals?
+
+1645
+01:50:22,179 --> 01:50:28,419
+I just started my research today. It was hard for me to choose which extinct animal to research.
+
+1646
+01:50:29,779 --> 01:50:35,539
+What most people don't know is that there's a lot of interesting creatures that are now extinct.
+
+1647
+01:50:35,619 --> 01:50:43,219
+That's true. We see wildlife today and don't think much about animals that once lived on Earth.
+
+1648
+01:50:44,419 --> 01:50:50,739
+I did my research on the dodo. This bird-like animal didn't fly even though it had wings.
+
+1649
+01:50:51,299 --> 01:50:56,739
+We know that it had a large beak. It also had gray feathers on its body and tail.
+
+1650
+01:50:57,379 --> 01:51:03,299
+Like some modern-day birds, it would breed in the summer. The chicks of a dodo grew quickly after
+
+1651
+01:51:03,379 --> 01:51:11,699
+hatching. Oh, that's interesting. I'm doing my research on the woolly mammoth. This animal is
+
+1652
+01:51:11,699 --> 01:51:17,699
+believed to be closely related to modern-day elephants. It was over four meters tall. It could
+
+1653
+01:51:17,699 --> 01:51:26,659
+also weigh over six tons. It was covered in fur and had huge curved tusks. That is so cool.
+
+1654
+01:51:26,899 --> 01:51:34,019
+Mine is on the saber-toothed cat. It looked similar to a leopard, but it had long, sharp teeth.
+
+1655
+01:51:34,579 --> 01:51:41,699
+They also had big paws with sharp claws. While modern-day big cats hunt animals such as cattle,
+
+1656
+01:51:41,699 --> 01:51:47,619
+zebras, giraffes, reindeer, and wolves, this cat hunted sloths and mammoths.
+
+1657
+01:51:48,899 --> 01:51:55,859
+Wow. It sounds like you guys are off to a great start. Let's meet up on Tuesday and start writing
+
+1658
+01:51:55,859 --> 01:51:57,859
+our reports.

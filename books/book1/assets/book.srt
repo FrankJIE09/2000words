@@ -1,0 +1,6471 @@
+1
+00:00:00,000 --> 00:00:07,920
+2,000 core English words, book one.
+
+2
+00:00:07,920 --> 00:00:12,720
+Copyright 2019, Compass Publishing, All Rights Reserved.
+
+3
+00:00:19,729 --> 00:00:27,729
+unit one body and health
+
+4
+00:00:27,729 --> 00:00:31,729
+blood
+
+5
+00:00:31,729 --> 00:00:35,729
+body
+
+6
+00:00:35,729 --> 00:00:39,729
+chin
+
+7
+00:00:39,729 --> 00:00:43,729
+dentist
+
+8
+00:00:43,729 --> 00:00:47,729
+doctor
+
+9
+00:00:47,729 --> 00:00:52,729
+ease
+
+10
+00:00:52,729 --> 00:00:56,729
+headache
+
+11
+00:00:56,729 --> 00:01:00,729
+healthy
+
+12
+00:01:00,729 --> 00:01:04,729
+hurt
+
+13
+00:01:06,016 --> 00:01:13,016
+Unit 1. Body and Health
+
+14
+00:01:13,016 --> 00:01:16,016
+Blood
+
+15
+00:01:16,016 --> 00:01:20,016
+Blood is the red liquid in your body.
+
+16
+00:01:20,016 --> 00:01:23,016
+The doctor checks the blood.
+
+17
+00:01:23,016 --> 00:01:25,016
+Body
+
+18
+00:01:25,016 --> 00:01:28,016
+The body is the whole physical person.
+
+19
+00:01:28,016 --> 00:01:32,016
+Exercise is good for the body.
+
+20
+00:01:32,016 --> 00:01:34,016
+Chin
+
+21
+00:01:34,016 --> 00:01:39,016
+The chin is the bottom part of your face below your mouth.
+
+22
+00:01:39,016 --> 00:01:42,016
+There is some food on your chin.
+
+23
+00:01:42,016 --> 00:01:44,016
+Dentist
+
+24
+00:01:44,016 --> 00:01:48,016
+A dentist is a doctor who takes care of teeth.
+
+25
+00:01:48,016 --> 00:01:52,016
+People should see a dentist twice a year.
+
+26
+00:01:52,016 --> 00:01:54,016
+Doctor
+
+27
+00:01:54,016 --> 00:01:58,016
+A doctor is someone who helps sick people.
+
+28
+00:01:58,016 --> 00:02:01,016
+The doctor smiles at the baby.
+
+29
+00:02:02,016 --> 00:02:04,016
+Ease
+
+30
+00:02:04,016 --> 00:02:09,016
+To ease something is to make it hurt less or bother you less.
+
+31
+00:02:09,016 --> 00:02:14,016
+If a part of your body hurts, ice can ease the pain.
+
+32
+00:02:14,016 --> 00:02:16,016
+Finger
+
+33
+00:02:16,016 --> 00:02:21,016
+A finger is one of the five long, thin parts on your hand.
+
+34
+00:02:21,016 --> 00:02:24,016
+She is holding up one finger.
+
+35
+00:02:24,016 --> 00:02:26,016
+Headache
+
+36
+00:02:26,016 --> 00:02:30,016
+A headache is a pain one feels in their head.
+
+37
+00:02:30,016 --> 00:02:33,016
+Homer gives him a headache.
+
+38
+00:02:33,016 --> 00:02:35,016
+Healthy
+
+39
+00:02:35,016 --> 00:02:39,016
+Someone who is healthy is strong and well.
+
+40
+00:02:39,016 --> 00:02:43,016
+I run and eat well to stay healthy.
+
+41
+00:02:43,016 --> 00:02:45,016
+Hurt
+
+42
+00:02:45,016 --> 00:02:48,016
+To be hurt is to be in pain.
+
+43
+00:02:48,016 --> 00:02:53,016
+His back hurts because he worked hard all day.
+
+44
+00:02:52,612 --> 00:02:56,612
+lips
+
+45
+00:02:56,612 --> 00:03:00,612
+medicine
+
+46
+00:03:00,612 --> 00:03:04,612
+neck
+
+47
+00:03:04,612 --> 00:03:08,612
+pain
+
+48
+00:03:08,612 --> 00:03:10,612
+sick
+
+49
+00:03:10,612 --> 00:03:14,612
+skin
+
+50
+00:03:14,612 --> 00:03:18,612
+stomach
+
+51
+00:03:18,612 --> 00:03:22,612
+stomachache
+
+52
+00:03:22,612 --> 00:03:26,612
+tooth
+
+53
+00:03:26,612 --> 00:03:28,612
+toothache
+
+54
+00:03:29,725 --> 00:03:31,725
+Lips
+
+55
+00:03:31,725 --> 00:03:36,725
+The lips are the two soft parts around one's mouth.
+
+56
+00:03:36,725 --> 00:03:40,725
+My lips are dry because of the cold weather.
+
+57
+00:03:40,725 --> 00:03:42,725
+Medicine
+
+58
+00:03:42,725 --> 00:03:47,725
+Medicine is a substance that you take to treat an illness.
+
+59
+00:03:47,725 --> 00:03:51,725
+Take this medicine three times a day.
+
+60
+00:03:51,725 --> 00:03:53,725
+Neck
+
+61
+00:03:53,725 --> 00:03:57,725
+The neck is the body part between one's head and shoulders.
+
+62
+00:03:57,725 --> 00:04:00,725
+She is touching her neck.
+
+63
+00:04:00,725 --> 00:04:02,725
+Pain
+
+64
+00:04:02,725 --> 00:04:06,725
+Pain is the feeling caused by something that hurts.
+
+65
+00:04:06,725 --> 00:04:09,725
+He has a pain in his arm.
+
+66
+00:04:09,725 --> 00:04:11,725
+Sick
+
+67
+00:04:11,725 --> 00:04:16,725
+If someone is sick, they do not feel well or healthy.
+
+68
+00:04:16,725 --> 00:04:20,725
+A lot of people get sick during the winter.
+
+69
+00:04:20,725 --> 00:04:22,725
+Skin
+
+70
+00:04:22,725 --> 00:04:26,725
+Skin is the outer part of a person's whole body.
+
+71
+00:04:26,725 --> 00:04:29,725
+They take care of their skin.
+
+72
+00:04:29,725 --> 00:04:31,725
+Stomach
+
+73
+00:04:31,725 --> 00:04:36,725
+The stomach is located in the middle front part of the body.
+
+74
+00:04:36,725 --> 00:04:39,725
+Her hands are on her stomach.
+
+75
+00:04:39,725 --> 00:04:41,725
+Stomach ache
+
+76
+00:04:41,725 --> 00:04:45,725
+A stomach ache is a pain one feels in their stomach.
+
+77
+00:04:45,725 --> 00:04:50,725
+She has a stomach ache because she ate too much.
+
+78
+00:04:50,725 --> 00:04:52,725
+Tooth
+
+79
+00:04:52,725 --> 00:04:57,725
+A tooth is one of the small hard things inside the mouth.
+
+80
+00:04:57,725 --> 00:05:01,725
+My little sister lost a tooth today.
+
+81
+00:05:01,725 --> 00:05:03,725
+Toothache
+
+82
+00:05:03,725 --> 00:05:08,725
+A toothache is a pain one feels in their tooth or teeth.
+
+83
+00:05:08,725 --> 00:05:13,725
+It's hard to eat when you have a bad toothache.
+
+84
+00:05:13,323 --> 00:05:20,903
+Ease your pain at home Are you in pain?
+
+85
+00:05:20,903 --> 00:05:25,283
+You don't always need to go to a doctor or take medicine.
+
+86
+00:05:25,283 --> 00:05:29,043
+Here are some ways to feel better at home.
+
+87
+00:05:29,043 --> 00:05:33,163
+Headaches In many countries in Asia, some people ease
+
+88
+00:05:33,163 --> 00:05:36,483
+headaches with a towel and some water.
+
+89
+00:05:36,483 --> 00:05:40,403
+Put the towel in hot water and hold it to your head.
+
+90
+00:05:40,403 --> 00:05:44,883
+Or you can put the hot towel on the back of your neck.
+
+91
+00:05:44,883 --> 00:05:48,563
+Stomach aches Does your stomach hurt?
+
+92
+00:05:48,563 --> 00:05:51,283
+Try a special tea.
+
+93
+00:05:51,283 --> 00:05:54,603
+Chamomile is a flower from Europe and Asia.
+
+94
+00:05:54,603 --> 00:05:58,123
+Germans drink chamomile tea for stomach aches.
+
+95
+00:05:58,123 --> 00:06:02,843
+Toothache Some people use garlic for a toothache.
+
+96
+00:06:02,843 --> 00:06:08,003
+You can chew the garlic or you can mix it with salt and put it on your tooth.
+
+97
+00:06:08,003 --> 00:06:09,683
+No more pain.
+
+98
+00:06:09,683 --> 00:06:13,043
+If it still hurts, go to the dentist.
+
+99
+00:06:13,043 --> 00:06:15,403
+Burns Ouch!
+
+100
+00:06:15,403 --> 00:06:17,563
+The stove was too hot.
+
+101
+00:06:17,563 --> 00:06:20,003
+Now you have a burn on your finger.
+
+102
+00:06:20,003 --> 00:06:24,403
+This may sound funny, but some people use mustard for that.
+
+103
+00:06:24,403 --> 00:06:27,843
+First, put your hand in cold water.
+
+104
+00:06:27,843 --> 00:06:30,323
+Then put mustard on your skin.
+
+105
+00:06:30,323 --> 00:06:32,523
+No more pain.
+
+106
+00:06:32,136 --> 00:06:40,136
+unit two body and health
+
+107
+00:06:40,136 --> 00:06:44,136
+accident
+
+108
+00:06:44,136 --> 00:06:48,136
+ambulance
+
+109
+00:06:48,136 --> 00:06:52,136
+back
+
+110
+00:06:52,136 --> 00:06:56,136
+bone
+
+111
+00:06:56,136 --> 00:07:00,136
+brain
+
+112
+00:07:00,136 --> 00:07:04,136
+cheek
+
+113
+00:07:04,136 --> 00:07:08,136
+fat
+
+114
+00:07:08,136 --> 00:07:12,136
+fit
+
+115
+00:07:12,136 --> 00:07:16,136
+health
+
+116
+00:07:16,136 --> 00:07:20,136
+heart
+
+117
+00:07:17,511 --> 00:07:25,511
+Unit 2. Body and Health
+
+118
+00:07:25,511 --> 00:07:28,511
+Accident
+
+119
+00:07:28,511 --> 00:07:32,511
+An accident is a bad event that was not planned.
+
+120
+00:07:32,511 --> 00:07:37,511
+She had a car accident and badly hurt her ankle.
+
+121
+00:07:37,511 --> 00:07:39,511
+Ambulance
+
+122
+00:07:39,511 --> 00:07:44,511
+An ambulance is a truck used to take people to the hospital.
+
+123
+00:07:44,511 --> 00:07:48,511
+The ambulance is speeding down the road.
+
+124
+00:07:48,511 --> 00:07:50,511
+Back
+
+125
+00:07:50,511 --> 00:07:55,511
+The back is the part of the body behind you, from your neck to your waist.
+
+126
+00:07:55,511 --> 00:07:58,511
+She has a pain in her back.
+
+127
+00:07:58,511 --> 00:08:00,511
+Bone
+
+128
+00:08:00,511 --> 00:08:05,511
+A bone is one of the hard parts on the inside of your body.
+
+129
+00:08:05,511 --> 00:08:08,511
+There are many bones in your foot.
+
+130
+00:08:08,511 --> 00:08:10,511
+Brain
+
+131
+00:08:10,511 --> 00:08:16,511
+A brain is the organ inside your head that lets you think, feel and move.
+
+132
+00:08:16,511 --> 00:08:20,511
+Some doctors study the brain.
+
+133
+00:08:20,511 --> 00:08:22,511
+Cheek
+
+134
+00:08:22,511 --> 00:08:26,511
+A cheek is the part of your face just below your eye.
+
+135
+00:08:26,511 --> 00:08:29,511
+She is touching her cheeks.
+
+136
+00:08:29,511 --> 00:08:31,511
+Fat
+
+137
+00:08:31,511 --> 00:08:35,511
+A fat person or animal weighs too much.
+
+138
+00:08:35,511 --> 00:08:38,511
+My cat is very fat.
+
+139
+00:08:38,511 --> 00:08:40,511
+Fit
+
+140
+00:08:40,511 --> 00:08:43,511
+A fit person is strong and healthy.
+
+141
+00:08:43,511 --> 00:08:46,511
+He rides a bike to stay fit.
+
+142
+00:08:46,511 --> 00:08:48,511
+Health
+
+143
+00:08:48,511 --> 00:08:51,511
+Health is the condition of your body.
+
+144
+00:08:51,511 --> 00:08:55,511
+Vegetables are good for your health.
+
+145
+00:08:55,511 --> 00:08:57,511
+Heart
+
+146
+00:08:57,511 --> 00:09:01,511
+A heart is the organ in your chest that moves blood.
+
+147
+00:09:01,511 --> 00:09:05,511
+The doctor is listening to her heart.
+
+148
+00:09:05,410 --> 00:09:09,410
+hospital
+
+149
+00:09:09,410 --> 00:09:13,410
+ill
+
+150
+00:09:13,410 --> 00:09:17,410
+knee
+
+151
+00:09:17,410 --> 00:09:21,410
+nail
+
+152
+00:09:21,410 --> 00:09:25,410
+nurse
+
+153
+00:09:25,410 --> 00:09:29,410
+safety
+
+154
+00:09:29,410 --> 00:09:33,410
+shoulder
+
+155
+00:09:33,410 --> 00:09:37,410
+slim
+
+156
+00:09:37,410 --> 00:09:39,410
+toe
+
+157
+00:09:39,410 --> 00:09:43,410
+well
+
+158
+00:09:43,148 --> 00:09:45,148
+Hospital.
+
+159
+00:09:45,148 --> 00:09:49,148
+A hospital is a place where sick people get help.
+
+160
+00:09:49,148 --> 00:09:52,148
+They work in a hospital.
+
+161
+00:09:52,148 --> 00:09:54,148
+Ill.
+
+162
+00:09:54,148 --> 00:09:58,148
+If someone is ill, they are sick or not feeling well.
+
+163
+00:09:58,148 --> 00:10:02,148
+She's in bed because she's ill.
+
+164
+00:10:02,148 --> 00:10:04,148
+Knee.
+
+165
+00:10:04,148 --> 00:10:08,148
+Your knee is the middle part of your leg, where it bends.
+
+166
+00:10:08,148 --> 00:10:11,148
+His knee hurt after running.
+
+167
+00:10:11,148 --> 00:10:13,148
+Nail.
+
+168
+00:10:13,148 --> 00:10:19,148
+A nail is one of the hard surfaces at the ends of your fingers and toes.
+
+169
+00:10:19,148 --> 00:10:22,148
+She painted one nail gold.
+
+170
+00:10:22,148 --> 00:10:24,148
+Nurse.
+
+171
+00:10:24,148 --> 00:10:29,148
+A nurse is someone whose job is to care for sick and injured people.
+
+172
+00:10:29,148 --> 00:10:32,148
+The nurses are busy today.
+
+173
+00:10:32,148 --> 00:10:34,148
+Safety.
+
+174
+00:10:34,148 --> 00:10:38,148
+Safety is being safe from harm or danger.
+
+175
+00:10:38,148 --> 00:10:43,148
+It is important to pay attention to safety when biking.
+
+176
+00:10:43,148 --> 00:10:45,148
+Shoulder.
+
+177
+00:10:45,148 --> 00:10:50,148
+Your shoulder is where your arm joins your body next to your neck.
+
+178
+00:10:50,148 --> 00:10:54,148
+His shoulder hurts from playing tennis.
+
+179
+00:10:54,148 --> 00:10:56,148
+Slim.
+
+180
+00:10:56,148 --> 00:10:59,148
+Someone who is slim is thin.
+
+181
+00:10:59,148 --> 00:11:03,148
+He wasn't slim before, but he is now.
+
+182
+00:11:03,148 --> 00:11:05,148
+Toe.
+
+183
+00:11:05,148 --> 00:11:10,148
+A toe is one of the five separate parts at the end of your foot.
+
+184
+00:11:10,148 --> 00:11:13,148
+The baby has little toes.
+
+185
+00:11:13,148 --> 00:11:15,148
+Well.
+
+186
+00:11:15,148 --> 00:11:19,148
+Someone who is well is healthy, not sick.
+
+187
+00:11:19,148 --> 00:11:24,148
+He was sick yesterday, but he's feeling well today.
+
+188
+00:11:24,688 --> 00:11:28,688
+A visit to the hospital
+
+189
+00:11:29,688 --> 00:11:34,688
+This is Mr. Wright. He came to the hospital complaining of pain.
+
+190
+00:11:34,688 --> 00:11:38,688
+Oh! Oh! Was he in an accident?
+
+191
+00:11:38,688 --> 00:11:41,688
+Did he break a bone?
+
+192
+00:11:41,688 --> 00:11:44,688
+Does he have back and shoulder pain?
+
+193
+00:11:44,688 --> 00:11:47,688
+What? No!
+
+194
+00:11:47,688 --> 00:11:51,688
+What about his heart? Does he have heart disease?
+
+195
+00:11:52,688 --> 00:11:55,688
+No, his heart is in good health.
+
+196
+00:11:55,688 --> 00:12:00,688
+What about his brain? Have you checked for brain tumors?
+
+197
+00:12:00,688 --> 00:12:04,688
+He doesn't look well. Maybe he's ill.
+
+198
+00:12:04,688 --> 00:12:07,688
+If I could just finish...
+
+199
+00:12:07,688 --> 00:12:11,688
+Someone call a nurse! We need to get everyone out of here!
+
+200
+00:12:11,688 --> 00:12:15,688
+Shouldn't we be in suits for our safety?
+
+201
+00:12:15,688 --> 00:12:18,688
+If you all could just...
+
+202
+00:12:18,688 --> 00:12:21,688
+Enough! I just bumped my toe!
+
+203
+00:12:22,442 --> 00:12:30,442
+Unit 3. Sports and Games
+
+204
+00:12:30,442 --> 00:12:34,442
+activity
+
+205
+00:12:34,442 --> 00:12:38,442
+coach
+
+206
+00:12:38,442 --> 00:12:42,442
+final
+
+207
+00:12:42,442 --> 00:12:46,442
+meter
+
+208
+00:12:46,442 --> 00:12:50,442
+move
+
+209
+00:12:50,442 --> 00:12:54,442
+net
+
+210
+00:12:54,442 --> 00:12:58,442
+park
+
+211
+00:12:58,442 --> 00:13:02,442
+pool
+
+212
+00:13:02,442 --> 00:13:06,442
+prize
+
+213
+00:13:06,442 --> 00:13:10,442
+race
+
+214
+00:13:07,791 --> 00:13:14,791
+Unit 3. Sports and Games
+
+215
+00:13:14,791 --> 00:13:17,791
+Activity
+
+216
+00:13:17,791 --> 00:13:22,791
+An activity is something you do because you enjoy it.
+
+217
+00:13:22,791 --> 00:13:26,791
+Walking in the mountains is their favorite activity.
+
+218
+00:13:26,791 --> 00:13:28,791
+Coach
+
+219
+00:13:28,791 --> 00:13:33,791
+A coach is someone who trains a person or team in a sport.
+
+220
+00:13:33,791 --> 00:13:37,791
+My dad is the coach of our soccer team.
+
+221
+00:13:37,791 --> 00:13:39,791
+Final
+
+222
+00:13:39,791 --> 00:13:44,791
+If something is final, it comes at the end or is the last.
+
+223
+00:13:44,791 --> 00:13:48,791
+The final score was 0 to 0.
+
+224
+00:13:48,791 --> 00:13:50,791
+Meter
+
+225
+00:13:50,791 --> 00:13:55,791
+A meter is a unit of length equal to 100 centimeters.
+
+226
+00:13:55,791 --> 00:13:59,791
+He is almost 2 meters tall.
+
+227
+00:13:59,791 --> 00:14:01,791
+Move
+
+228
+00:14:01,791 --> 00:14:06,791
+To move is to change from one place or position to another.
+
+229
+00:14:06,791 --> 00:14:11,791
+When you exercise, you move your body to become fit.
+
+230
+00:14:11,791 --> 00:14:13,791
+Net
+
+231
+00:14:13,791 --> 00:14:18,791
+A net is the thing that you must hit the ball over in games such as tennis.
+
+232
+00:14:18,791 --> 00:14:21,791
+The ball didn't go over the net.
+
+233
+00:14:21,791 --> 00:14:23,791
+Park
+
+234
+00:14:23,791 --> 00:14:31,791
+A park is a large open area with grass and trees where people can walk, play games and have fun.
+
+235
+00:14:31,791 --> 00:14:35,791
+They often play sports at the park.
+
+236
+00:14:35,791 --> 00:14:37,791
+Pool
+
+237
+00:14:37,791 --> 00:14:42,791
+A pool is an area of water that is made for people to swim in.
+
+238
+00:14:42,791 --> 00:14:45,791
+He's having fun in the pool.
+
+239
+00:14:45,791 --> 00:14:47,791
+Prize
+
+240
+00:14:47,791 --> 00:14:53,791
+A prize is something that is given to a person who wins a race, game or competition.
+
+241
+00:14:53,791 --> 00:14:57,791
+He got a prize for winning the game.
+
+242
+00:14:57,791 --> 00:14:59,791
+Race
+
+243
+00:14:59,791 --> 00:15:03,791
+A race is a competition to see who is the fastest.
+
+244
+00:15:03,791 --> 00:15:06,791
+They are going to start the race.
+
+245
+00:15:07,105 --> 00:15:10,105
+skate
+
+246
+00:15:10,105 --> 00:15:12,105
+skate
+
+247
+00:15:12,105 --> 00:15:16,105
+sled
+
+248
+00:15:16,105 --> 00:15:20,105
+snowball
+
+249
+00:15:20,105 --> 00:15:24,105
+snowboard
+
+250
+00:15:24,105 --> 00:15:28,105
+snowman
+
+251
+00:15:28,105 --> 00:15:32,105
+swing
+
+252
+00:15:32,105 --> 00:15:34,105
+team
+
+253
+00:15:34,105 --> 00:15:38,105
+touch
+
+254
+00:15:38,105 --> 00:15:41,105
+win
+
+255
+00:15:41,105 --> 00:15:45,105
+winner
+
+256
+00:15:45,417 --> 00:15:47,417
+Skate
+
+257
+00:15:47,417 --> 00:15:53,417
+A skate is a boot with a steel blade that you wear to move on ice.
+
+258
+00:15:53,417 --> 00:15:56,417
+She's putting on her skates.
+
+259
+00:15:56,417 --> 00:15:58,417
+Sled
+
+260
+00:15:58,417 --> 00:16:02,417
+A sled is a small vehicle for moving on snow.
+
+261
+00:16:02,417 --> 00:16:06,417
+Their mom is pulling them on a sled.
+
+262
+00:16:06,417 --> 00:16:08,417
+Snowball
+
+263
+00:16:08,417 --> 00:16:12,417
+A snowball is a ball of snow that someone makes.
+
+264
+00:16:12,417 --> 00:16:16,417
+She is going to throw a snowball.
+
+265
+00:16:16,417 --> 00:16:18,417
+Snowboard
+
+266
+00:16:18,417 --> 00:16:22,417
+A snowboard is a flat board for riding on snow.
+
+267
+00:16:22,417 --> 00:16:26,417
+He can go fast on his snowboard.
+
+268
+00:16:26,417 --> 00:16:28,417
+Snowman
+
+269
+00:16:28,417 --> 00:16:33,417
+A snowman is a figure made of snow that looks like a person.
+
+270
+00:16:33,417 --> 00:16:36,417
+They are building a snowman together.
+
+271
+00:16:36,417 --> 00:16:38,417
+Swing
+
+272
+00:16:38,417 --> 00:16:41,417
+A swing is a chair hanging on two ropes.
+
+273
+00:16:41,417 --> 00:16:45,417
+The little girl is enjoying the swing.
+
+274
+00:16:45,417 --> 00:16:47,417
+Team
+
+275
+00:16:47,417 --> 00:16:53,417
+A team is a group of people who play a sport or game together against another group.
+
+276
+00:16:53,417 --> 00:16:56,417
+We're on a baseball team.
+
+277
+00:16:56,417 --> 00:16:58,417
+Touch
+
+278
+00:16:58,417 --> 00:17:01,417
+To touch something is to put your hand on it.
+
+279
+00:17:01,417 --> 00:17:04,417
+Please don't touch the window.
+
+280
+00:17:04,417 --> 00:17:06,417
+Win
+
+281
+00:17:06,417 --> 00:17:12,417
+To win a race or game is to finish first or get the most points.
+
+282
+00:17:12,417 --> 00:17:15,417
+She is going to win the race.
+
+283
+00:17:15,417 --> 00:17:17,417
+Winner
+
+284
+00:17:17,417 --> 00:17:21,417
+A winner is a person who wins a game or race.
+
+285
+00:17:21,417 --> 00:17:24,417
+The winner gets a gold medal.
+
+286
+00:17:24,533 --> 00:17:28,533
+Winter Festival
+
+287
+00:17:28,533 --> 00:17:32,533
+You are invited to this year's Winter Festival.
+
+288
+00:17:32,533 --> 00:17:36,533
+Come and enjoy free activities for the whole family.
+
+289
+00:17:36,533 --> 00:17:40,533
+When? January 5th to 7th.
+
+290
+00:17:40,533 --> 00:17:44,533
+Where? Grand Park. From 1230 to 130.
+
+291
+00:17:44,533 --> 00:17:48,533
+Snowman Contest
+
+292
+00:17:48,533 --> 00:17:52,533
+Make a snowman in teams of 2 to 5.
+
+293
+00:17:52,533 --> 00:17:56,533
+Best snowmen win. The first prize winner gets $50.
+
+294
+00:17:56,533 --> 00:18:00,533
+The second prize winner gets $25.
+
+295
+00:18:00,533 --> 00:18:04,533
+And the third prize winner gets free hot chocolate.
+
+296
+00:18:04,533 --> 00:18:08,533
+From 2 to 3.
+
+297
+00:18:08,533 --> 00:18:12,533
+Sledding for all ages.
+
+298
+00:18:12,533 --> 00:18:16,533
+Come to Rosewood Hill on the north side of the park. It's only 30 meters high.
+
+299
+00:18:16,533 --> 00:18:20,533
+But it's long. Great for sledding.
+
+300
+00:18:20,533 --> 00:18:24,533
+If you don't have a sled, you can borrow one from us.
+
+301
+00:18:24,533 --> 00:18:28,533
+The hour ends with a race and the winner gets a new sled.
+
+302
+00:18:28,533 --> 00:18:32,533
+From 3 to 4.
+
+303
+00:18:32,533 --> 00:18:36,533
+Snowboarding Lesson
+
+304
+00:18:36,533 --> 00:18:40,533
+Bring your snowboard to Rosewood Hill and get a free lesson.
+
+305
+00:18:40,533 --> 00:18:44,533
+Mikey Aaron, a pro snowboarder, will be your coach for one hour.
+
+306
+00:18:44,533 --> 00:18:48,533
+All day. Ice skating.
+
+307
+00:18:48,533 --> 00:18:52,533
+January to March. Our swimming pool is open for ice skating.
+
+308
+00:18:52,533 --> 00:18:56,533
+We hope to see you there.
+
+309
+00:18:55,178 --> 00:19:03,178
+Unit 4. Sports and Games
+
+310
+00:19:03,178 --> 00:19:07,178
+chess
+
+311
+00:19:07,178 --> 00:19:11,178
+climbing
+
+312
+00:19:11,178 --> 00:19:15,178
+field
+
+313
+00:19:15,178 --> 00:19:19,178
+fishing
+
+314
+00:19:19,178 --> 00:19:23,178
+game
+
+315
+00:19:23,178 --> 00:19:27,178
+goal
+
+316
+00:19:27,178 --> 00:19:31,178
+golf
+
+317
+00:19:31,178 --> 00:19:35,178
+hit
+
+318
+00:19:35,178 --> 00:19:39,178
+play
+
+319
+00:19:39,178 --> 00:19:43,178
+player
+
+320
+00:19:41,048 --> 00:19:48,048
+Unit 4. Sports and Games
+
+321
+00:19:49,048 --> 00:19:51,048
+chess
+
+322
+00:19:51,048 --> 00:19:57,048
+chess is a game that two people play by moving pieces around a board.
+
+323
+00:19:57,048 --> 00:20:00,048
+He's learning to play chess.
+
+324
+00:20:00,048 --> 00:20:02,048
+climbing
+
+325
+00:20:02,048 --> 00:20:09,048
+climbing is an activity or sport where a person goes up a large rock or mountain.
+
+326
+00:20:09,048 --> 00:20:13,048
+climbing is her favorite sport.
+
+327
+00:20:13,048 --> 00:20:15,048
+field
+
+328
+00:20:15,048 --> 00:20:20,048
+a field is an area of ground where some sports are played.
+
+329
+00:20:20,048 --> 00:20:23,048
+they're practicing on the soccer field.
+
+330
+00:20:23,048 --> 00:20:25,048
+fishing
+
+331
+00:20:25,048 --> 00:20:29,048
+fishing is the sport of catching fish.
+
+332
+00:20:29,048 --> 00:20:33,048
+the man and his son love fishing together.
+
+333
+00:20:33,048 --> 00:20:35,048
+game
+
+334
+00:20:35,048 --> 00:20:40,048
+a game is an activity or sport that people play according to rules.
+
+335
+00:20:40,048 --> 00:20:44,048
+a group of friends is trying a new game.
+
+336
+00:20:44,048 --> 00:20:46,048
+goal
+
+337
+00:20:46,048 --> 00:20:50,048
+a goal is a point scored in sports such as soccer.
+
+338
+00:20:50,048 --> 00:20:54,048
+he kicks the ball and scores a goal.
+
+339
+00:20:54,048 --> 00:20:56,048
+golf
+
+340
+00:20:56,048 --> 00:21:02,048
+golf is a sport where you use a small club to hit a ball into a hole.
+
+341
+00:21:02,048 --> 00:21:05,048
+he plays golf every weekend.
+
+342
+00:21:05,048 --> 00:21:07,048
+hit
+
+343
+00:21:07,048 --> 00:21:14,048
+to hit something is to strike it quickly and with force with your hand, a bat, or a racket.
+
+344
+00:21:14,048 --> 00:21:17,048
+he can hit the ball hard.
+
+345
+00:21:17,048 --> 00:21:19,048
+play
+
+346
+00:21:19,048 --> 00:21:23,048
+to play is to take part in a sport or game.
+
+347
+00:21:23,048 --> 00:21:26,048
+they play a lot of video games.
+
+348
+00:21:26,048 --> 00:21:28,048
+player
+
+349
+00:21:28,048 --> 00:21:33,048
+a player is someone who takes part in a sport or game.
+
+350
+00:21:33,048 --> 00:21:37,048
+she's the best player on the team.
+
+351
+00:21:36,714 --> 00:21:40,714
+puzzle
+
+352
+00:21:40,714 --> 00:21:44,714
+racket
+
+353
+00:21:44,714 --> 00:21:47,714
+runner
+
+354
+00:21:47,714 --> 00:21:51,714
+running
+
+355
+00:21:51,714 --> 00:21:55,714
+sailing
+
+356
+00:21:55,714 --> 00:21:59,714
+skateboard
+
+357
+00:21:59,714 --> 00:22:03,714
+soccer
+
+358
+00:22:03,714 --> 00:22:07,714
+surfing
+
+359
+00:22:07,714 --> 00:22:11,714
+tennis
+
+360
+00:22:11,714 --> 00:22:15,714
+volleyball
+
+361
+00:22:16,381 --> 00:22:18,381
+Puzzle
+
+362
+00:22:18,381 --> 00:22:24,381
+A puzzle is a game or toy with pieces that you have to fit together.
+
+363
+00:22:24,381 --> 00:22:28,381
+This is the last piece of the puzzle.
+
+364
+00:22:28,381 --> 00:22:30,381
+Racket
+
+365
+00:22:30,381 --> 00:22:35,381
+A racket is a type of bat with strings used to hit a ball.
+
+366
+00:22:35,381 --> 00:22:38,381
+She loves her new racket.
+
+367
+00:22:38,381 --> 00:22:40,381
+Runner
+
+368
+00:22:40,381 --> 00:22:44,381
+A runner is someone who runs for sports or for fun.
+
+369
+00:22:44,381 --> 00:22:48,381
+Every runner in the race has a number.
+
+370
+00:22:48,381 --> 00:22:50,381
+Running
+
+371
+00:22:50,381 --> 00:22:56,381
+Running is a sport of moving on your feet at a speed faster than walking.
+
+372
+00:22:56,381 --> 00:22:59,381
+Running keeps them healthy and fit.
+
+373
+00:22:59,381 --> 00:23:01,381
+Sailing
+
+374
+00:23:01,381 --> 00:23:06,381
+Sailing is the sport or activity of traveling in a boat with sails.
+
+375
+00:23:06,381 --> 00:23:11,381
+Sailing is a good way to enjoy the ocean.
+
+376
+00:23:11,381 --> 00:23:13,381
+Skateboard
+
+377
+00:23:13,381 --> 00:23:17,381
+A skateboard is a short board with wheels on it.
+
+378
+00:23:17,381 --> 00:23:20,381
+It's fun to watch him on a skateboard.
+
+379
+00:23:20,381 --> 00:23:22,381
+Soccer
+
+380
+00:23:22,381 --> 00:23:28,381
+Soccer is a sport played by two teams who try to kick a ball to score goals.
+
+381
+00:23:28,381 --> 00:23:32,381
+Kids all over the world play soccer.
+
+382
+00:23:32,381 --> 00:23:34,381
+Surfing
+
+383
+00:23:34,381 --> 00:23:40,381
+Surfing is the sport of riding on waves in the ocean on a special board.
+
+384
+00:23:40,381 --> 00:23:43,381
+Surfing is his favorite summer sport.
+
+385
+00:23:43,381 --> 00:23:45,381
+Tennis
+
+386
+00:23:45,381 --> 00:23:51,381
+Tennis is a sport in which people hit a small ball back and forth over a net.
+
+387
+00:23:51,381 --> 00:23:55,381
+He's teaching his daughter to play tennis.
+
+388
+00:23:55,381 --> 00:23:57,381
+Volleyball
+
+389
+00:23:57,381 --> 00:24:03,381
+Volleyball is a sport in which two teams hit a ball over a high net.
+
+390
+00:24:03,381 --> 00:24:07,381
+People play volleyball on the beach.
+
+391
+00:24:07,172 --> 00:24:12,172
+The Olympic Games
+
+392
+00:24:12,172 --> 00:24:16,172
+774 BCE
+
+393
+00:24:16,172 --> 00:24:21,172
+The Olympic Games start in Greece. They happen every four years.
+
+394
+00:24:21,172 --> 00:24:26,172
+But these Olympics only have running, boxing, and a few other sports.
+
+395
+00:24:26,172 --> 00:24:28,172
+Only men can join.
+
+396
+00:24:28,172 --> 00:24:32,172
+393 CE
+
+397
+00:24:32,172 --> 00:24:36,172
+The last of the old Olympic Games happened.
+
+398
+00:24:36,172 --> 00:24:38,172
+1896
+
+399
+00:24:38,172 --> 00:24:41,172
+The Olympic Games start again.
+
+400
+00:24:41,172 --> 00:24:45,172
+The idea comes from a French man named Pierre de Coubertin.
+
+401
+00:24:45,172 --> 00:24:49,172
+He wanted to bring people from all countries together.
+
+402
+00:24:49,172 --> 00:24:56,172
+The 1896 Olympics have swimming, tennis, running and many other sports.
+
+403
+00:24:56,172 --> 00:24:58,172
+1900
+
+404
+00:24:58,172 --> 00:25:03,172
+The first Olympic Games with both men and women happened in Paris.
+
+405
+00:25:03,172 --> 00:25:08,172
+Women only play a few sports such as golf, tennis and sailing.
+
+406
+00:25:08,172 --> 00:25:11,172
+Soccer becomes the first team sport.
+
+407
+00:25:11,172 --> 00:25:14,172
+1924
+
+408
+00:25:14,172 --> 00:25:17,172
+The first Winter Olympics happen.
+
+409
+00:25:17,172 --> 00:25:21,172
+Two of the big sports are skating and ice hockey.
+
+410
+00:25:21,172 --> 00:25:24,172
+Skating is the only winter sport for women.
+
+411
+00:25:24,172 --> 00:25:27,172
+1964
+
+412
+00:25:27,172 --> 00:25:30,172
+Volleyball becomes part of the Olympics.
+
+413
+00:25:30,172 --> 00:25:35,172
+It's the first Olympic Games in Asia, Tokyo, Japan.
+
+414
+00:25:35,172 --> 00:25:38,172
+2020
+
+415
+00:25:38,172 --> 00:25:42,172
+Surfing, climbing and skateboarding become Olympic sports.
+
+416
+00:25:42,172 --> 00:25:46,172
+They are now women players in most Olympic sports.
+
+417
+00:25:46,172 --> 00:25:49,172
+2000 in the future.
+
+418
+00:25:49,172 --> 00:25:53,172
+Some people want fishing and chess to be in the Olympics.
+
+419
+00:25:53,172 --> 00:25:55,172
+Maybe someday.
+
+420
+00:25:55,410 --> 00:26:02,410
+Unit 5. Homes
+
+421
+00:26:02,410 --> 00:26:07,410
+backyard
+
+422
+00:26:07,410 --> 00:26:11,410
+basement
+
+423
+00:26:11,410 --> 00:26:15,410
+bathtub
+
+424
+00:26:15,410 --> 00:26:19,410
+blanket
+
+425
+00:26:19,410 --> 00:26:23,410
+ceiling
+
+426
+00:26:23,410 --> 00:26:27,410
+couch
+
+427
+00:26:27,410 --> 00:26:30,410
+cupboard
+
+428
+00:26:30,410 --> 00:26:33,410
+cushion
+
+429
+00:26:33,410 --> 00:26:38,410
+downstairs
+
+430
+00:26:38,410 --> 00:26:42,410
+drawer
+
+431
+00:26:42,244 --> 00:26:49,244
+Unit 5. Homes
+
+432
+00:26:49,244 --> 00:26:52,244
+Backyard
+
+433
+00:26:52,244 --> 00:26:57,244
+A backyard is the area behind a house, usually with grass.
+
+434
+00:26:57,244 --> 00:27:00,244
+They're playing in the backyard.
+
+435
+00:27:00,244 --> 00:27:02,244
+Basement
+
+436
+00:27:02,244 --> 00:27:07,244
+A basement is a room or area in a building that is under the ground.
+
+437
+00:27:07,244 --> 00:27:10,244
+There is nothing in the basement.
+
+438
+00:27:11,244 --> 00:27:13,244
+Bath tub
+
+439
+00:27:13,244 --> 00:27:19,244
+A bathtub is a large container that you sit or lie in to wash your body.
+
+440
+00:27:19,244 --> 00:27:22,244
+The bathtub is very clean.
+
+441
+00:27:22,244 --> 00:27:24,244
+Blanket
+
+442
+00:27:24,244 --> 00:27:28,244
+A blanket is a thick warm cover that you sleep under.
+
+443
+00:27:28,244 --> 00:27:32,244
+The dog likes sleeping under the blanket.
+
+444
+00:27:32,244 --> 00:27:34,244
+Ceiling
+
+445
+00:27:34,244 --> 00:27:39,244
+A ceiling is the part of a room that you see when you look above you.
+
+446
+00:27:39,244 --> 00:27:42,244
+He's painting the ceiling.
+
+447
+00:27:42,244 --> 00:27:44,244
+Couch
+
+448
+00:27:44,244 --> 00:27:49,244
+A couch is a piece of furniture on which two or more people can sit.
+
+449
+00:27:49,244 --> 00:27:53,244
+The whole family can fit on the couch.
+
+450
+00:27:53,244 --> 00:27:55,244
+Cupboard
+
+451
+00:27:55,244 --> 00:28:00,244
+A cupboard is a piece of furniture with doors used for storing things.
+
+452
+00:28:00,244 --> 00:28:04,244
+She's looking for something in the cupboard.
+
+453
+00:28:04,244 --> 00:28:06,244
+Cushion
+
+454
+00:28:06,244 --> 00:28:13,244
+Cushion is a soft cloth bag filled with soft material and is used for sitting or leaning on.
+
+455
+00:28:13,244 --> 00:28:16,244
+This couch has three cushions.
+
+456
+00:28:16,244 --> 00:28:19,244
+Downstairs
+
+457
+00:28:19,244 --> 00:28:24,244
+To go downstairs is to go to a lower level of a building.
+
+458
+00:28:24,244 --> 00:28:27,244
+The kitchen is downstairs.
+
+459
+00:28:27,244 --> 00:28:29,244
+Drawer
+
+460
+00:28:29,244 --> 00:28:35,244
+A drawer is a box that slides into and out of a piece of furniture.
+
+461
+00:28:35,244 --> 00:28:38,244
+The spoons are in this drawer.
+
+462
+00:28:38,249 --> 00:28:42,249
+garage
+
+463
+00:28:42,249 --> 00:28:46,249
+hall
+
+464
+00:28:46,249 --> 00:28:50,249
+living room
+
+465
+00:28:50,249 --> 00:28:54,249
+napkin
+
+466
+00:28:54,249 --> 00:28:58,249
+roof
+
+467
+00:28:58,249 --> 00:29:02,249
+sink
+
+468
+00:29:02,249 --> 00:29:06,249
+tile
+
+469
+00:29:06,249 --> 00:29:10,249
+toilet
+
+470
+00:29:10,249 --> 00:29:14,249
+toothbrush
+
+471
+00:29:14,249 --> 00:29:18,249
+upstairs
+
+472
+00:29:19,505 --> 00:29:21,505
+garage
+
+473
+00:29:21,505 --> 00:29:25,505
+A garage is a building for keeping a car in.
+
+474
+00:29:25,505 --> 00:29:28,505
+He's closing the garage door.
+
+475
+00:29:28,505 --> 00:29:30,505
+hall
+
+476
+00:29:30,505 --> 00:29:36,505
+A hall is a narrow passage in a building that leads from room to room.
+
+477
+00:29:36,505 --> 00:29:39,505
+My room is at the end of the hall.
+
+478
+00:29:39,505 --> 00:29:41,505
+living room
+
+479
+00:29:41,505 --> 00:29:47,505
+A living room is a room in a house where people sit to relax.
+
+480
+00:29:47,505 --> 00:29:51,505
+They're relaxing in the living room.
+
+481
+00:29:51,505 --> 00:29:53,505
+napkin
+
+482
+00:29:53,505 --> 00:29:59,505
+A napkin is a piece of cloth or paper for wiping a person's hands and mouth.
+
+483
+00:29:59,505 --> 00:30:03,505
+Put the knife and fork on the napkin.
+
+484
+00:30:03,505 --> 00:30:05,505
+roof
+
+485
+00:30:05,505 --> 00:30:09,505
+A roof is a surface that covers the top of a building.
+
+486
+00:30:09,505 --> 00:30:12,505
+He needs to fix the roof.
+
+487
+00:30:12,505 --> 00:30:14,505
+sink
+
+488
+00:30:14,505 --> 00:30:23,505
+A sink is a bowl that is attached to the wall in a kitchen or bathroom and used for washing dishes or hands, etc.
+
+489
+00:30:23,505 --> 00:30:26,505
+She washes her hands at the sink.
+
+490
+00:30:26,505 --> 00:30:28,505
+tile
+
+491
+00:30:28,505 --> 00:30:35,505
+A tile is one of the flat pieces that are used to cover roofs, floors or walls.
+
+492
+00:30:35,505 --> 00:30:38,505
+The bathroom has wall tiles.
+
+493
+00:30:38,505 --> 00:30:40,505
+toilet
+
+494
+00:30:40,505 --> 00:30:45,505
+A toilet is a bowl in the bathroom where people leave human waste.
+
+495
+00:30:45,505 --> 00:30:49,505
+The toilet is right next to the shower.
+
+496
+00:30:49,505 --> 00:30:51,505
+toothbrush
+
+497
+00:30:51,505 --> 00:30:56,505
+A toothbrush is a small brush that you use for cleaning your teeth.
+
+498
+00:30:56,505 --> 00:31:00,505
+They keep their toothbrushes in a glass.
+
+499
+00:31:00,505 --> 00:31:02,505
+upstairs
+
+500
+00:31:02,505 --> 00:31:07,505
+To go upstairs is to go to an upper level in a building.
+
+501
+00:31:07,505 --> 00:31:10,505
+She's running upstairs.
+
+502
+00:31:10,662 --> 00:31:14,662
+Where's my phone?
+
+503
+00:31:14,662 --> 00:31:18,662
+Have you seen my phone, dad?
+
+504
+00:31:18,662 --> 00:31:20,662
+Sorry, I haven't.
+
+505
+00:31:20,662 --> 00:31:24,662
+I've looked everywhere and I'm late for school.
+
+506
+00:31:24,662 --> 00:31:30,662
+You're always losing your phone. You should keep it in your bag.
+
+507
+00:31:30,662 --> 00:31:34,662
+I try to do that, but sometimes I forget.
+
+508
+00:31:34,662 --> 00:31:38,662
+Did you look under the blanket and the cushions on the couch?
+
+509
+00:31:38,662 --> 00:31:41,662
+That's where it was the last time.
+
+510
+00:31:41,662 --> 00:31:48,662
+I did and it's not there or anywhere in the living room. I checked all the furniture.
+
+511
+00:31:48,662 --> 00:31:54,662
+What about the bathroom upstairs? I remember you left your phone next to the bathtub once
+
+512
+00:31:54,662 --> 00:31:58,662
+and another time I found it in the sink.
+
+513
+00:31:58,662 --> 00:32:01,662
+I looked there too.
+
+514
+00:32:01,662 --> 00:32:07,662
+Hmm, didn't you put it in a kitchen drawer once? It might be there.
+
+515
+00:32:07,662 --> 00:32:14,662
+I already checked all the drawers and cupboards. I even looked in the garage and the backyard.
+
+516
+00:32:14,662 --> 00:32:19,662
+Have you been downstairs this morning? It might be in the basement.
+
+517
+00:32:19,662 --> 00:32:23,662
+No, I haven't been downstairs all morning.
+
+518
+00:32:23,662 --> 00:32:29,662
+Well, I'll call your phone right now and maybe we'll be able to hear it.
+
+519
+00:32:29,662 --> 00:32:31,662
+Thanks.
+
+520
+00:32:31,662 --> 00:32:35,662
+Um, Sadie, I think your bag's ringing.
+
+521
+00:32:35,662 --> 00:32:37,662
+Thank you.
+
+522
+00:32:35,678 --> 00:32:42,678
+unit six homes
+
+523
+00:32:43,678 --> 00:32:47,678
+bedding
+
+524
+00:32:47,678 --> 00:32:51,678
+bedroom
+
+525
+00:32:51,678 --> 00:32:54,678
+build
+
+526
+00:32:54,678 --> 00:32:58,678
+carpet
+
+527
+00:32:58,678 --> 00:33:02,678
+cleaner
+
+528
+00:33:02,678 --> 00:33:06,678
+curtain
+
+529
+00:33:06,678 --> 00:33:09,678
+dresser
+
+530
+00:33:09,678 --> 00:33:13,678
+floor
+
+531
+00:33:13,678 --> 00:33:17,678
+furniture
+
+532
+00:33:17,678 --> 00:33:21,678
+live
+
+533
+00:33:21,392 --> 00:33:28,392
+Unit 6. Homes
+
+534
+00:33:28,392 --> 00:33:31,392
+Bedding
+
+535
+00:33:31,392 --> 00:33:35,392
+Bedding is the sheets and blankets that you put on a bed.
+
+536
+00:33:35,392 --> 00:33:40,392
+The bedding is all white. Bedroom
+
+537
+00:33:40,392 --> 00:33:44,392
+A bedroom is a room for sleeping in.
+
+538
+00:33:44,392 --> 00:33:48,392
+She keeps her bedroom very clean.
+
+539
+00:33:48,392 --> 00:33:50,392
+Build
+
+540
+00:33:50,392 --> 00:33:55,392
+To build is to make something by putting materials and parts together.
+
+541
+00:33:55,392 --> 00:33:58,392
+He knows how to build a house.
+
+542
+00:33:58,392 --> 00:34:00,392
+Carpet
+
+543
+00:34:00,392 --> 00:34:05,392
+A carpet is a covering for floors made of a thick material.
+
+544
+00:34:05,392 --> 00:34:08,392
+The carpet needs cleaning.
+
+545
+00:34:08,392 --> 00:34:10,392
+Cleaner
+
+546
+00:34:10,392 --> 00:34:15,392
+A cleaner is a product, often a liquid, used for cleaning.
+
+547
+00:34:15,392 --> 00:34:19,392
+He's using glass cleaner on the window.
+
+548
+00:34:19,392 --> 00:34:21,392
+Curtain
+
+549
+00:34:21,392 --> 00:34:26,392
+A curtain is a piece of cloth that hangs down over a window to cover it.
+
+550
+00:34:26,392 --> 00:34:30,392
+She opens the curtains in the morning.
+
+551
+00:34:30,392 --> 00:34:32,392
+Dresser
+
+552
+00:34:32,392 --> 00:34:37,392
+A dresser is a large piece of furniture with drawers for storing clothes.
+
+553
+00:34:37,392 --> 00:34:41,392
+This dresser has four drawers.
+
+554
+00:34:41,392 --> 00:34:43,392
+Floor
+
+555
+00:34:43,392 --> 00:34:47,392
+A flat surface that you stand on inside a building.
+
+556
+00:34:47,392 --> 00:34:51,392
+This room has a pretty tile floor.
+
+557
+00:34:51,392 --> 00:34:53,392
+Furniture
+
+558
+00:34:53,392 --> 00:35:00,392
+The furniture refers to the large objects in a room, such as chairs, tables and beds.
+
+559
+00:35:00,392 --> 00:35:03,392
+They're shopping for new furniture.
+
+560
+00:35:03,392 --> 00:35:05,392
+Live
+
+561
+00:35:05,392 --> 00:35:09,392
+To live somewhere is to have a home in that place.
+
+562
+00:35:09,392 --> 00:35:12,392
+They live in a new apartment now.
+
+563
+00:35:12,913 --> 00:35:16,913
+mat
+
+564
+00:35:16,913 --> 00:35:20,913
+mattress
+
+565
+00:35:20,913 --> 00:35:23,913
+pillow
+
+566
+00:35:23,913 --> 00:35:27,913
+seat
+
+567
+00:35:27,913 --> 00:35:30,913
+shelf
+
+568
+00:35:30,913 --> 00:35:34,913
+stair
+
+569
+00:35:34,913 --> 00:35:37,913
+tool
+
+570
+00:35:37,913 --> 00:35:41,913
+wall
+
+571
+00:35:41,913 --> 00:35:45,913
+wallpaper
+
+572
+00:35:45,913 --> 00:35:49,913
+wood
+
+573
+00:35:50,000 --> 00:35:52,000
+mat
+
+574
+00:35:52,000 --> 00:35:58,000
+A mat is a piece of thick, rough material that covers part of a floor.
+
+575
+00:35:58,000 --> 00:36:01,000
+There's a mat in front of the door.
+
+576
+00:36:01,000 --> 00:36:03,000
+mattress
+
+577
+00:36:03,000 --> 00:36:07,000
+A mattress is the soft part of a bed that you lie on.
+
+578
+00:36:07,000 --> 00:36:11,000
+She's buying a new mattress.
+
+579
+00:36:11,000 --> 00:36:13,000
+pillow
+
+580
+00:36:13,000 --> 00:36:18,000
+A pillow is a soft, filled cloth bag that you put your head on to sleep.
+
+581
+00:36:18,000 --> 00:36:21,000
+There are lots of pillows on the bed.
+
+582
+00:36:21,000 --> 00:36:23,000
+seat
+
+583
+00:36:23,000 --> 00:36:26,000
+A seat is a place where you can sit.
+
+584
+00:36:26,000 --> 00:36:29,000
+All the seats are empty.
+
+585
+00:36:29,000 --> 00:36:31,000
+shelf
+
+586
+00:36:31,000 --> 00:36:38,000
+A shelf is a flat, narrow board used to put things on, often attached to a wall.
+
+587
+00:36:38,000 --> 00:36:41,000
+I keep my books on that shelf.
+
+588
+00:36:41,000 --> 00:36:43,000
+stair
+
+589
+00:36:43,000 --> 00:36:48,000
+A stair is a step in a set of stairs from one level to another.
+
+590
+00:36:48,000 --> 00:36:52,000
+The baby can't climb the stairs.
+
+591
+00:36:52,000 --> 00:36:54,000
+tool
+
+592
+00:36:54,000 --> 00:36:59,000
+A tool is something that you hold and use to do a particular job.
+
+593
+00:36:59,000 --> 00:37:03,000
+He hangs his tools up when he's done with them.
+
+594
+00:37:03,000 --> 00:37:05,000
+wall
+
+595
+00:37:05,000 --> 00:37:09,000
+A wall is one of the upright sides of a room or building.
+
+596
+00:37:09,000 --> 00:37:12,000
+The walls are painted blue.
+
+597
+00:37:12,000 --> 00:37:14,000
+wallpaper
+
+598
+00:37:14,000 --> 00:37:19,000
+Wallpaper is paper that you stick onto the walls of a room.
+
+599
+00:37:19,000 --> 00:37:22,000
+He's putting up new wallpaper.
+
+600
+00:37:22,000 --> 00:37:24,000
+wood
+
+601
+00:37:24,000 --> 00:37:28,000
+Wood is the hard material that trees are made of.
+
+602
+00:37:28,000 --> 00:37:32,000
+The house has beautiful wood floors.
+
+603
+00:37:32,748 --> 00:37:34,748
+One bedroom apartment for rent.
+
+604
+00:37:37,748 --> 00:37:40,748
+Are you a student looking for a place to live this summer?
+
+605
+00:37:40,748 --> 00:37:42,748
+I have the place for you.
+
+606
+00:37:42,748 --> 00:37:45,748
+I'm studying in Spain from June to August,
+
+607
+00:37:45,748 --> 00:37:48,748
+and I need someone to rent my apartment.
+
+608
+00:37:48,748 --> 00:37:52,748
+The building is in a pretty part of town near the university.
+
+609
+00:37:52,748 --> 00:37:57,748
+It was built only three years ago, so everything is new.
+
+610
+00:37:57,748 --> 00:38:00,748
+The living room has a beautiful wood floor.
+
+611
+00:38:00,748 --> 00:38:06,748
+The furniture includes a couch, chair, TV, shelves, and a coffee table.
+
+612
+00:38:06,748 --> 00:38:10,748
+The large bedroom with brand new carpet and a mattress.
+
+613
+00:38:10,748 --> 00:38:13,748
+Please bring your own pillows and bedding.
+
+614
+00:38:13,748 --> 00:38:19,748
+Furniture includes a dresser, desk, shelf, and desk chair.
+
+615
+00:38:19,748 --> 00:38:21,748
+The bathroom has a bathtub.
+
+616
+00:38:21,748 --> 00:38:26,748
+Bonus! The walls are thick, so you never hear the neighbors.
+
+617
+00:38:26,748 --> 00:38:30,748
+It's a great place to study. Dogs and cats are welcome.
+
+618
+00:38:30,748 --> 00:38:34,748
+The back stairs lead down to a shared backyard.
+
+619
+00:38:34,748 --> 00:38:38,748
+I'm only asking for $400 a month.
+
+620
+00:38:38,748 --> 00:38:50,748
+Please call 555-450-3898 or email rubyq at PSU.edu by May 15.
+
+621
+00:38:52,099 --> 00:38:59,099
+unit 7 buildings
+
+622
+00:39:00,099 --> 00:39:04,099
+address
+
+623
+00:39:04,099 --> 00:39:08,099
+building
+
+624
+00:39:08,099 --> 00:39:12,099
+cafe
+
+625
+00:39:12,099 --> 00:39:16,099
+cathedral
+
+626
+00:39:16,099 --> 00:39:20,099
+center
+
+627
+00:39:20,099 --> 00:39:24,099
+church
+
+628
+00:39:24,099 --> 00:39:28,099
+elevator
+
+629
+00:39:28,099 --> 00:39:32,099
+entrance
+
+630
+00:39:32,099 --> 00:39:36,099
+exit
+
+631
+00:39:36,099 --> 00:39:40,099
+gallery
+
+632
+00:39:39,141 --> 00:39:45,141
+Unit 7. Buildings.
+
+633
+00:39:45,141 --> 00:39:47,141
+Address.
+
+634
+00:39:47,141 --> 00:39:51,141
+An address is the exact location where a building is,
+
+635
+00:39:51,141 --> 00:39:56,141
+including the street name, building number, and town or city.
+
+636
+00:39:56,141 --> 00:40:01,141
+Our address is 14 Wall Street, New York City.
+
+637
+00:40:01,141 --> 00:40:03,141
+Building.
+
+638
+00:40:03,141 --> 00:40:09,141
+A building is a structure with walls and a roof, such as a house or school.
+
+639
+00:40:09,141 --> 00:40:13,141
+The city's tall buildings look pretty at night.
+
+640
+00:40:13,141 --> 00:40:15,141
+Café.
+
+641
+00:40:15,141 --> 00:40:21,141
+A café is a small restaurant where you can buy drinks and simple meals.
+
+642
+00:40:21,141 --> 00:40:25,141
+You can sit outside at this café.
+
+643
+00:40:25,141 --> 00:40:27,141
+Cathedral.
+
+644
+00:40:27,141 --> 00:40:31,141
+A cathedral is the main church of a particular area.
+
+645
+00:40:31,141 --> 00:40:35,141
+We saw a famous cathedral in Italy.
+
+646
+00:40:35,141 --> 00:40:37,141
+Center.
+
+647
+00:40:37,141 --> 00:40:41,141
+The center of something is its middle point or part.
+
+648
+00:40:41,141 --> 00:40:45,141
+This map shows the center of the city.
+
+649
+00:40:45,141 --> 00:40:47,141
+Church.
+
+650
+00:40:47,141 --> 00:40:51,141
+A church is a building where Christians go to worship.
+
+651
+00:40:51,141 --> 00:40:55,141
+The small town has one little church.
+
+652
+00:40:55,141 --> 00:40:57,141
+Elevator.
+
+653
+00:40:57,141 --> 00:41:03,141
+An elevator is a machine that carries people up and down in tall buildings.
+
+654
+00:41:03,141 --> 00:41:07,141
+He wants to take the elevator, not the stairs.
+
+655
+00:41:07,141 --> 00:41:09,141
+Entrance.
+
+656
+00:41:09,141 --> 00:41:15,141
+An entrance is a door or other opening that you use to enter a building or place.
+
+657
+00:41:15,141 --> 00:41:19,141
+Let's meet in front of the supermarket entrance.
+
+658
+00:41:19,141 --> 00:41:21,141
+Exit.
+
+659
+00:41:21,141 --> 00:41:27,141
+An exit is a door or space that you use to leave a building or place.
+
+660
+00:41:27,141 --> 00:41:31,141
+Follow the green signs to find the exit.
+
+661
+00:41:31,141 --> 00:41:33,141
+Gallery.
+
+662
+00:41:33,141 --> 00:41:39,141
+A gallery is a room or building where people can see paintings and other art.
+
+663
+00:41:39,141 --> 00:41:43,141
+Our class visited a gallery.
+
+664
+00:41:43,798 --> 00:41:47,798
+gate
+
+665
+00:41:47,798 --> 00:41:51,798
+guest house
+
+666
+00:41:51,798 --> 00:41:55,798
+hotel
+
+667
+00:41:55,798 --> 00:41:59,798
+library
+
+668
+00:41:59,798 --> 00:42:03,798
+museum
+
+669
+00:42:03,798 --> 00:42:07,798
+outside
+
+670
+00:42:07,798 --> 00:42:11,798
+restaurant
+
+671
+00:42:11,798 --> 00:42:15,798
+stadium
+
+672
+00:42:15,798 --> 00:42:19,798
+theater
+
+673
+00:42:19,798 --> 00:42:23,798
+villa
+
+674
+00:42:23,465 --> 00:42:26,465
+Gate
+
+675
+00:42:26,465 --> 00:42:32,465
+A gate is the part of a fence or outside wall that opens and closes like a door.
+
+676
+00:42:32,465 --> 00:42:36,465
+The gate is open, so we can go in.
+
+677
+00:42:36,465 --> 00:42:38,465
+Guesthouse
+
+678
+00:42:38,465 --> 00:42:45,465
+A guesthouse is a small house where guests pay to stay, like a small hotel.
+
+679
+00:42:45,465 --> 00:42:49,465
+A backpacker arrives at the guesthouse.
+
+680
+00:42:49,465 --> 00:42:51,465
+Hotel
+
+681
+00:42:51,465 --> 00:42:56,465
+A hotel is a large building where people pay to stay and eat meals.
+
+682
+00:42:56,465 --> 00:43:00,465
+We had a room at a nice hotel.
+
+683
+00:43:00,465 --> 00:43:02,465
+Library
+
+684
+00:43:02,465 --> 00:43:08,465
+A library is a room or building with a collection of books that you can read or borrow.
+
+685
+00:43:08,465 --> 00:43:12,465
+He's getting some books from the library.
+
+686
+00:43:12,465 --> 00:43:14,465
+Museum
+
+687
+00:43:14,465 --> 00:43:19,465
+A museum is a place showing art, science or history.
+
+688
+00:43:19,465 --> 00:43:23,465
+You can see dinosaur bones at the museum.
+
+689
+00:43:23,465 --> 00:43:25,465
+Outside
+
+690
+00:43:25,465 --> 00:43:30,465
+If something or someone is outside, they are not in a building.
+
+691
+00:43:30,465 --> 00:43:34,465
+They study outside when the weather is good.
+
+692
+00:43:34,465 --> 00:43:36,465
+Restaurant
+
+693
+00:43:36,465 --> 00:43:41,465
+A restaurant is a place where you can buy and eat a meal.
+
+694
+00:43:41,465 --> 00:43:44,465
+The restaurant isn't busy today.
+
+695
+00:43:44,465 --> 00:43:46,465
+Stadium
+
+696
+00:43:46,465 --> 00:43:51,465
+A stadium is a building for public events, especially sports.
+
+697
+00:43:51,465 --> 00:43:54,465
+This stadium is for soccer.
+
+698
+00:43:54,465 --> 00:43:56,465
+Theater
+
+699
+00:43:56,465 --> 00:44:03,465
+A theater is a building or place with a stage where people can watch plays and shows.
+
+700
+00:44:03,465 --> 00:44:06,465
+The theater has comfortable seats.
+
+701
+00:44:06,465 --> 00:44:08,465
+Villa
+
+702
+00:44:08,465 --> 00:44:14,465
+A villa is a large house where people stay when visiting a warm country.
+
+703
+00:44:14,465 --> 00:44:18,465
+They own a beautiful villa with a pool.
+
+704
+00:44:18,193 --> 00:44:23,193
+Go NYC. Group bus tours.
+
+705
+00:44:23,193 --> 00:44:30,193
+Phone 212-678-4532.
+
+706
+00:44:30,193 --> 00:44:34,193
+Address 40 Monroe Street,
+
+707
+00:44:34,193 --> 00:44:36,193
+9 a.m.
+
+708
+00:44:36,193 --> 00:44:38,193
+Hotel
+
+709
+00:44:38,193 --> 00:44:42,193
+We pick you up by the entrance of your hotel
+
+710
+00:44:42,193 --> 00:44:45,193
+from 9.30 to 10.30 a.m.
+
+711
+00:44:45,193 --> 00:44:48,193
+St. Patrick's Cathedral.
+
+712
+00:44:48,193 --> 00:44:51,193
+This beautiful church opened in 1879.
+
+713
+00:44:51,193 --> 00:44:55,193
+It is a big part of New York City's history.
+
+714
+00:44:55,193 --> 00:44:59,193
+From 10.30 to 11.30 a.m.
+
+715
+00:44:59,193 --> 00:45:01,193
+Empire State Building.
+
+716
+00:45:01,193 --> 00:45:03,193
+We'll visit the gift shop.
+
+717
+00:45:03,193 --> 00:45:07,193
+Then we'll take the elevator to the 102nd floor.
+
+718
+00:45:07,193 --> 00:45:13,193
+Look out on New York City from 1,050 feet above the busy streets below.
+
+719
+00:45:13,193 --> 00:45:16,193
+From 11.30 to 1.30 p.m.
+
+720
+00:45:16,193 --> 00:45:19,193
+Lunch and walk in Central Park.
+
+721
+00:45:19,193 --> 00:45:23,193
+This is a beautiful green space in the center of New York.
+
+722
+00:45:23,193 --> 00:45:28,193
+If the weather is good, we'll have lunch outside at a cafe.
+
+723
+00:45:28,193 --> 00:45:31,193
+From 1.30 to 4.30 p.m.
+
+724
+00:45:31,193 --> 00:45:33,193
+Museum Mile.
+
+725
+00:45:33,193 --> 00:45:37,193
+This part of Fifth Avenue has many famous museums,
+
+726
+00:45:37,193 --> 00:45:40,193
+including the Metropolitan Museum of Art.
+
+727
+00:45:40,193 --> 00:45:43,193
+Take your time and look around.
+
+728
+00:45:43,193 --> 00:45:46,193
+From 4.30 to 6.00 p.m.
+
+729
+00:45:46,193 --> 00:45:48,193
+Madison Square Garden.
+
+730
+00:45:48,193 --> 00:45:51,193
+It's both a stadium and a theater.
+
+731
+00:45:51,193 --> 00:45:54,193
+The NBA's New York Knicks play here.
+
+732
+00:45:54,193 --> 00:45:58,193
+You can also see concerts by world-famous singers.
+
+733
+00:45:58,193 --> 00:46:01,193
+From 6.00 to 7.30 p.m.
+
+734
+00:46:01,193 --> 00:46:04,193
+Dinner in Little Italy.
+
+735
+00:46:04,193 --> 00:46:08,193
+Here you'll find the best Italian restaurants in the U.S.
+
+736
+00:46:08,193 --> 00:46:11,193
+You'll love the pizza at Tobi's.
+
+737
+00:46:11,174 --> 00:46:18,174
+unit eight food
+
+738
+00:46:18,174 --> 00:46:22,174
+bacon
+
+739
+00:46:22,174 --> 00:46:26,174
+butter
+
+740
+00:46:26,174 --> 00:46:29,174
+chop
+
+741
+00:46:29,174 --> 00:46:33,174
+coffee
+
+742
+00:46:33,174 --> 00:46:36,174
+cup
+
+743
+00:46:36,174 --> 00:46:39,174
+eat
+
+744
+00:46:39,174 --> 00:46:43,174
+fork
+
+745
+00:46:43,174 --> 00:46:46,174
+have
+
+746
+00:46:46,174 --> 00:46:50,174
+honey
+
+747
+00:46:50,174 --> 00:46:54,174
+jam
+
+748
+00:46:54,177 --> 00:47:01,177
+Unit 8. Food
+
+749
+00:47:01,177 --> 00:47:04,177
+Bacon
+
+750
+00:47:04,177 --> 00:47:09,177
+Bacon is meat from a pig cut into long, thin slices.
+
+751
+00:47:09,177 --> 00:47:12,177
+The bacon looks ready.
+
+752
+00:47:12,177 --> 00:47:14,177
+Butter
+
+753
+00:47:14,177 --> 00:47:18,177
+Butter is a yellow food made from milk or cream.
+
+754
+00:47:18,177 --> 00:47:21,177
+Put some butter on your bread.
+
+755
+00:47:21,177 --> 00:47:23,177
+Chop
+
+756
+00:47:23,177 --> 00:47:27,177
+To chop something is to cut it into smaller pieces.
+
+757
+00:47:27,177 --> 00:47:31,177
+He chops the tomatoes and broccoli.
+
+758
+00:47:31,177 --> 00:47:33,177
+Coffee
+
+759
+00:47:33,177 --> 00:47:38,177
+Coffee is a hot, dark brown drink with a slightly bitter taste.
+
+760
+00:47:38,177 --> 00:47:41,177
+They're drinking coffee together.
+
+761
+00:47:41,177 --> 00:47:43,177
+Cup
+
+762
+00:47:43,177 --> 00:47:47,177
+A cup is a round container used for drinking.
+
+763
+00:47:47,177 --> 00:47:50,177
+I drink with my blue cup.
+
+764
+00:47:50,177 --> 00:47:55,177
+To eat is to put food in your mouth and then swallow it.
+
+765
+00:47:55,177 --> 00:47:58,177
+They eat lunch at school.
+
+766
+00:47:58,177 --> 00:48:00,177
+Fork
+
+767
+00:48:00,177 --> 00:48:06,177
+A fork is a tool with three or four points and a handle used for picking up food.
+
+768
+00:48:06,177 --> 00:48:09,177
+She eats with a knife and fork.
+
+769
+00:48:09,177 --> 00:48:11,177
+Have
+
+770
+00:48:11,177 --> 00:48:15,177
+To have something is to eat or drink it.
+
+771
+00:48:15,177 --> 00:48:18,177
+They have pizza once a week.
+
+772
+00:48:18,177 --> 00:48:20,177
+Honey
+
+773
+00:48:20,177 --> 00:48:24,177
+Honey is a sweet, sticky food that is made by bees.
+
+774
+00:48:24,177 --> 00:48:27,177
+I bought a jar of honey.
+
+775
+00:48:27,177 --> 00:48:29,177
+Jam
+
+776
+00:48:29,177 --> 00:48:33,177
+Jam is a sweet food made from fruit.
+
+777
+00:48:33,177 --> 00:48:36,177
+Strawberry jam tastes good.
+
+778
+00:48:37,124 --> 00:48:42,124
+marshmallow
+
+779
+00:48:42,124 --> 00:48:46,124
+mushroom
+
+780
+00:48:46,124 --> 00:48:49,124
+pepper
+
+781
+00:48:49,124 --> 00:48:53,124
+salt
+
+782
+00:48:53,124 --> 00:48:57,124
+sausage
+
+783
+00:48:57,124 --> 00:49:00,124
+soup
+
+784
+00:49:00,124 --> 00:49:04,124
+stove
+
+785
+00:49:04,124 --> 00:49:07,124
+tea
+
+786
+00:49:07,124 --> 00:49:11,124
+vanilla
+
+787
+00:49:11,124 --> 00:49:15,124
+vegetable
+
+788
+00:49:15,540 --> 00:49:17,540
+Marshmallow
+
+789
+00:49:17,540 --> 00:49:22,540
+A marshmallow is a soft white food made from sugar.
+
+790
+00:49:22,540 --> 00:49:26,540
+The marshmallows are covered in chocolate.
+
+791
+00:49:26,540 --> 00:49:28,540
+Mushroom
+
+792
+00:49:28,540 --> 00:49:32,540
+A mushroom is a vegetable with a stem and a round top.
+
+793
+00:49:32,540 --> 00:49:36,540
+There are many different kinds of mushrooms.
+
+794
+00:49:36,540 --> 00:49:38,540
+Pepper
+
+795
+00:49:38,540 --> 00:49:44,540
+Pepper is a black, gray or red powder that gives food a spicy flavor.
+
+796
+00:49:44,540 --> 00:49:47,540
+Please pass the black pepper.
+
+797
+00:49:47,540 --> 00:49:49,540
+Salt
+
+798
+00:49:49,540 --> 00:49:54,540
+Salt is a natural white mineral used to add flavor to food.
+
+799
+00:49:54,540 --> 00:49:58,540
+He is adding salt to the pan.
+
+800
+00:49:58,540 --> 00:50:00,540
+Sausage
+
+801
+00:50:00,540 --> 00:50:05,540
+Sausage is a mix of meat and spices pressed into a long tube.
+
+802
+00:50:05,540 --> 00:50:09,540
+We're having sausages for breakfast.
+
+803
+00:50:09,540 --> 00:50:11,540
+Soup
+
+804
+00:50:11,540 --> 00:50:16,540
+Soup is a hot liquid food made from vegetables, meat or fish.
+
+805
+00:50:16,540 --> 00:50:19,540
+The vegetable soup looks good.
+
+806
+00:50:19,540 --> 00:50:21,540
+Stove
+
+807
+00:50:21,540 --> 00:50:25,540
+A stove is a piece of equipment that you cook on.
+
+808
+00:50:25,540 --> 00:50:28,540
+The pan is on the stove.
+
+809
+00:50:28,540 --> 00:50:30,540
+Tea
+
+810
+00:50:30,540 --> 00:50:35,540
+Tea is a drink that you make by pouring water over dried leaves.
+
+811
+00:50:35,540 --> 00:50:37,540
+The tea is hot.
+
+812
+00:50:37,540 --> 00:50:39,540
+Vanilla
+
+813
+00:50:39,540 --> 00:50:46,540
+Vanilla is a substance made from the seeds of a tropical plant used to give flavor to sweet foods.
+
+814
+00:50:46,540 --> 00:50:50,540
+I would like to have a vanilla ice cream.
+
+815
+00:50:50,540 --> 00:50:52,540
+Vegetable
+
+816
+00:50:52,540 --> 00:50:58,540
+A vegetable is a plant that you eat, for example, potatoes or onions.
+
+817
+00:50:58,540 --> 00:51:01,540
+Fresh vegetables are good for you.
+
+818
+00:51:01,588 --> 00:51:08,148
+6. Breakfast around the world
+
+819
+00:51:08,148 --> 00:51:13,908
+Some people say that breakfast is the most important meal of the day. People eat different
+
+820
+00:51:13,908 --> 00:51:18,188
+things for breakfast in different parts of the world.
+
+821
+00:51:18,188 --> 00:51:20,588
+Colombia
+
+822
+00:51:20,588 --> 00:51:26,588
+Colombians like to have a reppa for breakfast. This is a cake made from corn with eggs,
+
+823
+00:51:26,588 --> 00:51:33,588
+meat or jam on top. Another popular dish is a soup made from milk and eggs.
+
+824
+00:51:33,588 --> 00:51:35,588
+England
+
+825
+00:51:35,588 --> 00:51:41,588
+The English don't just have a cup of tea in the morning. They like to have a hot breakfast.
+
+826
+00:51:41,588 --> 00:51:48,588
+They call it a fry up because it's fried on the stove. It includes bacon, eggs, tomatoes,
+
+827
+00:51:49,588 --> 00:51:52,588
+chopped mushrooms and sausages.
+
+828
+00:51:52,588 --> 00:51:54,588
+Korea
+
+829
+00:51:54,588 --> 00:52:01,588
+A Korean breakfast is not very different from lunch or dinner. At every meal, Koreans usually
+
+830
+00:52:01,588 --> 00:52:05,588
+eat rice, soup and several different vegetables.
+
+831
+00:52:05,588 --> 00:52:07,588
+Brazil
+
+832
+00:52:07,588 --> 00:52:13,588
+Brazilians wake up with strong coffee and milk. To go with it, they often have bread
+
+833
+00:52:13,588 --> 00:52:19,588
+with butter and cheese. Sometimes they have soup made with black beans and meat.
+
+834
+00:52:19,588 --> 00:52:23,588
+What do people have for breakfast in your country?
+
+835
+00:52:23,581 --> 00:52:30,581
+Unit 9. Food
+
+836
+00:52:30,581 --> 00:52:35,581
+avocado
+
+837
+00:52:35,581 --> 00:52:39,581
+barbecue
+
+838
+00:52:39,581 --> 00:52:43,581
+bagel
+
+839
+00:52:43,581 --> 00:52:46,581
+cheese
+
+840
+00:52:46,581 --> 00:52:50,581
+cook
+
+841
+00:52:50,581 --> 00:52:54,581
+cookie
+
+842
+00:52:54,581 --> 00:52:57,581
+full
+
+843
+00:52:57,581 --> 00:53:01,581
+grapefruit
+
+844
+00:53:01,581 --> 00:53:05,581
+hamburger
+
+845
+00:53:05,581 --> 00:53:09,581
+ketchup
+
+846
+00:53:09,112 --> 00:53:16,112
+Unit 9. Food
+
+847
+00:53:16,112 --> 00:53:19,112
+Avocado
+
+848
+00:53:19,112 --> 00:53:26,112
+An avocado is a fruit with a thick green or purple skin and a large seed in the middle.
+
+849
+00:53:26,112 --> 00:53:29,112
+You can eat avocado on bread.
+
+850
+00:53:29,112 --> 00:53:31,112
+Barbecue
+
+851
+00:53:31,112 --> 00:53:37,112
+A barbecue is a meal or party during which food is cooked over a fire.
+
+852
+00:53:37,112 --> 00:53:40,112
+They're having a family barbecue.
+
+853
+00:53:40,112 --> 00:53:42,112
+Bagel
+
+854
+00:53:42,112 --> 00:53:46,112
+A bagel is a small ring-shaped type of bread.
+
+855
+00:53:46,112 --> 00:53:50,112
+I'd like to have a half of a bagel please.
+
+856
+00:53:50,112 --> 00:53:52,112
+Cheese
+
+857
+00:53:52,112 --> 00:53:57,112
+Cheese is a solid food made from milk which can be soft or hard.
+
+858
+00:53:57,112 --> 00:54:00,112
+We have many kinds of cheese.
+
+859
+00:54:00,112 --> 00:54:02,112
+Cook
+
+860
+00:54:02,112 --> 00:54:06,112
+To cook is to prepare food for eating by using heat.
+
+861
+00:54:06,112 --> 00:54:09,112
+He is learning to cook.
+
+862
+00:54:09,112 --> 00:54:11,112
+Cookie
+
+863
+00:54:11,112 --> 00:54:15,112
+A cookie is a small, flat and sweet cake.
+
+864
+00:54:15,112 --> 00:54:18,112
+The cookies are almost ready.
+
+865
+00:54:18,112 --> 00:54:20,112
+Full
+
+866
+00:54:20,112 --> 00:54:25,112
+If someone is full, they have had enough to eat and do not want anymore.
+
+867
+00:54:25,112 --> 00:54:29,112
+The woman already ate so she's full.
+
+868
+00:54:29,112 --> 00:54:31,112
+Grapefruit
+
+869
+00:54:31,112 --> 00:54:37,112
+A grapefruit is a round yellow fruit with a thick skin, like a large orange.
+
+870
+00:54:37,112 --> 00:54:41,112
+The grapefruit is red on the inside.
+
+871
+00:54:41,112 --> 00:54:43,112
+Hamburger
+
+872
+00:54:43,112 --> 00:54:50,112
+A hamburger is a round, flat shape of meat that is eaten between round pieces of bread.
+
+873
+00:54:50,112 --> 00:54:53,112
+I asked for a hamburger with fries.
+
+874
+00:54:53,112 --> 00:54:55,112
+Ketchup
+
+875
+00:54:55,112 --> 00:55:00,112
+Ketchup is a thick, cold red sauce made from tomatoes.
+
+876
+00:55:00,112 --> 00:55:03,112
+Ketchup tastes good on a hamburger.
+
+877
+00:55:03,422 --> 00:55:07,422
+lemon
+
+878
+00:55:07,422 --> 00:55:11,422
+melon
+
+879
+00:55:11,422 --> 00:55:15,422
+milkshake
+
+880
+00:55:15,422 --> 00:55:19,422
+orange
+
+881
+00:55:19,422 --> 00:55:23,422
+pasta
+
+882
+00:55:23,422 --> 00:55:27,422
+salad
+
+883
+00:55:27,422 --> 00:55:31,422
+shrimp
+
+884
+00:55:31,422 --> 00:55:33,422
+snack
+
+885
+00:55:33,422 --> 00:55:37,422
+supper
+
+886
+00:55:37,422 --> 00:55:41,422
+thirsty
+
+887
+00:55:41,186 --> 00:55:46,506
+Lemon A lemon is a fruit with a hard yellow skin
+
+888
+00:55:46,506 --> 00:55:49,306
+and sour juice.
+
+889
+00:55:49,306 --> 00:55:52,266
+We have fresh lemon juice.
+
+890
+00:55:52,266 --> 00:55:57,106
+Melon A melon is a large round fruit with sweet juicy
+
+891
+00:55:57,106 --> 00:55:58,106
+flesh.
+
+892
+00:55:58,106 --> 00:56:02,346
+I'd like a slice of melon, please.
+
+893
+00:56:02,346 --> 00:56:06,586
+Milkshake A milkshake is a sweet drink made of milk
+
+894
+00:56:06,586 --> 00:56:09,506
+and chocolate or fruit.
+
+895
+00:56:09,506 --> 00:56:12,466
+They're enjoying their milkshakes.
+
+896
+00:56:12,466 --> 00:56:17,026
+Orange An orange is a round sweet fruit with a thick
+
+897
+00:56:17,026 --> 00:56:21,186
+skin and is divided into parts inside.
+
+898
+00:56:21,186 --> 00:56:24,266
+I cut an orange in half.
+
+899
+00:56:24,266 --> 00:56:30,266
+Pasta Pasta is an Italian food made from flour, eggs and water
+
+900
+00:56:30,266 --> 00:56:33,026
+and cut into different shapes.
+
+901
+00:56:33,026 --> 00:56:37,186
+Today's lunch is pasta with tomato sauce.
+
+902
+00:56:37,186 --> 00:56:42,426
+Salad Salad is a mix of raw vegetables, especially lettuce
+
+903
+00:56:42,426 --> 00:56:44,986
+and tomato.
+
+904
+00:56:44,986 --> 00:56:48,146
+That salad looks delicious.
+
+905
+00:56:48,146 --> 00:56:52,146
+Shrimp A shrimp is a small sea animal with a shell
+
+906
+00:56:52,146 --> 00:56:55,386
+and legs that you can eat.
+
+907
+00:56:55,386 --> 00:56:58,506
+You can cook shrimp in a pan.
+
+908
+00:56:58,506 --> 00:57:02,826
+Snack A snack is a small amount of food that is eaten
+
+909
+00:57:02,826 --> 00:57:05,906
+between main meals.
+
+910
+00:57:05,906 --> 00:57:08,986
+An apple is a healthy snack.
+
+911
+00:57:08,986 --> 00:57:14,466
+Supper Supper is a meal that you eat in the evening.
+
+912
+00:57:14,466 --> 00:57:17,986
+The family is eating supper together.
+
+913
+00:57:17,986 --> 00:57:22,466
+Thirsty If someone is thirsty, they want or need
+
+914
+00:57:22,466 --> 00:57:24,386
+a drink.
+
+915
+00:57:24,386 --> 00:57:26,386
+Hot weather makes people thirsty.
+
+916
+00:57:28,143 --> 00:57:29,663
+Alex's Food Diary
+
+917
+00:57:32,783 --> 00:57:37,343
+Dear Diary, I want to be healthier, so I'm writing down everything I eat.
+
+918
+00:57:37,903 --> 00:57:40,703
+I'm only going to eat healthy meals and snacks.
+
+919
+00:57:41,903 --> 00:57:42,463
+Day 1
+
+920
+00:57:43,663 --> 00:57:47,023
+For breakfast, I had tea with lemon and half a melon.
+
+921
+00:57:47,823 --> 00:57:51,023
+For lunch, I just ate a salad and a cheese sandwich.
+
+922
+00:57:51,663 --> 00:57:55,503
+Supper was good. Mom cooked spaghetti, my favorite.
+
+923
+00:57:56,143 --> 00:58:01,583
+That's okay, because a little pasta isn't bad. I wanted to have more, but I didn't.
+
+924
+00:58:03,823 --> 00:58:04,303
+Day 2
+
+925
+00:58:05,423 --> 00:58:11,583
+Today I had the same breakfast as yesterday. At lunch, they served hamburgers, which aren't healthy.
+
+926
+00:58:12,143 --> 00:58:18,063
+So I just had an orange and some milk. I didn't feel full, but I'm glad I didn't eat a hamburger.
+
+927
+00:58:18,783 --> 00:58:23,423
+For supper, we had chicken. I was hungry before bed, so I had a cookie.
+
+928
+00:58:24,223 --> 00:58:26,143
+One cookie isn't bad, right?
+
+929
+00:58:28,303 --> 00:58:28,943
+Day 3
+
+930
+00:58:29,903 --> 00:58:34,783
+Today didn't go very well. I was so hungry in the morning that I ate three bagels.
+
+931
+00:58:35,343 --> 00:58:41,503
+At lunch, I had pizza and a milkshake. Then my family had a barbecue for dinner.
+
+932
+00:58:41,503 --> 00:58:45,743
+I ate so much. Healthy eating is harder than I thought.
+
+933
+00:58:46,908 --> 00:58:53,908
+unit 10 shopping
+
+934
+00:58:53,908 --> 00:58:57,908
+among
+
+935
+00:58:57,908 --> 00:59:01,908
+both
+
+936
+00:59:01,908 --> 00:59:05,908
+buyer
+
+937
+00:59:05,908 --> 00:59:08,908
+cart
+
+938
+00:59:08,908 --> 00:59:12,908
+customer
+
+939
+00:59:12,908 --> 00:59:15,908
+else
+
+940
+00:59:15,908 --> 00:59:19,908
+expensive
+
+941
+00:59:19,908 --> 00:59:23,908
+find
+
+942
+00:59:23,908 --> 00:59:27,908
+gold
+
+943
+00:59:27,908 --> 00:59:31,908
+look
+
+944
+00:59:31,944 --> 00:59:38,944
+Unit 10. Shopping
+
+945
+00:59:38,944 --> 00:59:41,944
+among
+
+946
+00:59:41,944 --> 00:59:47,944
+If something is among other things, it is with or in the middle of a group.
+
+947
+00:59:47,944 --> 00:59:52,944
+She is standing among the clothes. Both.
+
+948
+00:59:52,944 --> 00:59:57,944
+Both is used to talk about two people or things together.
+
+949
+00:59:57,944 --> 01:00:01,944
+Both my brother and my sister work at the store.
+
+950
+01:00:01,944 --> 01:00:03,944
+Buyer
+
+951
+01:00:03,944 --> 01:00:07,944
+A buyer is someone who buys something.
+
+952
+01:00:07,944 --> 01:00:10,944
+The buyer is happy with his new car.
+
+953
+01:00:10,944 --> 01:00:12,944
+Cart
+
+954
+01:00:12,944 --> 01:00:17,944
+A cart is a large basket on wheels that you use in a supermarket.
+
+955
+01:00:17,944 --> 01:00:20,944
+Her cart is empty.
+
+956
+01:00:20,944 --> 01:00:22,944
+Customer
+
+957
+01:00:22,944 --> 01:00:27,944
+Customer is someone who buys goods or services from a store or company.
+
+958
+01:00:27,944 --> 01:00:31,944
+He's smiling at a customer in his cafe.
+
+959
+01:00:31,944 --> 01:00:33,944
+Else
+
+960
+01:00:33,944 --> 01:00:38,944
+Else is used to say that something is in addition to something.
+
+961
+01:00:38,944 --> 01:00:42,944
+She's trying to remember what else she needs.
+
+962
+01:00:42,944 --> 01:00:44,944
+Expensive
+
+963
+01:00:44,944 --> 01:00:48,944
+If something is expensive, it costs a lot of money.
+
+964
+01:00:48,944 --> 01:00:51,944
+She thinks it's too expensive.
+
+965
+01:00:51,944 --> 01:00:53,944
+Find
+
+966
+01:00:53,944 --> 01:00:57,944
+To find something is to discover, see or get it.
+
+967
+01:00:57,944 --> 01:01:01,944
+She's at the store to find some new clothes.
+
+968
+01:01:01,944 --> 01:01:03,944
+Gold
+
+969
+01:01:03,944 --> 01:01:08,944
+If something is gold, it is made of gold or is the color gold.
+
+970
+01:01:08,944 --> 01:01:12,944
+Gold coins are worth a lot of money.
+
+971
+01:01:12,944 --> 01:01:14,944
+Look
+
+972
+01:01:14,944 --> 01:01:22,944
+To look at something is to turn your eyes toward it so you can see it in greater detail or with more intention.
+
+973
+01:01:22,944 --> 01:01:25,944
+They're looking at the toys.
+
+974
+01:01:25,941 --> 01:01:29,941
+neat
+
+975
+01:01:29,941 --> 01:01:33,941
+parking lot
+
+976
+01:01:33,941 --> 01:01:36,941
+pick
+
+977
+01:01:36,941 --> 01:01:39,941
+price
+
+978
+01:01:39,941 --> 01:01:43,941
+sell
+
+979
+01:01:43,941 --> 01:01:46,941
+shop
+
+980
+01:01:46,941 --> 01:01:50,941
+shopper
+
+981
+01:01:50,941 --> 01:01:54,941
+supermarket
+
+982
+01:01:54,941 --> 01:01:58,941
+try
+
+983
+01:01:58,941 --> 01:02:02,941
+wonderful
+
+984
+01:02:03,028 --> 01:02:05,028
+Neat.
+
+985
+01:02:05,028 --> 01:02:09,028
+If something is neat, it is tidy and clean.
+
+986
+01:02:09,028 --> 01:02:12,028
+The store's shelves are very neat.
+
+987
+01:02:12,028 --> 01:02:14,028
+Parking lot.
+
+988
+01:02:14,028 --> 01:02:19,028
+A parking lot is an open area for cars to park in.
+
+989
+01:02:19,028 --> 01:02:23,028
+There are a lot of cars in the parking lot.
+
+990
+01:02:23,028 --> 01:02:24,028
+Pick.
+
+991
+01:02:24,028 --> 01:02:27,028
+To pick something is to choose it.
+
+992
+01:02:27,028 --> 01:02:30,028
+He picks a gray t-shirt.
+
+993
+01:02:30,028 --> 01:02:32,028
+Price.
+
+994
+01:02:32,028 --> 01:02:36,028
+The price of something is how much you have to pay for it.
+
+995
+01:02:36,028 --> 01:02:39,028
+She's checking the price.
+
+996
+01:02:39,028 --> 01:02:41,028
+Sell.
+
+997
+01:02:41,028 --> 01:02:45,028
+To sell something is to offer it for people to buy.
+
+998
+01:02:45,028 --> 01:02:48,028
+She sells makeup.
+
+999
+01:02:48,028 --> 01:02:49,028
+Shop.
+
+1000
+01:02:49,028 --> 01:02:54,028
+A shop is a place where you can buy goods or services.
+
+1001
+01:02:54,028 --> 01:02:57,028
+He works at a bike shop.
+
+1002
+01:02:57,028 --> 01:02:59,028
+Shopper.
+
+1003
+01:02:59,028 --> 01:03:03,028
+A shopper is someone who buys things in stores.
+
+1004
+01:03:03,028 --> 01:03:06,028
+The store is filled with shoppers.
+
+1005
+01:03:06,028 --> 01:03:08,028
+Supermarket.
+
+1006
+01:03:08,028 --> 01:03:15,028
+A supermarket is a large store that sells food, drinks and other things people need in their homes.
+
+1007
+01:03:15,028 --> 01:03:18,028
+This supermarket is huge.
+
+1008
+01:03:18,028 --> 01:03:20,028
+Try.
+
+1009
+01:03:20,028 --> 01:03:23,028
+To try is to attempt to do something.
+
+1010
+01:03:23,028 --> 01:03:27,028
+She is trying to decide what to buy.
+
+1011
+01:03:27,028 --> 01:03:29,028
+Wonderful.
+
+1012
+01:03:29,028 --> 01:03:33,028
+If something is wonderful, it is very good.
+
+1013
+01:03:33,028 --> 01:03:36,028
+He thinks this store is wonderful.
+
+1014
+01:03:36,540 --> 01:03:40,540
+Be a smart shopper.
+
+1015
+01:03:40,540 --> 01:03:44,540
+Supermarkets try to make customers spend more money.
+
+1016
+01:03:44,540 --> 01:03:48,540
+Here are some tricks they use to do this.
+
+1017
+01:03:48,540 --> 01:03:52,540
+Stores put sale signs in the windows.
+
+1018
+01:03:52,540 --> 01:03:56,540
+This means prices are lower for a short time,
+
+1019
+01:03:56,540 --> 01:04:00,540
+so some people will decide to go in, even if they don't need anything.
+
+1020
+01:04:00,540 --> 01:04:04,540
+Supermarkets also put large carts at the entrance.
+
+1021
+01:04:04,540 --> 01:04:08,540
+The bigger the cart, the more things shoppers can put in it.
+
+1022
+01:04:08,540 --> 01:04:12,540
+Near the entrance, there are usually fruits, vegetables, bread and cakes.
+
+1023
+01:04:12,540 --> 01:04:16,540
+Both the pretty colors and the wonderful smells
+
+1024
+01:04:16,540 --> 01:04:20,540
+make people feel happy.
+
+1025
+01:04:20,540 --> 01:04:24,540
+Happy people tend to spend more money.
+
+1026
+01:04:24,540 --> 01:04:28,540
+Stores want to sell expensive foods,
+
+1027
+01:04:28,540 --> 01:04:32,540
+so those foods are easier to find among the different brands.
+
+1028
+01:04:32,540 --> 01:04:36,540
+Cheaper foods are placed on high or low shelves,
+
+1029
+01:04:36,540 --> 01:04:38,540
+so shoppers won't pick them.
+
+1030
+01:04:38,540 --> 01:04:42,540
+Lastly, stores put candy and magazines at the front
+
+1031
+01:04:42,540 --> 01:04:44,540
+where customers pay.
+
+1032
+01:04:44,540 --> 01:04:48,540
+They know people have to look at these things as they wait in line.
+
+1033
+01:04:48,540 --> 01:04:50,540
+Maybe they'll buy some.
+
+1034
+01:04:50,540 --> 01:04:52,540
+Be a smart shopper.
+
+1035
+01:04:52,540 --> 01:04:56,540
+Remember these tricks the next time you go to the supermarket.
+
+1036
+01:04:59,419 --> 01:05:04,419
+Unit 11.
+
+1037
+01:05:04,419 --> 01:05:07,419
+Shopping.
+
+1038
+01:05:07,419 --> 01:05:11,419
+Afford.
+
+1039
+01:05:11,419 --> 01:05:15,419
+Around.
+
+1040
+01:05:15,419 --> 01:05:19,419
+Bookstore.
+
+1041
+01:05:19,419 --> 01:05:23,419
+Card.
+
+1042
+01:05:23,419 --> 01:05:27,419
+Chain.
+
+1043
+01:05:27,419 --> 01:05:31,419
+Choose.
+
+1044
+01:05:31,419 --> 01:05:35,419
+Closed.
+
+1045
+01:05:35,419 --> 01:05:39,419
+Discount.
+
+1046
+01:05:39,419 --> 01:05:43,419
+Dress.
+
+1047
+01:05:43,419 --> 01:05:47,419
+Fashionable.
+
+1048
+01:05:46,801 --> 01:05:54,801
+Unit 11. Shopping
+
+1049
+01:05:54,801 --> 01:05:56,801
+Afford
+
+1050
+01:05:56,801 --> 01:06:03,801
+To afford something is to be able to buy or do something, because you have enough money or time.
+
+1051
+01:06:03,801 --> 01:06:06,801
+She can't afford to shop anymore.
+
+1052
+01:06:06,801 --> 01:06:08,801
+Around
+
+1053
+01:06:08,801 --> 01:06:14,801
+To go around an area is to move to many places or parts of it.
+
+1054
+01:06:14,801 --> 01:06:17,801
+They're walking around the mall.
+
+1055
+01:06:17,801 --> 01:06:19,801
+Bookstore
+
+1056
+01:06:19,801 --> 01:06:23,801
+A bookstore is a store that sells books.
+
+1057
+01:06:23,801 --> 01:06:26,801
+She's shopping at a bookstore.
+
+1058
+01:06:26,801 --> 01:06:28,801
+Card
+
+1059
+01:06:28,801 --> 01:06:35,801
+A card is a small piece of plastic from a bank that you use to pay for things or get money.
+
+1060
+01:06:35,801 --> 01:06:38,801
+He's paying with a card.
+
+1061
+01:06:38,801 --> 01:06:40,801
+Chain
+
+1062
+01:06:40,801 --> 01:06:46,801
+The chain is a number of stores or hotels owned by the same company or person.
+
+1063
+01:06:46,801 --> 01:06:50,801
+Most fast food restaurants are chains.
+
+1064
+01:06:50,801 --> 01:06:52,801
+Choose
+
+1065
+01:06:52,801 --> 01:06:56,801
+To choose is to pick something from a group of things.
+
+1066
+01:06:56,801 --> 01:06:59,801
+He's trying to choose a shirt.
+
+1067
+01:06:59,801 --> 01:07:01,801
+Closed
+
+1068
+01:07:01,801 --> 01:07:08,801
+If a store or other building is closed, it is not open and people cannot enter it.
+
+1069
+01:07:08,801 --> 01:07:11,801
+The cafe is closed today.
+
+1070
+01:07:11,801 --> 01:07:13,801
+Discount
+
+1071
+01:07:13,801 --> 01:07:17,801
+A discount is a special lower price for something.
+
+1072
+01:07:17,801 --> 01:07:21,801
+This store is offering big discounts.
+
+1073
+01:07:21,801 --> 01:07:23,801
+Dress
+
+1074
+01:07:23,801 --> 01:07:31,801
+A dress is a piece of clothing, usually for women or girls, that covers the top of the body and hangs down over the legs.
+
+1075
+01:07:31,801 --> 01:07:34,801
+She's wearing a new pink dress.
+
+1076
+01:07:34,801 --> 01:07:36,801
+Fashionable
+
+1077
+01:07:36,801 --> 01:07:40,801
+If something is fashionable, it is popular at a certain time.
+
+1078
+01:07:40,801 --> 01:07:45,801
+You can see fashionable clothes at a fashion show.
+
+1079
+01:07:45,542 --> 01:07:49,542
+get
+
+1080
+01:07:49,542 --> 01:07:53,542
+instead
+
+1081
+01:07:53,542 --> 01:07:57,542
+jewelry
+
+1082
+01:07:57,542 --> 01:08:01,542
+label
+
+1083
+01:08:01,542 --> 01:08:04,542
+mall
+
+1084
+01:08:04,542 --> 01:08:07,542
+peace
+
+1085
+01:08:07,542 --> 01:08:11,542
+receipt
+
+1086
+01:08:11,542 --> 01:08:15,542
+return
+
+1087
+01:08:15,542 --> 01:08:19,542
+style
+
+1088
+01:08:19,542 --> 01:08:23,542
+take
+
+1089
+01:08:23,072 --> 01:08:30,272
+Get To get something is to take, receive or buy it.
+
+1090
+01:08:30,272 --> 01:08:36,592
+They went to the supermarket to get some food, instead.
+
+1091
+01:08:36,592 --> 01:08:41,072
+Instead means in place of someone or something else.
+
+1092
+01:08:41,072 --> 01:08:46,232
+He didn't want a red hat, so he got a blue one instead.
+
+1093
+01:08:46,232 --> 01:08:50,512
+Jewelry Jewelry is a small thing that you wear for
+
+1094
+01:08:50,512 --> 01:08:54,512
+decoration, such as a ring or a necklace.
+
+1095
+01:08:54,512 --> 01:08:57,872
+This door has some nice jewelry.
+
+1096
+01:08:57,872 --> 01:08:59,552
+Label
+
+1097
+01:08:59,552 --> 01:09:06,192
+A label is a piece of paper or fabric that is attached to something and gives information about it.
+
+1098
+01:09:06,192 --> 01:09:10,192
+You should always read the label on your food.
+
+1099
+01:09:10,192 --> 01:09:11,872
+Mall
+
+1100
+01:09:11,872 --> 01:09:15,552
+A mall is a large covered shopping area.
+
+1101
+01:09:15,552 --> 01:09:18,832
+This mall has three floors.
+
+1102
+01:09:18,832 --> 01:09:20,432
+Peace
+
+1103
+01:09:20,432 --> 01:09:25,712
+A piece is a part of something or one of a particular type of thing.
+
+1104
+01:09:25,712 --> 01:09:28,512
+Try a piece of candy.
+
+1105
+01:09:28,512 --> 01:09:30,192
+Receipt
+
+1106
+01:09:30,192 --> 01:09:34,752
+A receipt is a piece of paper that shows you have paid for something.
+
+1107
+01:09:34,752 --> 01:09:38,592
+Your receipt shows how much money you spent.
+
+1108
+01:09:38,592 --> 01:09:40,352
+Return
+
+1109
+01:09:40,352 --> 01:09:45,792
+To return something is to give, send or put it back where it came from.
+
+1110
+01:09:45,792 --> 01:09:50,112
+She has to return the blouse because it doesn't fit.
+
+1111
+01:09:50,112 --> 01:09:51,792
+Style
+
+1112
+01:09:51,792 --> 01:09:57,632
+A style is a way of designing things such as hair, clothes and furniture.
+
+1113
+01:09:57,632 --> 01:10:01,392
+The sisters dress in the same style.
+
+1114
+01:10:01,392 --> 01:10:02,912
+Take
+
+1115
+01:10:02,912 --> 01:10:09,392
+To take something or someone is to bring it or them with you when you go somewhere.
+
+1116
+01:10:09,392 --> 01:10:12,992
+When we go shopping, we take our own shopping bag.
+
+1117
+01:10:13,837 --> 01:10:17,837
+Nora's shopping trip
+
+1118
+01:10:17,837 --> 01:10:21,837
+Mom, I'm home.
+
+1119
+01:10:21,837 --> 01:10:26,837
+Wow, you are at the mall all morning. What did you get?
+
+1120
+01:10:26,837 --> 01:10:33,837
+I got a dress and a few pieces of jewelry and they're wonderful. Here, I'll show you.
+
+1121
+01:10:33,837 --> 01:10:42,837
+Oh, you're right. The jewelry is beautiful. And dresses like this are so fashionable now. Where did you find them?
+
+1122
+01:10:42,837 --> 01:10:53,837
+There's a new store called Emilia's. Everything there is my style. It was so hard to choose. Thanks for letting me use your card.
+
+1123
+01:10:53,837 --> 01:10:57,837
+You're welcome. So, how much was it?
+
+1124
+01:10:57,837 --> 01:11:02,837
+Uh, well, here's the receipt. Let me see.
+
+1125
+01:11:02,837 --> 01:11:11,837
+What? Oh no, I'm sorry but this is much too expensive. You have to return it all.
+
+1126
+01:11:11,837 --> 01:11:19,837
+But mom, Emilia's was having a sale. I got everything at a discount so I can't return it.
+
+1127
+01:11:19,837 --> 01:11:24,837
+I see. Is this store hiring people right now?
+
+1128
+01:11:24,837 --> 01:11:31,837
+Yes, there's a sign there that says help wanted. They need more salespeople. Why?
+
+1129
+01:11:31,837 --> 01:11:39,837
+Let's go. I'm taking you to Emilia's and you're going to work there until you can afford to pay me back.
+
+1130
+01:11:39,837 --> 01:11:41,837
+Thank you.
+
+1131
+01:11:40,313 --> 01:11:48,313
+Unit 12. Fashion and Clothing
+
+1132
+01:11:48,313 --> 01:11:52,313
+belt
+
+1133
+01:11:52,313 --> 01:11:56,313
+cardigan
+
+1134
+01:11:56,313 --> 01:12:00,313
+clothes
+
+1135
+01:12:00,313 --> 01:12:04,313
+denim
+
+1136
+01:12:04,313 --> 01:12:08,313
+glasses
+
+1137
+01:12:08,313 --> 01:12:12,313
+jacket
+
+1138
+01:12:12,313 --> 01:12:16,313
+jeans
+
+1139
+01:12:16,313 --> 01:12:20,313
+pajamas
+
+1140
+01:12:20,313 --> 01:12:24,313
+pants
+
+1141
+01:12:24,313 --> 01:12:28,313
+pocket
+
+1142
+01:12:27,720 --> 01:12:35,720
+Unit 12. Fashion and Clothing
+
+1143
+01:12:35,720 --> 01:12:37,720
+belt
+
+1144
+01:12:37,720 --> 01:12:44,720
+A belt is a long, thin piece of leather, cloth or plastic that you wear around your waist.
+
+1145
+01:12:44,720 --> 01:12:48,720
+I usually wear a brown belt.
+
+1146
+01:12:48,720 --> 01:12:50,720
+cardigan
+
+1147
+01:12:50,720 --> 01:12:54,720
+A cardigan is a sweater that buttons at the front.
+
+1148
+01:12:54,720 --> 01:12:57,720
+Her cardigan keeps her warm.
+
+1149
+01:12:57,720 --> 01:12:59,720
+clothes
+
+1150
+01:12:59,720 --> 01:13:04,720
+Clothes are things such as shirts and pants that you wear on your body.
+
+1151
+01:13:04,720 --> 01:13:08,720
+This store sells clothes for kids.
+
+1152
+01:13:08,720 --> 01:13:10,720
+denim
+
+1153
+01:13:10,720 --> 01:13:17,720
+Denim is a thick, strong cotton cloth, often blue, which is used to make clothes.
+
+1154
+01:13:17,720 --> 01:13:21,720
+The dress I am making is made out of denim.
+
+1155
+01:13:21,720 --> 01:13:23,720
+glasses
+
+1156
+01:13:23,720 --> 01:13:29,720
+Glasses are a piece of equipment with two glass parts that you wear over your eyes to see better.
+
+1157
+01:13:29,720 --> 01:13:33,720
+He can't see well without his glasses.
+
+1158
+01:13:33,720 --> 01:13:35,720
+jacket
+
+1159
+01:13:35,720 --> 01:13:40,720
+A jacket is a lightweight coat used to stay warm.
+
+1160
+01:13:40,720 --> 01:13:43,720
+She bought a red jacket.
+
+1161
+01:13:43,720 --> 01:13:45,720
+jeans
+
+1162
+01:13:45,720 --> 01:13:48,720
+Jeans are pants made of denim.
+
+1163
+01:13:48,720 --> 01:13:51,720
+Which of these jeans do you like?
+
+1164
+01:13:51,720 --> 01:13:54,720
+pajamas
+
+1165
+01:13:54,720 --> 01:13:58,720
+Pajamas are a shirt and pants that you wear in bed.
+
+1166
+01:13:58,720 --> 01:14:01,720
+The kids are in their pajamas.
+
+1167
+01:14:01,720 --> 01:14:03,720
+pants
+
+1168
+01:14:03,720 --> 01:14:09,720
+Pants are a piece of clothing that covers the legs and has a separate part for each leg.
+
+1169
+01:14:09,720 --> 01:14:13,720
+His pants are darker than his jacket.
+
+1170
+01:14:13,720 --> 01:14:15,720
+pocket
+
+1171
+01:14:15,720 --> 01:14:20,720
+A pocket is a small opening in clothing in which to put things.
+
+1172
+01:14:20,720 --> 01:14:23,720
+His phone is in her pocket.
+
+1173
+01:14:23,125 --> 01:14:27,125
+ring
+
+1174
+01:14:27,125 --> 01:14:31,125
+sleeve
+
+1175
+01:14:31,125 --> 01:14:35,125
+suit
+
+1176
+01:14:35,125 --> 01:14:39,125
+sweater
+
+1177
+01:14:39,125 --> 01:14:43,125
+sweatshirt
+
+1178
+01:14:43,125 --> 01:14:47,125
+tie
+
+1179
+01:14:47,125 --> 01:14:49,125
+tights
+
+1180
+01:14:49,125 --> 01:14:53,125
+t-shirt
+
+1181
+01:14:53,125 --> 01:14:57,125
+uniform
+
+1182
+01:14:57,125 --> 01:15:01,125
+wear
+
+1183
+01:15:01,124 --> 01:15:03,124
+Ring.
+
+1184
+01:15:03,124 --> 01:15:08,124
+A ring is a round piece of jewelry that you wear on your finger.
+
+1185
+01:15:08,124 --> 01:15:11,124
+She wears a lot of rings.
+
+1186
+01:15:11,124 --> 01:15:13,124
+Sleeve.
+
+1187
+01:15:13,124 --> 01:15:18,124
+A sleeve is the part of a jacket or shirt that covers your arm.
+
+1188
+01:15:18,124 --> 01:15:21,124
+Most of my shirts have long sleeves.
+
+1189
+01:15:21,124 --> 01:15:23,124
+Suit.
+
+1190
+01:15:23,124 --> 01:15:29,124
+A suit is a jacket and pants or a jacket and skirt that are made of the same material.
+
+1191
+01:15:29,124 --> 01:15:32,124
+He looks nice in his suit.
+
+1192
+01:15:32,124 --> 01:15:34,124
+Sweater.
+
+1193
+01:15:34,124 --> 01:15:39,124
+A sweater is a warm piece of clothing that covers the top of your body.
+
+1194
+01:15:39,124 --> 01:15:42,124
+She has a new pink sweater.
+
+1195
+01:15:42,124 --> 01:15:44,124
+Sweatshirt.
+
+1196
+01:15:44,124 --> 01:15:50,124
+A sweatshirt is a simple piece of soft clothing with long sleeves that you wear on top.
+
+1197
+01:15:50,124 --> 01:15:53,124
+Sweatshirts are often gray.
+
+1198
+01:15:53,124 --> 01:15:55,124
+Tie.
+
+1199
+01:15:55,124 --> 01:16:02,124
+A tie is a long, thin piece of material that is worn under a shirt collar and tied at the front.
+
+1200
+01:16:02,124 --> 01:16:05,124
+His tie is bright red.
+
+1201
+01:16:05,124 --> 01:16:07,124
+Tights.
+
+1202
+01:16:07,124 --> 01:16:12,124
+Tights are a piece of clothing made of thin material that covers the legs.
+
+1203
+01:16:12,124 --> 01:16:15,124
+This store sells tights.
+
+1204
+01:16:15,124 --> 01:16:17,124
+T-shirt.
+
+1205
+01:16:17,124 --> 01:16:22,124
+A t-shirt is a simple piece of clothing with short sleeves and no collar.
+
+1206
+01:16:23,124 --> 01:16:26,124
+These t-shirts come in many colors.
+
+1207
+01:16:26,124 --> 01:16:28,124
+Uniform.
+
+1208
+01:16:28,124 --> 01:16:35,124
+A uniform is a particular set of clothing that is required to be worn by a group of people.
+
+1209
+01:16:35,124 --> 01:16:39,124
+They have to wear a school uniform.
+
+1210
+01:16:39,124 --> 01:16:41,124
+Wear.
+
+1211
+01:16:41,124 --> 01:16:44,124
+To wear something is to have it on your body.
+
+1212
+01:16:44,124 --> 01:16:47,124
+She likes to wear t-shirts.
+
+1213
+01:16:47,537 --> 01:16:52,537
+Making a donation.
+
+1214
+01:16:52,537 --> 01:16:57,537
+Mom, have you seen my school uniform? I thought you washed it.
+
+1215
+01:16:57,537 --> 01:17:04,537
+Your jacket and pants are hanging in the laundry room. I'll iron your shirt and tie tonight.
+
+1216
+01:17:04,537 --> 01:17:12,537
+Thanks, Mom. Oh, did you also wash my cardigan? I have to bring it to school for the winter session.
+
+1217
+01:17:12,537 --> 01:17:19,537
+Oh, no, I didn't. I washed your sweater, though. Can you wear that tomorrow?
+
+1218
+01:17:19,537 --> 01:17:22,537
+Yeah, that should be fine.
+
+1219
+01:17:22,537 --> 01:17:27,537
+By the way, dear, did you pick out the clothes you want to donate?
+
+1220
+01:17:27,537 --> 01:17:39,537
+Yeah, there are some old t-shirts and some jeans lying on my bed. You can donate those. Oh, you can also donate my old suit. It doesn't fit me anymore.
+
+1221
+01:17:39,537 --> 01:17:42,537
+Good. What about you, Miranda?
+
+1222
+01:17:42,537 --> 01:17:51,537
+Um, I have some old tights and a sweatshirt I can donate. The ones with the holes in them, Miranda.
+
+1223
+01:17:51,537 --> 01:17:54,537
+What? Someone can still wear them?
+
+1224
+01:17:54,537 --> 01:17:59,537
+Ha! Nobody wants to wear your busted old tights.
+
+1225
+01:17:59,537 --> 01:18:01,537
+Bradley.
+
+1226
+01:18:01,537 --> 01:18:12,537
+Fine. When I get home, I'll pick out some things. I have some belts I can donate. I also have some pajamas and a denim jacket I don't wear.
+
+1227
+01:18:12,537 --> 01:18:16,537
+Good. See you both later.
+
+1228
+01:18:16,567 --> 01:18:24,567
+unit 13 fashion and clothing
+
+1229
+01:18:24,567 --> 01:18:29,567
+backpack
+
+1230
+01:18:29,567 --> 01:18:33,567
+blouse
+
+1231
+01:18:33,567 --> 01:18:36,567
+boot
+
+1232
+01:18:36,567 --> 01:18:40,567
+clothing
+
+1233
+01:18:40,567 --> 01:18:44,567
+coat
+
+1234
+01:18:44,567 --> 01:18:48,567
+cotton
+
+1235
+01:18:48,567 --> 01:18:51,567
+earring
+
+1236
+01:18:51,567 --> 01:18:55,567
+glove
+
+1237
+01:18:55,567 --> 01:18:58,567
+knit
+
+1238
+01:18:58,567 --> 01:19:02,567
+necklace
+
+1239
+01:19:02,932 --> 01:19:10,932
+Unit 13. Fashion and Clothing
+
+1240
+01:19:10,932 --> 01:19:13,932
+Backpack
+
+1241
+01:19:13,932 --> 01:19:17,932
+A backpack is a bag that you carry on your back.
+
+1242
+01:19:17,932 --> 01:19:20,932
+She takes her backpack to school.
+
+1243
+01:19:20,932 --> 01:19:22,932
+Blouse
+
+1244
+01:19:22,932 --> 01:19:27,932
+A blouse is a piece of clothing like a shirt that women wear.
+
+1245
+01:19:27,932 --> 01:19:30,932
+Her blouse has short sleeves.
+
+1246
+01:19:30,932 --> 01:19:32,932
+Boot
+
+1247
+01:19:32,932 --> 01:19:38,932
+A boot is a type of shoe that covers your whole foot and the lower part of your leg.
+
+1248
+01:19:38,932 --> 01:19:42,932
+Please leave your boots by the door.
+
+1249
+01:19:42,932 --> 01:19:44,932
+Clothing
+
+1250
+01:19:44,932 --> 01:19:47,932
+Clothing is another word for clothes.
+
+1251
+01:19:47,932 --> 01:19:50,932
+He works at a clothing store.
+
+1252
+01:19:50,932 --> 01:19:52,932
+Coat
+
+1253
+01:19:52,932 --> 01:19:59,932
+A coat is a piece of clothing with long sleeves that is worn over your clothes to keep you warm in cold weather.
+
+1254
+01:19:59,932 --> 01:20:03,932
+Her coat is very warm.
+
+1255
+01:20:03,932 --> 01:20:05,932
+Cotton
+
+1256
+01:20:05,932 --> 01:20:10,932
+Cotton is cloth or thread made of the white hair of the cotton plant.
+
+1257
+01:20:10,932 --> 01:20:13,932
+These sweaters are made of cotton.
+
+1258
+01:20:13,932 --> 01:20:15,932
+Earring
+
+1259
+01:20:15,932 --> 01:20:20,932
+An earring is a piece of jewelry that you wear in your ear.
+
+1260
+01:20:20,932 --> 01:20:23,932
+Her earrings are sparkling.
+
+1261
+01:20:23,932 --> 01:20:25,932
+Glove
+
+1262
+01:20:25,932 --> 01:20:31,932
+A glove is a piece of clothing that you wear on your hand to protect it or keep it warm.
+
+1263
+01:20:31,932 --> 01:20:35,932
+He wears gloves on cold days.
+
+1264
+01:20:35,932 --> 01:20:37,932
+Knit
+
+1265
+01:20:37,932 --> 01:20:42,932
+To knit something is to make it out of yarn using two knitting needles.
+
+1266
+01:20:42,932 --> 01:20:45,932
+He's trying to knit a scarf.
+
+1267
+01:20:45,932 --> 01:20:47,932
+Necklace
+
+1268
+01:20:47,932 --> 01:20:51,932
+A necklace is a piece of jewelry that you wear around your neck.
+
+1269
+01:20:51,932 --> 01:20:54,932
+I wear this necklace every day.
+
+1270
+01:20:55,626 --> 01:20:59,626
+purse
+
+1271
+01:20:59,626 --> 01:21:03,626
+raincoat
+
+1272
+01:21:03,626 --> 01:21:07,626
+sandal
+
+1273
+01:21:07,626 --> 01:21:11,626
+scarf
+
+1274
+01:21:11,626 --> 01:21:15,626
+shorts
+
+1275
+01:21:15,626 --> 01:21:19,626
+skirt
+
+1276
+01:21:19,626 --> 01:21:23,626
+sunglasses
+
+1277
+01:21:23,626 --> 01:21:27,626
+swimsuit
+
+1278
+01:21:27,626 --> 01:21:31,626
+umbrella
+
+1279
+01:21:31,626 --> 01:21:35,626
+underwear
+
+1280
+01:21:35,997 --> 01:21:37,997
+purse
+
+1281
+01:21:37,997 --> 01:21:42,997
+A purse is a bag in which a woman carries her money and personal things.
+
+1282
+01:21:42,997 --> 01:21:46,997
+She carries a big black purse.
+
+1283
+01:21:46,997 --> 01:21:48,997
+Raincoat
+
+1284
+01:21:48,997 --> 01:21:53,997
+A raincoat is a coat that you wear to protect yourself from rain.
+
+1285
+01:21:53,997 --> 01:21:56,997
+They need their raincoats today.
+
+1286
+01:21:56,997 --> 01:21:58,997
+Sandal
+
+1287
+01:21:58,997 --> 01:22:02,997
+A sandal is a light shoe that is worn in warm weather.
+
+1288
+01:22:02,997 --> 01:22:05,997
+He wears sandals in the summer.
+
+1289
+01:22:05,997 --> 01:22:07,997
+Scarf
+
+1290
+01:22:07,997 --> 01:22:13,997
+A scarf is a piece of cloth that you wear around your neck or face to keep warm.
+
+1291
+01:22:13,997 --> 01:22:16,997
+She's wearing her favorite scarf.
+
+1292
+01:22:16,997 --> 01:22:18,997
+Shorts
+
+1293
+01:22:18,997 --> 01:22:23,997
+Shorts are short pants that stop above the knees.
+
+1294
+01:22:23,997 --> 01:22:26,997
+They play soccer in shorts.
+
+1295
+01:22:26,997 --> 01:22:28,997
+Skirt
+
+1296
+01:22:28,997 --> 01:22:34,997
+A skirt is a piece of clothing that hangs down from the waist like a dress.
+
+1297
+01:22:34,997 --> 01:22:37,997
+Let's look at those skirts.
+
+1298
+01:22:37,997 --> 01:22:39,997
+Sunglasses
+
+1299
+01:22:39,997 --> 01:22:45,997
+Sunglasses are dark glasses that you wear to protect your eyes from the sun.
+
+1300
+01:22:45,997 --> 01:22:49,997
+He wears his sunglasses on sunny days.
+
+1301
+01:22:49,997 --> 01:22:51,997
+Swimsuit
+
+1302
+01:22:51,997 --> 01:22:55,997
+A swimsuit is a piece of clothing that you wear to go swimming.
+
+1303
+01:22:55,997 --> 01:22:59,997
+I got a new green and white swimsuit.
+
+1304
+01:22:59,997 --> 01:23:01,997
+Umbrella
+
+1305
+01:23:01,997 --> 01:23:06,997
+An umbrella is a thing that you hold over your head when it is raining.
+
+1306
+01:23:06,997 --> 01:23:09,997
+They're sharing an umbrella.
+
+1307
+01:23:09,997 --> 01:23:11,997
+Underwear
+
+1308
+01:23:11,997 --> 01:23:15,997
+Underwear is the clothing that you wear under your clothes.
+
+1309
+01:23:15,997 --> 01:23:20,997
+This shop sells underwear for men and boys.
+
+1310
+01:23:20,716 --> 01:23:24,716
+What a mess!
+
+1311
+01:23:24,716 --> 01:23:33,716
+Karla, what a mess! Your shorts, pants, skirts, and blouses are all mixed together!
+
+1312
+01:23:33,716 --> 01:23:37,716
+Yeah, I can never find what I need.
+
+1313
+01:23:37,716 --> 01:23:43,716
+First, put all your clothing in a big pile on the floor.
+
+1314
+01:23:43,716 --> 01:23:46,716
+Shoes and underwear too?
+
+1315
+01:23:46,716 --> 01:23:51,716
+Yes, and boots and purses, everything.
+
+1316
+01:23:51,716 --> 01:23:54,716
+Okay, what's next?
+
+1317
+01:23:54,716 --> 01:23:59,716
+Get rid of everything like these ugly gloves and scarf.
+
+1318
+01:23:59,716 --> 01:24:03,716
+Hey, my grandmother knitted those.
+
+1319
+01:24:03,716 --> 01:24:07,716
+Oh, sorry, keep them.
+
+1320
+01:24:07,716 --> 01:24:10,716
+What about these sandals?
+
+1321
+01:24:10,716 --> 01:24:12,716
+Hmm.
+
+1322
+01:24:12,716 --> 01:24:17,716
+And get rid of them. After this is done, we'll organize by season.
+
+1323
+01:24:17,716 --> 01:24:21,716
+It's spring, so we'll put away your warm coats and boxes,
+
+1324
+01:24:21,716 --> 01:24:25,716
+but we'll keep your raincoat and swimsuits and...
+
+1325
+01:24:25,716 --> 01:24:29,716
+Now you know where everything is.
+
+1326
+01:24:29,716 --> 01:24:31,716
+Thanks.
+
+1327
+01:24:31,716 --> 01:24:34,716
+I learned this from Marie Kondo's book.
+
+1328
+01:24:34,716 --> 01:24:37,716
+It's in here somewhere.
+
+1329
+01:24:37,522 --> 01:24:45,522
+unit 14 arts and media
+
+1330
+01:24:45,522 --> 01:24:49,522
+album
+
+1331
+01:24:49,522 --> 01:24:53,522
+band
+
+1332
+01:24:53,522 --> 01:24:57,522
+channel
+
+1333
+01:24:57,522 --> 01:25:01,522
+concert
+
+1334
+01:25:01,522 --> 01:25:05,522
+dancer
+
+1335
+01:25:05,522 --> 01:25:09,522
+drum
+
+1336
+01:25:09,522 --> 01:25:13,522
+instrument
+
+1337
+01:25:13,522 --> 01:25:17,522
+jazz
+
+1338
+01:25:17,522 --> 01:25:21,522
+musical
+
+1339
+01:25:21,522 --> 01:25:25,522
+opera
+
+1340
+01:25:24,357 --> 01:25:32,357
+Unit 14. Arts and Media
+
+1341
+01:25:32,357 --> 01:25:34,357
+Album
+
+1342
+01:25:34,357 --> 01:25:40,357
+An album is several pieces of music collected into a single item.
+
+1343
+01:25:40,357 --> 01:25:43,357
+I bought this album on a CD.
+
+1344
+01:25:43,357 --> 01:25:45,357
+Band
+
+1345
+01:25:45,357 --> 01:25:50,357
+A band is a group of musicians or singers who perform together.
+
+1346
+01:25:50,357 --> 01:25:54,357
+The band practices after school.
+
+1347
+01:25:54,357 --> 01:25:56,357
+Channel
+
+1348
+01:25:56,357 --> 01:25:59,357
+A channel is a television station.
+
+1349
+01:25:59,357 --> 01:26:02,357
+Will you please change the channel?
+
+1350
+01:26:02,357 --> 01:26:04,357
+Concert
+
+1351
+01:26:04,357 --> 01:26:10,357
+A concert is a performance of music by one or more musicians or singers.
+
+1352
+01:26:10,357 --> 01:26:13,357
+We're really enjoying the concert.
+
+1353
+01:26:13,357 --> 01:26:15,357
+Dancer
+
+1354
+01:26:15,357 --> 01:26:20,357
+A dancer is someone who dances, either as a job or for fun.
+
+1355
+01:26:20,357 --> 01:26:23,357
+They're very good dancers.
+
+1356
+01:26:23,357 --> 01:26:25,357
+Drum
+
+1357
+01:26:25,357 --> 01:26:31,357
+A drum is a musical instrument played by hitting it with the hand or a stick.
+
+1358
+01:26:31,357 --> 01:26:34,357
+She can play the drums.
+
+1359
+01:26:34,357 --> 01:26:36,357
+Instrument
+
+1360
+01:26:36,357 --> 01:26:43,357
+An instrument is an object such as a piano or a drum that is played to make musical sounds.
+
+1361
+01:26:43,357 --> 01:26:46,357
+What instrument are you learning?
+
+1362
+01:26:46,357 --> 01:26:48,357
+Jazz
+
+1363
+01:26:48,357 --> 01:26:53,357
+Jazz is a kind of music where musicians make up what they play.
+
+1364
+01:26:53,357 --> 01:26:56,357
+We heard a jazz band play.
+
+1365
+01:26:56,357 --> 01:26:58,357
+Musical
+
+1366
+01:26:58,357 --> 01:27:03,357
+A musical is a play or movie that includes singing and dancing.
+
+1367
+01:27:03,357 --> 01:27:06,357
+I liked the songs in that musical.
+
+1368
+01:27:06,357 --> 01:27:08,357
+Opera
+
+1369
+01:27:08,357 --> 01:27:13,357
+An opera is a musical play in which most of the words are sung.
+
+1370
+01:27:13,357 --> 01:27:16,357
+She is a famous opera singer.
+
+1371
+01:27:16,139 --> 01:27:20,139
+painting
+
+1372
+01:27:20,139 --> 01:27:24,139
+pop
+
+1373
+01:27:24,139 --> 01:27:28,139
+rap
+
+1374
+01:27:28,139 --> 01:27:30,139
+record
+
+1375
+01:27:30,139 --> 01:27:34,139
+recording
+
+1376
+01:27:34,139 --> 01:27:38,139
+singer
+
+1377
+01:27:38,139 --> 01:27:42,139
+singing
+
+1378
+01:27:42,139 --> 01:27:44,139
+stage
+
+1379
+01:27:44,139 --> 01:27:48,139
+video
+
+1380
+01:27:48,139 --> 01:27:52,139
+violin
+
+1381
+01:27:53,773 --> 01:27:55,773
+Painting
+
+1382
+01:27:55,773 --> 01:28:00,773
+A painting is a painted picture that you put on a wall for people to see.
+
+1383
+01:28:00,773 --> 01:28:04,773
+This is a painting of some mountains and a river.
+
+1384
+01:28:04,773 --> 01:28:06,773
+Pop
+
+1385
+01:28:06,773 --> 01:28:11,773
+Pop is a modern music that is popular, especially with young people.
+
+1386
+01:28:11,773 --> 01:28:15,773
+I like pop, but my parents don't.
+
+1387
+01:28:15,773 --> 01:28:17,773
+Rap
+
+1388
+01:28:17,773 --> 01:28:22,773
+Rap is a type of popular music in which the words of a song are spoken.
+
+1389
+01:28:22,773 --> 01:28:26,773
+We went to a rap concert last night.
+
+1390
+01:28:26,773 --> 01:28:28,773
+Record
+
+1391
+01:28:28,773 --> 01:28:33,773
+To record is to store music and sound on a computer or tape.
+
+1392
+01:28:33,773 --> 01:28:36,773
+She is here to record a song.
+
+1393
+01:28:36,773 --> 01:28:38,773
+Recording
+
+1394
+01:28:38,773 --> 01:28:43,773
+A recording is something that has been stored on a computer or tape.
+
+1395
+01:28:43,773 --> 01:28:46,773
+He's watching a recording on his phone.
+
+1396
+01:28:46,773 --> 01:28:48,773
+Singer
+
+1397
+01:28:48,773 --> 01:28:53,773
+A singer is someone who sings as a job or for fun.
+
+1398
+01:28:53,773 --> 01:28:56,773
+She wants to be a singer.
+
+1399
+01:28:56,773 --> 01:28:58,773
+Singing
+
+1400
+01:28:58,773 --> 01:29:03,773
+Singing is the activity of producing musical sounds with your voice.
+
+1401
+01:29:03,773 --> 01:29:06,773
+Singing with your friends is fun.
+
+1402
+01:29:06,773 --> 01:29:08,773
+Stage
+
+1403
+01:29:08,773 --> 01:29:14,773
+A stage is the raised area in a theater on which actors or singers stand.
+
+1404
+01:29:14,773 --> 01:29:17,773
+The actor is on stage.
+
+1405
+01:29:17,773 --> 01:29:19,773
+Video
+
+1406
+01:29:19,773 --> 01:29:24,773
+A video is a short movie that is made to go with a piece of popular music.
+
+1407
+01:29:24,773 --> 01:29:28,773
+They're making a video for their new song.
+
+1408
+01:29:28,773 --> 01:29:30,773
+Violin
+
+1409
+01:29:30,773 --> 01:29:35,773
+A violin is a musical instrument with four strings that you play with a bow.
+
+1410
+01:29:35,773 --> 01:29:38,773
+He's playing the violin.
+
+1411
+01:29:39,196 --> 01:29:44,836
+Live In Concert
+
+1412
+01:29:44,836 --> 01:29:48,516
+Good evening, I'm Fraser Barrett for Channel 12 TV News.
+
+1413
+01:29:48,516 --> 01:29:53,756
+I'm at City Stadium where the boy band CPB is giving a concert tonight.
+
+1414
+01:29:53,756 --> 01:29:55,676
+Let's talk to some of the fans.
+
+1415
+01:29:55,676 --> 01:29:59,596
+Excuse me guys, what do you like about CPB?
+
+1416
+01:29:59,596 --> 01:30:04,836
+Well, I love Korean pop, and CPB is the best.
+
+1417
+01:30:05,316 --> 01:30:10,836
+It's true, they're great at both singing and rap, and they're wonderful dancers too.
+
+1418
+01:30:11,716 --> 01:30:15,476
+Tell me a little about them, how long have they been together?
+
+1419
+01:30:16,356 --> 01:30:22,036
+Since 2013, they recorded their first album in 2014.
+
+1420
+01:30:22,036 --> 01:30:23,956
+I have all their albums.
+
+1421
+01:30:24,836 --> 01:30:26,756
+Do they write their own songs?
+
+1422
+01:30:27,716 --> 01:30:29,396
+Yes, most of them.
+
+1423
+01:30:30,276 --> 01:30:34,756
+They sing about love, but also about ideas, books and paintings,
+
+1424
+01:30:34,916 --> 01:30:36,196
+I think they're really smart.
+
+1425
+01:30:37,476 --> 01:30:39,956
+So, which member do you like the best?
+
+1426
+01:30:41,236 --> 01:30:44,436
+Lucas is my favourite because he's the best singer.
+
+1427
+01:30:45,796 --> 01:30:48,676
+Mine is J.W., he's the best dancer.
+
+1428
+01:30:49,796 --> 01:30:51,396
+Do they play instruments too?
+
+1429
+01:30:52,756 --> 01:30:55,556
+Yes, but not usually when they're on the stage.
+
+1430
+01:30:56,916 --> 01:30:59,556
+Right, they're too busy singing and dancing.
+
+1431
+01:31:00,836 --> 01:31:03,956
+Well, the show is about to start, enjoy the concert.
+
+1432
+01:31:05,254 --> 01:31:13,254
+15. Arts and Media
+
+1433
+01:31:13,254 --> 01:31:17,254
+actor
+
+1434
+01:31:17,254 --> 01:31:21,254
+actress
+
+1435
+01:31:21,254 --> 01:31:25,254
+advertisement
+
+1436
+01:31:25,254 --> 01:31:29,254
+art
+
+1437
+01:31:29,254 --> 01:31:33,254
+cartoon
+
+1438
+01:31:33,254 --> 01:31:37,254
+chapter
+
+1439
+01:31:37,254 --> 01:31:41,254
+cinema
+
+1440
+01:31:41,254 --> 01:31:45,254
+circus
+
+1441
+01:31:45,254 --> 01:31:49,254
+comic book
+
+1442
+01:31:49,254 --> 01:31:53,254
+fiction
+
+1443
+01:31:53,157 --> 01:32:01,157
+Unit 15. Arts and Media
+
+1444
+01:32:01,157 --> 01:32:03,157
+Actor
+
+1445
+01:32:03,157 --> 01:32:08,157
+An actor is a man who performs in a play or movie.
+
+1446
+01:32:08,157 --> 01:32:11,157
+The actor is practicing.
+
+1447
+01:32:11,157 --> 01:32:13,157
+Actress
+
+1448
+01:32:13,157 --> 01:32:18,157
+An actress is a woman who performs in a play or movie.
+
+1449
+01:32:18,157 --> 01:32:21,157
+The actress is ready to begin.
+
+1450
+01:32:21,157 --> 01:32:23,157
+Advertisement
+
+1451
+01:32:23,157 --> 01:32:31,157
+An advertisement is a picture, short movie or song that says people should buy a product or service.
+
+1452
+01:32:31,157 --> 01:32:35,157
+There's an advertisement on TV to sell cereal.
+
+1453
+01:32:35,157 --> 01:32:37,157
+Art
+
+1454
+01:32:37,157 --> 01:32:41,157
+Art is paintings, drawings and sculptures.
+
+1455
+01:32:41,157 --> 01:32:44,157
+She is taking an art class.
+
+1456
+01:32:44,157 --> 01:32:46,157
+Cartoon
+
+1457
+01:32:46,157 --> 01:32:54,157
+A cartoon is a funny, animated story that appears on TV, in the newspaper, in comic books or on the internet.
+
+1458
+01:32:54,157 --> 01:32:58,157
+The baby is watching a cartoon.
+
+1459
+01:32:58,157 --> 01:33:00,157
+Chapter
+
+1460
+01:33:00,157 --> 01:33:04,157
+A chapter is one of the parts into which a book is divided.
+
+1461
+01:33:04,157 --> 01:33:07,157
+I'm reading the first chapter of the book.
+
+1462
+01:33:07,157 --> 01:33:09,157
+Cinema
+
+1463
+01:33:09,157 --> 01:33:14,157
+Cinema is the movies or the art or business of making movies.
+
+1464
+01:33:14,157 --> 01:33:18,157
+Hollywood is the home of U.S. cinema.
+
+1465
+01:33:18,157 --> 01:33:20,157
+Circus
+
+1466
+01:33:20,157 --> 01:33:25,157
+A circus is a show in which a group of people perform inside a large tent.
+
+1467
+01:33:25,157 --> 01:33:28,157
+A big circus is in town.
+
+1468
+01:33:28,157 --> 01:33:30,157
+Comic book
+
+1469
+01:33:30,157 --> 01:33:35,157
+A comic book is a thin book with a story told in pictures.
+
+1470
+01:33:35,157 --> 01:33:38,157
+This store sells comic books.
+
+1471
+01:33:38,157 --> 01:33:40,157
+Fiction
+
+1472
+01:33:40,157 --> 01:33:46,157
+Fiction is books and stories about people and events that are not real or based on fact.
+
+1473
+01:33:46,157 --> 01:33:50,157
+Many books for kids are fiction.
+
+1474
+01:33:50,386 --> 01:33:54,386
+film
+
+1475
+01:33:54,386 --> 01:33:58,386
+magazine
+
+1476
+01:33:58,386 --> 01:34:02,386
+magic
+
+1477
+01:34:02,386 --> 01:34:06,386
+movie
+
+1478
+01:34:06,386 --> 01:34:10,386
+painter
+
+1479
+01:34:10,386 --> 01:34:14,386
+photograph
+
+1480
+01:34:14,386 --> 01:34:18,386
+picture
+
+1481
+01:34:18,386 --> 01:34:22,386
+present
+
+1482
+01:34:22,386 --> 01:34:26,386
+program
+
+1483
+01:34:26,386 --> 01:34:30,386
+soul
+
+1484
+01:34:30,386 --> 01:34:34,386
+music
+
+1485
+01:34:34,386 --> 01:34:38,386
+music
+
+1486
+01:34:38,386 --> 01:34:42,386
+music
+
+1487
+01:34:42,386 --> 01:34:46,386
+music
+
+1488
+01:34:28,490 --> 01:34:34,090
+Film A film is a story that is told with sound and
+
+1489
+01:34:34,090 --> 01:34:36,370
+moving pictures.
+
+1490
+01:34:36,370 --> 01:34:40,090
+The actress is making a film.
+
+1491
+01:34:40,090 --> 01:34:44,770
+Magazine A magazine is a large, thin paper book with articles
+
+1492
+01:34:44,770 --> 01:34:49,210
+and photos that is sold weekly or monthly.
+
+1493
+01:34:49,210 --> 01:34:52,410
+Which magazine would you like?
+
+1494
+01:34:52,410 --> 01:34:56,690
+Magic Magic is a special ability that can seem to make
+
+1495
+01:34:56,690 --> 01:34:59,530
+impossible things happen.
+
+1496
+01:34:59,530 --> 01:35:01,970
+He can do magic.
+
+1497
+01:35:01,970 --> 01:35:07,050
+Movie A movie is a film made to be shown at a theater or on
+
+1498
+01:35:07,050 --> 01:35:08,810
+television.
+
+1499
+01:35:08,810 --> 01:35:11,290
+They're watching a movie.
+
+1500
+01:35:11,290 --> 01:35:16,410
+Painter A painter is someone who paints pictures.
+
+1501
+01:35:16,410 --> 01:35:19,210
+She's a very good painter.
+
+1502
+01:35:19,210 --> 01:35:25,370
+Photograph A photograph is a picture made by using a camera.
+
+1503
+01:35:25,370 --> 01:35:28,370
+They're looking at photographs.
+
+1504
+01:35:28,370 --> 01:35:32,810
+Picture A picture is a drawing, painting or photograph
+
+1505
+01:35:32,810 --> 01:35:35,530
+of something or someone.
+
+1506
+01:35:35,530 --> 01:35:38,850
+There are a lot of pictures on the wall.
+
+1507
+01:35:38,850 --> 01:35:44,090
+Present To present a play, film or program is to introduce
+
+1508
+01:35:44,090 --> 01:35:45,930
+and show it.
+
+1509
+01:35:45,930 --> 01:35:49,210
+The students are presenting a play.
+
+1510
+01:35:49,210 --> 01:35:55,170
+Program A program is a show on television or the radio.
+
+1511
+01:35:55,170 --> 01:35:58,450
+This is a program about cooking.
+
+1512
+01:35:58,450 --> 01:36:04,930
+Soul Soul is popular music that expresses deep feelings.
+
+1513
+01:36:04,930 --> 01:36:07,930
+He's my favorite soul singer.
+
+1514
+01:36:07,944 --> 01:36:11,944
+Why read comic books?
+
+1515
+01:36:11,944 --> 01:36:17,944
+I'm going to buy some new comic books. Do you want to come?
+
+1516
+01:36:17,944 --> 01:36:25,944
+No, thanks. I never read those. They're just silly fiction stories about people with magic powers saving the world.
+
+1517
+01:36:25,944 --> 01:36:31,944
+Wait a minute. Are you kidding me? Do you know that the movies you like are based on comic books?
+
+1518
+01:36:31,944 --> 01:36:36,944
+Last week, you binge watched all the Avenger films with me.
+
+1519
+01:36:36,944 --> 01:36:42,944
+Yeah, but cinema is different. That series has my favorite actors and actresses in them.
+
+1520
+01:36:42,944 --> 01:36:46,944
+They're not just some pictures in a magazine for kids.
+
+1521
+01:36:46,944 --> 01:36:52,944
+Hey, comic books aren't just that. They're also art. Look at this drawing of Spider-Man.
+
+1522
+01:36:52,944 --> 01:36:58,944
+Comic book artists are very talented. A lot of them are good painters too.
+
+1523
+01:36:58,944 --> 01:37:05,944
+Well, I have to say this drawing is pretty good. It could be an advertisement for the last Spider-Man movie.
+
+1524
+01:37:05,944 --> 01:37:12,944
+That comic book is called Spider-Man Chapter 1. You can borrow it if you want.
+
+1525
+01:37:13,648 --> 01:37:20,648
+Unit 16. Nature
+
+1526
+01:37:20,648 --> 01:37:25,648
+below
+
+1527
+01:37:25,648 --> 01:37:28,648
+cave
+
+1528
+01:37:28,648 --> 01:37:32,648
+cloud
+
+1529
+01:37:32,648 --> 01:37:36,648
+countryside
+
+1530
+01:37:36,648 --> 01:37:39,648
+dirt
+
+1531
+01:37:39,648 --> 01:37:42,648
+fog
+
+1532
+01:37:42,648 --> 01:37:46,648
+gas
+
+1533
+01:37:46,648 --> 01:37:49,648
+hike
+
+1534
+01:37:49,648 --> 01:37:53,648
+jungle
+
+1535
+01:37:53,648 --> 01:37:57,648
+lightning
+
+1536
+01:37:58,423 --> 01:38:07,423
+Unit 16. Nature
+
+1537
+01:38:07,423 --> 01:38:09,423
+Below
+
+1538
+01:38:09,423 --> 01:38:14,423
+Below means in a lower place or position than something else.
+
+1539
+01:38:14,423 --> 01:38:19,423
+Some parts of a plant are below the ground. Cave
+
+1540
+01:38:19,423 --> 01:38:24,423
+A cave is a large, natural hole in a mountain or under the ground.
+
+1541
+01:38:24,423 --> 01:38:27,423
+The cave is very dark.
+
+1542
+01:38:27,423 --> 01:38:29,423
+Cloud
+
+1543
+01:38:29,423 --> 01:38:35,423
+A cloud is a white or gray mass in the sky, made of very small drops of water.
+
+1544
+01:38:35,423 --> 01:38:38,423
+That cloud looks like a little dog.
+
+1545
+01:38:38,423 --> 01:38:40,423
+Countryside
+
+1546
+01:38:40,423 --> 01:38:47,423
+The countryside is land that is not in towns or cities and has farms and fields.
+
+1547
+01:38:47,423 --> 01:38:50,423
+He likes biking through the countryside.
+
+1548
+01:38:50,423 --> 01:38:52,423
+Dirt
+
+1549
+01:38:52,423 --> 01:38:58,423
+Dirt is anything that makes things not clean, such as earth or soil.
+
+1550
+01:38:58,423 --> 01:39:00,423
+They're playing in the dirt.
+
+1551
+01:39:00,423 --> 01:39:02,423
+Fog
+
+1552
+01:39:02,423 --> 01:39:08,423
+Fog is a thick cloud just above the ground or sea, which is hard to see through.
+
+1553
+01:39:08,423 --> 01:39:11,423
+There's fog over the countryside.
+
+1554
+01:39:11,423 --> 01:39:13,423
+Gas
+
+1555
+01:39:13,423 --> 01:39:19,423
+Gas is a substance such as air, which is neither solid nor liquid.
+
+1556
+01:39:19,423 --> 01:39:22,423
+Gas is coming out of a hole in the earth.
+
+1557
+01:39:22,423 --> 01:39:24,423
+Hike
+
+1558
+01:39:24,423 --> 01:39:29,423
+To hike is to take a long walk, usually in the countryside.
+
+1559
+01:39:29,423 --> 01:39:32,423
+She's hiking in the mountains.
+
+1560
+01:39:32,423 --> 01:39:34,423
+Jungle
+
+1561
+01:39:34,423 --> 01:39:41,423
+A jungle is a thick forest in a hot country, with many large plants growing close together.
+
+1562
+01:39:41,423 --> 01:39:44,423
+Some tigers live in the jungle.
+
+1563
+01:39:44,423 --> 01:39:46,423
+Lightning
+
+1564
+01:39:46,423 --> 01:39:52,423
+Lightning is a sudden flash of light in the sky caused by electricity during a storm.
+
+1565
+01:39:52,423 --> 01:39:55,423
+Lightning hits the tree.
+
+1566
+01:39:55,418 --> 01:39:59,418
+place
+
+1567
+01:39:59,418 --> 01:40:03,418
+seed
+
+1568
+01:40:03,418 --> 01:40:07,418
+snake
+
+1569
+01:40:07,418 --> 01:40:11,418
+snow
+
+1570
+01:40:11,418 --> 01:40:15,418
+steam
+
+1571
+01:40:15,418 --> 01:40:19,418
+sunset
+
+1572
+01:40:19,418 --> 01:40:23,418
+sunshine
+
+1573
+01:40:23,418 --> 01:40:25,418
+temperature
+
+1574
+01:40:25,418 --> 01:40:29,418
+thunder
+
+1575
+01:40:29,418 --> 01:40:33,418
+wind
+
+1576
+01:40:32,948 --> 01:40:34,948
+Place
+
+1577
+01:40:34,948 --> 01:40:39,948
+A place is a position, building, town or area.
+
+1578
+01:40:39,948 --> 01:40:42,948
+Which places have you been to?
+
+1579
+01:40:42,948 --> 01:40:44,948
+Seed
+
+1580
+01:40:44,948 --> 01:40:50,948
+A seed is a small hard thing made by plants, from which a new plant grows.
+
+1581
+01:40:50,948 --> 01:40:52,948
+He's planting seeds.
+
+1582
+01:40:52,948 --> 01:40:54,948
+Snake
+
+1583
+01:40:54,948 --> 01:41:00,948
+A snake is an animal with a long thin body and no legs that can bite.
+
+1584
+01:41:00,948 --> 01:41:03,948
+That snake looks scary.
+
+1585
+01:41:03,948 --> 01:41:05,948
+Snow
+
+1586
+01:41:05,948 --> 01:41:11,948
+Snow is made up of white pieces of frozen water that fall down from the sky.
+
+1587
+01:41:11,948 --> 01:41:14,948
+Snow covers the ground and the trees.
+
+1588
+01:41:14,948 --> 01:41:16,948
+Steam
+
+1589
+01:41:16,948 --> 01:41:21,948
+Steam is the hot mist that water produces when it is boiled.
+
+1590
+01:41:21,948 --> 01:41:25,948
+Hot water from the ground makes steam.
+
+1591
+01:41:25,948 --> 01:41:27,948
+Sunset
+
+1592
+01:41:27,948 --> 01:41:32,948
+A sunset is a time in the evening when you last see the sun in the sky.
+
+1593
+01:41:32,948 --> 01:41:35,948
+They're going for a walk at sunset.
+
+1594
+01:41:35,948 --> 01:41:37,948
+Sunshine
+
+1595
+01:41:37,948 --> 01:41:41,948
+Sunshine is the light and heat from the sun.
+
+1596
+01:41:41,948 --> 01:41:44,948
+I love summer sunshine.
+
+1597
+01:41:44,948 --> 01:41:46,948
+Temperature
+
+1598
+01:41:46,948 --> 01:41:51,948
+Temperature is how hot or cold a place or thing is.
+
+1599
+01:41:51,948 --> 01:41:54,948
+The temperature is low today.
+
+1600
+01:41:54,948 --> 01:41:56,948
+Thunder
+
+1601
+01:41:56,948 --> 01:42:02,948
+Thunder is the loud noise that you hear during a storm, usually after lightning.
+
+1602
+01:42:02,948 --> 01:42:06,948
+There was a big storm with thunder and lightning.
+
+1603
+01:42:06,948 --> 01:42:08,948
+Wind
+
+1604
+01:42:08,948 --> 01:42:13,948
+Wind is moving air, especially when it moves strongly or quickly.
+
+1605
+01:42:13,948 --> 01:42:16,948
+There's a strong wind today.
+
+1606
+01:42:17,741 --> 01:42:18,781
+The Survivor
+
+1607
+01:42:21,981 --> 01:42:22,701
+What happened?
+
+1608
+01:42:23,821 --> 01:42:29,821
+I was hiking with my dog in the countryside. At first, there was sunshine and the temperature felt
+
+1609
+01:42:29,821 --> 01:42:36,861
+like spring. My dog was having fun digging in the dirt. But then a strong wind started blowing.
+
+1610
+01:42:36,861 --> 01:42:44,221
+Dark clouds came in and we heard thunder. My dog is usually not afraid of rain, snow or fog.
+
+1611
+01:42:45,181 --> 01:42:50,061
+But he seemed to be really afraid of the thunder, so we decided to wait below a tree.
+
+1612
+01:42:51,101 --> 01:42:55,981
+But the weather got worse. Later, after sunset, everything looked settled.
+
+1613
+01:42:57,181 --> 01:43:03,661
+So I stood up, but suddenly a fire sparked and, after that, I can't remember anything.
+
+1614
+01:43:03,661 --> 01:43:05,581
+I just woke up in the same place.
+
+1615
+01:43:06,781 --> 01:43:08,861
+Gosh, thank goodness you are here.
+
+1616
+01:43:09,821 --> 01:43:12,301
+I think lightning hit the tree and me.
+
+1617
+01:43:13,021 --> 01:43:17,581
+Wow, I almost died. But now, magically, I can speak Chinese.
+
+1618
+01:43:18,941 --> 01:43:20,941
+How?

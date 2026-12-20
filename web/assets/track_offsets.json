@@ -1,0 +1,488 @@
+[
+    {
+        "track":  "Track01.mp3",
+        "start":  0,
+        "duration":  19.729,
+        "end":  19.729
+    },
+    {
+        "track":  "Track02.mp3",
+        "start":  19.729,
+        "duration":  46.287,
+        "end":  66.016
+    },
+    {
+        "track":  "Track03.mp3",
+        "start":  66.016,
+        "duration":  106.596,
+        "end":  172.612
+    },
+    {
+        "track":  "Track04.mp3",
+        "start":  172.612,
+        "duration":  37.113,
+        "end":  209.725
+    },
+    {
+        "track":  "Track05.mp3",
+        "start":  209.725,
+        "duration":  103.598,
+        "end":  313.323
+    },
+    {
+        "track":  "Track06.mp3",
+        "start":  313.323,
+        "duration":  78.813,
+        "end":  392.136
+    },
+    {
+        "track":  "Track07.mp3",
+        "start":  392.136,
+        "duration":  45.375,
+        "end":  437.511
+    },
+    {
+        "track":  "Track08.mp3",
+        "start":  437.511,
+        "duration":  107.899,
+        "end":  545.41
+    },
+    {
+        "track":  "Track09.mp3",
+        "start":  545.41,
+        "duration":  37.738,
+        "end":  583.148
+    },
+    {
+        "track":  "Track10.mp3",
+        "start":  583.148,
+        "duration":  101.54,
+        "end":  684.688
+    },
+    {
+        "track":  "Track11.mp3",
+        "start":  684.688,
+        "duration":  57.754,
+        "end":  742.442
+    },
+    {
+        "track":  "Track12.mp3",
+        "start":  742.442,
+        "duration":  45.349,
+        "end":  787.791
+    },
+    {
+        "track":  "Track13.mp3",
+        "start":  787.791,
+        "duration":  119.314,
+        "end":  907.105
+    },
+    {
+        "track":  "Track14.mp3",
+        "start":  907.105,
+        "duration":  38.312,
+        "end":  945.417
+    },
+    {
+        "track":  "Track15.mp3",
+        "start":  945.417,
+        "duration":  99.116,
+        "end":  1044.533
+    },
+    {
+        "track":  "Track16.mp3",
+        "start":  1044.533,
+        "duration":  90.645,
+        "end":  1135.178
+    },
+    {
+        "track":  "Track17.mp3",
+        "start":  1135.178,
+        "duration":  45.87,
+        "end":  1181.048
+    },
+    {
+        "track":  "Track18.mp3",
+        "start":  1181.048,
+        "duration":  115.665,
+        "end":  1296.714
+    },
+    {
+        "track":  "Track19.mp3",
+        "start":  1296.714,
+        "duration":  39.667,
+        "end":  1336.381
+    },
+    {
+        "track":  "Track20.mp3",
+        "start":  1336.381,
+        "duration":  110.792,
+        "end":  1447.172
+    },
+    {
+        "track":  "Track21.mp3",
+        "start":  1447.172,
+        "duration":  108.238,
+        "end":  1555.41
+    },
+    {
+        "track":  "Track22.mp3",
+        "start":  1555.41,
+        "duration":  46.834,
+        "end":  1602.244
+    },
+    {
+        "track":  "Track23.mp3",
+        "start":  1602.244,
+        "duration":  116.004,
+        "end":  1718.249
+    },
+    {
+        "track":  "Track24.mp3",
+        "start":  1718.249,
+        "duration":  41.257,
+        "end":  1759.505
+    },
+    {
+        "track":  "Track25.mp3",
+        "start":  1759.505,
+        "duration":  111.157,
+        "end":  1870.662
+    },
+    {
+        "track":  "Track26.mp3",
+        "start":  1870.662,
+        "duration":  85.016,
+        "end":  1955.678
+    },
+    {
+        "track":  "Track27.mp3",
+        "start":  1955.678,
+        "duration":  45.714,
+        "end":  2001.392
+    },
+    {
+        "track":  "Track28.mp3",
+        "start":  2001.392,
+        "duration":  111.521,
+        "end":  2112.913
+    },
+    {
+        "track":  "Track29.mp3",
+        "start":  2112.913,
+        "duration":  37.087,
+        "end":  2150
+    },
+    {
+        "track":  "Track30.mp3",
+        "start":  2150,
+        "duration":  101.748,
+        "end":  2251.748
+    },
+    {
+        "track":  "Track31.mp3",
+        "start":  2251.748,
+        "duration":  80.351,
+        "end":  2332.099
+    },
+    {
+        "track":  "Track32.mp3",
+        "start":  2332.099,
+        "duration":  47.043,
+        "end":  2379.141
+    },
+    {
+        "track":  "Track33.mp3",
+        "start":  2379.141,
+        "duration":  124.657,
+        "end":  2503.798
+    },
+    {
+        "track":  "Track34.mp3",
+        "start":  2503.798,
+        "duration":  39.667,
+        "end":  2543.465
+    },
+    {
+        "track":  "Track35.mp3",
+        "start":  2543.465,
+        "duration":  114.727,
+        "end":  2658.193
+    },
+    {
+        "track":  "Track36.mp3",
+        "start":  2658.193,
+        "duration":  112.981,
+        "end":  2771.174
+    },
+    {
+        "track":  "Track37.mp3",
+        "start":  2771.174,
+        "duration":  43.003,
+        "end":  2814.177
+    },
+    {
+        "track":  "Track38.mp3",
+        "start":  2814.177,
+        "duration":  102.947,
+        "end":  2917.124
+    },
+    {
+        "track":  "Track39.mp3",
+        "start":  2917.124,
+        "duration":  38.416,
+        "end":  2955.54
+    },
+    {
+        "track":  "Track40.mp3",
+        "start":  2955.54,
+        "duration":  106.048,
+        "end":  3061.588
+    },
+    {
+        "track":  "Track41.mp3",
+        "start":  3061.588,
+        "duration":  81.993,
+        "end":  3143.581
+    },
+    {
+        "track":  "Track42.mp3",
+        "start":  3143.581,
+        "duration":  45.531,
+        "end":  3189.112
+    },
+    {
+        "track":  "Track43.mp3",
+        "start":  3189.112,
+        "duration":  114.31,
+        "end":  3303.422
+    },
+    {
+        "track":  "Track44.mp3",
+        "start":  3303.422,
+        "duration":  37.765,
+        "end":  3341.186
+    },
+    {
+        "track":  "Track45.mp3",
+        "start":  3341.186,
+        "duration":  105.996,
+        "end":  3447.183
+    },
+    {
+        "track":  "Track46.mp3",
+        "start":  3447.183,
+        "duration":  79.725,
+        "end":  3526.908
+    },
+    {
+        "track":  "Track47.mp3",
+        "start":  3526.908,
+        "duration":  45.036,
+        "end":  3571.944
+    },
+    {
+        "track":  "Track48.mp3",
+        "start":  3571.944,
+        "duration":  113.997,
+        "end":  3685.941
+    },
+    {
+        "track":  "Track49.mp3",
+        "start":  3685.941,
+        "duration":  37.087,
+        "end":  3723.028
+    },
+    {
+        "track":  "Track50.mp3",
+        "start":  3723.028,
+        "duration":  93.512,
+        "end":  3816.54
+    },
+    {
+        "track":  "Track51.mp3",
+        "start":  3816.54,
+        "duration":  82.879,
+        "end":  3899.419
+    },
+    {
+        "track":  "Track52.mp3",
+        "start":  3899.419,
+        "duration":  47.382,
+        "end":  3946.801
+    },
+    {
+        "track":  "Track53.mp3",
+        "start":  3946.801,
+        "duration":  118.741,
+        "end":  4065.542
+    },
+    {
+        "track":  "Track54.mp3",
+        "start":  4065.542,
+        "duration":  37.53,
+        "end":  4103.072
+    },
+    {
+        "track":  "Track55.mp3",
+        "start":  4103.072,
+        "duration":  110.766,
+        "end":  4213.837
+    },
+    {
+        "track":  "Track56.mp3",
+        "start":  4213.837,
+        "duration":  86.475,
+        "end":  4300.313
+    },
+    {
+        "track":  "Track57.mp3",
+        "start":  4300.313,
+        "duration":  47.408,
+        "end":  4347.72
+    },
+    {
+        "track":  "Track58.mp3",
+        "start":  4347.72,
+        "duration":  115.405,
+        "end":  4463.125
+    },
+    {
+        "track":  "Track59.mp3",
+        "start":  4463.125,
+        "duration":  37.999,
+        "end":  4501.124
+    },
+    {
+        "track":  "Track60.mp3",
+        "start":  4501.124,
+        "duration":  106.413,
+        "end":  4607.537
+    },
+    {
+        "track":  "Track61.mp3",
+        "start":  4607.537,
+        "duration":  89.03,
+        "end":  4696.567
+    },
+    {
+        "track":  "Track62.mp3",
+        "start":  4696.567,
+        "duration":  46.365,
+        "end":  4742.932
+    },
+    {
+        "track":  "Track63.mp3",
+        "start":  4742.932,
+        "duration":  112.694,
+        "end":  4855.626
+    },
+    {
+        "track":  "Track64.mp3",
+        "start":  4855.626,
+        "duration":  40.371,
+        "end":  4895.997
+    },
+    {
+        "track":  "Track65.mp3",
+        "start":  4895.997,
+        "duration":  104.719,
+        "end":  5000.716
+    },
+    {
+        "track":  "Track66.mp3",
+        "start":  5000.716,
+        "duration":  76.806,
+        "end":  5077.522
+    },
+    {
+        "track":  "Track67.mp3",
+        "start":  5077.522,
+        "duration":  46.834,
+        "end":  5124.357
+    },
+    {
+        "track":  "Track68.mp3",
+        "start":  5124.357,
+        "duration":  111.782,
+        "end":  5236.139
+    },
+    {
+        "track":  "Track69.mp3",
+        "start":  5236.139,
+        "duration":  37.634,
+        "end":  5273.773
+    },
+    {
+        "track":  "Track70.mp3",
+        "start":  5273.773,
+        "duration":  105.423,
+        "end":  5379.196
+    },
+    {
+        "track":  "Track71.mp3",
+        "start":  5379.196,
+        "duration":  86.058,
+        "end":  5465.254
+    },
+    {
+        "track":  "Track72.mp3",
+        "start":  5465.254,
+        "duration":  47.903,
+        "end":  5513.157
+    },
+    {
+        "track":  "Track73.mp3",
+        "start":  5513.157,
+        "duration":  117.229,
+        "end":  5630.386
+    },
+    {
+        "track":  "Track74.mp3",
+        "start":  5630.386,
+        "duration":  38.103,
+        "end":  5668.49
+    },
+    {
+        "track":  "Track75.mp3",
+        "start":  5668.49,
+        "duration":  99.454,
+        "end":  5767.944
+    },
+    {
+        "track":  "Track76.mp3",
+        "start":  5767.944,
+        "duration":  65.704,
+        "end":  5833.648
+    },
+    {
+        "track":  "Track77.mp3",
+        "start":  5833.648,
+        "duration":  44.775,
+        "end":  5878.423
+    },
+    {
+        "track":  "Track78.mp3",
+        "start":  5878.423,
+        "duration":  116.995,
+        "end":  5995.418
+    },
+    {
+        "track":  "Track79.mp3",
+        "start":  5995.418,
+        "duration":  37.53,
+        "end":  6032.948
+    },
+    {
+        "track":  "Track80.mp3",
+        "start":  6032.948,
+        "duration":  103.833,
+        "end":  6136.781
+    },
+    {
+        "track":  "Track81.mp3",
+        "start":  6136.781,
+        "duration":  63.645,
+        "end":  6200.425
+    }
+]

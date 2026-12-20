@@ -1,0 +1,816 @@
+const $ = (sel) => document.querySelector(sel);
+const BOOK_KEY = "core2000_selected_book";
+const BOOKS = {
+  1: { title: "2000 Core English Words 1", short: "Book 1" },
+  2: { title: "2000 Core English Words 2", short: "Book 2" },
+  3: { title: "2000 Core English Words 3", short: "Book 3" },
+  4: { title: "2000 Core English Words 4", short: "Book 4" },
+};
+
+const state = {
+  bookId: 1,
+  assetsBase: "../books/book1/assets/",
+  cues: [],
+  words: [],
+  wordsByUnit: new Map(),
+  tracks: [],
+  audioDir: "",
+  bookAudio: null, // if set: single-file mode (Mac pack); else per-track playlist
+  totalDuration: 0,
+  trackIndex: 0,
+  activeCue: -1,
+  selected: null, // selected passage block (sentence group)
+  notebook: [],
+  clipStopAt: null,
+  switching: false,
+  uiBound: false,
+};
+
+function nbKey(bookId = state.bookId) {
+  return `core2000_notebook_passages_v1_book${bookId}`;
+}
+
+function isBookMode() {
+  return Boolean(state.bookAudio);
+}
+
+function readBookId() {
+  const q = new URLSearchParams(location.search).get("book");
+  if (q && BOOKS[q]) return Number(q);
+  const saved = localStorage.getItem(BOOK_KEY);
+  if (saved && BOOKS[saved]) return Number(saved);
+  return 1;
+}
+
+const audio = $("#audio");
+const playBtn = $("#playBtn");
+const playIcon = $("#playIcon");
+const seek = $("#seek");
+const curTime = $("#curTime");
+const durTime = $("#durTime");
+const rate = $("#rate");
+const cuePrev = $("#cuePrev");
+const cueCurrent = $("#cueCurrent");
+const cueNext = $("#cueNext");
+const cueList = $("#cueList");
+const wordCard = $("#wordCard");
+const nbCount = $("#nbCount");
+
+function loadNotebook() {
+  try {
+    return JSON.parse(localStorage.getItem(nbKey()) || "[]");
+  } catch {
+    return [];
+  }
+}
+
+function saveNotebook() {
+  localStorage.setItem(nbKey(), JSON.stringify(state.notebook));
+  nbCount.textContent = String(state.notebook.length);
+  renderNotebook();
+}
+
+function fmt(sec) {
+  if (!Number.isFinite(sec)) return "0:00";
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
+
+function parseSrt(text) {
+  const blocks = text.replace(/\r\n/g, "\n").trim().split(/\n\n+/);
+  const cues = [];
+  for (const block of blocks) {
+    const lines = block.split("\n").filter(Boolean);
+    if (lines.length < 2) continue;
+    const timeLine = lines.find((l) => l.includes("-->"));
+    if (!timeLine) continue;
+    const [a, b] = timeLine.split("-->").map((x) => x.trim());
+    const toSec = (t) => {
+      const [h, m, rest] = t.replace(",", ".").split(":");
+      return (+h) * 3600 + (+m) * 60 + parseFloat(rest);
+    };
+    const idx = lines.indexOf(timeLine);
+    const body = lines.slice(idx + 1).join(" ").trim();
+    // Skip Whisper punctuation-only junk (".", ",", "...")
+    if (!/[A-Za-z0-9\u4e00-\u9fff]/.test(body)) continue;
+    cues.push({ start: toSec(a), end: toSec(b), text: body });
+  }
+  return cues;
+}
+
+function tokenize(text) {
+  return text.split(/(\s+|[^A-Za-z']+)/).filter((t) => t.length);
+}
+
+function normalizeToken(tok) {
+  return tok.toLowerCase().replace(/'s$/, "").replace(/[^a-z\-]/g, "");
+}
+
+function trackUrl(trackName) {
+  const base = state.audioDir.endsWith("/") ? state.audioDir : state.audioDir + "/";
+  return new URL(base + trackName, location.href).href;
+}
+
+function sameMediaUrl(a, b) {
+  if (!a || !b) return false;
+  try {
+    const ua = new URL(a, location.href);
+    const ub = new URL(b, location.href);
+    return ua.pathname === ub.pathname;
+  } catch {
+    return a === b;
+  }
+}
+
+function absoluteTime() {
+  if (isBookMode()) return audio.currentTime || 0;
+  const t = state.tracks[state.trackIndex];
+  if (!t) return 0;
+  return t.start + (audio.currentTime || 0);
+}
+
+function findTrackIndex(absSec) {
+  const n = state.tracks.length;
+  if (!n) return 0;
+  if (absSec >= state.tracks[n - 1].end) return n - 1;
+  // Prefer the track that owns this timestamp. Exact boundary times belong to the
+  // earlier track (its last sample), never the next track's t=0 intro.
+  for (let i = 0; i < n - 1; i++) {
+    if (Math.abs(absSec - state.tracks[i + 1].start) < 1e-4) return i;
+  }
+  for (let i = 0; i < n; i++) {
+    const t = state.tracks[i];
+    const limit = i + 1 < n ? state.tracks[i + 1].start : t.end;
+    if (absSec >= t.start && absSec < limit) return i;
+  }
+  return n - 1;
+}
+
+function findTrackIndexByName(trackName) {
+  const i = state.tracks.findIndex((t) => t.track === trackName);
+  return i >= 0 ? i : 0;
+}
+
+function waitForSeek(targetSec, { timeoutMs = 1200 } = {}) {
+  return new Promise((resolve) => {
+    let done = false;
+    const closeEnough = () => Math.abs((audio.currentTime || 0) - targetSec) < 0.55;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      audio.removeEventListener("seeked", onSeeked);
+      resolve(closeEnough());
+    };
+    const onSeeked = () => {
+      // Ignore spurious seeked(0) from load; only accept when near target
+      if (closeEnough() || targetSec < 0.6) finish();
+    };
+    audio.addEventListener("seeked", onSeeked);
+    try {
+      audio.currentTime = targetSec;
+    } catch {
+      finish();
+      return;
+    }
+    if (closeEnough()) {
+      finish();
+      return;
+    }
+    setTimeout(finish, timeoutMs);
+  });
+}
+
+function applyLocalSeek(t, localSec, { play = false } = {}) {
+  const mediaDur = Number(audio.duration) > 0 ? audio.duration : t.duration;
+  const clamped = Math.min(Math.max(0, localSec), Math.max(0, mediaDur - 0.05));
+  state.switching = true;
+  return waitForSeek(clamped).then((ok) => {
+    if (!ok && clamped > 0.8) {
+      // one more attempt
+      return waitForSeek(clamped, { timeoutMs: 800 });
+    }
+    return ok;
+  }).then(() => {
+    state.switching = false;
+    syncCue(true);
+    updateChrome();
+    if (play) {
+      audio.playbackRate = Number(rate.value) || 1;
+      const p = audio.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    }
+    return true;
+  });
+}
+
+function applyBookSeek(absSec, { play = false } = {}) {
+  const durationHint = Number(audio.duration) > 0 ? audio.duration : state.totalDuration;
+  const clamped = Math.min(Math.max(0, absSec), Math.max(0, durationHint - 0.05));
+  state.switching = true;
+  return waitForSeek(clamped).then((ok) => {
+    if (!ok && clamped > 1) return waitForSeek(clamped, { timeoutMs: 800 });
+    return ok;
+  }).then(() => {
+    state.switching = false;
+    if (state.tracks.length) state.trackIndex = findTrackIndex(clamped);
+    syncCue(true);
+    updateChrome();
+    if (play) {
+      audio.playbackRate = Number(rate.value) || 1;
+      const p = audio.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    }
+    return true;
+  });
+}
+
+function ensureBookLoaded() {
+  if (!isBookMode()) return Promise.resolve(true);
+  const want = new URL(state.bookAudio, location.href).href;
+  if (audio.readyState >= 1 && sameMediaUrl(audio.src, want)) return Promise.resolve(true);
+  state.switching = true;
+  return new Promise((resolve) => {
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      state.switching = false;
+      resolve(true);
+    };
+    audio.addEventListener("loadedmetadata", finish, { once: true });
+    audio.addEventListener("canplay", finish, { once: true });
+    audio.src = want;
+    audio.load();
+    setTimeout(() => {
+      if (!done && audio.readyState >= 1) finish();
+    }, 400);
+  });
+}
+
+function loadTrack(index, localSec = 0, { play = false } = {}) {
+  if (isBookMode()) {
+    const t = state.tracks[index];
+    const abs = t ? t.start + localSec : localSec;
+    return ensureBookLoaded().then(() => applyBookSeek(abs, { play }));
+  }
+
+  const t = state.tracks[index];
+  if (!t) return Promise.resolve(false);
+  const want = trackUrl(t.track);
+
+  // Same file already loaded: never reload (reload resets to 0 = unit title).
+  if (sameMediaUrl(audio.src, want) && audio.readyState >= 1) {
+    state.trackIndex = index;
+    return applyLocalSeek(t, localSec, { play });
+  }
+
+  state.switching = true;
+  state.trackIndex = index;
+  return new Promise((resolve) => {
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      requestAnimationFrame(() => {
+        applyLocalSeek(t, localSec, { play }).then(resolve);
+      });
+    };
+    audio.addEventListener("loadedmetadata", finish, { once: true });
+    audio.addEventListener("canplay", finish, { once: true });
+    audio.src = want;
+    audio.load();
+    setTimeout(() => {
+      if (!done && audio.readyState >= 1) finish();
+    }, 200);
+  });
+}
+
+function seekAbsolute(absSec, { play = true, trackName = null } = {}) {
+  const target = Math.min(Math.max(0, absSec), Math.max(0, state.totalDuration - 0.05));
+  if (isBookMode()) {
+    return ensureBookLoaded().then(() => applyBookSeek(target, { play }));
+  }
+  const idx = trackName ? findTrackIndexByName(trackName) : findTrackIndex(target);
+  const t = state.tracks[idx];
+  let local = target - t.start;
+  local = Math.min(Math.max(0.02, local), Math.max(0.02, t.duration - 0.08));
+  return loadTrack(idx, local, { play });
+}
+
+function seekToCue(cue, { play = true } = {}) {
+  // Jump to the start of this line (not midpoint/end).
+  // Tiny lead-in keeps us inside the cue without feeling late.
+  const at = cue.start + 0.05;
+  return seekAbsolute(at, { play, trackName: cue.track || null });
+}
+
+function updateChrome() {
+  const abs = absoluteTime();
+  curTime.textContent = fmt(abs);
+  durTime.textContent = fmt(state.totalDuration);
+  if (state.totalDuration > 0) {
+    seek.value = String(Math.floor((abs / state.totalDuration) * 1000));
+  }
+}
+
+/** Track01 = intro; Track02-06 = unit1, ... */
+function unitAtTime(absSec) {
+  if (!state.tracks.length || absSec < (state.tracks[1]?.start ?? 0)) return 0;
+  for (let u = 1; u <= 16; u++) {
+    const i = 1 + (u - 1) * 5;
+    const first = state.tracks[i];
+    const last = state.tracks[i + 4];
+    if (!first || !last) break;
+    if (absSec >= first.start && absSec < last.end - 0.001) return u;
+  }
+  return 16;
+}
+
+function isShortCue(c) {
+  return (c?.text || "").trim().split(/\s+/).filter(Boolean).length <= 3;
+}
+
+/** Expand clicked line into a teaching block: headword + definition + example. */
+function expandPassage(cueIndex) {
+  const cur = state.cues[cueIndex];
+  if (!cur) return null;
+  let lo = cueIndex;
+  let hi = cueIndex;
+
+  if (isShortCue(cur)) {
+    // Clicked a headword — take following definition/example lines on same track.
+    while (hi + 1 < state.cues.length && hi - lo < 2) {
+      const n = state.cues[hi + 1];
+      if (n.track && cur.track && n.track !== cur.track) break;
+      if (n.start - state.cues[hi].end > 1.8) break;
+      if (isShortCue(n)) break;
+      hi += 1;
+    }
+  } else {
+    // Clicked a sentence — pull previous headword + following example if close.
+    if (lo > 0) {
+      const p = state.cues[lo - 1];
+      if (
+        isShortCue(p) &&
+        (!p.track || !cur.track || p.track === cur.track) &&
+        cur.start - p.end < 1.8
+      ) {
+        lo -= 1;
+      }
+    }
+    if (hi + 1 < state.cues.length) {
+      const n = state.cues[hi + 1];
+      if (
+        !isShortCue(n) &&
+        (!n.track || !cur.track || n.track === cur.track) &&
+        n.start - state.cues[hi].end < 1.8
+      ) {
+        hi += 1;
+      }
+    }
+  }
+
+  const cues = state.cues.slice(lo, hi + 1);
+  const head = cues.find((c) => isShortCue(c));
+  const lines = cues.map((c) => c.text.trim()).filter(Boolean);
+  const unit = unitAtTime(cues[0].start + 0.01);
+  const start = cues[0].start;
+  const end = cues[cues.length - 1].end;
+  const id = `p_${start.toFixed(3)}_${end.toFixed(3)}`;
+  return {
+    id,
+    unit,
+    title: head ? head.text : "选中片段",
+    text: lines.join("\n"),
+    lines,
+    start: Number(start.toFixed(3)),
+    end: Number(end.toFixed(3)),
+    track: cues[0].track || null,
+    cueIndex: lo,
+    cueEndIndex: hi,
+  };
+}
+
+function clearClipStop() {
+  state.clipStopAt = null;
+}
+
+function replaySelectedPassage() {
+  const p = state.selected;
+  if (!p) return;
+  clearClipStop();
+  seekAbsolute(p.start + 0.05, { play: true, trackName: p.track }).then(() => {
+    state.clipStopAt = p.end;
+    $("#cardHint").textContent = `重听这段 ${fmt(p.start)}–${fmt(p.end)}`;
+  });
+}
+
+function renderTokens(text, mount, cue = null) {
+  mount.textContent = "";
+  const unitHint = cue ? unitAtTime(cue.start + 0.01) : unitAtTime(absoluteTime());
+  const unitWords = state.wordsByUnit.get(unitHint);
+  for (const tok of tokenize(text)) {
+    if (/^[A-Za-z][A-Za-z'-]*$/.test(tok)) {
+      const span = document.createElement("span");
+      span.className = "tok";
+      span.textContent = tok;
+      const key = normalizeToken(tok);
+      if (unitWords?.has(key)) span.classList.add("vocab");
+      mount.appendChild(span);
+    } else {
+      mount.appendChild(document.createTextNode(tok));
+    }
+  }
+}
+
+function showPassage(passage, { syncList = true } = {}) {
+  if (!passage) return;
+  state.selected = passage;
+  wordCard.hidden = false;
+  const unitLabel = passage.unit > 0 ? `Unit ${passage.unit}` : "Book";
+  $("#cardTheme").textContent = `${unitLabel} · ${fmt(passage.start)}–${fmt(passage.end)}`;
+  $("#cardWord").textContent = passage.title;
+  $("#cardPos").textContent = "整段原声";
+  $("#cardDef").textContent = passage.lines[0] || passage.text;
+  $("#cardEx").textContent = passage.lines.slice(1).join("\n");
+  const inNb = state.notebook.some((x) => x.id === passage.id);
+  $("#cardHint").textContent = inNb
+    ? "已在生词本中"
+    : "将把这段话（含时间戳）加入生词本，导出后按整段裁切";
+
+  if (syncList) {
+    document.querySelectorAll(".cue-row.picked").forEach((n) => n.classList.remove("picked"));
+    for (let i = passage.cueIndex; i <= passage.cueEndIndex; i++) {
+      cueList.children[i]?.classList.add("picked");
+    }
+  }
+}
+
+/** Follow whatever is currently playing — card tracks audio, not clicks. */
+function syncPassageFromPlayback() {
+  if (state.activeCue < 0) return;
+  const passage = expandPassage(state.activeCue);
+  if (!passage) return;
+  // Avoid rewriting DOM every tick while still inside the same block
+  if (
+    state.selected &&
+    state.selected.id === passage.id
+  ) {
+    return;
+  }
+  showPassage(passage);
+}
+
+function selectPassage(cueIndex, { play = true } = {}) {
+  const passage = expandPassage(cueIndex);
+  if (!passage) return;
+  showPassage(passage);
+  // Continuous play: never auto-pause at block end (only「重听这段原声」会停)
+  clearClipStop();
+  seekAbsolute(passage.start + 0.05, { play, trackName: passage.track });
+}
+
+function currentCueIndex(t) {
+  let lo = 0;
+  let hi = state.cues.length - 1;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    const c = state.cues[mid];
+    if (t < c.start) hi = mid - 1;
+    else if (t > c.end) lo = mid + 1;
+    else return mid;
+  }
+  for (let i = state.cues.length - 1; i >= 0; i--) {
+    if (state.cues[i].start <= t) return i;
+  }
+  return -1;
+}
+
+function syncCue(force = false) {
+  const idx = currentCueIndex(absoluteTime());
+  const cueChanged = idx !== state.activeCue;
+  if (!cueChanged && !force) {
+    syncPassageFromPlayback();
+    return;
+  }
+  state.activeCue = idx;
+  const prev = state.cues[idx - 1];
+  const cur = state.cues[idx];
+  const next = state.cues[idx + 1];
+  cuePrev.textContent = prev ? prev.text : "";
+  cueNext.textContent = next ? next.text : "";
+  if (cur) {
+    renderTokens(cur.text, cueCurrent, cur);
+    cueCurrent.classList.remove("current");
+    void cueCurrent.offsetWidth;
+    cueCurrent.classList.add("current");
+  } else {
+    cueCurrent.textContent = "准备开始听读…";
+  }
+  [...cueList.children].forEach((row, i) => {
+    const on = i === idx;
+    row.classList.toggle("active", on);
+    if (on && !state.switching) {
+      const list = cueList.getBoundingClientRect();
+      const rr = row.getBoundingClientRect();
+      if (rr.top < list.top || rr.bottom > list.bottom) {
+        row.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    }
+  });
+  // Right card always follows where audio is reading
+  syncPassageFromPlayback();
+}
+
+function renderCueList() {
+  cueList.innerHTML = "";
+  state.cues.forEach((c, idx) => {
+    const row = document.createElement("div");
+    row.className = "cue-row";
+    row.setAttribute("role", "button");
+    row.tabIndex = 0;
+    row.innerHTML = `<span class="t">${fmt(c.start)}</span><span class="txt"></span>`;
+    renderTokens(c.text, row.querySelector(".txt"), c);
+    const pick = () => selectPassage(idx, { play: true });
+    row.addEventListener("click", pick);
+    row.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        pick();
+      }
+    });
+    cueList.appendChild(row);
+  });
+}
+
+function renderNotebook() {
+  const list = $("#nbList");
+  list.innerHTML = "";
+  if (!state.notebook.length) {
+    list.innerHTML = `<li class="nb-item"><p>还没有内容。点击字幕中的一句，把整段加入生词本。</p></li>`;
+    return;
+  }
+  for (const p of state.notebook) {
+    const li = document.createElement("li");
+    li.className = "nb-item";
+    const preview = (p.lines || [p.text]).join(" / ");
+    li.innerHTML = `
+      <div class="row">
+        <strong>${p.title || "片段"}</strong>
+        <button type="button" data-id="${p.id}">移除</button>
+      </div>
+      <p>${fmt(p.start)}–${fmt(p.end)}</p>
+      <p>${preview}</p>
+    `;
+    li.querySelector("button").addEventListener("click", () => {
+      state.notebook = state.notebook.filter((x) => x.id !== p.id);
+      saveNotebook();
+    });
+    list.appendChild(li);
+  }
+}
+
+function openNotebook(open) {
+  $("#notebook").classList.toggle("open", open);
+  $("#notebook").setAttribute("aria-hidden", open ? "false" : "true");
+  $("#drawerBackdrop").hidden = !open;
+  $("#openNotebook").setAttribute("aria-expanded", open ? "true" : "false");
+}
+
+function exportNotebook() {
+  const payload = {
+    book: "2000 Core English Words 1",
+    type: "passages",
+    exportedAt: new Date().toISOString(),
+    book: state.bookId,
+    count: state.notebook.length,
+    // clip_notebook.py reads `sentences` (preferred) or legacy `words`
+    sentences: state.notebook.map((p) => ({
+      id: p.id,
+      title: p.title,
+      text: p.text,
+      lines: p.lines,
+      unit: p.unit,
+      track: p.track,
+      audio: { start: p.start, end: p.end },
+    })),
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `notebook-book${state.bookId}-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function resolveAssetUrl(rel) {
+  if (!rel) return null;
+  if (/^https?:\/\//i.test(rel) || rel.startsWith("/")) return rel;
+  if (rel.startsWith("./") || rel.startsWith("../")) {
+    // Paths in audio_config are relative to the book assets folder
+    return state.assetsBase + rel.replace(/^\.\//, "");
+  }
+  return state.assetsBase + rel;
+}
+
+function bindUiOnce() {
+  if (state.uiBound) return;
+  state.uiBound = true;
+
+  playBtn.addEventListener("click", async () => {
+    if (audio.paused) {
+      audio.playbackRate = Number(rate.value) || 1;
+      await audio.play();
+    } else audio.pause();
+  });
+  audio.addEventListener("play", () => {
+    playIcon.textContent = "❚❚";
+  });
+  audio.addEventListener("pause", () => {
+    playIcon.textContent = "▶";
+  });
+  audio.addEventListener("ended", () => {
+    if (isBookMode()) return;
+    if (state.trackIndex < state.tracks.length - 1) {
+      loadTrack(state.trackIndex + 1, 0, { play: true });
+    }
+  });
+  audio.addEventListener("timeupdate", () => {
+    if (state.switching) return;
+    updateChrome();
+    syncCue();
+    if (state.clipStopAt != null && absoluteTime() >= state.clipStopAt) {
+      audio.pause();
+      clearClipStop();
+    }
+  });
+  seek.addEventListener("input", () => {
+    if (!state.totalDuration) return;
+    const abs = (seek.value / 1000) * state.totalDuration;
+    seekAbsolute(abs, { play: !audio.paused });
+  });
+  rate.addEventListener("change", () => {
+    audio.playbackRate = Number(rate.value);
+  });
+
+  $("#addWord").addEventListener("click", () => {
+    if (!state.selected) return;
+    if (!state.notebook.some((x) => x.id === state.selected.id)) {
+      state.notebook.push({ ...state.selected });
+      saveNotebook();
+    }
+    $("#cardHint").textContent = "已加入生词本（整段）";
+  });
+
+  $("#replayWord").addEventListener("click", () => {
+    replaySelectedPassage();
+  });
+
+  cueCurrent.addEventListener("click", () => {
+    if (state.activeCue >= 0) selectPassage(state.activeCue, { play: true });
+  });
+
+  $("#openNotebook").addEventListener("click", () => openNotebook(true));
+  $("#closeNotebook").addEventListener("click", () => openNotebook(false));
+  $("#drawerBackdrop").addEventListener("click", () => openNotebook(false));
+  $("#clearNb").addEventListener("click", () => {
+    if (confirm("清空生词本？")) {
+      state.notebook = [];
+      saveNotebook();
+    }
+  });
+  $("#exportNb").addEventListener("click", exportNotebook);
+
+  $("#bookSelect").addEventListener("change", async (e) => {
+    const id = Number(e.target.value);
+    if (!BOOKS[id] || id === state.bookId) return;
+    audio.pause();
+    clearClipStop();
+    const url = new URL(location.href);
+    url.searchParams.set("book", String(id));
+    history.replaceState(null, "", url);
+    localStorage.setItem(BOOK_KEY, String(id));
+    await loadBook(id);
+  });
+}
+
+async function loadBook(bookId) {
+  state.bookId = bookId;
+  state.assetsBase = `../books/book${bookId}/assets/`;
+  state.activeCue = -1;
+  state.selected = null;
+  state.trackIndex = 0;
+  state.cues = [];
+  clearClipStop();
+  audio.removeAttribute("src");
+  audio.load();
+
+  const meta = BOOKS[bookId];
+  $("#brandSub").textContent = `English Words · ${meta.short}`;
+  $("#bookSelect").value = String(bookId);
+  document.title = `2000 Core — ${meta.short}`;
+  localStorage.setItem(BOOK_KEY, String(bookId));
+
+  const base = state.assetsBase;
+  const [srtText, wordsData, tracks, config, transcript] = await Promise.all([
+    fetch(`${base}book.srt`).then((r) => (r.ok ? r.text() : "")),
+    fetch(`${base}words.json`).then((r) => (r.ok ? r.json() : { words: [] })),
+    fetch(`${base}track_offsets.json`).then((r) => r.json()),
+    fetch(`${base}audio_config.json`).then((r) => r.json()),
+    fetch(`${base}transcript_segments.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null),
+  ]);
+
+  state.tracks = tracks;
+  state.totalDuration =
+    config.totalDuration ||
+    tracks[tracks.length - 1]?.end ||
+    0;
+
+  // Prefer per-track playlist when tracks are available (accurate click-seek).
+  // Mac pack ships only book.seekable.mp3 → bookAudio mode.
+  const configuredDir = config.audioDir
+    ? resolveAssetUrl(config.audioDir.endsWith("/") ? config.audioDir : config.audioDir + "/")
+    : "";
+  const guessedDir = resolveAssetUrl("../tracks/");
+  let audioDir = "";
+  if (configuredDir) {
+    const probe = tracks[0]?.track || "Track01.mp3";
+    const ok = await fetch(new URL(configuredDir + probe, location.href).href, { method: "HEAD" })
+      .then((r) => r.ok)
+      .catch(() => false);
+    if (ok) audioDir = configuredDir;
+  }
+  if (!audioDir) {
+    const probe = tracks[0]?.track || "Track01.mp3";
+    const ok = await fetch(new URL(guessedDir + probe, location.href).href, { method: "HEAD" })
+      .then((r) => r.ok)
+      .catch(() => false);
+    if (ok) audioDir = guessedDir;
+  }
+
+  state.audioDir = audioDir;
+  if (audioDir) {
+    state.bookAudio = null;
+  } else {
+    const rawBookAudio = config.bookAudio || "./book.seekable.mp3";
+    state.bookAudio = resolveAssetUrl(rawBookAudio);
+  }
+
+  state.words = wordsData.words || [];
+  state.wordsByUnit = new Map();
+  for (const w of state.words) {
+    const key = w.word.toLowerCase();
+    if (!state.wordsByUnit.has(w.unit)) state.wordsByUnit.set(w.unit, new Map());
+    state.wordsByUnit.get(w.unit).set(key, w);
+  }
+
+  if (Array.isArray(transcript) && transcript.length) {
+    state.cues = transcript
+      .filter((c) => /[A-Za-z0-9\u4e00-\u9fff]/.test(c.text || ""))
+      .map((c) => ({
+        start: c.start,
+        end: c.end,
+        text: c.text,
+        track: c.track,
+      }));
+    const deduped = [];
+    for (const c of state.cues) {
+      const prev = deduped[deduped.length - 1];
+      if (
+        prev &&
+        prev.text.toLowerCase() === c.text.toLowerCase() &&
+        c.start - prev.start < 3 &&
+        c.text.split(/\s+/).length <= 3
+      ) {
+        prev.end = Math.max(prev.end, c.end);
+        continue;
+      }
+      deduped.push({ ...c });
+    }
+    state.cues = deduped;
+  } else if (srtText.trim()) {
+    state.cues = parseSrt(srtText);
+  } else {
+    cueCurrent.textContent = "字幕生成中…识别完成后刷新页面即可。";
+  }
+
+  state.notebook = loadNotebook();
+  wordCard.hidden = true;
+  renderCueList();
+  saveNotebook();
+  await loadTrack(0, 0, { play: false });
+  updateChrome();
+}
+
+async function boot() {
+  bindUiOnce();
+  await loadBook(readBookId());
+}
+
+boot().catch((err) => {
+  console.error(err);
+  cueCurrent.textContent = "加载失败：请从 web 目录的上级启动服务，或检查 books/bookN 资源。";
+});

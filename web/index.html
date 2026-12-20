@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2000 Core — Desk Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <p class="brand-mark">2000 Core</p>
+      <p class="brand-sub" id="brandSub">English Words</p>
+    </div>
+    <div class="topbar-actions">
+      <label class="book-pick">
+        册
+        <select id="bookSelect" aria-label="选择册">
+          <option value="1">Book 1</option>
+          <option value="2">Book 2</option>
+          <option value="3">Book 3</option>
+          <option value="4">Book 4</option>
+        </select>
+      </label>
+      <button type="button" class="notebook-launch" id="openNotebook" aria-expanded="false">
+        生词本 <span id="nbCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <section class="player-panel">
+      <audio id="audio" preload="auto"></audio>
+
+      <div class="transport">
+        <button type="button" class="play-btn" id="playBtn" aria-label="播放/暂停">
+          <span class="play-icon" id="playIcon">▶</span>
+        </button>
+        <div class="scrub">
+          <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="进度" />
+          <div class="time-row">
+            <span id="curTime">0:00</span>
+            <span id="durTime">0:00</span>
+          </div>
+        </div>
+        <label class="rate-wrap">
+          倍速
+          <select id="rate">
+            <option value="0.75">0.75</option>
+            <option value="1" selected>1.0</option>
+            <option value="1.25">1.25</option>
+            <option value="1.5">1.5</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="cue-stage" id="cueStage">
+        <p class="cue prev" id="cuePrev"></p>
+        <p class="cue current" id="cueCurrent">准备开始听读…</p>
+        <p class="cue next" id="cueNext"></p>
+      </div>
+    </section>
+
+    <aside class="word-card" id="wordCard" hidden>
+      <p class="card-kicker" id="cardTheme">选中片段</p>
+      <h2 class="card-word"><span id="cardWord">句子</span> <small id="cardPos"></small></h2>
+      <p class="card-def" id="cardDef"></p>
+      <p class="card-ex" id="cardEx"></p>
+      <div class="card-actions">
+        <button type="button" class="btn ghost" id="replayWord">重听这段原声</button>
+        <button type="button" class="btn primary" id="addWord">加入生词本</button>
+      </div>
+      <p class="card-hint" id="cardHint"></p>
+    </aside>
+  </main>
+
+  <section class="cue-list-wrap">
+    <div class="section-head">
+      <h3>字幕轨</h3>
+      <p>右侧卡片跟随播放位置；点「加入生词本」保存当前这段</p>
+    </div>
+    <div class="cue-list" id="cueList"></div>
+  </section>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="notebook-drawer" id="notebook" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>生词本</h2>
+      <button type="button" class="icon-btn" id="closeNotebook" aria-label="关闭">×</button>
+    </div>
+    <p class="drawer-lead">保存的是整段原声文本与时间戳，导出后按这段话裁切音频。</p>
+    <ul class="nb-list" id="nbList"></ul>
+    <div class="drawer-actions">
+      <button type="button" class="btn ghost" id="clearNb">清空</button>
+      <button type="button" class="btn primary" id="exportNb">导出 JSON</button>
+    </div>
+  </aside>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
