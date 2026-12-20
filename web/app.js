@@ -317,11 +317,25 @@ function updateChrome() {
   }
 }
 
-/** Track01 = intro; Track02-06 = unit1, ... */
+/**
+ * Book1/2: Track01 intro, units at Track02+ (index 1), 5 tracks/unit.
+ * Book3/4: Track00+Track01 intro, units at Track02+ (index 2).
+ */
+function unitTrackBase() {
+  const name = String(state.tracks[0]?.track || "").toLowerCase();
+  return name.includes("track00") ? 2 : 1;
+}
+
+function unitTrackIndex(unit) {
+  return unitTrackBase() + (unit - 1) * 5;
+}
+
+/** Track intro before units; Track+5 = unit1, ... */
 function unitAtTime(absSec) {
-  if (!state.tracks.length || absSec < (state.tracks[1]?.start ?? 0)) return 0;
+  const base = unitTrackBase();
+  if (!state.tracks.length || absSec < (state.tracks[base]?.start ?? 0)) return 0;
   for (let u = 1; u <= 16; u++) {
-    const i = 1 + (u - 1) * 5;
+    const i = unitTrackIndex(u);
     const first = state.tracks[i];
     const last = state.tracks[i + 4];
     if (!first || !last) break;
@@ -332,18 +346,78 @@ function unitAtTime(absSec) {
 
 function unitStartTime(unit) {
   if (unit <= 0) return 0;
-  const i = 1 + (unit - 1) * 5;
-  return state.tracks[i]?.start ?? 0;
+  return state.tracks[unitTrackIndex(unit)]?.start ?? 0;
+}
+
+const UNIT_WORD_NUM = {
+  one: 1,
+  two: 2,
+  three: 3,
+  four: 4,
+  five: 5,
+  six: 6,
+  seven: 7,
+  eight: 8,
+  nine: 9,
+  ten: 10,
+  eleven: 11,
+  twelve: 12,
+  thirteen: 13,
+  fourteen: 14,
+  fifteen: 15,
+  sixteen: 16,
+};
+
+/** Prefer words.json themes (Book1); else parse ASR unit announcements. */
+function collectUnitThemes() {
+  const themes = new Map();
+  for (const w of state.words) {
+    if (!themes.has(w.unit) && w.theme) themes.set(w.unit, String(w.theme));
+  }
+  if (themes.size >= 8) return themes;
+
+  const reDigit = /\bunit\s*(\d+)\s*[.:,]?\s*(.*)$/i;
+  const reWord = /\bunit\s+(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen)\b\s*[.:,]?\s*(.*)$/i;
+
+  for (let i = 0; i < state.cues.length; i++) {
+    const raw = String(state.cues[i].text || "").trim();
+    let u = 0;
+    let title = "";
+    const md = raw.match(reDigit);
+    const mw = !md ? raw.match(reWord) : null;
+    if (md) {
+      u = Number(md[1]);
+      title = md[2] || "";
+    } else if (mw) {
+      u = UNIT_WORD_NUM[mw[1].toLowerCase()] || 0;
+      title = mw[2] || "";
+    } else continue;
+
+    title = title.replace(/\s+/g, " ").replace(/^[\s.,:\-]+|[\s.,:\-]+$/g, "");
+    if (title.split(",").length >= 3) title = ""; // ASR word-list dump
+    if (title.length > 40) title = title.slice(0, 40).trim();
+
+    // "Unit 6." with title on next cue: "Money."
+    if (!title && i + 1 < state.cues.length) {
+      const nxt = String(state.cues[i + 1].text || "").trim();
+      const gap = state.cues[i + 1].start - state.cues[i].end;
+      if (gap < 8 && nxt.split(/\s+/).length <= 4 && !/\bunit\b/i.test(nxt)) {
+        title = nxt.replace(/[.:]+$/g, "").trim();
+      }
+    }
+
+    if (!u || !title) continue;
+    const prev = themes.get(u) || "";
+    if (!prev || title.length > prev.length) themes.set(u, title);
+  }
+  return themes;
 }
 
 function buildUnits() {
-  const themes = new Map();
-  for (const w of state.words) {
-    if (!themes.has(w.unit)) themes.set(w.unit, w.theme || "");
-  }
+  const themes = collectUnitThemes();
   const units = [];
   for (let u = 1; u <= 16; u++) {
-    const startTrack = state.tracks[1 + (u - 1) * 5];
+    const startTrack = state.tracks[unitTrackIndex(u)];
     if (!startTrack && !themes.has(u)) continue;
     units.push({
       unit: u,
@@ -351,13 +425,14 @@ function buildUnits() {
       start: startTrack?.start ?? 0,
     });
   }
-  state.units = units;
+  // Drop phantom units past last real track block
+  state.units = units.filter((u) => state.tracks[unitTrackIndex(u.unit)]);
 }
 
 function firstCueIndexForUnit(unit) {
   const start = unitStartTime(unit);
   const nextStart =
-    unit < 16 && state.tracks[1 + unit * 5]
+    unit < 16 && state.tracks[unitTrackIndex(unit + 1)]
       ? unitStartTime(unit + 1)
       : state.totalDuration || Number.POSITIVE_INFINITY;
   let best = -1;
