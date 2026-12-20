@@ -155,7 +155,9 @@ function findTrackIndexByName(trackName) {
   return i >= 0 ? i : 0;
 }
 
-function waitForSeek(targetSec, { timeoutMs = 1200 } = {}) {
+let seekGen = 0;
+
+function waitForSeek(targetSec, { timeoutMs = 350 } = {}) {
   return new Promise((resolve) => {
     let done = false;
     const closeEnough = () => Math.abs((audio.currentTime || 0) - targetSec) < 0.55;
@@ -184,46 +186,56 @@ function waitForSeek(targetSec, { timeoutMs = 1200 } = {}) {
   });
 }
 
-function applyLocalSeek(t, localSec, { play = false } = {}) {
+function finishSeekUi({ play = false } = {}) {
+  state.switching = false;
+  syncCue(true);
+  updateChrome();
+  if (play) {
+    audio.playbackRate = Number(rate.value) || 1;
+    const p = audio.play();
+    if (p && typeof p.catch === "function") p.catch(() => {});
+  }
+}
+
+function applyLocalSeek(t, localSec, { play = false, fast = false } = {}) {
   const mediaDur = Number(audio.duration) > 0 ? audio.duration : t.duration;
   const clamped = Math.min(Math.max(0, localSec), Math.max(0, mediaDur - 0.05));
   state.switching = true;
-  return waitForSeek(clamped).then((ok) => {
-    if (!ok && clamped > 0.8) {
-      // one more attempt
-      return waitForSeek(clamped, { timeoutMs: 800 });
-    }
+  // Unit jumps land near t=0 of a freshly loaded track — no long seek wait
+  if (fast || clamped < 0.45) {
+    try {
+      audio.currentTime = clamped;
+    } catch {}
+    finishSeekUi({ play });
+    return Promise.resolve(true);
+  }
+  return waitForSeek(clamped, { timeoutMs: 350 }).then((ok) => {
+    if (!ok && clamped > 0.8) return waitForSeek(clamped, { timeoutMs: 250 });
     return ok;
   }).then(() => {
-    state.switching = false;
-    syncCue(true);
-    updateChrome();
-    if (play) {
-      audio.playbackRate = Number(rate.value) || 1;
-      const p = audio.play();
-      if (p && typeof p.catch === "function") p.catch(() => {});
-    }
+    finishSeekUi({ play });
     return true;
   });
 }
 
-function applyBookSeek(absSec, { play = false } = {}) {
+function applyBookSeek(absSec, { play = false, fast = false } = {}) {
   const durationHint = Number(audio.duration) > 0 ? audio.duration : state.totalDuration;
   const clamped = Math.min(Math.max(0, absSec), Math.max(0, durationHint - 0.05));
   state.switching = true;
-  return waitForSeek(clamped).then((ok) => {
-    if (!ok && clamped > 1) return waitForSeek(clamped, { timeoutMs: 800 });
-    return ok;
-  }).then(() => {
-    state.switching = false;
+  const run = fast
+    ? Promise.resolve().then(() => {
+        try {
+          audio.currentTime = clamped;
+        } catch {}
+        return true;
+      })
+    : waitForSeek(clamped, { timeoutMs: 350 }).then((ok) => {
+        if (!ok && clamped > 1) return waitForSeek(clamped, { timeoutMs: 250 });
+        return ok;
+      });
+  return run.then(() => {
     if (state.tracks.length) state.trackIndex = findTrackIndex(clamped);
-    syncCue(true);
-    updateChrome();
-    if (play) {
-      audio.playbackRate = Number(rate.value) || 1;
-      const p = audio.play();
-      if (p && typeof p.catch === "function") p.catch(() => {});
-    }
+    finishSeekUi({ play });
     return true;
   });
 }
@@ -251,11 +263,11 @@ function ensureBookLoaded() {
   });
 }
 
-function loadTrack(index, localSec = 0, { play = false } = {}) {
+function loadTrack(index, localSec = 0, { play = false, fast = false } = {}) {
   if (isBookMode()) {
     const t = state.tracks[index];
     const abs = t ? t.start + localSec : localSec;
-    return ensureBookLoaded().then(() => applyBookSeek(abs, { play }));
+    return ensureBookLoaded().then(() => applyBookSeek(abs, { play, fast }));
   }
 
   const t = state.tracks[index];
@@ -265,40 +277,40 @@ function loadTrack(index, localSec = 0, { play = false } = {}) {
   // Same file already loaded: never reload (reload resets to 0 = unit title).
   if (sameMediaUrl(audio.src, want) && audio.readyState >= 1) {
     state.trackIndex = index;
-    return applyLocalSeek(t, localSec, { play });
+    return applyLocalSeek(t, localSec, { play, fast });
   }
 
+  const gen = ++seekGen;
   state.switching = true;
   state.trackIndex = index;
   return new Promise((resolve) => {
     let done = false;
     const finish = () => {
-      if (done) return;
+      if (done || gen !== seekGen) return;
       done = true;
-      requestAnimationFrame(() => {
-        applyLocalSeek(t, localSec, { play }).then(resolve);
-      });
+      // metadata is enough to seek; don't wait for a deep buffer (canplay)
+      applyLocalSeek(t, localSec, { play, fast: fast || localSec < 0.5 }).then(resolve);
     };
     audio.addEventListener("loadedmetadata", finish, { once: true });
     audio.addEventListener("canplay", finish, { once: true });
     audio.src = want;
     audio.load();
     setTimeout(() => {
-      if (!done && audio.readyState >= 1) finish();
-    }, 200);
+      if (!done && gen === seekGen && audio.readyState >= 1) finish();
+    }, 120);
   });
 }
 
-function seekAbsolute(absSec, { play = true, trackName = null } = {}) {
+function seekAbsolute(absSec, { play = true, trackName = null, fast = false } = {}) {
   const target = Math.min(Math.max(0, absSec), Math.max(0, state.totalDuration - 0.05));
   if (isBookMode()) {
-    return ensureBookLoaded().then(() => applyBookSeek(target, { play }));
+    return ensureBookLoaded().then(() => applyBookSeek(target, { play, fast }));
   }
   const idx = trackName ? findTrackIndexByName(trackName) : findTrackIndex(target);
   const t = state.tracks[idx];
   let local = target - t.start;
   local = Math.min(Math.max(0.02, local), Math.max(0.02, t.duration - 0.08));
-  return loadTrack(idx, local, { play });
+  return loadTrack(idx, local, { play, fast });
 }
 
 function seekToCue(cue, { play = true } = {}) {
@@ -455,6 +467,24 @@ function syncUnitRail(unit = unitAtTime(absoluteTime())) {
   });
 }
 
+function prefetchUnitStartTracks() {
+  if (isBookMode() || !state.audioDir) return;
+  for (const u of state.units) {
+    const t = state.tracks[unitTrackIndex(u.unit)];
+    if (!t) continue;
+    const href = trackUrl(t.track);
+    if (document.head.querySelector(`link[data-prefetch="${t.track}"]`)) continue;
+    const link = document.createElement("link");
+    link.rel = "prefetch";
+    link.as = "fetch";
+    link.href = href;
+    link.dataset.prefetch = t.track;
+    document.head.appendChild(link);
+    // Warm HTTP cache with a cheap range peek when possible
+    fetch(href, { method: "HEAD", cache: "force-cache" }).catch(() => {});
+  }
+}
+
 function renderUnitRail() {
   unitRailList.innerHTML = "";
   for (const u of state.units) {
@@ -465,10 +495,23 @@ function renderUnitRail() {
     btn.title = `Unit ${u.unit}${u.theme ? ` · ${u.theme}` : ""}`;
     btn.innerHTML = `<span class="num">${u.unit}</span><span class="theme">${u.theme || `Unit ${u.unit}`}</span>`;
     btn.addEventListener("click", () => jumpToUnit(u.unit));
+    btn.addEventListener(
+      "pointerenter",
+      () => {
+        const t = state.tracks[unitTrackIndex(u.unit)];
+        if (!t || isBookMode()) return;
+        const a = new Audio();
+        a.preload = "auto";
+        a.src = trackUrl(t.track);
+      },
+      { once: true }
+    );
     unitRailList.appendChild(btn);
   }
   state.activeUnit = -1;
   syncUnitRail();
+  // Idle prefetch so unit jumps hit cache
+  setTimeout(prefetchUnitStartTracks, 400);
 }
 
 /** Jump to unit start: seek only (no autoplay); scroll cue list to that unit. */
@@ -476,16 +519,18 @@ async function jumpToUnit(unit) {
   const start = unitStartTime(unit);
   if (!Number.isFinite(start)) return;
   clearClipStop();
-  await seekAbsolute(start + 0.05, { play: false });
-  syncCue(true);
+  // Paint UI first so the click feels instant
   syncUnitRail(unit);
   const cueIdx = firstCueIndexForUnit(unit);
   if (cueIdx >= 0) {
     const passage = expandPassage(cueIdx);
     if (passage) showPassage(passage);
     const row = cueList.children[cueIdx];
-    if (row) row.scrollIntoView({ block: "start", behavior: "smooth" });
+    if (row) row.scrollIntoView({ block: "start", behavior: "auto" });
   }
+  await seekAbsolute(start + 0.05, { play: false, fast: true });
+  syncCue(true);
+  syncUnitRail(unit);
 }
 
 function isShortCue(c) {
