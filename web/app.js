@@ -13,12 +13,14 @@ const state = {
   cues: [],
   words: [],
   wordsByUnit: new Map(),
+  units: [], // [{ unit, theme, start }]
   tracks: [],
   audioDir: "",
   bookAudio: null, // if set: single-file mode (Mac pack); else per-track playlist
   totalDuration: 0,
   trackIndex: 0,
   activeCue: -1,
+  activeUnit: -1,
   selected: null, // selected passage block (sentence group)
   notebook: [],
   clipStopAt: null,
@@ -53,6 +55,7 @@ const cuePrev = $("#cuePrev");
 const cueCurrent = $("#cueCurrent");
 const cueNext = $("#cueNext");
 const cueList = $("#cueList");
+const unitRailList = $("#unitRailList");
 const wordCard = $("#wordCard");
 const nbCount = $("#nbCount");
 
@@ -327,6 +330,89 @@ function unitAtTime(absSec) {
   return 16;
 }
 
+function unitStartTime(unit) {
+  if (unit <= 0) return 0;
+  const i = 1 + (unit - 1) * 5;
+  return state.tracks[i]?.start ?? 0;
+}
+
+function buildUnits() {
+  const themes = new Map();
+  for (const w of state.words) {
+    if (!themes.has(w.unit)) themes.set(w.unit, w.theme || "");
+  }
+  const units = [];
+  for (let u = 1; u <= 16; u++) {
+    const startTrack = state.tracks[1 + (u - 1) * 5];
+    if (!startTrack && !themes.has(u)) continue;
+    units.push({
+      unit: u,
+      theme: String(themes.get(u) || "").toLowerCase(),
+      start: startTrack?.start ?? 0,
+    });
+  }
+  state.units = units;
+}
+
+function firstCueIndexForUnit(unit) {
+  const start = unitStartTime(unit);
+  const nextStart =
+    unit < 16 && state.tracks[1 + unit * 5]
+      ? unitStartTime(unit + 1)
+      : state.totalDuration || Number.POSITIVE_INFINITY;
+  let best = -1;
+  for (let i = 0; i < state.cues.length; i++) {
+    const c = state.cues[i];
+    if (c.start + 0.01 >= nextStart) break;
+    if (c.start + 0.01 >= start) {
+      best = i;
+      break;
+    }
+  }
+  return best;
+}
+
+function syncUnitRail(unit = unitAtTime(absoluteTime())) {
+  if (unit === state.activeUnit) return;
+  state.activeUnit = unit;
+  [...unitRailList.children].forEach((btn) => {
+    btn.classList.toggle("current", Number(btn.dataset.unit) === unit);
+  });
+}
+
+function renderUnitRail() {
+  unitRailList.innerHTML = "";
+  for (const u of state.units) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "unit-rail-item";
+    btn.dataset.unit = String(u.unit);
+    btn.title = `Unit ${u.unit}${u.theme ? ` · ${u.theme}` : ""}`;
+    btn.innerHTML = `<span class="num">${u.unit}</span><span class="theme">${u.theme || `Unit ${u.unit}`}</span>`;
+    btn.addEventListener("click", () => jumpToUnit(u.unit));
+    unitRailList.appendChild(btn);
+  }
+  state.activeUnit = -1;
+  syncUnitRail();
+}
+
+/** Jump to unit start: seek only (no autoplay); scroll cue list to that unit. */
+async function jumpToUnit(unit) {
+  const start = unitStartTime(unit);
+  if (!Number.isFinite(start)) return;
+  clearClipStop();
+  await seekAbsolute(start + 0.05, { play: false });
+  syncCue(true);
+  syncUnitRail(unit);
+  const cueIdx = firstCueIndexForUnit(unit);
+  if (cueIdx >= 0) {
+    const passage = expandPassage(cueIdx);
+    if (passage) showPassage(passage);
+    const row = cueList.children[cueIdx];
+    if (row) row.scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+}
+
 function isShortCue(c) {
   return (c?.text || "").trim().split(/\s+/).filter(Boolean).length <= 3;
 }
@@ -491,6 +577,7 @@ function syncCue(force = false) {
   const idx = currentCueIndex(absoluteTime());
   const cueChanged = idx !== state.activeCue;
   if (!cueChanged && !force) {
+    syncUnitRail();
     syncPassageFromPlayback();
     return;
   }
@@ -509,16 +596,9 @@ function syncCue(force = false) {
     cueCurrent.textContent = "准备开始听读…";
   }
   [...cueList.children].forEach((row, i) => {
-    const on = i === idx;
-    row.classList.toggle("active", on);
-    if (on && !state.switching) {
-      const list = cueList.getBoundingClientRect();
-      const rr = row.getBoundingClientRect();
-      if (rr.top < list.top || rr.bottom > list.bottom) {
-        row.scrollIntoView({ block: "nearest", behavior: "smooth" });
-      }
-    }
+    row.classList.toggle("active", i === idx);
   });
+  syncUnitRail();
   // Right card always follows where audio is reading
   syncPassageFromPlayback();
 }
@@ -799,10 +879,13 @@ async function loadBook(bookId) {
 
   state.notebook = loadNotebook();
   wordCard.hidden = true;
+  buildUnits();
+  renderUnitRail();
   renderCueList();
   saveNotebook();
   await loadTrack(0, 0, { play: false });
   updateChrome();
+  syncCue(true);
 }
 
 async function boot() {
