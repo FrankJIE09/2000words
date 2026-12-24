@@ -17,10 +17,12 @@ const state = {
   tracks: [],
   audioDir: "",
   bookAudio: null, // if set: single-file mode (Mac pack); else per-track playlist
-  totalDuration: 0,
+  totalDuration: 0, // subtitle / track_offsets timeline
+  mediaDuration: 0, // actual book.seekable.mp3 length (may differ after re-encode)
   trackIndex: 0,
   activeCue: -1,
   activeUnit: -1,
+  activePart: -1,
   selected: null, // selected passage block (sentence group)
   notebook: [],
   clipStopAt: null,
@@ -126,8 +128,37 @@ function sameMediaUrl(a, b) {
   }
 }
 
+/**
+ * Re-encoded book.seekable.mp3 can be ~14–15s longer than track_offsets total.
+ * Drift is linear across the whole book (all units) — map media ↔ content time.
+ */
+function bookMediaDuration() {
+  const live = Number(audio.duration);
+  if (live > 1) return live;
+  if (state.mediaDuration > 1) return state.mediaDuration;
+  return state.totalDuration;
+}
+
+function bookTimelineScale() {
+  if (!isBookMode()) return 1;
+  const content = state.totalDuration;
+  const media = bookMediaDuration();
+  if (!(content > 1) || !(media > 1)) return 1;
+  if (Math.abs(media - content) < 0.5) return 1;
+  return media / content;
+}
+
+function contentToMedia(contentSec) {
+  return contentSec * bookTimelineScale();
+}
+
+function mediaToContent(mediaSec) {
+  const scale = bookTimelineScale();
+  return scale === 1 ? mediaSec : mediaSec / scale;
+}
+
 function absoluteTime() {
-  if (isBookMode()) return audio.currentTime || 0;
+  if (isBookMode()) return mediaToContent(audio.currentTime || 0);
   const t = state.tracks[state.trackIndex];
   if (!t) return 0;
   return t.start + (audio.currentTime || 0);
@@ -219,22 +250,27 @@ function applyLocalSeek(t, localSec, { play = false, fast = false } = {}) {
 }
 
 function applyBookSeek(absSec, { play = false, fast = false } = {}) {
-  const durationHint = Number(audio.duration) > 0 ? audio.duration : state.totalDuration;
-  const clamped = Math.min(Math.max(0, absSec), Math.max(0, durationHint - 0.05));
+  // absSec is content/timeline time (matches cues + track_offsets) for every unit
+  const content = Math.min(Math.max(0, absSec), Math.max(0, state.totalDuration - 0.05));
+  const mediaDur = bookMediaDuration();
+  const mediaTarget = Math.min(
+    Math.max(0, contentToMedia(content)),
+    Math.max(0, mediaDur - 0.05)
+  );
   state.switching = true;
   const run = fast
     ? Promise.resolve().then(() => {
         try {
-          audio.currentTime = clamped;
+          audio.currentTime = mediaTarget;
         } catch {}
         return true;
       })
-    : waitForSeek(clamped, { timeoutMs: 350 }).then((ok) => {
-        if (!ok && clamped > 1) return waitForSeek(clamped, { timeoutMs: 250 });
+    : waitForSeek(mediaTarget, { timeoutMs: 350 }).then((ok) => {
+        if (!ok && mediaTarget > 1) return waitForSeek(mediaTarget, { timeoutMs: 250 });
         return ok;
       });
   return run.then(() => {
-    if (state.tracks.length) state.trackIndex = findTrackIndex(clamped);
+    if (state.tracks.length) state.trackIndex = findTrackIndex(content);
     finishSeekUi({ play });
     return true;
   });
@@ -361,6 +397,59 @@ function unitStartTime(unit) {
   return state.tracks[unitTrackIndex(unit)]?.start ?? 0;
 }
 
+/** Each unit: Part 1 = first vocab+defs (2 tracks), Part 2 = second vocab+defs + reading. */
+function unitPartStartTime(unit, part) {
+  if (unit <= 0) return 0;
+  const i = unitTrackIndex(unit);
+  if (part >= 2) return state.tracks[i + 2]?.start ?? unitStartTime(unit);
+  return unitStartTime(unit);
+}
+
+function unitPartAtTime(absSec) {
+  const unit = unitAtTime(absSec);
+  if (unit <= 0) return { unit: 0, part: 0 };
+  const part2 = unitPartStartTime(unit, 2);
+  return { unit, part: absSec + 0.001 >= part2 ? 2 : 1 };
+}
+
+function trackForCue(cue) {
+  if (cue?.track) {
+    const hit = state.tracks.find((t) => t.track === cue.track);
+    if (hit) return hit;
+  }
+  return state.tracks[findTrackIndex(cue?.start ?? 0)] || null;
+}
+
+/** Keep cues inside their track window so ASR overrun cannot cover the next part/unit. */
+function sanitizeCues() {
+  if (!state.tracks.length || !state.cues.length) return;
+  const cleaned = [];
+  for (const raw of state.cues) {
+    const tr = trackForCue(raw);
+    if (!tr) {
+      cleaned.push({ ...raw });
+      continue;
+    }
+    if (raw.start >= tr.end - 0.02) continue;
+    // Whisper often appends repeated junk in the last fraction of a track.
+    const remain = tr.end - raw.start;
+    const words = String(raw.text || "").trim().split(/\s+/).filter(Boolean);
+    const dup = cleaned.some(
+      (c) => c.track === tr.track && c.text.toLowerCase() === String(raw.text || "").toLowerCase()
+    );
+    if (remain <= 0.45 && words.length <= 2 && (dup || raw.end > tr.end + 3)) continue;
+    const start = Math.max(raw.start, tr.start);
+    const end = Math.min(Math.max(raw.end, start + 0.08), tr.end);
+    if (end - start < 0.08) continue;
+    cleaned.push({ ...raw, start, end, track: tr.track });
+  }
+  cleaned.sort((a, b) => a.start - b.start || a.end - b.end);
+  for (let i = 0; i < cleaned.length - 1; i++) {
+    if (cleaned[i].end > cleaned[i + 1].start) cleaned[i].end = cleaned[i + 1].start;
+  }
+  state.cues = cleaned.filter((c) => c.end - c.start >= 0.08);
+}
+
 const UNIT_WORD_NUM = {
   one: 1,
   two: 2,
@@ -441,12 +530,14 @@ function buildUnits() {
   state.units = units.filter((u) => state.tracks[unitTrackIndex(u.unit)]);
 }
 
-function firstCueIndexForUnit(unit) {
-  const start = unitStartTime(unit);
+function firstCueIndexForUnit(unit, part = 1) {
+  const start = unitPartStartTime(unit, part);
   const nextStart =
-    unit < 16 && state.tracks[unitTrackIndex(unit + 1)]
-      ? unitStartTime(unit + 1)
-      : state.totalDuration || Number.POSITIVE_INFINITY;
+    part < 2
+      ? unitPartStartTime(unit, 2)
+      : unit < 16 && state.tracks[unitTrackIndex(unit + 1)]
+        ? unitStartTime(unit + 1)
+        : state.totalDuration || Number.POSITIVE_INFINITY;
   let best = -1;
   for (let i = 0; i < state.cues.length; i++) {
     const c = state.cues[i];
@@ -459,11 +550,18 @@ function firstCueIndexForUnit(unit) {
   return best;
 }
 
-function syncUnitRail(unit = unitAtTime(absoluteTime())) {
-  if (unit === state.activeUnit) return;
+function syncUnitRail(unit, part) {
+  if (unit == null || part == null) {
+    const cur = unitPartAtTime(absoluteTime());
+    unit = cur.unit;
+    part = cur.part;
+  }
+  if (unit === state.activeUnit && part === state.activePart) return;
   state.activeUnit = unit;
+  state.activePart = part;
   [...unitRailList.children].forEach((btn) => {
-    btn.classList.toggle("current", Number(btn.dataset.unit) === unit);
+    const on = Number(btn.dataset.unit) === unit && Number(btn.dataset.part) === part;
+    btn.classList.toggle("current", on);
   });
 }
 
@@ -488,49 +586,55 @@ function prefetchUnitStartTracks() {
 function renderUnitRail() {
   unitRailList.innerHTML = "";
   for (const u of state.units) {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "unit-rail-item";
-    btn.dataset.unit = String(u.unit);
-    btn.title = `Unit ${u.unit}${u.theme ? ` · ${u.theme}` : ""}`;
-    btn.innerHTML = `<span class="num">${u.unit}</span><span class="theme">${u.theme || `Unit ${u.unit}`}</span>`;
-    btn.addEventListener("click", () => jumpToUnit(u.unit));
-    btn.addEventListener(
-      "pointerenter",
-      () => {
-        const t = state.tracks[unitTrackIndex(u.unit)];
-        if (!t || isBookMode()) return;
-        const a = new Audio();
-        a.preload = "auto";
-        a.src = trackUrl(t.track);
-      },
-      { once: true }
-    );
-    unitRailList.appendChild(btn);
+    for (const part of [1, 2]) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "unit-rail-item";
+      btn.dataset.unit = String(u.unit);
+      btn.dataset.part = String(part);
+      const partLabel = part === 1 ? "上" : "下";
+      btn.title = `Unit ${u.unit} ${partLabel}${u.theme ? ` · ${u.theme}` : ""}`;
+      btn.innerHTML = `<span class="num">${u.unit}${part === 1 ? "上" : "下"}</span><span class="theme">${u.theme || `Unit ${u.unit}`} · ${partLabel}</span>`;
+      btn.addEventListener("click", () => jumpToUnit(u.unit, part));
+      btn.addEventListener(
+        "pointerenter",
+        () => {
+          const t = state.tracks[unitTrackIndex(u.unit) + (part === 2 ? 2 : 0)];
+          if (!t || isBookMode()) return;
+          const a = new Audio();
+          a.preload = "auto";
+          a.src = trackUrl(t.track);
+        },
+        { once: true }
+      );
+      unitRailList.appendChild(btn);
+    }
   }
   state.activeUnit = -1;
+  state.activePart = -1;
   syncUnitRail();
-  // Idle prefetch so unit jumps hit cache
   setTimeout(prefetchUnitStartTracks, 400);
 }
 
-/** Jump to unit start: seek only (no autoplay); scroll cue list to that unit. */
-async function jumpToUnit(unit) {
-  const start = unitStartTime(unit);
+/** Jump to unit part start: seek only (no autoplay); scroll cue list to that part. */
+async function jumpToUnit(unit, part = 1) {
+  const start = unitPartStartTime(unit, part);
   if (!Number.isFinite(start)) return;
   clearClipStop();
-  // Paint UI first so the click feels instant
-  syncUnitRail(unit);
-  const cueIdx = firstCueIndexForUnit(unit);
+  syncUnitRail(unit, part);
+  const cueIdx = firstCueIndexForUnit(unit, part);
   if (cueIdx >= 0) {
     const passage = expandPassage(cueIdx);
     if (passage) showPassage(passage);
-    const row = cueList.children[cueIdx];
-    if (row) row.scrollIntoView({ block: "start", behavior: "auto" });
+    const row = cueList.querySelector(`[data-cue="${cueIdx}"]`);
+    const head = row?.previousElementSibling?.classList?.contains("cue-part")
+      ? row.previousElementSibling
+      : row;
+    if (head) head.scrollIntoView({ block: "start", behavior: "auto" });
   }
   await seekAbsolute(start + 0.05, { play: false, fast: true });
   syncCue(true);
-  syncUnitRail(unit);
+  syncUnitRail(unit, part);
 }
 
 function isShortCue(c) {
@@ -678,14 +782,27 @@ function selectPassage(cueIndex, { play = true } = {}) {
 }
 
 function currentCueIndex(t) {
+  const track = state.tracks[findTrackIndex(t)];
+  const trackName = track?.track;
   let lo = 0;
   let hi = state.cues.length - 1;
+  let hit = -1;
   while (lo <= hi) {
     const mid = (lo + hi) >> 1;
     const c = state.cues[mid];
     if (t < c.start) hi = mid - 1;
-    else if (t > c.end) lo = mid + 1;
-    else return mid;
+    else if (t >= c.end) lo = mid + 1;
+    else {
+      hit = mid;
+      break;
+    }
+  }
+  if (hit >= 0) {
+    if (!trackName || state.cues[hit].track === trackName) return hit;
+  }
+  for (let i = state.cues.length - 1; i >= 0; i--) {
+    const c = state.cues[i];
+    if (c.start <= t && (!trackName || c.track === trackName)) return i;
   }
   for (let i = state.cues.length - 1; i >= 0; i--) {
     if (state.cues[i].start <= t) return i;
@@ -715,19 +832,46 @@ function syncCue(force = false) {
   } else {
     cueCurrent.textContent = "准备开始听读…";
   }
-  [...cueList.children].forEach((row, i) => {
-    row.classList.toggle("active", i === idx);
+  cueList.querySelectorAll(".cue-row").forEach((row) => {
+    row.classList.toggle("active", Number(row.dataset.cue) === idx);
   });
   syncUnitRail();
   // Right card always follows where audio is reading
   syncPassageFromPlayback();
 }
 
+function cuePartKey(cue) {
+  const { unit, part } = unitPartAtTime((cue?.start ?? 0) + 0.01);
+  if (unit <= 0) return "intro";
+  const readStart = state.tracks[unitTrackIndex(unit) + 4]?.start;
+  if (readStart != null && cue.start + 0.01 >= readStart) return `u${unit}-read`;
+  return `u${unit}-p${part}`;
+}
+
+function cuePartLabel(key) {
+  if (key === "intro") return "Intro";
+  const m = key.match(/^u(\d+)-(p[12]|read)$/);
+  if (!m) return key;
+  const unit = m[1];
+  if (m[2] === "read") return `Unit ${unit} · 阅读`;
+  return `Unit ${unit} · ${m[2] === "p1" ? "上" : "下"}`;
+}
+
 function renderCueList() {
   cueList.innerHTML = "";
+  let lastKey = "";
   state.cues.forEach((c, idx) => {
+    const key = cuePartKey(c);
+    if (key !== lastKey) {
+      const head = document.createElement("div");
+      head.className = "cue-part";
+      head.textContent = cuePartLabel(key);
+      cueList.appendChild(head);
+      lastKey = key;
+    }
     const row = document.createElement("div");
     row.className = "cue-row";
+    row.dataset.cue = String(idx);
     row.setAttribute("role", "button");
     row.tabIndex = 0;
     row.innerHTML = `<span class="t">${fmt(c.start)}</span><span class="txt"></span>`;
@@ -836,6 +980,13 @@ function bindUiOnce() {
       loadTrack(state.trackIndex + 1, 0, { play: true });
     }
   });
+  audio.addEventListener("loadedmetadata", () => {
+    if (!isBookMode()) return;
+    const live = Number(audio.duration);
+    if (live > 1) state.mediaDuration = live;
+    syncCue(true);
+    updateChrome();
+  });
   audio.addEventListener("timeupdate", () => {
     if (state.switching) return;
     updateChrome();
@@ -928,6 +1079,7 @@ async function loadBook(bookId) {
     config.totalDuration ||
     tracks[tracks.length - 1]?.end ||
     0;
+  state.mediaDuration = Number(config.mediaDuration) > 1 ? Number(config.mediaDuration) : 0;
 
   // Prefer per-track playlist when tracks are available (accurate click-seek).
   // Mac pack ships only book.seekable.mp3 → bookAudio mode.
@@ -996,6 +1148,7 @@ async function loadBook(bookId) {
   } else {
     cueCurrent.textContent = "字幕生成中…识别完成后刷新页面即可。";
   }
+  sanitizeCues();
 
   state.notebook = loadNotebook();
   wordCard.hidden = true;

@@ -65,6 +65,22 @@ def run(cmd: list[str]) -> None:
         raise SystemExit(f"command failed: {' '.join(cmd[:4])}...")
 
 
+def content_to_media_scale(book_audio: Path) -> float:
+    """Map subtitle/offset times onto stretched seekable MP3 when needed."""
+    cfg_path = book_audio.parent / "audio_config.json"
+    if not cfg_path.exists():
+        return 1.0
+    try:
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    except Exception:
+        return 1.0
+    content = float(cfg.get("totalDuration") or 0)
+    media = float(cfg.get("mediaDuration") or 0)
+    if content > 1 and media > 1 and abs(media - content) >= 0.5:
+        return media / content
+    return 1.0
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("notebook", type=Path)
@@ -76,7 +92,10 @@ def main() -> None:
     data = json.loads(args.notebook.read_text(encoding="utf-8"))
     book_id = args.book or data.get("book")
     book = resolve_book(int(book_id) if book_id else None)
+    scale = content_to_media_scale(book)
     print(f"using audio {book}", flush=True)
+    if abs(scale - 1.0) >= 1e-6:
+        print(f"timeline scale {scale:.6f} (seekable longer than offsets)", flush=True)
     # New format: sentences/passages; legacy: words with audio.start/end
     items = data.get("sentences") or data.get("passages") or data.get("words") or []
     if not items:
@@ -99,6 +118,8 @@ def main() -> None:
             if end <= start:
                 print(f"skip {label}: invalid range", flush=True)
                 continue
+            media_start = float(start) * scale
+            media_end = float(end) * scale
             clip = tmp_path / f"clip_{i:03d}.mp3"
             # re-encode short slices for reliable concat
             run(
@@ -106,13 +127,13 @@ def main() -> None:
                     ffmpeg,
                     "-y",
                     "-ss",
-                    f"{start:.3f}",
+                    f"{media_start:.3f}",
                     "-to",
-                    f"{end:.3f}",
+                    f"{media_end:.3f}",
                     "-i",
                     str(book),
                     "-af",
-                    f"afade=t=in:st=0:d=0.05,afade=t=out:st={max(0.05, end - start - 0.08):.3f}:d=0.08",
+                    f"afade=t=in:st=0:d=0.05,afade=t=out:st={max(0.05, media_end - media_start - 0.08):.3f}:d=0.08",
                     "-c:a",
                     "libmp3lame",
                     "-q:a",

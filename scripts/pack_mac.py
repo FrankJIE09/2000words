@@ -51,14 +51,24 @@ def copy_book_assets(book: int, dest_assets: Path) -> None:
     # Normalize audio_config for pack (always bookAudio relative)
     offsets = json.loads((dest_assets / "track_offsets.json").read_text(encoding="utf-8"))
     total = offsets[-1]["end"]
+    src_cfg = {}
+    src_cfg_path = ROOT / "books" / f"book{book}" / "assets" / "audio_config.json"
+    if src_cfg_path.exists():
+        try:
+            src_cfg = json.loads(src_cfg_path.read_text(encoding="utf-8"))
+        except Exception:
+            src_cfg = {}
+    media = src_cfg.get("mediaDuration")
     cfg = {
         "book": book,
         "title": f"2000 Core English Words {book}",
         "bookAudio": "./book.seekable.mp3",
         "totalDuration": total,
     }
+    if isinstance(media, (int, float)) and media > 1:
+        cfg["mediaDuration"] = media
     (dest_assets / "audio_config.json").write_text(
-        json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
 

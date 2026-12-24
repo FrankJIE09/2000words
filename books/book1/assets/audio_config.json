@@ -1,7 +1,8 @@
 {
-    "book":  1,
-    "title":  "2000 Core English Words 1",
-    "audioDir":  "../tracks/",
-    "bookAudio":  "./book.seekable.mp3",
-    "totalDuration":  6200.425
+  "book": 1,
+  "title": "2000 Core English Words 1",
+  "audioDir": "../tracks/",
+  "bookAudio": "./book.seekable.mp3",
+  "totalDuration": 6200.425,
+  "mediaDuration": 6200.42449
 }

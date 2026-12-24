@@ -183,36 +183,53 @@ def main() -> None:
             print(f"  wrote {book_mp3}", flush=True)
 
     if not args.skip_seekable:
+        src = book_mp3 if book_mp3.exists() else None
+        if not src:
+            raise SystemExit("need book.mp3 before seekable")
+        # Stream-copy only: lame re-encode stretched duration ~14s and desynced
+        # subtitles (linear drift; ~8s by Book1 Unit 10). Keep offset timeline.
+        need_write = True
         if seekable.exists() and seekable.stat().st_size > 1_000_000:
-            print(f"skip seekable (exists {seekable})", flush=True)
-        else:
-            src = book_mp3 if book_mp3.exists() else None
-            if not src:
-                raise SystemExit("need book.mp3 before seekable")
-            print("re-encode book.seekable.mp3 ...", flush=True)
+            try:
+                dur = duration(ffprobe, seekable)
+            except Exception:
+                dur = 0.0
+            if abs(dur - total) < 0.5:
+                print(f"skip seekable (exists, duration OK {dur:.3f}s)", flush=True)
+                need_write = False
+            else:
+                print(
+                    f"rebuild seekable (duration {dur:.3f}s != offsets {total:.3f}s)",
+                    flush=True,
+                )
+        if need_write:
+            print("write book.seekable.mp3 (stream copy) ...", flush=True)
             run(
                 [
                     ffmpeg,
                     "-y",
                     "-i",
                     str(src),
-                    "-c:a",
-                    "libmp3lame",
-                    "-q:a",
-                    "4",
+                    "-c",
+                    "copy",
                     str(seekable),
                 ]
             )
             print(f"  wrote {seekable}", flush=True)
 
+    try:
+        media_dur = duration(ffprobe, seekable) if seekable.exists() else total
+    except Exception:
+        media_dur = total
     cfg = {
         "book": args.book,
         "title": f"2000 Core English Words {args.book}",
         "bookAudio": "./book.seekable.mp3",
         "totalDuration": total,
+        "mediaDuration": round(media_dur, 6),
     }
     (assets / "audio_config.json").write_text(
-        json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
     words = assets / "words.json"

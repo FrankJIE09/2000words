@@ -334,6 +334,14 @@ body {
   color: var(--ink);
 }
 .cue-row .t { font-variant-numeric: tabular-nums; font-size: 0.82rem; }
+.cue-part {
+  margin: 10px 2px 2px;
+  padding: 4px 8px;
+  color: var(--amber);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
 
 .drawer-backdrop {
   position: fixed;
@@ -426,7 +434,7 @@ body {
   top: 88px;
   right: 10px;
   z-index: 40;
-  width: 52px;
+  width: 56px;
   max-height: calc(100vh - 112px);
   display: flex;
   flex-direction: column;
@@ -442,7 +450,7 @@ body {
 }
 .unit-rail:hover,
 .unit-rail:focus-within {
-  width: 168px;
+  width: 188px;
 }
 .unit-rail-label {
   margin: 0;
@@ -488,6 +496,8 @@ body {
 .unit-rail-item .num {
   text-align: center;
   font-variant-numeric: tabular-nums;
+  font-size: 0.72rem;
+  letter-spacing: -0.02em;
 }
 .unit-rail-item .theme {
   min-width: 0;
