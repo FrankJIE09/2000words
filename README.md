@@ -29,11 +29,12 @@ Mac 包：`pack/2000words-mac.zip`（四册合一，无分轨）。
 
 ## 生词本 → 原声复习 MP3
 
-1. 选中整段 → **加入生词本** → **导出 JSON**
-2. 裁切：
+1. 选中整段 → **加入生词本**（写入仓库 `notebooks/bookN.json`）
+2. 也可再 **导出 JSON** 做备份
+3. 裁切：
 
 ```powershell
-python scripts/clip_notebook.py path\to\notebook-book2-xxxx.json -o output\review.mp3
+python scripts/clip_notebook.py notebooks\book2.json -o output\review.mp3
 ```
 
 > 原声裁切，不是 TTS。

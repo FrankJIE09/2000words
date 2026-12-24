@@ -2,20 +2,133 @@
 from __future__ import annotations
 
 import argparse
+import json
 import mimetypes
 import os
 import re
 import socketserver
+import threading
+from datetime import datetime, timezone
 from functools import partial
 from http.server import SimpleHTTPRequestHandler
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 RANGE_RE = re.compile(r"bytes=(\d*)-(\d*)")
+NOTEBOOK_DIR = ROOT / "notebooks"
+NOTEBOOK_LOCK = threading.Lock()
+BOOK_IDS = {1, 2, 3, 4}
+
+
+def notebook_path(book_id: int) -> Path:
+    return NOTEBOOK_DIR / f"book{book_id}.json"
+
+
+def empty_notebook(book_id: int) -> dict:
+    return {
+        "book": book_id,
+        "type": "passages",
+        "updatedAt": None,
+        "count": 0,
+        "sentences": [],
+    }
+
+
+def read_notebook(book_id: int) -> dict:
+    path = notebook_path(book_id)
+    if not path.exists():
+        return empty_notebook(book_id)
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return empty_notebook(book_id)
+    if isinstance(data, list):
+        data = {"book": book_id, "type": "passages", "sentences": data}
+    sentences = data.get("sentences") or data.get("passages") or data.get("words") or []
+    data["book"] = book_id
+    data["type"] = "passages"
+    data["sentences"] = sentences
+    data["count"] = len(sentences)
+    return data
+
+
+def write_notebook(book_id: int, payload: dict) -> dict:
+    NOTEBOOK_DIR.mkdir(parents=True, exist_ok=True)
+    sentences = payload.get("sentences") or payload.get("passages") or payload.get("words") or []
+    if not isinstance(sentences, list):
+        raise ValueError("sentences must be a list")
+    data = {
+        "book": book_id,
+        "type": "passages",
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "count": len(sentences),
+        "sentences": sentences,
+    }
+    path = notebook_path(book_id)
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
+    return data
 
 
 class RangeHandler(SimpleHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
+
+    def _book_id(self) -> int | None:
+        qs = parse_qs(urlparse(self.path).query)
+        raw = (qs.get("book") or ["1"])[0]
+        try:
+            book_id = int(raw)
+        except ValueError:
+            return None
+        return book_id if book_id in BOOK_IDS else None
+
+    def _send_json(self, code: int, payload: dict) -> None:
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-cache")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self) -> None:
+        parsed = urlparse(self.path)
+        if parsed.path == "/api/notebook":
+            book_id = self._book_id()
+            if not book_id:
+                self._send_json(400, {"error": "book must be 1-4"})
+                return
+            with NOTEBOOK_LOCK:
+                self._send_json(200, read_notebook(book_id))
+            return
+        super().do_GET()
+
+    def do_PUT(self) -> None:
+        parsed = urlparse(self.path)
+        if parsed.path != "/api/notebook":
+            self.send_error(404, "Not found")
+            return
+        book_id = self._book_id()
+        if not book_id:
+            self._send_json(400, {"error": "book must be 1-4"})
+            return
+        length = int(self.headers.get("Content-Length") or 0)
+        raw = self.rfile.read(length) if length else b"{}"
+        try:
+            payload = json.loads(raw.decode("utf-8") or "{}")
+            if not isinstance(payload, dict):
+                raise ValueError("payload must be an object")
+            with NOTEBOOK_LOCK:
+                saved = write_notebook(book_id, payload)
+        except Exception as exc:
+            self._send_json(400, {"error": str(exc)})
+            return
+        self._send_json(200, saved)
+
+    def do_POST(self) -> None:
+        self.do_PUT()
 
     def end_headers(self) -> None:
         self.send_header("Accept-Ranges", "bytes")

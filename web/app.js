@@ -61,11 +61,82 @@ const unitRailList = $("#unitRailList");
 const wordCard = $("#wordCard");
 const nbCount = $("#nbCount");
 
-function loadNotebook() {
+function notebookFromPayload(data) {
+  const rows = Array.isArray(data) ? data : data?.sentences || data?.passages || data?.words || [];
+  return rows
+    .map((p) => {
+      const audio = p.audio || {};
+      const start = p.start ?? audio.start;
+      const end = p.end ?? audio.end;
+      if (start == null || end == null) return null;
+      return {
+        id: p.id || `p_${Number(start).toFixed(3)}_${Number(end).toFixed(3)}`,
+        unit: p.unit || 0,
+        title: p.title || p.word || "片段",
+        text: p.text || (p.lines || []).join("\n"),
+        lines: p.lines || (p.text ? String(p.text).split("\n") : []),
+        start: Number(start),
+        end: Number(end),
+        track: p.track || null,
+      };
+    })
+    .filter(Boolean);
+}
+
+function notebookPayload() {
+  return {
+    book: state.bookId,
+    type: "passages",
+    count: state.notebook.length,
+    sentences: state.notebook.map((p) => ({
+      id: p.id,
+      title: p.title,
+      text: p.text,
+      lines: p.lines,
+      unit: p.unit,
+      track: p.track,
+      audio: { start: p.start, end: p.end },
+    })),
+  };
+}
+
+function loadNotebookLocal() {
   try {
-    return JSON.parse(localStorage.getItem(nbKey()) || "[]");
+    return notebookFromPayload(JSON.parse(localStorage.getItem(nbKey()) || "[]"));
   } catch {
     return [];
+  }
+}
+
+async function loadNotebook() {
+  const local = loadNotebookLocal();
+  try {
+    const r = await fetch(`/api/notebook?book=${state.bookId}`, { cache: "no-store" });
+    if (r.ok) {
+      const remote = notebookFromPayload(await r.json());
+      if (remote.length) return remote;
+      if (local.length) {
+        state.notebook = local;
+        await persistNotebook();
+        return local;
+      }
+      return [];
+    }
+  } catch {
+    // Static fallback when API is unavailable.
+  }
+  return local;
+}
+
+async function persistNotebook() {
+  try {
+    await fetch(`/api/notebook?book=${state.bookId}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(notebookPayload()),
+    });
+  } catch {
+    // Keep localStorage even if the repo file cannot be written.
   }
 }
 
@@ -73,6 +144,7 @@ function saveNotebook() {
   localStorage.setItem(nbKey(), JSON.stringify(state.notebook));
   nbCount.textContent = String(state.notebook.length);
   renderNotebook();
+  persistNotebook();
 }
 
 function fmt(sec) {
@@ -924,21 +996,8 @@ function openNotebook(open) {
 
 function exportNotebook() {
   const payload = {
-    book: "2000 Core English Words 1",
-    type: "passages",
+    ...notebookPayload(),
     exportedAt: new Date().toISOString(),
-    book: state.bookId,
-    count: state.notebook.length,
-    // clip_notebook.py reads `sentences` (preferred) or legacy `words`
-    sentences: state.notebook.map((p) => ({
-      id: p.id,
-      title: p.title,
-      text: p.text,
-      lines: p.lines,
-      unit: p.unit,
-      track: p.track,
-      audio: { start: p.start, end: p.end },
-    })),
   };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
@@ -1150,7 +1209,7 @@ async function loadBook(bookId) {
   }
   sanitizeCues();
 
-  state.notebook = loadNotebook();
+  state.notebook = await loadNotebook();
   wordCard.hidden = true;
   buildUnits();
   renderUnitRail();

@@ -55,7 +55,8 @@ Never use `python -m http.server` — no HTTP Range → MP3 click-seek jumps to 
 1. Passage = headword + definition + example  
 2. Card follows playback  
 3. `clipStopAt` only on replay  
-4. Notebook JSON includes `book` + `sentences[].audio.{start,end}`  
+4. Notebook JSON includes `book` + `sentences[].audio.{start,end}`
+   Saved to `notebooks/bookN.json` via `PUT /api/notebook?book=N`  
 5. Clip original audio (never TTS)
 
 ## Clip

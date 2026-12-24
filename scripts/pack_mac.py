@@ -92,6 +92,24 @@ def main() -> None:
     for n in (1, 2, 3, 4):
         copy_book_assets(n, staging / "books" / f"book{n}" / "assets")
 
+    notebooks = staging / "notebooks"
+    notebooks.mkdir()
+    for n in (1, 2, 3, 4):
+        src = ROOT / "notebooks" / f"book{n}.json"
+        dest = notebooks / f"book{n}.json"
+        if src.exists():
+            shutil.copy2(src, dest)
+        else:
+            dest.write_text(
+                json.dumps(
+                    {"book": n, "type": "passages", "updatedAt": None, "count": 0, "sentences": []},
+                    ensure_ascii=False,
+                    indent=2,
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+
     # clip + range server + skill + docs
     scripts = staging / "scripts"
     scripts.mkdir()
@@ -125,7 +143,7 @@ python3 scripts/serve.py --port 8765
 ## 生词本裁切
 ```bash
 brew install ffmpeg
-python3 scripts/clip_notebook.py notebook-book2-xxxx.json -o output/review.mp3
+python3 scripts/clip_notebook.py notebooks/book2.json -o output/review.mp3
 ```
 JSON 内含 `book` 字段时会自动选对应音频。
 """
