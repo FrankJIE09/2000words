@@ -71,7 +71,15 @@ Thumbs.db
 
 # Book source content
 4000-essential/
-books/eew4000/
+
+# 4000 Essential: keep only small JSON needed by the static cards page
+books/eew4000/**
+!books/eew4000/**/
+!books/eew4000/book*/assets/vocab.json
+!books/eew4000/book*/assets/vocab_zh.json
+!books/eew4000/book*/assets/track_offsets.json
+!books/eew4000/book*/assets/audio_config.json
+!books/eew4000/book*/assets/words.json
 
 # Generated / staging intermediates
 data/native_parts/

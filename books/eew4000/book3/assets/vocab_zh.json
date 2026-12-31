@@ -1,0 +1,3605 @@
+{
+  "book": 3,
+  "words": [
+    {
+      "id": "e4b3_u1p1_acre",
+      "word": "acre",
+      "zh": "英亩",
+      "zhAudio": "./zh/e4b3_u1p1_acre.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_afterlife",
+      "word": "afterlife",
+      "zh": "来世",
+      "zhAudio": "./zh/e4b3_u1p1_afterlife.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_archaeology",
+      "word": "archaeology",
+      "zh": "考古学",
+      "zhAudio": "./zh/e4b3_u1p1_archaeology.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_chamber",
+      "word": "chamber",
+      "zh": "室",
+      "zhAudio": "./zh/e4b3_u1p1_chamber.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_channel",
+      "word": "channel",
+      "zh": "频道",
+      "zhAudio": "./zh/e4b3_u1p1_channel.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_core",
+      "word": "core",
+      "zh": "核心",
+      "zhAudio": "./zh/e4b3_u1p1_core.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_corridor",
+      "word": "corridor",
+      "zh": "走廊",
+      "zhAudio": "./zh/e4b3_u1p1_corridor.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_distinct",
+      "word": "distinct",
+      "zh": "清楚的",
+      "zhAudio": "./zh/e4b3_u1p1_distinct.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_elite",
+      "word": "elite",
+      "zh": "精华",
+      "zhAudio": "./zh/e4b3_u1p1_elite.mp3"
+    },
+    {
+      "id": "e4b3_u1p1_engineer",
+      "word": "engineer",
+      "zh": "设计",
+      "zhAudio": "./zh/e4b3_u1p1_engineer.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_pyramid",
+      "word": "pyramid",
+      "zh": "角锥",
+      "zhAudio": "./zh/e4b3_u1p2_pyramid.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_gap",
+      "word": "gap",
+      "zh": "缝隙",
+      "zhAudio": "./zh/e4b3_u1p2_gap.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_glory",
+      "word": "glory",
+      "zh": "光荣",
+      "zhAudio": "./zh/e4b3_u1p2_glory.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_interior",
+      "word": "interior",
+      "zh": "内部",
+      "zhAudio": "./zh/e4b3_u1p2_interior.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_lion",
+      "word": "lion",
+      "zh": "狮子",
+      "zhAudio": "./zh/e4b3_u1p2_lion.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_role",
+      "word": "role",
+      "zh": "角色",
+      "zhAudio": "./zh/e4b3_u1p2_role.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_royal",
+      "word": "royal",
+      "zh": "王室",
+      "zhAudio": "./zh/e4b3_u1p2_royal.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_sole",
+      "word": "sole",
+      "zh": "脚掌",
+      "zhAudio": "./zh/e4b3_u1p2_sole.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_stairs",
+      "word": "stairs",
+      "zh": "楼梯",
+      "zhAudio": "./zh/e4b3_u1p2_stairs.mp3"
+    },
+    {
+      "id": "e4b3_u1p2_surface",
+      "word": "surface",
+      "zh": "面",
+      "zhAudio": "./zh/e4b3_u1p2_surface.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_agreement",
+      "word": "agreement",
+      "zh": "同意",
+      "zhAudio": "./zh/e4b3_u2p1_agreement.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_arise",
+      "word": "arise",
+      "zh": "站立",
+      "zhAudio": "./zh/e4b3_u2p1_arise.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_benefactor",
+      "word": "benefactor",
+      "zh": "恩人",
+      "zhAudio": "./zh/e4b3_u2p1_benefactor.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_blacksmith",
+      "word": "blacksmith",
+      "zh": "铁匠",
+      "zhAudio": "./zh/e4b3_u2p1_blacksmith.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_chimney",
+      "word": "chimney",
+      "zh": "烟囱",
+      "zhAudio": "./zh/e4b3_u2p1_chimney.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_compensate",
+      "word": "compensate",
+      "zh": "偿还",
+      "zhAudio": "./zh/e4b3_u2p1_compensate.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_encounter",
+      "word": "encounter",
+      "zh": "遇见",
+      "zhAudio": "./zh/e4b3_u2p1_encounter.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_exceed",
+      "word": "exceed",
+      "zh": "超过",
+      "zhAudio": "./zh/e4b3_u2p1_exceed.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_forge",
+      "word": "forge",
+      "zh": "打制",
+      "zhAudio": "./zh/e4b3_u2p1_forge.mp3"
+    },
+    {
+      "id": "e4b3_u2p1_humble",
+      "word": "humble",
+      "zh": "低下的",
+      "zhAudio": "./zh/e4b3_u2p1_humble.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_iron",
+      "word": "iron",
+      "zh": "铁",
+      "zhAudio": "./zh/e4b3_u2p2_iron.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_ladder",
+      "word": "ladder",
+      "zh": "梯子",
+      "zhAudio": "./zh/e4b3_u2p2_ladder.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_modest",
+      "word": "modest",
+      "zh": "谦逊的",
+      "zhAudio": "./zh/e4b3_u2p2_modest.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_occupy",
+      "word": "occupy",
+      "zh": "占领",
+      "zhAudio": "./zh/e4b3_u2p2_occupy.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_penny",
+      "word": "penny",
+      "zh": "便士",
+      "zhAudio": "./zh/e4b3_u2p2_penny.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_preach",
+      "word": "preach",
+      "zh": "传道",
+      "zhAudio": "./zh/e4b3_u2p2_preach.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_prosper",
+      "word": "prosper",
+      "zh": "繁荣",
+      "zhAudio": "./zh/e4b3_u2p2_prosper.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_province",
+      "word": "province",
+      "zh": "省",
+      "zhAudio": "./zh/e4b3_u2p2_province.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_satisfaction",
+      "word": "satisfaction",
+      "zh": "满足",
+      "zhAudio": "./zh/e4b3_u2p2_satisfaction.mp3"
+    },
+    {
+      "id": "e4b3_u2p2_sustain",
+      "word": "sustain",
+      "zh": "承受",
+      "zhAudio": "./zh/e4b3_u2p2_sustain.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_acquire",
+      "word": "acquire",
+      "zh": "获得",
+      "zhAudio": "./zh/e4b3_u3p1_acquire.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_awkward",
+      "word": "awkward",
+      "zh": "尴尬的",
+      "zhAudio": "./zh/e4b3_u3p1_awkward.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_caretaker",
+      "word": "caretaker",
+      "zh": "照顾者",
+      "zhAudio": "./zh/e4b3_u3p1_caretaker.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_deceive",
+      "word": "deceive",
+      "zh": "欺骗",
+      "zhAudio": "./zh/e4b3_u3p1_deceive.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_discourage",
+      "word": "discourage",
+      "zh": "使气馁",
+      "zhAudio": "./zh/e4b3_u3p1_discourage.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_fake",
+      "word": "fake",
+      "zh": "假货",
+      "zhAudio": "./zh/e4b3_u3p1_fake.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_hatred",
+      "word": "hatred",
+      "zh": "憎恨",
+      "zhAudio": "./zh/e4b3_u3p1_hatred.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_hut",
+      "word": "hut",
+      "zh": "小屋",
+      "zhAudio": "./zh/e4b3_u3p1_hut.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_inferior",
+      "word": "inferior",
+      "zh": "次等的",
+      "zhAudio": "./zh/e4b3_u3p1_inferior.mp3"
+    },
+    {
+      "id": "e4b3_u3p1_lodge",
+      "word": "lodge",
+      "zh": "小屋",
+      "zhAudio": "./zh/e4b3_u3p1_lodge.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_neglect",
+      "word": "neglect",
+      "zh": "疏忽",
+      "zhAudio": "./zh/e4b3_u3p2_neglect.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_newcomer",
+      "word": "newcomer",
+      "zh": "新来者",
+      "zhAudio": "./zh/e4b3_u3p2_newcomer.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_offense",
+      "word": "offense",
+      "zh": "犯罪",
+      "zhAudio": "./zh/e4b3_u3p2_offense.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_overlook",
+      "word": "overlook",
+      "zh": "俯瞰",
+      "zhAudio": "./zh/e4b3_u3p2_overlook.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_repay",
+      "word": "repay",
+      "zh": "偿还",
+      "zhAudio": "./zh/e4b3_u3p2_repay.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_ridiculous",
+      "word": "ridiculous",
+      "zh": "荒谬的",
+      "zhAudio": "./zh/e4b3_u3p2_ridiculous.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_satisfactory",
+      "word": "satisfactory",
+      "zh": "满意的",
+      "zhAudio": "./zh/e4b3_u3p2_satisfactory.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_shepherd",
+      "word": "shepherd",
+      "zh": "牧羊人",
+      "zhAudio": "./zh/e4b3_u3p2_shepherd.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_venture",
+      "word": "venture",
+      "zh": "敢于",
+      "zhAudio": "./zh/e4b3_u3p2_venture.mp3"
+    },
+    {
+      "id": "e4b3_u3p2_wheat",
+      "word": "wheat",
+      "zh": "小麦",
+      "zhAudio": "./zh/e4b3_u3p2_wheat.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_alley",
+      "word": "alley",
+      "zh": "小路",
+      "zhAudio": "./zh/e4b3_u4p1_alley.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_ax",
+      "word": "ax",
+      "zh": "斧头",
+      "zhAudio": "./zh/e4b3_u4p1_ax.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_bunch",
+      "word": "bunch",
+      "zh": "串",
+      "zhAudio": "./zh/e4b3_u4p1_bunch.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_chore",
+      "word": "chore",
+      "zh": "零工",
+      "zhAudio": "./zh/e4b3_u4p1_chore.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_decent",
+      "word": "decent",
+      "zh": "有分寸的",
+      "zhAudio": "./zh/e4b3_u4p1_decent.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_disgraceful",
+      "word": "disgraceful",
+      "zh": "可耻的",
+      "zhAudio": "./zh/e4b3_u4p1_disgraceful.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_elbow",
+      "word": "elbow",
+      "zh": "手肘",
+      "zhAudio": "./zh/e4b3_u4p1_elbow.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_grateful",
+      "word": "grateful",
+      "zh": "感谢的",
+      "zhAudio": "./zh/e4b3_u4p1_grateful.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_irritate",
+      "word": "irritate",
+      "zh": "激怒",
+      "zhAudio": "./zh/e4b3_u4p1_irritate.mp3"
+    },
+    {
+      "id": "e4b3_u4p1_kid",
+      "word": "kid",
+      "zh": "哄骗",
+      "zhAudio": "./zh/e4b3_u4p1_kid.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_loose",
+      "word": "loose",
+      "zh": "发射",
+      "zhAudio": "./zh/e4b3_u4p2_loose.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_offend",
+      "word": "offend",
+      "zh": "犯罪",
+      "zhAudio": "./zh/e4b3_u4p2_offend.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_overnight",
+      "word": "overnight",
+      "zh": "前一天晚上",
+      "zhAudio": "./zh/e4b3_u4p2_overnight.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_persist",
+      "word": "persist",
+      "zh": "坚持",
+      "zhAudio": "./zh/e4b3_u4p2_persist.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_pine",
+      "word": "pine",
+      "zh": "松树",
+      "zhAudio": "./zh/e4b3_u4p2_pine.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_scar",
+      "word": "scar",
+      "zh": "疤痕",
+      "zhAudio": "./zh/e4b3_u4p2_scar.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_sensation",
+      "word": "sensation",
+      "zh": "感觉",
+      "zhAudio": "./zh/e4b3_u4p2_sensation.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_sled",
+      "word": "sled",
+      "zh": "雪橇",
+      "zhAudio": "./zh/e4b3_u4p2_sled.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_tease",
+      "word": "tease",
+      "zh": "戏弄",
+      "zhAudio": "./zh/e4b3_u4p2_tease.mp3"
+    },
+    {
+      "id": "e4b3_u4p2_valentine",
+      "word": "valentine",
+      "zh": "情人",
+      "zhAudio": "./zh/e4b3_u4p2_valentine.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_acquaint",
+      "word": "acquaint",
+      "zh": "使认识",
+      "zhAudio": "./zh/e4b3_u5p1_acquaint.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_cemetery",
+      "word": "cemetery",
+      "zh": "墓地",
+      "zhAudio": "./zh/e4b3_u5p1_cemetery.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_creature",
+      "word": "creature",
+      "zh": "生物",
+      "zhAudio": "./zh/e4b3_u5p1_creature.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_curse",
+      "word": "curse",
+      "zh": "诅咒",
+      "zhAudio": "./zh/e4b3_u5p1_curse.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_disguise",
+      "word": "disguise",
+      "zh": "假面目",
+      "zhAudio": "./zh/e4b3_u5p1_disguise.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_fancy",
+      "word": "fancy",
+      "zh": "想象力",
+      "zhAudio": "./zh/e4b3_u5p1_fancy.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_flashlight",
+      "word": "flashlight",
+      "zh": "手电筒",
+      "zhAudio": "./zh/e4b3_u5p1_flashlight.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_hood",
+      "word": "hood",
+      "zh": "头巾",
+      "zhAudio": "./zh/e4b3_u5p1_hood.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_inhabitant",
+      "word": "inhabitant",
+      "zh": "居民",
+      "zhAudio": "./zh/e4b3_u5p1_inhabitant.mp3"
+    },
+    {
+      "id": "e4b3_u5p1_nourish",
+      "word": "nourish",
+      "zh": "滋养",
+      "zhAudio": "./zh/e4b3_u5p1_nourish.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_pirate",
+      "word": "pirate",
+      "zh": "海盗",
+      "zhAudio": "./zh/e4b3_u5p2_pirate.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_publication",
+      "word": "publication",
+      "zh": "出版物",
+      "zhAudio": "./zh/e4b3_u5p2_publication.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_riddle",
+      "word": "riddle",
+      "zh": "谜",
+      "zhAudio": "./zh/e4b3_u5p2_riddle.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_rot",
+      "word": "rot",
+      "zh": "腐烂",
+      "zhAudio": "./zh/e4b3_u5p2_rot.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_shortly",
+      "word": "shortly",
+      "zh": "不久",
+      "zhAudio": "./zh/e4b3_u5p2_shortly.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_skeleton",
+      "word": "skeleton",
+      "zh": "骨骼",
+      "zhAudio": "./zh/e4b3_u5p2_skeleton.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_spoil",
+      "word": "spoil",
+      "zh": "损坏",
+      "zhAudio": "./zh/e4b3_u5p2_spoil.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_starve",
+      "word": "starve",
+      "zh": "挨饿",
+      "zhAudio": "./zh/e4b3_u5p2_starve.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_thrill",
+      "word": "thrill",
+      "zh": "震颤",
+      "zhAudio": "./zh/e4b3_u5p2_thrill.mp3"
+    },
+    {
+      "id": "e4b3_u5p2_wicked",
+      "word": "wicked",
+      "zh": "坏的",
+      "zhAudio": "./zh/e4b3_u5p2_wicked.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_alert",
+      "word": "alert",
+      "zh": "使警觉",
+      "zhAudio": "./zh/e4b3_u6p1_alert.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_broadcast",
+      "word": "broadcast",
+      "zh": "广播",
+      "zhAudio": "./zh/e4b3_u6p1_broadcast.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_bulletin",
+      "word": "bulletin",
+      "zh": "公告",
+      "zhAudio": "./zh/e4b3_u6p1_bulletin.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_bump",
+      "word": "bump",
+      "zh": "撞击",
+      "zhAudio": "./zh/e4b3_u6p1_bump.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_chop",
+      "word": "chop",
+      "zh": "切碎",
+      "zhAudio": "./zh/e4b3_u6p1_chop.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_closet",
+      "word": "closet",
+      "zh": "壁橱",
+      "zhAudio": "./zh/e4b3_u6p1_closet.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_console",
+      "word": "console",
+      "zh": "安慰",
+      "zhAudio": "./zh/e4b3_u6p1_console.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_district",
+      "word": "district",
+      "zh": "区域",
+      "zhAudio": "./zh/e4b3_u6p1_district.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_drawer",
+      "word": "drawer",
+      "zh": "抽屉",
+      "zhAudio": "./zh/e4b3_u6p1_drawer.mp3"
+    },
+    {
+      "id": "e4b3_u6p1_endure",
+      "word": "endure",
+      "zh": "忍受",
+      "zhAudio": "./zh/e4b3_u6p1_endure.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_execute",
+      "word": "execute",
+      "zh": "执行",
+      "zhAudio": "./zh/e4b3_u6p2_execute.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_grasp",
+      "word": "grasp",
+      "zh": "抓住",
+      "zhAudio": "./zh/e4b3_u6p2_grasp.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_rear",
+      "word": "rear",
+      "zh": "后面",
+      "zhAudio": "./zh/e4b3_u6p2_rear.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_senator",
+      "word": "senator",
+      "zh": "参议员",
+      "zhAudio": "./zh/e4b3_u6p2_senator.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_skull",
+      "word": "skull",
+      "zh": "颅骨",
+      "zhAudio": "./zh/e4b3_u6p2_skull.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_stir",
+      "word": "stir",
+      "zh": "移动",
+      "zhAudio": "./zh/e4b3_u6p2_stir.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_tap",
+      "word": "tap",
+      "zh": "轻打",
+      "zhAudio": "./zh/e4b3_u6p2_tap.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_tremendous",
+      "word": "tremendous",
+      "zh": "巨大的",
+      "zhAudio": "./zh/e4b3_u6p2_tremendous.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_underneath",
+      "word": "underneath",
+      "zh": "在下面",
+      "zhAudio": "./zh/e4b3_u6p2_underneath.mp3"
+    },
+    {
+      "id": "e4b3_u6p2_worm",
+      "word": "worm",
+      "zh": "蠕虫",
+      "zhAudio": "./zh/e4b3_u6p2_worm.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_abandon",
+      "word": "abandon",
+      "zh": "放弃",
+      "zhAudio": "./zh/e4b3_u7p1_abandon.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_ambitious",
+      "word": "ambitious",
+      "zh": "有野心的",
+      "zhAudio": "./zh/e4b3_u7p1_ambitious.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_bark",
+      "word": "bark",
+      "zh": "吠",
+      "zhAudio": "./zh/e4b3_u7p1_bark.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_bay",
+      "word": "bay",
+      "zh": "海湾",
+      "zhAudio": "./zh/e4b3_u7p1_bay.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_brilliant",
+      "word": "brilliant",
+      "zh": "光辉的",
+      "zhAudio": "./zh/e4b3_u7p1_brilliant.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_chin",
+      "word": "chin",
+      "zh": "下巴",
+      "zhAudio": "./zh/e4b3_u7p1_chin.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_complaint",
+      "word": "complaint",
+      "zh": "诉苦",
+      "zhAudio": "./zh/e4b3_u7p1_complaint.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_deaf",
+      "word": "deaf",
+      "zh": "聋的",
+      "zhAudio": "./zh/e4b3_u7p1_deaf.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_enthusiastic",
+      "word": "enthusiastic",
+      "zh": "狂热的",
+      "zhAudio": "./zh/e4b3_u7p1_enthusiastic.mp3"
+    },
+    {
+      "id": "e4b3_u7p1_expedition",
+      "word": "expedition",
+      "zh": "远征",
+      "zhAudio": "./zh/e4b3_u7p1_expedition.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_horizon",
+      "word": "horizon",
+      "zh": "地平线",
+      "zhAudio": "./zh/e4b3_u7p2_horizon.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_loyal",
+      "word": "loyal",
+      "zh": "忠诚的",
+      "zhAudio": "./zh/e4b3_u7p2_loyal.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_mayor",
+      "word": "mayor",
+      "zh": "市长",
+      "zhAudio": "./zh/e4b3_u7p2_mayor.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_mutual",
+      "word": "mutual",
+      "zh": "相互的",
+      "zhAudio": "./zh/e4b3_u7p2_mutual.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_overweight",
+      "word": "overweight",
+      "zh": "超过重量",
+      "zhAudio": "./zh/e4b3_u7p2_overweight.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_refuge",
+      "word": "refuge",
+      "zh": "避难所",
+      "zhAudio": "./zh/e4b3_u7p2_refuge.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_restore",
+      "word": "restore",
+      "zh": "回复",
+      "zhAudio": "./zh/e4b3_u7p2_restore.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_rub",
+      "word": "rub",
+      "zh": "擦",
+      "zhAudio": "./zh/e4b3_u7p2_rub.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_senses",
+      "word": "senses",
+      "zh": "五官的感觉",
+      "zhAudio": "./zh/e4b3_u7p2_senses.mp3"
+    },
+    {
+      "id": "e4b3_u7p2_veterinarian",
+      "word": "veterinarian",
+      "zh": "兽医",
+      "zhAudio": "./zh/e4b3_u7p2_veterinarian.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_anniversary",
+      "word": "anniversary",
+      "zh": "周年纪念",
+      "zhAudio": "./zh/e4b3_u8p1_anniversary.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_arithmetic",
+      "word": "arithmetic",
+      "zh": "算术",
+      "zhAudio": "./zh/e4b3_u8p1_arithmetic.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_ashamed",
+      "word": "ashamed",
+      "zh": "惭愧的",
+      "zhAudio": "./zh/e4b3_u8p1_ashamed.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_burst",
+      "word": "burst",
+      "zh": "爆裂",
+      "zhAudio": "./zh/e4b3_u8p1_burst.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_carpenter",
+      "word": "carpenter",
+      "zh": "木匠",
+      "zhAudio": "./zh/e4b3_u8p1_carpenter.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_coal",
+      "word": "coal",
+      "zh": "煤",
+      "zhAudio": "./zh/e4b3_u8p1_coal.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_couch",
+      "word": "couch",
+      "zh": "长沙发",
+      "zhAudio": "./zh/e4b3_u8p1_couch.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_drip",
+      "word": "drip",
+      "zh": "滴下",
+      "zhAudio": "./zh/e4b3_u8p1_drip.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_elegant",
+      "word": "elegant",
+      "zh": "优雅的",
+      "zhAudio": "./zh/e4b3_u8p1_elegant.mp3"
+    },
+    {
+      "id": "e4b3_u8p1_fabric",
+      "word": "fabric",
+      "zh": "织物",
+      "zhAudio": "./zh/e4b3_u8p1_fabric.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_highlands",
+      "word": "highlands",
+      "zh": "高原地区",
+      "zhAudio": "./zh/e4b3_u8p2_highlands.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_ivory",
+      "word": "ivory",
+      "zh": "象牙",
+      "zhAudio": "./zh/e4b3_u8p2_ivory.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_mill",
+      "word": "mill",
+      "zh": "压榨机",
+      "zhAudio": "./zh/e4b3_u8p2_mill.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_needle",
+      "word": "needle",
+      "zh": "针",
+      "zhAudio": "./zh/e4b3_u8p2_needle.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_polish",
+      "word": "polish",
+      "zh": "擦亮",
+      "zhAudio": "./zh/e4b3_u8p2_polish.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_sew",
+      "word": "sew",
+      "zh": "缝纫",
+      "zhAudio": "./zh/e4b3_u8p2_sew.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_shed",
+      "word": "shed",
+      "zh": "车棚",
+      "zhAudio": "./zh/e4b3_u8p2_shed.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_thread",
+      "word": "thread",
+      "zh": "线",
+      "zhAudio": "./zh/e4b3_u8p2_thread.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_trim",
+      "word": "trim",
+      "zh": "使整齐",
+      "zhAudio": "./zh/e4b3_u8p2_trim.mp3"
+    },
+    {
+      "id": "e4b3_u8p2_upwards",
+      "word": "upwards",
+      "zh": "以上",
+      "zhAudio": "./zh/e4b3_u8p2_upwards.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_ally",
+      "word": "ally",
+      "zh": "同盟者",
+      "zhAudio": "./zh/e4b3_u9p1_ally.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_boast",
+      "word": "boast",
+      "zh": "吹牛",
+      "zhAudio": "./zh/e4b3_u9p1_boast.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_bounce",
+      "word": "bounce",
+      "zh": "反跳",
+      "zhAudio": "./zh/e4b3_u9p1_bounce.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_bully",
+      "word": "bully",
+      "zh": "欺凌弱小者",
+      "zhAudio": "./zh/e4b3_u9p1_bully.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_carbohydrate",
+      "word": "carbohydrate",
+      "zh": "碳水化合物",
+      "zhAudio": "./zh/e4b3_u9p1_carbohydrate.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_crawl",
+      "word": "crawl",
+      "zh": "爬行",
+      "zhAudio": "./zh/e4b3_u9p1_crawl.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_defeat",
+      "word": "defeat",
+      "zh": "击败",
+      "zhAudio": "./zh/e4b3_u9p1_defeat.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_dial",
+      "word": "dial",
+      "zh": "刻度盘",
+      "zhAudio": "./zh/e4b3_u9p1_dial.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_dominant",
+      "word": "dominant",
+      "zh": "占优势的",
+      "zhAudio": "./zh/e4b3_u9p1_dominant.mp3"
+    },
+    {
+      "id": "e4b3_u9p1_entire",
+      "word": "entire",
+      "zh": "整个",
+      "zhAudio": "./zh/e4b3_u9p1_entire.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_mercy",
+      "word": "mercy",
+      "zh": "仁慈",
+      "zhAudio": "./zh/e4b3_u9p2_mercy.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_nod",
+      "word": "nod",
+      "zh": "点头",
+      "zhAudio": "./zh/e4b3_u9p2_nod.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_opponent",
+      "word": "opponent",
+      "zh": "对手",
+      "zhAudio": "./zh/e4b3_u9p2_opponent.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_quarrel",
+      "word": "quarrel",
+      "zh": "吵架",
+      "zhAudio": "./zh/e4b3_u9p2_quarrel.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_rival",
+      "word": "rival",
+      "zh": "对手",
+      "zhAudio": "./zh/e4b3_u9p2_rival.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_sore",
+      "word": "sore",
+      "zh": "悲伤的",
+      "zhAudio": "./zh/e4b3_u9p2_sore.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_sting",
+      "word": "sting",
+      "zh": "叮",
+      "zhAudio": "./zh/e4b3_u9p2_sting.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_strain",
+      "word": "strain",
+      "zh": "使劳累",
+      "zhAudio": "./zh/e4b3_u9p2_strain.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_torture",
+      "word": "torture",
+      "zh": "拷问",
+      "zhAudio": "./zh/e4b3_u9p2_torture.mp3"
+    },
+    {
+      "id": "e4b3_u9p2_wrestle",
+      "word": "wrestle",
+      "zh": "摔跤",
+      "zhAudio": "./zh/e4b3_u9p2_wrestle.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_absence",
+      "word": "absence",
+      "zh": "缺席",
+      "zhAudio": "./zh/e4b3_u10p1_absence.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_aloud",
+      "word": "aloud",
+      "zh": "出声地",
+      "zhAudio": "./zh/e4b3_u10p1_aloud.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_bald",
+      "word": "bald",
+      "zh": "秃头的",
+      "zhAudio": "./zh/e4b3_u10p1_bald.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_blanket",
+      "word": "blanket",
+      "zh": "毛毯",
+      "zhAudio": "./zh/e4b3_u10p1_blanket.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_creep",
+      "word": "creep",
+      "zh": "爬",
+      "zhAudio": "./zh/e4b3_u10p1_creep.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_divorce",
+      "word": "divorce",
+      "zh": "离婚",
+      "zhAudio": "./zh/e4b3_u10p1_divorce.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_imitate",
+      "word": "imitate",
+      "zh": "模仿",
+      "zhAudio": "./zh/e4b3_u10p1_imitate.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_infant",
+      "word": "infant",
+      "zh": "婴儿",
+      "zhAudio": "./zh/e4b3_u10p1_infant.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_kidnap",
+      "word": "kidnap",
+      "zh": "绑架",
+      "zhAudio": "./zh/e4b3_u10p1_kidnap.mp3"
+    },
+    {
+      "id": "e4b3_u10p1_nap",
+      "word": "nap",
+      "zh": "小睡",
+      "zhAudio": "./zh/e4b3_u10p1_nap.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_nowhere",
+      "word": "nowhere",
+      "zh": "无处",
+      "zhAudio": "./zh/e4b3_u10p2_nowhere.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_pat",
+      "word": "pat",
+      "zh": "轻拍",
+      "zhAudio": "./zh/e4b3_u10p2_pat.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_relief",
+      "word": "relief",
+      "zh": "减轻",
+      "zhAudio": "./zh/e4b3_u10p2_relief.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_reproduce",
+      "word": "reproduce",
+      "zh": "繁殖",
+      "zhAudio": "./zh/e4b3_u10p2_reproduce.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_rhyme",
+      "word": "rhyme",
+      "zh": "韵",
+      "zhAudio": "./zh/e4b3_u10p2_rhyme.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_suck",
+      "word": "suck",
+      "zh": "吸",
+      "zhAudio": "./zh/e4b3_u10p2_suck.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_urgent",
+      "word": "urgent",
+      "zh": "紧急的",
+      "zhAudio": "./zh/e4b3_u10p2_urgent.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_vanish",
+      "word": "vanish",
+      "zh": "消失",
+      "zhAudio": "./zh/e4b3_u10p2_vanish.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_wagon",
+      "word": "wagon",
+      "zh": "四轮马车",
+      "zhAudio": "./zh/e4b3_u10p2_wagon.mp3"
+    },
+    {
+      "id": "e4b3_u10p2_wrinkle",
+      "word": "wrinkle",
+      "zh": "皱纹",
+      "zhAudio": "./zh/e4b3_u10p2_wrinkle.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_architecture",
+      "word": "architecture",
+      "zh": "建筑学",
+      "zhAudio": "./zh/e4b3_u11p1_architecture.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_basket",
+      "word": "basket",
+      "zh": "篮",
+      "zhAudio": "./zh/e4b3_u11p1_basket.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_bloom",
+      "word": "bloom",
+      "zh": "开花",
+      "zhAudio": "./zh/e4b3_u11p1_bloom.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_canoe",
+      "word": "canoe",
+      "zh": "独木舟",
+      "zhAudio": "./zh/e4b3_u11p1_canoe.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_carpet",
+      "word": "carpet",
+      "zh": "地毯",
+      "zhAudio": "./zh/e4b3_u11p1_carpet.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_cousin",
+      "word": "cousin",
+      "zh": "堂兄弟姊妹",
+      "zhAudio": "./zh/e4b3_u11p1_cousin.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_desk",
+      "word": "desk",
+      "zh": "书桌",
+      "zhAudio": "./zh/e4b3_u11p1_desk.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_gallery",
+      "word": "gallery",
+      "zh": "画廊",
+      "zhAudio": "./zh/e4b3_u11p1_gallery.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_guest",
+      "word": "guest",
+      "zh": "客人",
+      "zhAudio": "./zh/e4b3_u11p1_guest.mp3"
+    },
+    {
+      "id": "e4b3_u11p1_host",
+      "word": "host",
+      "zh": "主人",
+      "zhAudio": "./zh/e4b3_u11p1_host.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_july",
+      "word": "july",
+      "zh": "七月",
+      "zhAudio": "./zh/e4b3_u11p2_july.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_modern",
+      "word": "modern",
+      "zh": "现代人",
+      "zhAudio": "./zh/e4b3_u11p2_modern.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_museum",
+      "word": "museum",
+      "zh": "博物馆",
+      "zhAudio": "./zh/e4b3_u11p2_museum.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_pink",
+      "word": "pink",
+      "zh": "粉红色",
+      "zhAudio": "./zh/e4b3_u11p2_pink.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_plane",
+      "word": "plane",
+      "zh": "飞机",
+      "zhAudio": "./zh/e4b3_u11p2_plane.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_refrigerator",
+      "word": "refrigerator",
+      "zh": "电冰箱",
+      "zhAudio": "./zh/e4b3_u11p2_refrigerator.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_temperature",
+      "word": "temperature",
+      "zh": "温度",
+      "zhAudio": "./zh/e4b3_u11p2_temperature.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_theater",
+      "word": "theater",
+      "zh": "戏院",
+      "zhAudio": "./zh/e4b3_u11p2_theater.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_upper",
+      "word": "upper",
+      "zh": "上面的",
+      "zhAudio": "./zh/e4b3_u11p2_upper.mp3"
+    },
+    {
+      "id": "e4b3_u11p2_welcome",
+      "word": "welcome",
+      "zh": "欢迎",
+      "zhAudio": "./zh/e4b3_u11p2_welcome.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_anticipate",
+      "word": "anticipate",
+      "zh": "预期",
+      "zhAudio": "./zh/e4b3_u12p1_anticipate.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_barrel",
+      "word": "barrel",
+      "zh": "桶",
+      "zhAudio": "./zh/e4b3_u12p1_barrel.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_beam",
+      "word": "beam",
+      "zh": "横梁",
+      "zhAudio": "./zh/e4b3_u12p1_beam.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_casual",
+      "word": "casual",
+      "zh": "偶然的",
+      "zhAudio": "./zh/e4b3_u12p1_casual.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_caution",
+      "word": "caution",
+      "zh": "小心",
+      "zhAudio": "./zh/e4b3_u12p1_caution.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_contrary",
+      "word": "contrary",
+      "zh": "相反的",
+      "zhAudio": "./zh/e4b3_u12p1_contrary.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_deliberate",
+      "word": "deliberate",
+      "zh": "深思熟虑的",
+      "zhAudio": "./zh/e4b3_u12p1_deliberate.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_dissolve",
+      "word": "dissolve",
+      "zh": "溶解",
+      "zhAudio": "./zh/e4b3_u12p1_dissolve.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_explode",
+      "word": "explode",
+      "zh": "爆炸",
+      "zhAudio": "./zh/e4b3_u12p1_explode.mp3"
+    },
+    {
+      "id": "e4b3_u12p1_fasten",
+      "word": "fasten",
+      "zh": "拴紧",
+      "zhAudio": "./zh/e4b3_u12p1_fasten.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_germ",
+      "word": "germ",
+      "zh": "细菌",
+      "zhAudio": "./zh/e4b3_u12p2_germ.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_kit",
+      "word": "kit",
+      "zh": "装备",
+      "zhAudio": "./zh/e4b3_u12p2_kit.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_puff",
+      "word": "puff",
+      "zh": "一阵喷烟",
+      "zhAudio": "./zh/e4b3_u12p2_puff.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_rag",
+      "word": "rag",
+      "zh": "碎布",
+      "zhAudio": "./zh/e4b3_u12p2_rag.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_scatter",
+      "word": "scatter",
+      "zh": "散布",
+      "zhAudio": "./zh/e4b3_u12p2_scatter.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_scent",
+      "word": "scent",
+      "zh": "气味",
+      "zhAudio": "./zh/e4b3_u12p2_scent.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_steel",
+      "word": "steel",
+      "zh": "钢",
+      "zhAudio": "./zh/e4b3_u12p2_steel.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_swift",
+      "word": "swift",
+      "zh": "褐雨燕",
+      "zhAudio": "./zh/e4b3_u12p2_swift.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_toss",
+      "word": "toss",
+      "zh": "投掷",
+      "zhAudio": "./zh/e4b3_u12p2_toss.mp3"
+    },
+    {
+      "id": "e4b3_u12p2_triumph",
+      "word": "triumph",
+      "zh": "凯旋",
+      "zhAudio": "./zh/e4b3_u12p2_triumph.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_aboard",
+      "word": "aboard",
+      "zh": "在船上",
+      "zhAudio": "./zh/e4b3_u13p1_aboard.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_bitter",
+      "word": "bitter",
+      "zh": "苦的",
+      "zhAudio": "./zh/e4b3_u13p1_bitter.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_bullet",
+      "word": "bullet",
+      "zh": "子弹",
+      "zhAudio": "./zh/e4b3_u13p1_bullet.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_devil",
+      "word": "devil",
+      "zh": "魔鬼",
+      "zhAudio": "./zh/e4b3_u13p1_devil.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_drift",
+      "word": "drift",
+      "zh": "漂流",
+      "zhAudio": "./zh/e4b3_u13p1_drift.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_enforce",
+      "word": "enforce",
+      "zh": "强迫",
+      "zhAudio": "./zh/e4b3_u13p1_enforce.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_fountain",
+      "word": "fountain",
+      "zh": "喷泉",
+      "zhAudio": "./zh/e4b3_u13p1_fountain.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_harbor",
+      "word": "harbor",
+      "zh": "港",
+      "zhAudio": "./zh/e4b3_u13p1_harbor.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_inhabit",
+      "word": "inhabit",
+      "zh": "居住于",
+      "zhAudio": "./zh/e4b3_u13p1_inhabit.mp3"
+    },
+    {
+      "id": "e4b3_u13p1_march",
+      "word": "march",
+      "zh": "进军",
+      "zhAudio": "./zh/e4b3_u13p1_march.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_millionaire",
+      "word": "millionaire",
+      "zh": "百万富翁",
+      "zhAudio": "./zh/e4b3_u13p2_millionaire.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_port",
+      "word": "port",
+      "zh": "港口",
+      "zhAudio": "./zh/e4b3_u13p2_port.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_sheriff",
+      "word": "sheriff",
+      "zh": "郡治安官",
+      "zhAudio": "./zh/e4b3_u13p2_sheriff.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_startle",
+      "word": "startle",
+      "zh": "吃惊",
+      "zhAudio": "./zh/e4b3_u13p2_startle.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_sweat",
+      "word": "sweat",
+      "zh": "出汗",
+      "zhAudio": "./zh/e4b3_u13p2_sweat.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_trigger",
+      "word": "trigger",
+      "zh": "触发器",
+      "zhAudio": "./zh/e4b3_u13p2_trigger.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_unify",
+      "word": "unify",
+      "zh": "统一",
+      "zhAudio": "./zh/e4b3_u13p2_unify.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_vessel",
+      "word": "vessel",
+      "zh": "船",
+      "zhAudio": "./zh/e4b3_u13p2_vessel.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_voyage",
+      "word": "voyage",
+      "zh": "航行",
+      "zhAudio": "./zh/e4b3_u13p2_voyage.mp3"
+    },
+    {
+      "id": "e4b3_u13p2_worship",
+      "word": "worship",
+      "zh": "崇拜",
+      "zhAudio": "./zh/e4b3_u13p2_worship.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_apprentice",
+      "word": "apprentice",
+      "zh": "学徒",
+      "zhAudio": "./zh/e4b3_u14p1_apprentice.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_assure",
+      "word": "assure",
+      "zh": "保证",
+      "zhAudio": "./zh/e4b3_u14p1_assure.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_bandage",
+      "word": "bandage",
+      "zh": "绷带",
+      "zhAudio": "./zh/e4b3_u14p1_bandage.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_bleed",
+      "word": "bleed",
+      "zh": "流血",
+      "zhAudio": "./zh/e4b3_u14p1_bleed.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_bond",
+      "word": "bond",
+      "zh": "存入关栈",
+      "zhAudio": "./zh/e4b3_u14p1_bond.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_chef",
+      "word": "chef",
+      "zh": "厨师",
+      "zhAudio": "./zh/e4b3_u14p1_chef.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_crown",
+      "word": "crown",
+      "zh": "王冠",
+      "zhAudio": "./zh/e4b3_u14p1_crown.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_departure",
+      "word": "departure",
+      "zh": "离开",
+      "zhAudio": "./zh/e4b3_u14p1_departure.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_diligent",
+      "word": "diligent",
+      "zh": "勤勉的",
+      "zhAudio": "./zh/e4b3_u14p1_diligent.mp3"
+    },
+    {
+      "id": "e4b3_u14p1_emperor",
+      "word": "emperor",
+      "zh": "皇帝",
+      "zhAudio": "./zh/e4b3_u14p1_emperor.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_fiber",
+      "word": "fiber",
+      "zh": "纤维",
+      "zhAudio": "./zh/e4b3_u14p2_fiber.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_horrible",
+      "word": "horrible",
+      "zh": "可怕的",
+      "zhAudio": "./zh/e4b3_u14p2_horrible.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_impolite",
+      "word": "impolite",
+      "zh": "无礼的",
+      "zhAudio": "./zh/e4b3_u14p2_impolite.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_kneel",
+      "word": "kneel",
+      "zh": "跪下",
+      "zhAudio": "./zh/e4b3_u14p2_kneel.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_luxury",
+      "word": "luxury",
+      "zh": "奢侈",
+      "zhAudio": "./zh/e4b3_u14p2_luxury.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_massive",
+      "word": "massive",
+      "zh": "大而重的",
+      "zhAudio": "./zh/e4b3_u14p2_massive.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_panic",
+      "word": "panic",
+      "zh": "使惊慌",
+      "zhAudio": "./zh/e4b3_u14p2_panic.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_priority",
+      "word": "priority",
+      "zh": "优先权",
+      "zhAudio": "./zh/e4b3_u14p2_priority.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_robe",
+      "word": "robe",
+      "zh": "宽松长袍",
+      "zhAudio": "./zh/e4b3_u14p2_robe.mp3"
+    },
+    {
+      "id": "e4b3_u14p2_scold",
+      "word": "scold",
+      "zh": "责骂",
+      "zhAudio": "./zh/e4b3_u14p2_scold.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_affair",
+      "word": "affair",
+      "zh": "事件",
+      "zhAudio": "./zh/e4b3_u15p1_affair.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_assembly",
+      "word": "assembly",
+      "zh": "与会者",
+      "zhAudio": "./zh/e4b3_u15p1_assembly.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_bless",
+      "word": "bless",
+      "zh": "祝福",
+      "zhAudio": "./zh/e4b3_u15p1_bless.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_cereal",
+      "word": "cereal",
+      "zh": "谷类食品",
+      "zhAudio": "./zh/e4b3_u15p1_cereal.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_cheerful",
+      "word": "cheerful",
+      "zh": "快活的",
+      "zhAudio": "./zh/e4b3_u15p1_cheerful.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_diameter",
+      "word": "diameter",
+      "zh": "直径",
+      "zhAudio": "./zh/e4b3_u15p1_diameter.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_exploit",
+      "word": "exploit",
+      "zh": "开发",
+      "zhAudio": "./zh/e4b3_u15p1_exploit.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_famine",
+      "word": "famine",
+      "zh": "饥荒",
+      "zhAudio": "./zh/e4b3_u15p1_famine.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_harvest",
+      "word": "harvest",
+      "zh": "收获",
+      "zhAudio": "./zh/e4b3_u15p1_harvest.mp3"
+    },
+    {
+      "id": "e4b3_u15p1_merry",
+      "word": "merry",
+      "zh": "愉快的",
+      "zhAudio": "./zh/e4b3_u15p1_merry.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_nut",
+      "word": "nut",
+      "zh": "坚果",
+      "zhAudio": "./zh/e4b3_u15p2_nut.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_pardon",
+      "word": "pardon",
+      "zh": "宽恕",
+      "zhAudio": "./zh/e4b3_u15p2_pardon.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_pharaoh",
+      "word": "pharaoh",
+      "zh": "法老",
+      "zhAudio": "./zh/e4b3_u15p2_pharaoh.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_ripe",
+      "word": "ripe",
+      "zh": "成熟的",
+      "zhAudio": "./zh/e4b3_u15p2_ripe.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_roast",
+      "word": "roast",
+      "zh": "烤",
+      "zhAudio": "./zh/e4b3_u15p2_roast.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_routine",
+      "word": "routine",
+      "zh": "常规",
+      "zhAudio": "./zh/e4b3_u15p2_routine.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_scheme",
+      "word": "scheme",
+      "zh": "方案",
+      "zhAudio": "./zh/e4b3_u15p2_scheme.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_slim",
+      "word": "slim",
+      "zh": "瘦的",
+      "zhAudio": "./zh/e4b3_u15p2_slim.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_stove",
+      "word": "stove",
+      "zh": "炉灶",
+      "zhAudio": "./zh/e4b3_u15p2_stove.mp3"
+    },
+    {
+      "id": "e4b3_u15p2_theft",
+      "word": "theft",
+      "zh": "盗窃",
+      "zhAudio": "./zh/e4b3_u15p2_theft.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_adolescent",
+      "word": "adolescent",
+      "zh": "青春期的",
+      "zhAudio": "./zh/e4b3_u16p1_adolescent.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_aptitude",
+      "word": "aptitude",
+      "zh": "资质",
+      "zhAudio": "./zh/e4b3_u16p1_aptitude.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_compliment",
+      "word": "compliment",
+      "zh": "称赞",
+      "zhAudio": "./zh/e4b3_u16p1_compliment.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_hinder",
+      "word": "hinder",
+      "zh": "阻碍",
+      "zhAudio": "./zh/e4b3_u16p1_hinder.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_journalism",
+      "word": "journalism",
+      "zh": "新闻业",
+      "zhAudio": "./zh/e4b3_u16p1_journalism.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_jury",
+      "word": "jury",
+      "zh": "陪审团",
+      "zhAudio": "./zh/e4b3_u16p1_jury.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_justice",
+      "word": "justice",
+      "zh": "司法",
+      "zhAudio": "./zh/e4b3_u16p1_justice.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_liberty",
+      "word": "liberty",
+      "zh": "自由",
+      "zhAudio": "./zh/e4b3_u16p1_liberty.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_literary",
+      "word": "literary",
+      "zh": "文学的",
+      "zhAudio": "./zh/e4b3_u16p1_literary.mp3"
+    },
+    {
+      "id": "e4b3_u16p1_pharmacy",
+      "word": "pharmacy",
+      "zh": "药房",
+      "zhAudio": "./zh/e4b3_u16p1_pharmacy.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_pill",
+      "word": "pill",
+      "zh": "药丸",
+      "zhAudio": "./zh/e4b3_u16p2_pill.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_presume",
+      "word": "presume",
+      "zh": "假定",
+      "zhAudio": "./zh/e4b3_u16p2_presume.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_privacy",
+      "word": "privacy",
+      "zh": "隐私",
+      "zhAudio": "./zh/e4b3_u16p2_privacy.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_punishment",
+      "word": "punishment",
+      "zh": "处罚",
+      "zhAudio": "./zh/e4b3_u16p2_punishment.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_sensible",
+      "word": "sensible",
+      "zh": "明智的",
+      "zhAudio": "./zh/e4b3_u16p2_sensible.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_slice",
+      "word": "slice",
+      "zh": "薄的切片",
+      "zhAudio": "./zh/e4b3_u16p2_slice.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_sorrow",
+      "word": "sorrow",
+      "zh": "悲伤",
+      "zhAudio": "./zh/e4b3_u16p2_sorrow.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_straw",
+      "word": "straw",
+      "zh": "吸管",
+      "zhAudio": "./zh/e4b3_u16p2_straw.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_swell",
+      "word": "swell",
+      "zh": "增大",
+      "zhAudio": "./zh/e4b3_u16p2_swell.mp3"
+    },
+    {
+      "id": "e4b3_u16p2_tidy",
+      "word": "tidy",
+      "zh": "椅子的背罩",
+      "zhAudio": "./zh/e4b3_u16p2_tidy.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_affection",
+      "word": "affection",
+      "zh": "影响",
+      "zhAudio": "./zh/e4b3_u17p1_affection.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_agency",
+      "word": "agency",
+      "zh": "机构",
+      "zhAudio": "./zh/e4b3_u17p1_agency.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_ash",
+      "word": "ash",
+      "zh": "灰",
+      "zhAudio": "./zh/e4b3_u17p1_ash.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_confine",
+      "word": "confine",
+      "zh": "限制",
+      "zhAudio": "./zh/e4b3_u17p1_confine.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_dismiss",
+      "word": "dismiss",
+      "zh": "解散",
+      "zhAudio": "./zh/e4b3_u17p1_dismiss.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_erupt",
+      "word": "erupt",
+      "zh": "爆发",
+      "zhAudio": "./zh/e4b3_u17p1_erupt.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_fate",
+      "word": "fate",
+      "zh": "命运",
+      "zhAudio": "./zh/e4b3_u17p1_fate.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_lava",
+      "word": "lava",
+      "zh": "熔岩",
+      "zhAudio": "./zh/e4b3_u17p1_lava.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_miserable",
+      "word": "miserable",
+      "zh": "悲惨的",
+      "zhAudio": "./zh/e4b3_u17p1_miserable.mp3"
+    },
+    {
+      "id": "e4b3_u17p1_navigate",
+      "word": "navigate",
+      "zh": "航行",
+      "zhAudio": "./zh/e4b3_u17p1_navigate.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_originate",
+      "word": "originate",
+      "zh": "创始",
+      "zhAudio": "./zh/e4b3_u17p2_originate.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_remainder",
+      "word": "remainder",
+      "zh": "剩余物",
+      "zhAudio": "./zh/e4b3_u17p2_remainder.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_retrieve",
+      "word": "retrieve",
+      "zh": "取回",
+      "zhAudio": "./zh/e4b3_u17p2_retrieve.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_shallow",
+      "word": "shallow",
+      "zh": "水浅的地方",
+      "zhAudio": "./zh/e4b3_u17p2_shallow.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_slope",
+      "word": "slope",
+      "zh": "倾斜",
+      "zhAudio": "./zh/e4b3_u17p2_slope.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_span",
+      "word": "span",
+      "zh": "以手指测量",
+      "zhAudio": "./zh/e4b3_u17p2_span.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_superstition",
+      "word": "superstition",
+      "zh": "迷信",
+      "zhAudio": "./zh/e4b3_u17p2_superstition.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_sympathy",
+      "word": "sympathy",
+      "zh": "同情",
+      "zhAudio": "./zh/e4b3_u17p2_sympathy.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_vibrate",
+      "word": "vibrate",
+      "zh": "振动",
+      "zhAudio": "./zh/e4b3_u17p2_vibrate.mp3"
+    },
+    {
+      "id": "e4b3_u17p2_wander",
+      "word": "wander",
+      "zh": "游荡",
+      "zhAudio": "./zh/e4b3_u17p2_wander.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_armor",
+      "word": "armor",
+      "zh": "盔甲",
+      "zhAudio": "./zh/e4b3_u18p1_armor.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_blaze",
+      "word": "blaze",
+      "zh": "燃烧",
+      "zhAudio": "./zh/e4b3_u18p1_blaze.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_boom",
+      "word": "boom",
+      "zh": "急速发展",
+      "zhAudio": "./zh/e4b3_u18p1_boom.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_cliff",
+      "word": "cliff",
+      "zh": "悬崖",
+      "zhAudio": "./zh/e4b3_u18p1_cliff.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_flame",
+      "word": "flame",
+      "zh": "火焰",
+      "zhAudio": "./zh/e4b3_u18p1_flame.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_independence",
+      "word": "independence",
+      "zh": "独立",
+      "zhAudio": "./zh/e4b3_u18p1_independence.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_invasion",
+      "word": "invasion",
+      "zh": "侵犯",
+      "zhAudio": "./zh/e4b3_u18p1_invasion.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_knight",
+      "word": "knight",
+      "zh": "骑士",
+      "zhAudio": "./zh/e4b3_u18p1_knight.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_lightning",
+      "word": "lightning",
+      "zh": "闪电",
+      "zhAudio": "./zh/e4b3_u18p1_lightning.mp3"
+    },
+    {
+      "id": "e4b3_u18p1_rebel",
+      "word": "rebel",
+      "zh": "叛徒",
+      "zhAudio": "./zh/e4b3_u18p1_rebel.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_retreat",
+      "word": "retreat",
+      "zh": "撤退",
+      "zhAudio": "./zh/e4b3_u18p2_retreat.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_revolution",
+      "word": "revolution",
+      "zh": "革命",
+      "zhAudio": "./zh/e4b3_u18p2_revolution.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_spear",
+      "word": "spear",
+      "zh": "矛",
+      "zhAudio": "./zh/e4b3_u18p2_spear.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_steep",
+      "word": "steep",
+      "zh": "浸渍",
+      "zhAudio": "./zh/e4b3_u18p2_steep.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_summit",
+      "word": "summit",
+      "zh": "顶点",
+      "zhAudio": "./zh/e4b3_u18p2_summit.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_thunder",
+      "word": "thunder",
+      "zh": "雷",
+      "zhAudio": "./zh/e4b3_u18p2_thunder.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_troops",
+      "word": "troops",
+      "zh": "军队",
+      "zhAudio": "./zh/e4b3_u18p2_troops.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_warrior",
+      "word": "warrior",
+      "zh": "战士",
+      "zhAudio": "./zh/e4b3_u18p2_warrior.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_withdraw",
+      "word": "withdraw",
+      "zh": "撤回",
+      "zhAudio": "./zh/e4b3_u18p2_withdraw.mp3"
+    },
+    {
+      "id": "e4b3_u18p2_yield",
+      "word": "yield",
+      "zh": "出产",
+      "zhAudio": "./zh/e4b3_u18p2_yield.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_bench",
+      "word": "bench",
+      "zh": "长椅子",
+      "zhAudio": "./zh/e4b3_u19p1_bench.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_daisy",
+      "word": "daisy",
+      "zh": "雏菊",
+      "zhAudio": "./zh/e4b3_u19p1_daisy.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_dispute",
+      "word": "dispute",
+      "zh": "争论",
+      "zhAudio": "./zh/e4b3_u19p1_dispute.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_empty",
+      "word": "empty",
+      "zh": "空的",
+      "zhAudio": "./zh/e4b3_u19p1_empty.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_horror",
+      "word": "horror",
+      "zh": "恐怖片",
+      "zhAudio": "./zh/e4b3_u19p1_horror.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_incident",
+      "word": "incident",
+      "zh": "事件",
+      "zhAudio": "./zh/e4b3_u19p1_incident.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_mist",
+      "word": "mist",
+      "zh": "雾",
+      "zhAudio": "./zh/e4b3_u19p1_mist.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_object",
+      "word": "object",
+      "zh": "物体",
+      "zhAudio": "./zh/e4b3_u19p1_object.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_orphan",
+      "word": "orphan",
+      "zh": "孤儿",
+      "zhAudio": "./zh/e4b3_u19p1_orphan.mp3"
+    },
+    {
+      "id": "e4b3_u19p1_plot",
+      "word": "plot",
+      "zh": "情节",
+      "zhAudio": "./zh/e4b3_u19p1_plot.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_pregnant",
+      "word": "pregnant",
+      "zh": "怀孕的",
+      "zhAudio": "./zh/e4b3_u19p2_pregnant.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_rage",
+      "word": "rage",
+      "zh": "愤怒",
+      "zhAudio": "./zh/e4b3_u19p2_rage.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_revenge",
+      "word": "revenge",
+      "zh": "报仇",
+      "zhAudio": "./zh/e4b3_u19p2_revenge.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_shame",
+      "word": "shame",
+      "zh": "羞耻",
+      "zhAudio": "./zh/e4b3_u19p2_shame.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_sigh",
+      "word": "sigh",
+      "zh": "叹息",
+      "zhAudio": "./zh/e4b3_u19p2_sigh.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_sneak",
+      "word": "sneak",
+      "zh": "鬼鬼祟祟做事",
+      "zhAudio": "./zh/e4b3_u19p2_sneak.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_spare",
+      "word": "spare",
+      "zh": "备用的",
+      "zhAudio": "./zh/e4b3_u19p2_spare.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_stem",
+      "word": "stem",
+      "zh": "茎",
+      "zhAudio": "./zh/e4b3_u19p2_stem.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_supper",
+      "word": "supper",
+      "zh": "晚餐",
+      "zhAudio": "./zh/e4b3_u19p2_supper.mp3"
+    },
+    {
+      "id": "e4b3_u19p2_tender",
+      "word": "tender",
+      "zh": "嫩的",
+      "zhAudio": "./zh/e4b3_u19p2_tender.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_beneath",
+      "word": "beneath",
+      "zh": "在...下方",
+      "zhAudio": "./zh/e4b3_u20p1_beneath.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_cub",
+      "word": "cub",
+      "zh": "幼兽",
+      "zhAudio": "./zh/e4b3_u20p1_cub.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_dawn",
+      "word": "dawn",
+      "zh": "破晓",
+      "zhAudio": "./zh/e4b3_u20p1_dawn.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_dissatisfied",
+      "word": "dissatisfied",
+      "zh": "不满的",
+      "zhAudio": "./zh/e4b3_u20p1_dissatisfied.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_ease",
+      "word": "ease",
+      "zh": "减轻",
+      "zhAudio": "./zh/e4b3_u20p1_ease.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_evident",
+      "word": "evident",
+      "zh": "显然的",
+      "zhAudio": "./zh/e4b3_u20p1_evident.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_hail",
+      "word": "hail",
+      "zh": "冰雹",
+      "zhAudio": "./zh/e4b3_u20p1_hail.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_howl",
+      "word": "howl",
+      "zh": "狂吠",
+      "zhAudio": "./zh/e4b3_u20p1_howl.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_leap",
+      "word": "leap",
+      "zh": "跳跃",
+      "zhAudio": "./zh/e4b3_u20p1_leap.mp3"
+    },
+    {
+      "id": "e4b3_u20p1_magnificent",
+      "word": "magnificent",
+      "zh": "华丽的",
+      "zhAudio": "./zh/e4b3_u20p1_magnificent.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_necessity",
+      "word": "necessity",
+      "zh": "需要",
+      "zhAudio": "./zh/e4b3_u20p2_necessity.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_outcome",
+      "word": "outcome",
+      "zh": "结果",
+      "zhAudio": "./zh/e4b3_u20p2_outcome.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_pile",
+      "word": "pile",
+      "zh": "堆",
+      "zhAudio": "./zh/e4b3_u20p2_pile.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_profound",
+      "word": "profound",
+      "zh": "极深的",
+      "zhAudio": "./zh/e4b3_u20p2_profound.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_seize",
+      "word": "seize",
+      "zh": "抓住",
+      "zhAudio": "./zh/e4b3_u20p2_seize.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_squeeze",
+      "word": "squeeze",
+      "zh": "紧握",
+      "zhAudio": "./zh/e4b3_u20p2_squeeze.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_supreme",
+      "word": "supreme",
+      "zh": "至高",
+      "zhAudio": "./zh/e4b3_u20p2_supreme.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_terrific",
+      "word": "terrific",
+      "zh": "非常好的",
+      "zhAudio": "./zh/e4b3_u20p2_terrific.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_trait",
+      "word": "trait",
+      "zh": "特征",
+      "zhAudio": "./zh/e4b3_u20p2_trait.mp3"
+    },
+    {
+      "id": "e4b3_u20p2_vital",
+      "word": "vital",
+      "zh": "生命的",
+      "zhAudio": "./zh/e4b3_u20p2_vital.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_attack",
+      "word": "attack",
+      "zh": "攻击",
+      "zhAudio": "./zh/e4b3_u21p1_attack.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_breast",
+      "word": "breast",
+      "zh": "胸部",
+      "zhAudio": "./zh/e4b3_u21p1_breast.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_cancer",
+      "word": "cancer",
+      "zh": "癌",
+      "zhAudio": "./zh/e4b3_u21p1_cancer.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_cancerous",
+      "word": "cancerous",
+      "zh": "癌的",
+      "zhAudio": "./zh/e4b3_u21p1_cancerous.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_cell",
+      "word": "cell",
+      "zh": "细胞",
+      "zhAudio": "./zh/e4b3_u21p1_cell.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_cigarette",
+      "word": "cigarette",
+      "zh": "香烟",
+      "zhAudio": "./zh/e4b3_u21p1_cigarette.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_code",
+      "word": "code",
+      "zh": "代码",
+      "zhAudio": "./zh/e4b3_u21p1_code.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_cure",
+      "word": "cure",
+      "zh": "治疗",
+      "zhAudio": "./zh/e4b3_u21p1_cure.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_destruction",
+      "word": "destruction",
+      "zh": "破坏",
+      "zhAudio": "./zh/e4b3_u21p1_destruction.mp3"
+    },
+    {
+      "id": "e4b3_u21p1_dna",
+      "word": "dna",
+      "zh": "脱氧核糖核酸",
+      "zhAudio": "./zh/e4b3_u21p1_dna.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_extensive",
+      "word": "extensive",
+      "zh": "广的",
+      "zhAudio": "./zh/e4b3_u21p2_extensive.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_female",
+      "word": "female",
+      "zh": "女性",
+      "zhAudio": "./zh/e4b3_u21p2_female.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_furthermore",
+      "word": "furthermore",
+      "zh": "此外",
+      "zhAudio": "./zh/e4b3_u21p2_furthermore.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_gene",
+      "word": "gene",
+      "zh": "基因",
+      "zhAudio": "./zh/e4b3_u21p2_gene.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_inherit",
+      "word": "inherit",
+      "zh": "继承",
+      "zhAudio": "./zh/e4b3_u21p2_inherit.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_link",
+      "word": "link",
+      "zh": "连接",
+      "zhAudio": "./zh/e4b3_u21p2_link.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_male",
+      "word": "male",
+      "zh": "男人",
+      "zhAudio": "./zh/e4b3_u21p2_male.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_population",
+      "word": "population",
+      "zh": "人口",
+      "zhAudio": "./zh/e4b3_u21p2_population.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_result",
+      "word": "result",
+      "zh": "结果",
+      "zhAudio": "./zh/e4b3_u21p2_result.mp3"
+    },
+    {
+      "id": "e4b3_u21p2_sugar",
+      "word": "sugar",
+      "zh": "糖",
+      "zhAudio": "./zh/e4b3_u21p2_sugar.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_accommodate",
+      "word": "accommodate",
+      "zh": "使适应",
+      "zhAudio": "./zh/e4b3_u22p1_accommodate.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_circus",
+      "word": "circus",
+      "zh": "马戏团",
+      "zhAudio": "./zh/e4b3_u22p1_circus.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_coincide",
+      "word": "coincide",
+      "zh": "一致",
+      "zhAudio": "./zh/e4b3_u22p1_coincide.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_commission",
+      "word": "commission",
+      "zh": "委任",
+      "zhAudio": "./zh/e4b3_u22p1_commission.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_dose",
+      "word": "dose",
+      "zh": "剂量",
+      "zhAudio": "./zh/e4b3_u22p1_dose.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_dye",
+      "word": "dye",
+      "zh": "染",
+      "zhAudio": "./zh/e4b3_u22p1_dye.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_extent",
+      "word": "extent",
+      "zh": "范围",
+      "zhAudio": "./zh/e4b3_u22p1_extent.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_gender",
+      "word": "gender",
+      "zh": "性别",
+      "zhAudio": "./zh/e4b3_u22p1_gender.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_headline",
+      "word": "headline",
+      "zh": "大标题",
+      "zhAudio": "./zh/e4b3_u22p1_headline.mp3"
+    },
+    {
+      "id": "e4b3_u22p1_informal",
+      "word": "informal",
+      "zh": "非正式的",
+      "zhAudio": "./zh/e4b3_u22p1_informal.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_inquire",
+      "word": "inquire",
+      "zh": "询问",
+      "zhAudio": "./zh/e4b3_u22p2_inquire.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_messenger",
+      "word": "messenger",
+      "zh": "报信者",
+      "zhAudio": "./zh/e4b3_u22p2_messenger.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_peer",
+      "word": "peer",
+      "zh": "凝视",
+      "zhAudio": "./zh/e4b3_u22p2_peer.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_portrait",
+      "word": "portrait",
+      "zh": "肖像",
+      "zhAudio": "./zh/e4b3_u22p2_portrait.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_pose",
+      "word": "pose",
+      "zh": "摆姿势",
+      "zhAudio": "./zh/e4b3_u22p2_pose.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_ranch",
+      "word": "ranch",
+      "zh": "大牧场",
+      "zhAudio": "./zh/e4b3_u22p2_ranch.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_steer",
+      "word": "steer",
+      "zh": "转向",
+      "zhAudio": "./zh/e4b3_u22p2_steer.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_stripe",
+      "word": "stripe",
+      "zh": "斑纹",
+      "zhAudio": "./zh/e4b3_u22p2_stripe.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_tame",
+      "word": "tame",
+      "zh": "驯服的",
+      "zhAudio": "./zh/e4b3_u22p2_tame.mp3"
+    },
+    {
+      "id": "e4b3_u22p2_tempt",
+      "word": "tempt",
+      "zh": "诱惑",
+      "zhAudio": "./zh/e4b3_u22p2_tempt.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_van",
+      "word": "van",
+      "zh": "用货车搬运",
+      "zhAudio": "./zh/e4b3_u23p1_van.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_cautious",
+      "word": "cautious",
+      "zh": "谨慎的",
+      "zhAudio": "./zh/e4b3_u23p1_cautious.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_confess",
+      "word": "confess",
+      "zh": "承认",
+      "zhAudio": "./zh/e4b3_u23p1_confess.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_cottage",
+      "word": "cottage",
+      "zh": "小屋",
+      "zhAudio": "./zh/e4b3_u23p1_cottage.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_daytime",
+      "word": "daytime",
+      "zh": "白天",
+      "zhAudio": "./zh/e4b3_u23p1_daytime.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_desperate",
+      "word": "desperate",
+      "zh": "不顾一切的",
+      "zhAudio": "./zh/e4b3_u23p1_desperate.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_exhausting",
+      "word": "exhausting",
+      "zh": "使耗尽的",
+      "zhAudio": "./zh/e4b3_u23p1_exhausting.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_fade",
+      "word": "fade",
+      "zh": "褪色",
+      "zhAudio": "./zh/e4b3_u23p1_fade.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_fierce",
+      "word": "fierce",
+      "zh": "凶猛的",
+      "zhAudio": "./zh/e4b3_u23p1_fierce.mp3"
+    },
+    {
+      "id": "e4b3_u23p1_gamble",
+      "word": "gamble",
+      "zh": "赌博",
+      "zhAudio": "./zh/e4b3_u23p1_gamble.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_lawn",
+      "word": "lawn",
+      "zh": "草地",
+      "zhAudio": "./zh/e4b3_u23p2_lawn.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_mow",
+      "word": "mow",
+      "zh": "割草",
+      "zhAudio": "./zh/e4b3_u23p2_mow.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_outlaw",
+      "word": "outlaw",
+      "zh": "被剥夺法律保护的人",
+      "zhAudio": "./zh/e4b3_u23p2_outlaw.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_prospect",
+      "word": "prospect",
+      "zh": "景色",
+      "zhAudio": "./zh/e4b3_u23p2_prospect.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_purse",
+      "word": "purse",
+      "zh": "手提包",
+      "zhAudio": "./zh/e4b3_u23p2_purse.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_rod",
+      "word": "rod",
+      "zh": "竿",
+      "zhAudio": "./zh/e4b3_u23p2_rod.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_seldom",
+      "word": "seldom",
+      "zh": "不常的",
+      "zhAudio": "./zh/e4b3_u23p2_seldom.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_shave",
+      "word": "shave",
+      "zh": "修面",
+      "zhAudio": "./zh/e4b3_u23p2_shave.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_terrified",
+      "word": "terrified",
+      "zh": "受惊吓的",
+      "zhAudio": "./zh/e4b3_u23p2_terrified.mp3"
+    },
+    {
+      "id": "e4b3_u23p2_wizard",
+      "word": "wizard",
+      "zh": "男巫",
+      "zhAudio": "./zh/e4b3_u23p2_wizard.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_abroad",
+      "word": "abroad",
+      "zh": "往国外",
+      "zhAudio": "./zh/e4b3_u24p1_abroad.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_airline",
+      "word": "airline",
+      "zh": "航线",
+      "zhAudio": "./zh/e4b3_u24p1_airline.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_audience",
+      "word": "audience",
+      "zh": "观众",
+      "zhAudio": "./zh/e4b3_u24p1_audience.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_bargain",
+      "word": "bargain",
+      "zh": "交易",
+      "zhAudio": "./zh/e4b3_u24p1_bargain.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_brief",
+      "word": "brief",
+      "zh": "摘要",
+      "zhAudio": "./zh/e4b3_u24p1_brief.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_currency",
+      "word": "currency",
+      "zh": "货币",
+      "zhAudio": "./zh/e4b3_u24p1_currency.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_data",
+      "word": "data",
+      "zh": "数据",
+      "zhAudio": "./zh/e4b3_u24p1_data.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_domestic",
+      "word": "domestic",
+      "zh": "国内的",
+      "zhAudio": "./zh/e4b3_u24p1_domestic.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_draft",
+      "word": "draft",
+      "zh": "草稿",
+      "zhAudio": "./zh/e4b3_u24p1_draft.mp3"
+    },
+    {
+      "id": "e4b3_u24p1_gather",
+      "word": "gather",
+      "zh": "聚集",
+      "zhAudio": "./zh/e4b3_u24p1_gather.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_hobby",
+      "word": "hobby",
+      "zh": "嗜好",
+      "zhAudio": "./zh/e4b3_u24p2_hobby.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_income",
+      "word": "income",
+      "zh": "收入",
+      "zhAudio": "./zh/e4b3_u24p2_income.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_jet",
+      "word": "jet",
+      "zh": "喷气式飞机",
+      "zhAudio": "./zh/e4b3_u24p2_jet.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_maximum",
+      "word": "maximum",
+      "zh": "极点",
+      "zhAudio": "./zh/e4b3_u24p2_maximum.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_official",
+      "word": "official",
+      "zh": "官员",
+      "zhAudio": "./zh/e4b3_u24p2_official.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_recommend",
+      "word": "recommend",
+      "zh": "推荐",
+      "zhAudio": "./zh/e4b3_u24p2_recommend.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_refer",
+      "word": "refer",
+      "zh": "提交",
+      "zhAudio": "./zh/e4b3_u24p2_refer.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_remote",
+      "word": "remote",
+      "zh": "遥远的",
+      "zhAudio": "./zh/e4b3_u24p2_remote.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_sleepless",
+      "word": "sleepless",
+      "zh": "不睡眠的",
+      "zhAudio": "./zh/e4b3_u24p2_sleepless.mp3"
+    },
+    {
+      "id": "e4b3_u24p2_volume",
+      "word": "volume",
+      "zh": "音量",
+      "zhAudio": "./zh/e4b3_u24p2_volume.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_circulate",
+      "word": "circulate",
+      "zh": "流通",
+      "zhAudio": "./zh/e4b3_u25p1_circulate.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_consequent",
+      "word": "consequent",
+      "zh": "随后发生的事情",
+      "zhAudio": "./zh/e4b3_u25p1_consequent.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_derive",
+      "word": "derive",
+      "zh": "得自",
+      "zhAudio": "./zh/e4b3_u25p1_derive.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_drown",
+      "word": "drown",
+      "zh": "淹死",
+      "zhAudio": "./zh/e4b3_u25p1_drown.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_dynasty",
+      "word": "dynasty",
+      "zh": "朝代",
+      "zhAudio": "./zh/e4b3_u25p1_dynasty.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_fraction",
+      "word": "fraction",
+      "zh": "分数",
+      "zhAudio": "./zh/e4b3_u25p1_fraction.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_frost",
+      "word": "frost",
+      "zh": "霜",
+      "zhAudio": "./zh/e4b3_u25p1_frost.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_illusion",
+      "word": "illusion",
+      "zh": "幻影",
+      "zhAudio": "./zh/e4b3_u25p1_illusion.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_invade",
+      "word": "invade",
+      "zh": "侵入",
+      "zhAudio": "./zh/e4b3_u25p1_invade.mp3"
+    },
+    {
+      "id": "e4b3_u25p1_lieutenant",
+      "word": "lieutenant",
+      "zh": "中尉",
+      "zhAudio": "./zh/e4b3_u25p1_lieutenant.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_marine",
+      "word": "marine",
+      "zh": "海军陆战队员",
+      "zhAudio": "./zh/e4b3_u25p2_marine.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_merit",
+      "word": "merit",
+      "zh": "优点",
+      "zhAudio": "./zh/e4b3_u25p2_merit.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_navy",
+      "word": "navy",
+      "zh": "海军",
+      "zhAudio": "./zh/e4b3_u25p2_navy.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_polar",
+      "word": "polar",
+      "zh": "两极的",
+      "zhAudio": "./zh/e4b3_u25p2_polar.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_ray",
+      "word": "ray",
+      "zh": "光线",
+      "zhAudio": "./zh/e4b3_u25p2_ray.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_resign",
+      "word": "resign",
+      "zh": "辞职",
+      "zhAudio": "./zh/e4b3_u25p2_resign.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_suicide",
+      "word": "suicide",
+      "zh": "自杀",
+      "zhAudio": "./zh/e4b3_u25p2_suicide.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_tremble",
+      "word": "tremble",
+      "zh": "战栗",
+      "zhAudio": "./zh/e4b3_u25p2_tremble.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_underlying",
+      "word": "underlying",
+      "zh": "在下面的",
+      "zhAudio": "./zh/e4b3_u25p2_underlying.mp3"
+    },
+    {
+      "id": "e4b3_u25p2_via",
+      "word": "via",
+      "zh": "经由",
+      "zhAudio": "./zh/e4b3_u25p2_via.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_alter",
+      "word": "alter",
+      "zh": "改变",
+      "zhAudio": "./zh/e4b3_u26p1_alter.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_aside",
+      "word": "aside",
+      "zh": "小声说的话",
+      "zhAudio": "./zh/e4b3_u26p1_aside.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_autumn",
+      "word": "autumn",
+      "zh": "秋天",
+      "zhAudio": "./zh/e4b3_u26p1_autumn.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_blend",
+      "word": "blend",
+      "zh": "混合",
+      "zhAudio": "./zh/e4b3_u26p1_blend.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_collapse",
+      "word": "collapse",
+      "zh": "倒塌",
+      "zhAudio": "./zh/e4b3_u26p1_collapse.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_crush",
+      "word": "crush",
+      "zh": "压破",
+      "zhAudio": "./zh/e4b3_u26p1_crush.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_curve",
+      "word": "curve",
+      "zh": "弯",
+      "zhAudio": "./zh/e4b3_u26p1_curve.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_disgusting",
+      "word": "disgusting",
+      "zh": "令人厌恶的",
+      "zhAudio": "./zh/e4b3_u26p1_disgusting.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_drain",
+      "word": "drain",
+      "zh": "排水沟",
+      "zhAudio": "./zh/e4b3_u26p1_drain.mp3"
+    },
+    {
+      "id": "e4b3_u26p1_embrace",
+      "word": "embrace",
+      "zh": "拥抱",
+      "zhAudio": "./zh/e4b3_u26p1_embrace.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_envy",
+      "word": "envy",
+      "zh": "羡慕",
+      "zhAudio": "./zh/e4b3_u26p2_envy.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_fireworks",
+      "word": "fireworks",
+      "zh": "烟火",
+      "zhAudio": "./zh/e4b3_u26p2_fireworks.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_flour",
+      "word": "flour",
+      "zh": "面粉",
+      "zhAudio": "./zh/e4b3_u26p2_flour.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_fuse",
+      "word": "fuse",
+      "zh": "保险丝",
+      "zhAudio": "./zh/e4b3_u26p2_fuse.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_jealous",
+      "word": "jealous",
+      "zh": "嫉妒的",
+      "zhAudio": "./zh/e4b3_u26p2_jealous.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_ginger",
+      "word": "ginger",
+      "zh": "姜",
+      "zhAudio": "./zh/e4b3_u26p2_ginger.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_paste",
+      "word": "paste",
+      "zh": "面团",
+      "zhAudio": "./zh/e4b3_u26p2_paste.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_receipt",
+      "word": "receipt",
+      "zh": "收据",
+      "zhAudio": "./zh/e4b3_u26p2_receipt.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_wipe",
+      "word": "wipe",
+      "zh": "擦",
+      "zhAudio": "./zh/e4b3_u26p2_wipe.mp3"
+    },
+    {
+      "id": "e4b3_u26p2_wire",
+      "word": "wire",
+      "zh": "电线",
+      "zhAudio": "./zh/e4b3_u26p2_wire.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_acknowledge",
+      "word": "acknowledge",
+      "zh": "承认",
+      "zhAudio": "./zh/e4b3_u27p1_acknowledge.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_ambassador",
+      "word": "ambassador",
+      "zh": "大使",
+      "zhAudio": "./zh/e4b3_u27p1_ambassador.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_blonde",
+      "word": "blonde",
+      "zh": "亚麻色的",
+      "zhAudio": "./zh/e4b3_u27p1_blonde.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_conquer",
+      "word": "conquer",
+      "zh": "克服",
+      "zhAudio": "./zh/e4b3_u27p1_conquer.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_drag",
+      "word": "drag",
+      "zh": "拖累",
+      "zhAudio": "./zh/e4b3_u27p1_drag.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_exaggerate",
+      "word": "exaggerate",
+      "zh": "夸大",
+      "zhAudio": "./zh/e4b3_u27p1_exaggerate.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_heritage",
+      "word": "heritage",
+      "zh": "遗产",
+      "zhAudio": "./zh/e4b3_u27p1_heritage.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_insult",
+      "word": "insult",
+      "zh": "损害",
+      "zhAudio": "./zh/e4b3_u27p1_insult.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_meanwhile",
+      "word": "meanwhile",
+      "zh": "其时",
+      "zhAudio": "./zh/e4b3_u27p1_meanwhile.mp3"
+    },
+    {
+      "id": "e4b3_u27p1_necklace",
+      "word": "necklace",
+      "zh": "项链",
+      "zhAudio": "./zh/e4b3_u27p1_necklace.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_noble",
+      "word": "noble",
+      "zh": "贵族",
+      "zhAudio": "./zh/e4b3_u27p2_noble.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_precious",
+      "word": "precious",
+      "zh": "宝贵的",
+      "zhAudio": "./zh/e4b3_u27p2_precious.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_prejudice",
+      "word": "prejudice",
+      "zh": "偏见",
+      "zhAudio": "./zh/e4b3_u27p2_prejudice.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_rumor",
+      "word": "rumor",
+      "zh": "谣言",
+      "zhAudio": "./zh/e4b3_u27p2_rumor.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_sin",
+      "word": "sin",
+      "zh": "罪",
+      "zhAudio": "./zh/e4b3_u27p2_sin.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_spectacle",
+      "word": "spectacle",
+      "zh": "引人羡慕的东西",
+      "zhAudio": "./zh/e4b3_u27p2_spectacle.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_stack",
+      "word": "stack",
+      "zh": "堆叠",
+      "zhAudio": "./zh/e4b3_u27p2_stack.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_suspicious",
+      "word": "suspicious",
+      "zh": "可疑的",
+      "zhAudio": "./zh/e4b3_u27p2_suspicious.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_tin",
+      "word": "tin",
+      "zh": "锡",
+      "zhAudio": "./zh/e4b3_u27p2_tin.mp3"
+    },
+    {
+      "id": "e4b3_u27p2_vase",
+      "word": "vase",
+      "zh": "花瓶",
+      "zhAudio": "./zh/e4b3_u27p2_vase.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_ache",
+      "word": "ache",
+      "zh": "痛",
+      "zhAudio": "./zh/e4b3_u28p1_ache.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_arctic",
+      "word": "arctic",
+      "zh": "北极的",
+      "zhAudio": "./zh/e4b3_u28p1_arctic.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_canal",
+      "word": "canal",
+      "zh": "运河",
+      "zhAudio": "./zh/e4b3_u28p1_canal.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_chemist",
+      "word": "chemist",
+      "zh": "化学家",
+      "zhAudio": "./zh/e4b3_u28p1_chemist.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_chill",
+      "word": "chill",
+      "zh": "寒冷",
+      "zhAudio": "./zh/e4b3_u28p1_chill.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_congress",
+      "word": "congress",
+      "zh": "国会",
+      "zhAudio": "./zh/e4b3_u28p1_congress.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_dairy",
+      "word": "dairy",
+      "zh": "牛奶公司",
+      "zhAudio": "./zh/e4b3_u28p1_dairy.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_descend",
+      "word": "descend",
+      "zh": "下降",
+      "zhAudio": "./zh/e4b3_u28p1_descend.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_grocer",
+      "word": "grocer",
+      "zh": "食品商",
+      "zhAudio": "./zh/e4b3_u28p1_grocer.mp3"
+    },
+    {
+      "id": "e4b3_u28p1_hesitate",
+      "word": "hesitate",
+      "zh": "犹豫",
+      "zhAudio": "./zh/e4b3_u28p1_hesitate.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_institution",
+      "word": "institution",
+      "zh": "机构",
+      "zhAudio": "./zh/e4b3_u28p2_institution.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_jog",
+      "word": "jog",
+      "zh": "轻推",
+      "zhAudio": "./zh/e4b3_u28p2_jog.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_merchant",
+      "word": "merchant",
+      "zh": "商人",
+      "zhAudio": "./zh/e4b3_u28p2_merchant.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_poke",
+      "word": "poke",
+      "zh": "戳",
+      "zhAudio": "./zh/e4b3_u28p2_poke.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_postpone",
+      "word": "postpone",
+      "zh": "延迟",
+      "zhAudio": "./zh/e4b3_u28p2_postpone.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_splash",
+      "word": "splash",
+      "zh": "溅湿",
+      "zhAudio": "./zh/e4b3_u28p2_splash.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_stubborn",
+      "word": "stubborn",
+      "zh": "顽固的",
+      "zhAudio": "./zh/e4b3_u28p2_stubborn.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_suburb",
+      "word": "suburb",
+      "zh": "市郊住宅区",
+      "zhAudio": "./zh/e4b3_u28p2_suburb.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_tide",
+      "word": "tide",
+      "zh": "潮",
+      "zhAudio": "./zh/e4b3_u28p2_tide.mp3"
+    },
+    {
+      "id": "e4b3_u28p2_tragedy",
+      "word": "tragedy",
+      "zh": "悲剧",
+      "zhAudio": "./zh/e4b3_u28p2_tragedy.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_bomb",
+      "word": "bomb",
+      "zh": "炸弹",
+      "zhAudio": "./zh/e4b3_u29p1_bomb.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_certificate",
+      "word": "certificate",
+      "zh": "证书",
+      "zhAudio": "./zh/e4b3_u29p1_certificate.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_circumstance",
+      "word": "circumstance",
+      "zh": "环境",
+      "zhAudio": "./zh/e4b3_u29p1_circumstance.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_coffin",
+      "word": "coffin",
+      "zh": "棺材",
+      "zhAudio": "./zh/e4b3_u29p1_coffin.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_cope",
+      "word": "cope",
+      "zh": "竞争",
+      "zhAudio": "./zh/e4b3_u29p1_cope.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_criticism",
+      "word": "criticism",
+      "zh": "批评",
+      "zhAudio": "./zh/e4b3_u29p1_criticism.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_devastate",
+      "word": "devastate",
+      "zh": "毁坏",
+      "zhAudio": "./zh/e4b3_u29p1_devastate.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_frown",
+      "word": "frown",
+      "zh": "皱眉头",
+      "zhAudio": "./zh/e4b3_u29p1_frown.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_gaze",
+      "word": "gaze",
+      "zh": "注视",
+      "zhAudio": "./zh/e4b3_u29p1_gaze.mp3"
+    },
+    {
+      "id": "e4b3_u29p1_glance",
+      "word": "glance",
+      "zh": "扫视",
+      "zhAudio": "./zh/e4b3_u29p1_glance.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_grief",
+      "word": "grief",
+      "zh": "伤心",
+      "zhAudio": "./zh/e4b3_u29p2_grief.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_groom",
+      "word": "groom",
+      "zh": "马夫",
+      "zhAudio": "./zh/e4b3_u29p2_groom.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_license",
+      "word": "license",
+      "zh": "执照",
+      "zhAudio": "./zh/e4b3_u29p2_license.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_microscope",
+      "word": "microscope",
+      "zh": "显微镜",
+      "zhAudio": "./zh/e4b3_u29p2_microscope.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_nuclear",
+      "word": "nuclear",
+      "zh": "核子的",
+      "zhAudio": "./zh/e4b3_u29p2_nuclear.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_portray",
+      "word": "portray",
+      "zh": "描绘",
+      "zhAudio": "./zh/e4b3_u29p2_portray.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_rotate",
+      "word": "rotate",
+      "zh": "使旋转",
+      "zhAudio": "./zh/e4b3_u29p2_rotate.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_souvenir",
+      "word": "souvenir",
+      "zh": "纪念品",
+      "zhAudio": "./zh/e4b3_u29p2_souvenir.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_submarine",
+      "word": "submarine",
+      "zh": "潜水艇",
+      "zhAudio": "./zh/e4b3_u29p2_submarine.mp3"
+    },
+    {
+      "id": "e4b3_u29p2_trace",
+      "word": "trace",
+      "zh": "追踪",
+      "zhAudio": "./zh/e4b3_u29p2_trace.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_coastline",
+      "word": "coastline",
+      "zh": "海岸线",
+      "zhAudio": "./zh/e4b3_u30p1_coastline.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_deter",
+      "word": "deter",
+      "zh": "制止",
+      "zhAudio": "./zh/e4b3_u30p1_deter.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_devise",
+      "word": "devise",
+      "zh": "设计",
+      "zhAudio": "./zh/e4b3_u30p1_devise.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_distance",
+      "word": "distance",
+      "zh": "距离",
+      "zhAudio": "./zh/e4b3_u30p1_distance.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_expertise",
+      "word": "expertise",
+      "zh": "专家意见",
+      "zhAudio": "./zh/e4b3_u30p1_expertise.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_fracture",
+      "word": "fracture",
+      "zh": "破碎",
+      "zhAudio": "./zh/e4b3_u30p1_fracture.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_headache",
+      "word": "headache",
+      "zh": "头痛",
+      "zhAudio": "./zh/e4b3_u30p1_headache.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_implement",
+      "word": "implement",
+      "zh": "实现",
+      "zhAudio": "./zh/e4b3_u30p1_implement.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_insight",
+      "word": "insight",
+      "zh": "察看",
+      "zhAudio": "./zh/e4b3_u30p1_insight.mp3"
+    },
+    {
+      "id": "e4b3_u30p1_limb",
+      "word": "limb",
+      "zh": "四肢",
+      "zhAudio": "./zh/e4b3_u30p1_limb.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_might",
+      "word": "might",
+      "zh": "力量",
+      "zhAudio": "./zh/e4b3_u30p2_might.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_optimism",
+      "word": "optimism",
+      "zh": "乐观主义",
+      "zhAudio": "./zh/e4b3_u30p2_optimism.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_proficient",
+      "word": "proficient",
+      "zh": "高手",
+      "zhAudio": "./zh/e4b3_u30p2_proficient.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_raft",
+      "word": "raft",
+      "zh": "筏",
+      "zhAudio": "./zh/e4b3_u30p2_raft.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_ridge",
+      "word": "ridge",
+      "zh": "脊",
+      "zhAudio": "./zh/e4b3_u30p2_ridge.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_shoulder",
+      "word": "shoulder",
+      "zh": "肩膀",
+      "zhAudio": "./zh/e4b3_u30p2_shoulder.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_shove",
+      "word": "shove",
+      "zh": "推挤",
+      "zhAudio": "./zh/e4b3_u30p2_shove.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_spouse",
+      "word": "spouse",
+      "zh": "配偶",
+      "zhAudio": "./zh/e4b3_u30p2_spouse.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_thrust",
+      "word": "thrust",
+      "zh": "插入",
+      "zhAudio": "./zh/e4b3_u30p2_thrust.mp3"
+    },
+    {
+      "id": "e4b3_u30p2_tolerate",
+      "word": "tolerate",
+      "zh": "宽容",
+      "zhAudio": "./zh/e4b3_u30p2_tolerate.mp3"
+    }
+  ]
+}

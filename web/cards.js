@@ -832,11 +832,12 @@ function ensureBookLoaded() {
     };
     audio.addEventListener("loadedmetadata", finish, { once: true });
     audio.addEventListener("canplay", finish, { once: true });
+    audio.addEventListener("error", finish, { once: true });
     audio.src = want;
     audio.load();
     setTimeout(() => {
-      if (!done && audio.readyState >= 1) finish();
-    }, 400);
+      if (!done) finish();
+    }, 1200);
   });
 }
 
@@ -1417,9 +1418,16 @@ async function probeAudio(sel, tracks, config) {
       .catch(() => false);
     if (ok) audioDir = guessedDir;
   }
+  let bookAudio = audioDir ? null : sel.assetsBase + String(config.bookAudio || "./book.seekable.mp3").replace(/^\.\//, "");
+  if (bookAudio) {
+    const ok = await fetch(new URL(bookAudio, location.href).href, { method: "HEAD" })
+      .then((r) => r.ok)
+      .catch(() => false);
+    if (!ok) bookAudio = null;
+  }
   return {
     audioDir,
-    bookAudio: audioDir ? null : sel.assetsBase + String(config.bookAudio || "./book.seekable.mp3").replace(/^\.\//, ""),
+    bookAudio,
     totalDuration: config.totalDuration || tracks[tracks.length - 1]?.end || 0,
     mediaDuration: Number(config.mediaDuration) > 1 ? Number(config.mediaDuration) : 0,
   };

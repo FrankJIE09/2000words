@@ -1,0 +1,12 @@
+{
+  "series": "4000",
+  "book": 6,
+  "title": "4000 Essential English Words 6",
+  "unitCount": 30,
+  "tracksPerUnit": 2,
+  "introTracks": 0,
+  "audioDir": "../tracks/",
+  "bookAudio": "./book.seekable.mp3",
+  "totalDuration": 12457.328,
+  "mediaDuration": 12485.982041
+}
