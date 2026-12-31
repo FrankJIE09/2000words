@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T05:58:02.931482+00:00",
+  "updatedAt": "2026-12-31T07:56:43.155363+00:00",
   "sessions": [
     {
       "id": "s_myaiwbw7_mzkcx8",
@@ -9332,6 +9332,498 @@
           "at": 1798696560899
         }
       }
+    },
+    {
+      "id": "s_myb5r9uq_lzrnrk",
+      "date": "2026-12-31",
+      "startedAt": 1798697008034,
+      "updatedAt": 1798697018517,
+      "lastActiveAt": 1798697018517,
+      "durationSec": 9.5,
+      "pages": {
+        "cards": {
+          "sec": 5.0,
+          "series": "2000",
+          "book": 4,
+          "unit": 1,
+          "word": "bloom"
+        },
+        "review": {
+          "sec": 4.5,
+          "series": "2000",
+          "book": 3,
+          "unit": 2,
+          "word": "access"
+        }
+      },
+      "locations": {
+        "cards": {
+          "page": "cards",
+          "at": 1798697013417,
+          "series": "2000",
+          "book": 4,
+          "unit": 1,
+          "word": "bloom",
+          "id": "b4_u1p1_bloom",
+          "index": 8,
+          "total": 320
+        },
+        "review": {
+          "page": "review",
+          "at": 1798697018427,
+          "series": "2000",
+          "book": 3,
+          "unit": 2,
+          "word": "access",
+          "id": "b3_u2p1_access",
+          "index": 301,
+          "total": 320
+        }
+      },
+      "words": {
+        "4000-1-e4b1_u1p1_agree": {
+          "id": "e4b1_u1p1_agree",
+          "word": "agree",
+          "series": "4000",
+          "book": 1,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697008219
+        },
+        "4000-1-e4b1_u1p1_alcohol": {
+          "id": "e4b1_u1p1_alcohol",
+          "word": "alcohol",
+          "series": "4000",
+          "book": 1,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697008288
+        },
+        "4000-2-e4b2_u1p1_because": {
+          "id": "e4b2_u1p1_because",
+          "word": "because",
+          "series": "4000",
+          "book": 2,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697008616
+        },
+        "4000-2-e4b2_u1p1_east": {
+          "id": "e4b2_u1p1_east",
+          "word": "east",
+          "series": "4000",
+          "book": 2,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697008976
+        },
+        "4000-3-e4b3_u1p1_acre": {
+          "id": "e4b3_u1p1_acre",
+          "word": "acre",
+          "series": "4000",
+          "book": 3,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697009128
+        },
+        "4000-3-e4b3_u1p1_afterlife": {
+          "id": "e4b3_u1p1_afterlife",
+          "word": "afterlife",
+          "series": "4000",
+          "book": 3,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697009522
+        },
+        "4000-4-e4b4_u1p1_accountable": {
+          "id": "e4b4_u1p1_accountable",
+          "word": "accountable",
+          "series": "4000",
+          "book": 4,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697009676
+        },
+        "4000-4-e4b4_u1p1_addictive": {
+          "id": "e4b4_u1p1_addictive",
+          "word": "addictive",
+          "series": "4000",
+          "book": 4,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697010080
+        },
+        "4000-5-e4b5_u1p1_aroma": {
+          "id": "e4b5_u1p1_aroma",
+          "word": "aroma",
+          "series": "4000",
+          "book": 5,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697010231
+        },
+        "4000-5-e4b5_u1p1_beverage": {
+          "id": "e4b5_u1p1_beverage",
+          "word": "beverage",
+          "series": "4000",
+          "book": 5,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697010631
+        },
+        "4000-6-e4b6_u1p1_adverse": {
+          "id": "e4b6_u1p1_adverse",
+          "word": "adverse",
+          "series": "4000",
+          "book": 6,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697010797
+        },
+        "4000-6-e4b6_u1p1_alternate": {
+          "id": "e4b6_u1p1_alternate",
+          "word": "alternate",
+          "series": "4000",
+          "book": 6,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697011197
+        },
+        "2000-1-b1_u1p1_dentist": {
+          "id": "b1_u1p1_dentist",
+          "word": "dentist",
+          "series": "2000",
+          "book": 1,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697011342
+        },
+        "2000-1-b1_u1p1_blood": {
+          "id": "b1_u1p1_blood",
+          "word": "blood",
+          "series": "2000",
+          "book": 1,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697011747
+        },
+        "2000-2-b2_u1p1_downtown": {
+          "id": "b2_u1p1_downtown",
+          "word": "downtown",
+          "series": "2000",
+          "book": 2,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697011912
+        },
+        "2000-2-b2_u1p1_guidebook": {
+          "id": "b2_u1p1_guidebook",
+          "word": "guidebook",
+          "series": "2000",
+          "book": 2,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697012306
+        },
+        "2000-3-b3_u1p1_cellphone": {
+          "id": "b3_u1p1_cellphone",
+          "word": "cell phone",
+          "series": "2000",
+          "book": 3,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697012475
+        },
+        "2000-3-b3_u1p1_battery": {
+          "id": "b3_u1p1_battery",
+          "word": "battery",
+          "series": "2000",
+          "book": 3,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697012859
+        },
+        "2000-4-b4_u1p1_bay": {
+          "id": "b4_u1p1_bay",
+          "word": "bay",
+          "series": "2000",
+          "book": 4,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697013012
+        },
+        "2000-4-b4_u1p1_bloom": {
+          "id": "b4_u1p1_bloom",
+          "word": "bloom",
+          "series": "2000",
+          "book": 4,
+          "unit": 1,
+          "page": "cards",
+          "at": 1798697013417
+        },
+        "4000-1-e4b1_u13p2_scholarship": {
+          "id": "e4b1_u13p2_scholarship",
+          "word": "scholarship",
+          "series": "4000",
+          "book": 1,
+          "unit": 13,
+          "page": "review",
+          "at": 1798697013627
+        },
+        "4000-1-e4b1_u28p1_message": {
+          "id": "e4b1_u28p1_message",
+          "word": "message",
+          "series": "4000",
+          "book": 1,
+          "unit": 28,
+          "page": "review",
+          "at": 1798697013975
+        },
+        "4000-1-e4b1_u28p1_band": {
+          "id": "e4b1_u28p1_band",
+          "word": "band",
+          "series": "4000",
+          "book": 1,
+          "unit": 28,
+          "page": "review",
+          "at": 1798697013993
+        },
+        "4000-2-e4b2_u12p2_oppose": {
+          "id": "e4b2_u12p2_oppose",
+          "word": "oppose",
+          "series": "4000",
+          "book": 2,
+          "unit": 12,
+          "page": "review",
+          "at": 1798697014177
+        },
+        "4000-2-e4b2_u6p1_feel": {
+          "id": "e4b2_u6p1_feel",
+          "word": "feel",
+          "series": "4000",
+          "book": 2,
+          "unit": 6,
+          "page": "review",
+          "at": 1798697014525
+        },
+        "4000-2-e4b2_u6p1_also": {
+          "id": "e4b2_u6p1_also",
+          "word": "also",
+          "series": "4000",
+          "book": 2,
+          "unit": 6,
+          "page": "review",
+          "at": 1798697014530
+        },
+        "4000-3-e4b3_u27p1_heritage": {
+          "id": "e4b3_u27p1_heritage",
+          "word": "heritage",
+          "series": "4000",
+          "book": 3,
+          "unit": 27,
+          "page": "review",
+          "at": 1798697014708
+        },
+        "4000-3-e4b3_u15p1_assembly": {
+          "id": "e4b3_u15p1_assembly",
+          "word": "assembly",
+          "series": "4000",
+          "book": 3,
+          "unit": 15,
+          "page": "review",
+          "at": 1798697015079
+        },
+        "4000-3-e4b3_u15p1_affair": {
+          "id": "e4b3_u15p1_affair",
+          "word": "affair",
+          "series": "4000",
+          "book": 3,
+          "unit": 15,
+          "page": "review",
+          "at": 1798697015084
+        },
+        "4000-4-e4b4_u29p2_suspend": {
+          "id": "e4b4_u29p2_suspend",
+          "word": "suspend",
+          "series": "4000",
+          "book": 4,
+          "unit": 29,
+          "page": "review",
+          "at": 1798697015297
+        },
+        "4000-4-e4b4_u16p2_notion": {
+          "id": "e4b4_u16p2_notion",
+          "word": "notion",
+          "series": "4000",
+          "book": 4,
+          "unit": 16,
+          "page": "review",
+          "at": 1798697015631
+        },
+        "4000-4-e4b4_u16p1_acid": {
+          "id": "e4b4_u16p1_acid",
+          "word": "acid",
+          "series": "4000",
+          "book": 4,
+          "unit": 16,
+          "page": "review",
+          "at": 1798697015642
+        },
+        "4000-5-e4b5_u1p2_rapid": {
+          "id": "e4b5_u1p2_rapid",
+          "word": "rapid",
+          "series": "4000",
+          "book": 5,
+          "unit": 1,
+          "page": "review",
+          "at": 1798697015872
+        },
+        "4000-5-e4b5_u21p2_vein": {
+          "id": "e4b5_u21p2_vein",
+          "word": "vein",
+          "series": "4000",
+          "book": 5,
+          "unit": 21,
+          "page": "review",
+          "at": 1798697016199
+        },
+        "4000-5-e4b5_u21p1_background": {
+          "id": "e4b5_u21p1_background",
+          "word": "background",
+          "series": "4000",
+          "book": 5,
+          "unit": 21,
+          "page": "review",
+          "at": 1798697016209
+        },
+        "4000-6-e4b6_u26p2_outburst": {
+          "id": "e4b6_u26p2_outburst",
+          "word": "outburst",
+          "series": "4000",
+          "book": 6,
+          "unit": 26,
+          "page": "review",
+          "at": 1798697016443
+        },
+        "4000-6-e4b6_u5p1_celsius": {
+          "id": "e4b6_u5p1_celsius",
+          "word": "celsius",
+          "series": "4000",
+          "book": 6,
+          "unit": 5,
+          "page": "review",
+          "at": 1798697016763
+        },
+        "4000-6-e4b6_u5p1_aquatic": {
+          "id": "e4b6_u5p1_aquatic",
+          "word": "aquatic",
+          "series": "4000",
+          "book": 6,
+          "unit": 5,
+          "page": "review",
+          "at": 1798697016772
+        },
+        "2000-1-b1_u12p2_tshirt": {
+          "id": "b1_u12p2_tshirt",
+          "word": "t-shirt",
+          "series": "2000",
+          "book": 1,
+          "unit": 12,
+          "page": "review",
+          "at": 1798697016991
+        },
+        "2000-1-b1_u8p1_eat": {
+          "id": "b1_u8p1_eat",
+          "word": "eat",
+          "series": "2000",
+          "book": 1,
+          "unit": 8,
+          "page": "review",
+          "at": 1798697017313
+        },
+        "2000-1-b1_u8p1_bacon": {
+          "id": "b1_u8p1_bacon",
+          "word": "bacon",
+          "series": "2000",
+          "book": 1,
+          "unit": 8,
+          "page": "review",
+          "at": 1798697017319
+        },
+        "2000-2-b2_u10p2_tell": {
+          "id": "b2_u10p2_tell",
+          "word": "tell",
+          "series": "2000",
+          "book": 2,
+          "unit": 10,
+          "page": "review",
+          "at": 1798697017527
+        },
+        "2000-2-b2_u4p1_jelly": {
+          "id": "b2_u4p1_jelly",
+          "word": "jelly",
+          "series": "2000",
+          "book": 2,
+          "unit": 4,
+          "page": "review",
+          "at": 1798697017869
+        },
+        "2000-2-b2_u4p1_biscuit": {
+          "id": "b2_u4p1_biscuit",
+          "word": "biscuit",
+          "series": "2000",
+          "book": 2,
+          "unit": 4,
+          "page": "review",
+          "at": 1798697017873
+        },
+        "2000-3-b3_u11p2_starve": {
+          "id": "b3_u11p2_starve",
+          "word": "starve",
+          "series": "2000",
+          "book": 3,
+          "unit": 11,
+          "page": "review",
+          "at": 1798697018086
+        },
+        "2000-3-b3_u2p1_chat": {
+          "id": "b3_u2p1_chat",
+          "word": "chat",
+          "series": "2000",
+          "book": 3,
+          "unit": 2,
+          "page": "review",
+          "at": 1798697018422
+        },
+        "2000-3-b3_u2p1_access": {
+          "id": "b3_u2p1_access",
+          "word": "access",
+          "series": "2000",
+          "book": 3,
+          "unit": 2,
+          "page": "review",
+          "at": 1798697018427
+        }
+      }
+    },
+    {
+      "id": "s_myb9svot_zvg9sa",
+      "date": "2026-12-31",
+      "startedAt": 1798703801453,
+      "updatedAt": 1798703803114,
+      "lastActiveAt": 1798703803114,
+      "durationSec": 1.8,
+      "pages": {
+        "cards": {
+          "sec": 1.8,
+          "series": "",
+          "book": 0,
+          "unit": 0,
+          "word": ""
+        }
+      },
+      "locations": {},
+      "words": {}
     }
   ]
 }

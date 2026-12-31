@@ -1,3 +1,5 @@
+import { fetchStaticJson, staticJsonPath } from "./static-fallback.js";
+
 export const MAX_STARS = 2;
 
 export function starsKey(bookId) {
@@ -71,6 +73,12 @@ export async function loadStars(bookId, apiQuery) {
     }
   } catch {
     // Static fallback when API is unavailable.
+  }
+  const staticStars = starsFromPayload(await fetchStaticJson(staticJsonPath("stars", bookId, q)));
+  if (Object.keys(staticStars).length) {
+    const merged = { ...staticStars, ...local };
+    saveStarsLocal(bookId, merged);
+    return merged;
   }
   return local;
 }

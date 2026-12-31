@@ -180,7 +180,8 @@ export function hrefWithSelection(page, sel) {
 
 export function sceneUrl(image) {
   if (!image) return "";
-  if (/^scenes\/eew4000-book[12]-new\//.test(image)) image += "?v=20261231";
+  if (image.startsWith("scenes/eew4000-book2-new/")) image += "?v=20261231-b2-20-200";
+  if (image.startsWith("scenes/eew4000-book1-new/")) image += "?v=20261231";
   if (image.startsWith("../") || image.startsWith("/")) return image;
   return `../${image.replace(/^\.\//, "")}`;
 }

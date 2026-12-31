@@ -984,16 +984,12 @@ body.review-page .cards-stage { max-width: 1280px; }
   font-weight: 700;
   letter-spacing: 0.04em;
 }
-.scene-words {
-  display: grid;
-  gap: 8px;
-  margin: 10px 0 4px;
-}
 .scene-word-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
+.scene-word-chips:empty { display: none; }
 .scene-word-chip {
   border: 1px solid var(--line);
   background: var(--panel);
@@ -2048,7 +2044,7 @@ body.cards-page.cards-desk {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  overflow: hidden;
+  overflow: auto;
 }
 .cards-page.cards-desk .card-media-scene {
   min-width: 0;
@@ -2082,22 +2078,19 @@ body.cards-page.cards-desk {
   font-size: 0.84rem;
   line-height: 1.45;
 }
-/* Under the picture: unit kicker + same-scene word chips (fits without scrolling) */
-.cards-page.cards-desk .card-media-meta {
+/* Both card views keep unit navigation directly below the image. */
+.card-media-meta {
   flex: 0 0 auto;
   min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 8px;
   padding: 0 2px;
-  overflow: hidden;
 }
-.cards-page.cards-desk .card-media-meta .card-kicker-row { flex-wrap: wrap; gap: 8px; }
-.cards-page.cards-desk .card-media-meta .card-kicker { margin: 0; font-size: 0.86rem; }
-.cards-page.cards-desk .card-media-meta .scene-words { margin: 0; }
-.cards-page.cards-desk .card-media-meta .scene-word-chips { gap: 6px; }
-.cards-page.cards-desk .card-media-meta .scene-word-chip { padding: 4px 10px; font-size: 0.82rem; }
-.cards-page.cards-desk .card-media-meta .card-hint { margin: 0; font-size: 0.78rem; }
+.review-page .card-media-meta { padding: 14px 22px 0; }
+.card-media-meta .card-kicker-row { gap: 8px; }
+.card-media-meta .card-kicker { font-size: 0.86rem; overflow-wrap: anywhere; }
+.card-media-meta .card-hint { margin: 0; font-size: 0.78rem; }
 /* Memory hint drawer: right edge, anchored at 0.8 of viewport height, expands wide to the left */
 .hint-tip {
   position: fixed;

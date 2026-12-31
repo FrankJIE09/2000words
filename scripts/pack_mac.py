@@ -96,6 +96,7 @@ def main() -> None:
         "notebook.js",
         "cards.html",
         "cards.js",
+        "card-unit.js",
         "review.html",
         "review.js",
         "roots.html",

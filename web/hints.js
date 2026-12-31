@@ -1,3 +1,5 @@
+import { fetchStaticJson, staticJsonPath } from "./static-fallback.js";
+
 export const HINT_MAX = 4000;
 
 export function hintsKey(bookId) {
@@ -64,6 +66,12 @@ export async function loadHints(bookId, apiQuery) {
     }
   } catch {
     // Static fallback when API is unavailable.
+  }
+  const staticHints = hintsFromPayload(await fetchStaticJson(staticJsonPath("hints", bookId, q)));
+  if (Object.keys(staticHints).length) {
+    const merged = { ...staticHints, ...local };
+    saveHintsLocal(bookId, merged);
+    return merged;
   }
   return local;
 }

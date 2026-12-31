@@ -1,4 +1,5 @@
 import { previous, remember } from "./resume.js";
+import { fetchStaticJson, staticJsonPath } from "./static-fallback.js";
 import { bindShiftStop } from "./audio-stop.js";
 import { study } from "./study-log.js";
 import {
@@ -173,6 +174,8 @@ async function loadNotebook() {
   } catch {
     // Static fallback when API is unavailable.
   }
+  const staticNotebook = notebookFromPayload(await fetchStaticJson(staticJsonPath("notebooks", state.storeId, state.apiQuery)));
+  if (staticNotebook.length) return local.length ? local : staticNotebook;
   return local;
 }
 
@@ -1234,8 +1237,8 @@ async function loadBook(sel = readSelection()) {
   const [srtText, wordsData, tracks, config, transcript] = await Promise.all([
     fetch(`${base}book.srt`).then((r) => (r.ok ? r.text() : "")),
     fetch(`${base}words.json`).then((r) => (r.ok ? r.json() : { words: [] })),
-    fetch(`${base}track_offsets.json`).then((r) => r.json()),
-    fetch(`${base}audio_config.json`).then((r) => r.json()),
+    fetch(`${base}track_offsets.json`).then((r) => (r.ok ? r.json() : [])),
+    fetch(`${base}audio_config.json`).then((r) => (r.ok ? r.json() : {})),
     fetch(`${base}transcript_segments.json`)
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null),

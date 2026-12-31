@@ -1,4 +1,6 @@
 import { rememberDeck, resumeDeck, restoreOrder } from "./resume.js";
+import { fetchStaticJson, staticJsonPath } from "./static-fallback.js";
+import { standaloneCards, renderUnitWords } from "./card-unit.js";
 import { study } from "./study-log.js";
 let firstDeck = true;
 import {
@@ -301,6 +303,8 @@ async function loadNotebook(sel = null) {
   } catch {
     // Static fallback when API is unavailable.
   }
+  const staticNotebook = notebookFromPayload(await fetchStaticJson(staticJsonPath("notebooks", sel?.storeId || state.storeId, query)));
+  if (staticNotebook.length) return local.length ? local : staticNotebook;
   return local;
 }
 
@@ -983,91 +987,6 @@ function wordOrderInScene(scene, item) {
   return standaloneCards.has(item.id) ? scene.words.length + index : index;
 }
 
-function usesUnitGroupScenes(item) {
-  const series = item?.series || state.series;
-  const bookId = Number(item?.bookId ?? state.bookId);
-  return series === "4000" && bookId === 2 && getImageVersion() === "new";
-}
-
-function unitMateItems(item) {
-  if (!item || !usesUnitGroupScenes(item)) return null;
-  const book = item.bookKey ? state.books[item.bookKey] : null;
-  const orderWords = book?.words || state.words;
-  const order = new Map(orderWords.map((w, i) => [String(w.word || "").toLowerCase(), i]));
-  const mates = [];
-  const seen = new Set();
-  for (const row of state.deck) {
-    if (item?.bookKey && row.bookKey && row.bookKey !== item.bookKey) continue;
-    if (Number(row.unit) !== Number(item.unit)) continue;
-    const key = String(row.word || "").toLowerCase();
-    if (seen.has(key)) continue;
-    seen.add(key);
-    mates.push(row);
-  }
-  mates.sort((a, b) => {
-    const ia = order.get(String(a.word || "").toLowerCase());
-    const ib = order.get(String(b.word || "").toLowerCase());
-    return (ia ?? Number.POSITIVE_INFINITY) - (ib ?? Number.POSITIVE_INFINITY);
-  });
-  return mates;
-}
-
-function sceneMateItems(item) {
-  const unitMates = unitMateItems(item);
-  if (unitMates) return unitMates;
-  const scene = sceneForWord(item?.word, item);
-  if (!scene) return [];
-  const mates = [];
-  const seen = new Set();
-  for (const row of state.deck) {
-    if (item?.bookKey && row.bookKey && row.bookKey !== item.bookKey) continue;
-    const mateScene = sceneForWord(row.word, row);
-    if (!mateScene || mateScene.id !== scene.id) continue;
-    const key = String(row.word || "").toLowerCase();
-    if (seen.has(key)) continue;
-    seen.add(key);
-    mates.push(row);
-  }
-  mates.sort((a, b) => wordOrderInScene(scene, a) - wordOrderInScene(scene, b));
-  return mates;
-}
-
-function sceneWordsHtml(item) {
-  const scene = sceneForWord(item?.word, item);
-  if (!usesUnitGroupScenes(item) && (!scene || (scene.words || []).length < 2)) return "";
-  const mates = sceneMateItems(item);
-  if (mates.length < 2) return "";
-  const current = String(item.word || "").toLowerCase();
-  return `<div class="scene-words" data-scene-words>
-    <div class="scene-word-chips">
-      ${mates.map((row) => {
-        const on = String(row.word || "").toLowerCase() === current;
-        return `<button type="button" class="scene-word-chip${on ? " current" : ""}" data-scene-word="${escapeHtml(row.word)}" aria-current="${on ? "true" : "false"}">${escapeHtml(row.word)}</button>`;
-      }).join("")}
-    </div>
-  </div>`;
-}
-
-function bindSceneWords(root) {
-  if (!root) return;
-  const panel = root.querySelector("[data-scene-words]");
-  if (!panel) return;
-  panel.addEventListener("click", (e) => e.stopPropagation());
-  panel.querySelectorAll("[data-scene-word]").forEach((btn) => {
-    btn.addEventListener("click", (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      const word = String(btn.getAttribute("data-scene-word") || "").toLowerCase();
-      const current = currentItem();
-      const next = state.deck.findIndex((row) => (
-        String(row.word || "").toLowerCase() === word
-        && (!current?.bookKey || !row.bookKey || row.bookKey === current.bookKey)
-      ));
-      if (next >= 0 && next !== state.index) showIndex(next);
-    });
-  });
-}
-
 function highlightSvg(box) {
   if (!box || box.length < 4) return "";
   const [x0, y0, x1, y1] = box;
@@ -1086,30 +1005,6 @@ function highlightSvg(box) {
     <rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="none" stroke="#e0a45a" stroke-width="6" />
   </svg>`;
 }
-
-const standaloneCards = new Set([
-  "e4b1_u5p2_increase",
-  "e4b1_u11p2_fact",
-  "e4b3_u6p1_bump",
-  "e4b4_u4p1_equal",
-  "e4b5_u6p1_buzz",
-  "e4b6_u4p2_fast",
-  "e4b1_u1p1_august",
-  "e4b1_u6p2_natural",
-  "e4b1_u16p1_december",
-  "e4b1_u16p2_january",
-  "e4b2_u19p2_tongue",
-  "e4b2_u21p1_gravity",
-  "e4b3_u11p2_july",
-  "e4b3_u15p1_diameter",
-  "e4b3_u20p1_hail",
-  "e4b3_u30p2_shoulder",
-  "e4b5_u9p2_wage",
-  "e4b5_u12p1_belly",
-  "e4b5_u12p2_rescue",
-  "e4b5_u20p1_calendar",
-  "e4b6_u17p2_thigh",
-]);
 
 function sceneAllowsStandalone(item, scene = sceneForWord(item?.word, item)) {
   if (!standaloneCards.has(item?.id)) return false;
@@ -1278,21 +1173,16 @@ function renderCard({ play = false } = {}) {
     }
     return;
   }
-  const unitLabel = item.unit
-    ? (item.series || state.series) === "4000"
-      ? `Unit ${item.unit}`
-      : `Unit ${item.unit}${item.part === 2 ? " 下" : item.part === 1 ? " 上" : ""}`
-    : "";
-  const bookLabel = state.allBooks && item.bookId ? `Book ${item.bookId}` : "";
-  const kicker = escapeHtml([bookLabel, unitLabel, item.theme].filter(Boolean).join(" · "));
+  const unitLabel = item.unit ? `Unit ${item.unit}` : "";
+  const kicker = escapeHtml([unitLabel, item.theme].filter(Boolean).join(" · "));
   const stars = starButtonsHtml(starOf(starsForItem(item), item.id));
   if (cardMedia) {
     cardMedia.innerHTML = `
       <div class="card-scene">${sceneHtml(item)}${sceneNoteHtml(item)}</div>
       <div class="card-media-meta">
         ${cardKickerHtml(kicker)}
-        ${sceneWordsHtml(item)}
-        <p class="card-hint">${open ? "空格翻卡 · 按 Ctrl 加星 · 左右键换词" : "点卡片看意思 · 空格翻卡 · 左右键换词 · 按 Ctrl 加星"}</p>
+        <div class="scene-word-chips" data-unit-words></div>
+        <p class="card-hint">${open ? "空格回到配图顶部" : "空格翻卡"} · 按 Ctrl 加星 · 左右键换词</p>
       </div>
     `;
   }
@@ -1319,14 +1209,11 @@ function renderCard({ play = false } = {}) {
   const pickStar = (clicked) => setCurrentStars(starsAfterClick(starOf(starsForItem(item), item.id), clicked));
   bindStarButtons(cardFront, pickStar);
   bindStarButtons(cardBack, pickStar);
-  bindSceneWords(cardMedia);
+  const sameGroup = renderUnitWords(cardMedia, state, showIndex);
   bindStandaloneCard(item);
   updateHintTip(item);
   const scene = sceneForWord(item.word, item);
-  const mates = sceneMateItems(item);
-  const mateIndex = mates.findIndex((row) => String(row.word || "").toLowerCase() === String(item.word || "").toLowerCase());
   const box = scene ? ((scene.boxes || {})[item.word] || (scene.boxes || {})[String(item.word).toLowerCase()]) : null;
-  const sameGroup = mates.length >= 2 ? ` · 同组词 ${Math.max(1, mateIndex + 1)} / ${mates.length}` : "";
   const fallbackNote = sceneFallbackFor(item) ? " · 新图尚未生成，暂用旧图" : "";
   cardsStatus.textContent = scene
     ? `${scene.title}${sameGroup}${box ? " · 单元图黄框标出当前词" : ""}${fallbackNote}。`
@@ -1422,11 +1309,12 @@ function sceneIsAtStudyPosition() {
 }
 
 function scrollSceneToStudyPosition() {
+  if (cardMedia) cardMedia.parentElement.scrollTop = 0;
   window.scrollTo({ top: sceneStudyScrollTop(), behavior: "auto" });
 }
 
 function handleSpaceKey() {
-  if (!sceneIsAtStudyPosition()) {
+  if (isOpenFace() || !sceneIsAtStudyPosition() || cardMedia?.parentElement.scrollTop > 0) {
     scrollSceneToStudyPosition();
     return;
   }
