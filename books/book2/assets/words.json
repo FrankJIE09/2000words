@@ -1,4 +1,5126 @@
 {
-  "book": 2,
-  "words": []
+  "book": "2000 Core English Words 2",
+  "wordCount": 320,
+  "words": [
+    {
+      "id": "w0001",
+      "unit": 1,
+      "theme": "travel",
+      "word": "downtown",
+      "pos": "",
+      "definition": "When someone is in a downtown area, the person is in the central part of a city.",
+      "example": "My friend and I go to Downtown Manhattan.",
+      "audio": {
+        "start": 72.651,
+        "end": 85.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0002",
+      "unit": 1,
+      "theme": "travel",
+      "word": "guidebook",
+      "pos": "",
+      "definition": "is a book of information used for traveling.",
+      "example": "They used the guidebook to find a museum.",
+      "audio": {
+        "start": 85.651,
+        "end": 95.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0003",
+      "unit": 1,
+      "theme": "travel",
+      "word": "harbor",
+      "pos": "",
+      "definition": "is an area of water next to the land where boats stay.",
+      "example": "You can take beautiful pictures of the harbor.",
+      "audio": {
+        "start": 95.651,
+        "end": 105.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0004",
+      "unit": 1,
+      "theme": "travel",
+      "word": "lost",
+      "pos": "",
+      "definition": "Someone who is lost does not know where they are.",
+      "example": "The man is lost and cannot find his hotel.",
+      "audio": {
+        "start": 105.651,
+        "end": 115.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0005",
+      "unit": 1,
+      "theme": "travel",
+      "word": "passport",
+      "pos": "",
+      "definition": "is a book that you need to enter and leave a country.",
+      "example": "I take my passport out when I am at the airport.",
+      "audio": {
+        "start": 115.651,
+        "end": 126.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0006",
+      "unit": 1,
+      "theme": "travel",
+      "word": "plane",
+      "pos": "",
+      "definition": "A plane is a vehicle that flies and has engines and wings.",
+      "example": "We will go to Germany by plane.",
+      "audio": {
+        "start": 126.651,
+        "end": 136.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0007",
+      "unit": 1,
+      "theme": "travel",
+      "word": "platform",
+      "pos": "",
+      "definition": "is where people wait for a train.",
+      "example": "Wait for the train at Platform 23.",
+      "audio": {
+        "start": 136.651,
+        "end": 145.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0008",
+      "unit": 1,
+      "theme": "travel",
+      "word": "railroad",
+      "pos": "",
+      "definition": "is a track with rails on which trains run.",
+      "example": "Let's meet at the railroad station after lunch.",
+      "audio": {
+        "start": 145.651,
+        "end": 155.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0009",
+      "unit": 1,
+      "theme": "travel",
+      "word": "scooter",
+      "pos": "",
+      "definition": "is a small machine for driving with two wheels and an engine.",
+      "example": "I drove through Rome on a scooter.",
+      "audio": {
+        "start": 155.651,
+        "end": 166.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0010",
+      "unit": 1,
+      "theme": "travel",
+      "word": "sidewalk",
+      "pos": "",
+      "definition": "is a path on the side of the street for people to walk on.",
+      "example": "Walking on the sidewalk is safer than walking on the street.",
+      "audio": {
+        "start": 166.651,
+        "end": 178.651
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0011",
+      "unit": 1,
+      "theme": "travel",
+      "word": "sightseeing",
+      "pos": "",
+      "definition": "is the activity of visiting famous places in an area.",
+      "example": "She took pictures while sightseeing in Norway.",
+      "audio": {
+        "start": 218.508,
+        "end": 230.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0012",
+      "unit": 1,
+      "theme": "travel",
+      "word": "subway",
+      "pos": "",
+      "definition": "The subway is a system of underground trains.",
+      "example": "I take the subway every morning to go to school.",
+      "audio": {
+        "start": 230.508,
+        "end": 240.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0013",
+      "unit": 1,
+      "theme": "travel",
+      "word": "suitcase",
+      "pos": "",
+      "definition": "is a large bag for carrying your things when you travel.",
+      "example": "I bought a new white suitcase for my trip.",
+      "audio": {
+        "start": 240.508,
+        "end": 252.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0014",
+      "unit": 1,
+      "theme": "travel",
+      "word": "taxi",
+      "pos": "",
+      "definition": "A taxi is a car that takes people to a place in exchange for money.",
+      "example": "I like to take a taxi when I travel around a new city.",
+      "audio": {
+        "start": 252.508,
+        "end": 264.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0015",
+      "unit": 1,
+      "theme": "travel",
+      "word": "terminal",
+      "pos": "",
+      "definition": "is a building where you can get onto a plane, bus or ship.",
+      "example": "The international terminal is busy during the holidays.",
+      "audio": {
+        "start": 264.508,
+        "end": 276.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0016",
+      "unit": 1,
+      "theme": "travel",
+      "word": "ticket",
+      "pos": "",
+      "definition": "is a piece of paper that shows you have paid to do something.",
+      "example": "Show your tickets before getting on the plane.",
+      "audio": {
+        "start": 276.508,
+        "end": 287.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0017",
+      "unit": 1,
+      "theme": "travel",
+      "word": "tour",
+      "pos": "",
+      "definition": "A tour is a visit to and around a place, area or country.",
+      "example": "The students went on a tour of the city.",
+      "audio": {
+        "start": 287.508,
+        "end": 298.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0018",
+      "unit": 1,
+      "theme": "travel",
+      "word": "tourist",
+      "pos": "",
+      "definition": "is someone who travels to a place for fun.",
+      "example": "The tourist is taking a photo of the Eiffel Tower.",
+      "audio": {
+        "start": 298.508,
+        "end": 309.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0019",
+      "unit": 1,
+      "theme": "travel",
+      "word": "transit",
+      "pos": "",
+      "definition": "is the system for moving people from place to place.",
+      "example": "Singapore has a good transit system.",
+      "audio": {
+        "start": 309.508,
+        "end": 319.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0020",
+      "unit": 1,
+      "theme": "travel",
+      "word": "traveler",
+      "pos": "",
+      "definition": "is someone who is traveling or travels often.",
+      "example": "I'm the kind of traveler who likes to plan everything.",
+      "audio": {
+        "start": 319.508,
+        "end": 330.508
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0021",
+      "unit": 2,
+      "theme": "travel",
+      "word": "adventure",
+      "pos": "",
+      "definition": "is an exciting and sometimes dangerous experience.",
+      "example": "He likes to go on an adventure once a year.",
+      "audio": {
+        "start": 465.829,
+        "end": 476.989
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0022",
+      "unit": 2,
+      "theme": "travel",
+      "word": "arrive",
+      "pos": "",
+      "definition": "To arrive is to reach a place.",
+      "example": "The family was happy to arrive home after their long trip.",
+      "audio": {
+        "start": 476.989,
+        "end": 486.549
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0023",
+      "unit": 2,
+      "theme": "travel",
+      "word": "away",
+      "pos": "",
+      "definition": "Someone is away when they are not at home or near a certain place, person or thing.",
+      "example": "They are going away for the weekend.",
+      "audio": {
+        "start": 486.549,
+        "end": 498.229
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0024",
+      "unit": 2,
+      "theme": "travel",
+      "word": "camping",
+      "pos": "",
+      "definition": "is the activity of living outdoors and sleeping in a tent.",
+      "example": "She goes camping every summer.",
+      "audio": {
+        "start": 498.229,
+        "end": 508.629
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0025",
+      "unit": 2,
+      "theme": "travel",
+      "word": "corner",
+      "pos": "",
+      "definition": "is the place where two lines or streets meet.",
+      "example": "The girls meet at the corner of Jane Street and Finch Street.",
+      "audio": {
+        "start": 508.629,
+        "end": 519.549
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0026",
+      "unit": 2,
+      "theme": "travel",
+      "word": "depart",
+      "pos": "",
+      "definition": "To depart is to leave a place to go on a trip.",
+      "example": "The plane departs in three hours.",
+      "audio": {
+        "start": 519.549,
+        "end": 529.029
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0027",
+      "unit": 2,
+      "theme": "travel",
+      "word": "driver",
+      "pos": "",
+      "definition": "is someone who drives a vehicle, such as a car or truck.",
+      "example": "My uncle is a bus driver.",
+      "audio": {
+        "start": 529.029,
+        "end": 539.269
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0028",
+      "unit": 2,
+      "theme": "travel",
+      "word": "helicopter",
+      "pos": "",
+      "definition": "is a machine or vehicle that flies using long, thin blades on top of it that spin very fast.",
+      "example": "The helicopter flies over the city.",
+      "audio": {
+        "start": 539.309,
+        "end": 553.389
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0029",
+      "unit": 2,
+      "theme": "travel",
+      "word": "highway",
+      "pos": "",
+      "definition": "is a main road that connects cities and towns.",
+      "example": "Driving on the highway is a fast way to get to the next city.",
+      "audio": {
+        "start": 553.389,
+        "end": 564.949
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0030",
+      "unit": 2,
+      "theme": "travel",
+      "word": "motorcycle",
+      "pos": "",
+      "definition": "is a machine for driving with two wheels and an engine.",
+      "example": "He likes to ride his motorcycle on sunny days.",
+      "audio": {
+        "start": 564.949,
+        "end": 574.989
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0031",
+      "unit": 2,
+      "theme": "travel",
+      "word": "north",
+      "pos": "",
+      "definition": "is the direction on your left when you face the rising sun.",
+      "example": "My home is north of where I am.",
+      "audio": {
+        "start": 613.72,
+        "end": 623.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0032",
+      "unit": 2,
+      "theme": "travel",
+      "word": "parking",
+      "pos": "",
+      "definition": "is a place where a vehicle is put into a place where it can be left temporarily.",
+      "example": "It is hard to find parking on the weekend.",
+      "audio": {
+        "start": 623.72,
+        "end": 635.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0033",
+      "unit": 2,
+      "theme": "travel",
+      "word": "passenger",
+      "pos": "",
+      "definition": "is someone who is traveling in a vehicle such as a car, bus or train and who is not driving.",
+      "example": "There are many passengers on the plane.",
+      "audio": {
+        "start": 635.72,
+        "end": 648.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0034",
+      "unit": 2,
+      "theme": "travel",
+      "word": "south",
+      "pos": "",
+      "definition": "is the direction on your right when you face the rising sun.",
+      "example": "The wind blew from the south.",
+      "audio": {
+        "start": 648.72,
+        "end": 658.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0035",
+      "unit": 2,
+      "theme": "travel",
+      "word": "stay",
+      "pos": "",
+      "definition": "To stay is to be at the same place for a period of time.",
+      "example": "The man stays at the hotel for work.",
+      "audio": {
+        "start": 658.72,
+        "end": 667.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0036",
+      "unit": 2,
+      "theme": "travel",
+      "word": "tire",
+      "pos": "",
+      "definition": "A tire is a rubber ring filled with air that goes around a wheel.",
+      "example": "He is changing the flat tire.",
+      "audio": {
+        "start": 667.72,
+        "end": 677.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0037",
+      "unit": 2,
+      "theme": "travel",
+      "word": "toward",
+      "pos": "",
+      "definition": "When you go toward something, you go in the direction of it.",
+      "example": "The bus is traveling toward the tower.",
+      "audio": {
+        "start": 677.72,
+        "end": 687.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0038",
+      "unit": 2,
+      "theme": "travel",
+      "word": "traffic",
+      "pos": "",
+      "definition": "is the collection of vehicles using a road.",
+      "example": "The traffic is heavy.",
+      "audio": {
+        "start": 687.72,
+        "end": 696.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0039",
+      "unit": 2,
+      "theme": "travel",
+      "word": "vacation",
+      "pos": "",
+      "definition": "is when people go somewhere to relax or travel.",
+      "example": "We go to the beach for our family vacation.",
+      "audio": {
+        "start": 696.72,
+        "end": 707.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0040",
+      "unit": 2,
+      "theme": "travel",
+      "word": "visitor",
+      "pos": "",
+      "definition": "is someone who visits a person or a place.",
+      "example": "My grandmother likes to have visitors at her house.",
+      "audio": {
+        "start": 707.72,
+        "end": 718.72
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0041",
+      "unit": 3,
+      "theme": "food",
+      "word": "chef",
+      "pos": "",
+      "definition": "A chef is a person who makes food for people to eat.",
+      "example": "The chef is cutting vegetables.",
+      "audio": {
+        "start": 846.864,
+        "end": 856.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0042",
+      "unit": 3,
+      "theme": "food",
+      "word": "chili",
+      "pos": "",
+      "definition": "A chili is a spicy red or green pepper.",
+      "example": "I picked chilies from my garden.",
+      "audio": {
+        "start": 856.864,
+        "end": 865.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0043",
+      "unit": 3,
+      "theme": "food",
+      "word": "cooking",
+      "pos": "",
+      "definition": "is the activity of preparing food.",
+      "example": "The friends enjoy cooking dinner together.",
+      "audio": {
+        "start": 865.864,
+        "end": 875.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0044",
+      "unit": 3,
+      "theme": "food",
+      "word": "cracker",
+      "pos": "",
+      "definition": "is a small dry flat piece of baked bread.",
+      "example": "Many people enjoy eating crackers with cheese.",
+      "audio": {
+        "start": 875.864,
+        "end": 886.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0045",
+      "unit": 3,
+      "theme": "food",
+      "word": "fried",
+      "pos": "",
+      "definition": "When something is fried, it is cooked in hot oil.",
+      "example": "She eats fried chicken for lunch.",
+      "audio": {
+        "start": 886.864,
+        "end": 895.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0046",
+      "unit": 3,
+      "theme": "food",
+      "word": "garlic",
+      "pos": "",
+      "definition": "is a vegetable with small yellowish white pieces and a very strong smell and flavor.",
+      "example": "There are many ways to cook with garlic.",
+      "audio": {
+        "start": 895.864,
+        "end": 908.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0047",
+      "unit": 3,
+      "theme": "food",
+      "word": "ginger",
+      "pos": "",
+      "definition": "is the root of a plant used for cooking.",
+      "example": "I would like a cup of ginger tea.",
+      "audio": {
+        "start": 908.864,
+        "end": 918.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0048",
+      "unit": 3,
+      "theme": "food",
+      "word": "ham",
+      "pos": "",
+      "definition": "is meat from the upper part of a pig's back leg.",
+      "example": "We are eating ham tonight.",
+      "audio": {
+        "start": 918.864,
+        "end": 927.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0049",
+      "unit": 3,
+      "theme": "food",
+      "word": "jar",
+      "pos": "",
+      "definition": "A jar is a glass container used for storing food.",
+      "example": "She is putting the jam into the jar.",
+      "audio": {
+        "start": 927.864,
+        "end": 937.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0050",
+      "unit": 3,
+      "theme": "food",
+      "word": "make",
+      "pos": "",
+      "definition": "To make is to build, create or produce something.",
+      "example": "Anna makes cookies with her grandmother.",
+      "audio": {
+        "start": 937.864,
+        "end": 947.864
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0051",
+      "unit": 3,
+      "theme": "food",
+      "word": "menu",
+      "pos": "",
+      "definition": "A menu is a list of food and drinks that you can order at a restaurant.",
+      "example": "He is choosing what to eat from the menu",
+      "audio": {
+        "start": 984.224,
+        "end": 995.619
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0052",
+      "unit": 3,
+      "theme": "food",
+      "word": "noodle",
+      "pos": "",
+      "definition": "A noodle is a thin strip of dough usually made from flour and water.",
+      "example": "Let's have noodles in the soup",
+      "audio": {
+        "start": 995.706,
+        "end": 1006.247
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0053",
+      "unit": 3,
+      "theme": "food",
+      "word": "oil",
+      "pos": "",
+      "definition": "Oil is a thick liquid that is used in cooking.",
+      "example": "The chef puts olive oil in the pan to cook food",
+      "audio": {
+        "start": 1006.353,
+        "end": 1014.873
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0054",
+      "unit": 3,
+      "theme": "food",
+      "word": "pizza",
+      "pos": "",
+      "definition": "Pizza is flat round bread topped with tomato sauce, cheese, meat and vegetables.",
+      "example": "I like to eat pizza with my friends",
+      "audio": {
+        "start": 1014.976,
+        "end": 1028.29
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0055",
+      "unit": 3,
+      "theme": "food",
+      "word": "sandwich",
+      "pos": "",
+      "definition": "A sandwich is two pieces of bread with food such as meat and cheese between them.",
+      "example": "I bring a sandwich to eat at school",
+      "audio": {
+        "start": 1028.405,
+        "end": 1039.797
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0056",
+      "unit": 3,
+      "theme": "food",
+      "word": "smell",
+      "pos": "",
+      "definition": "To smell is to use your nose to notice something.",
+      "example": "She is smelling the dessert",
+      "audio": {
+        "start": 1039.889,
+        "end": 1048.124
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0057",
+      "unit": 3,
+      "theme": "food",
+      "word": "steak",
+      "pos": "",
+      "definition": "A steak is a thick flat piece of meat or fish.",
+      "example": "I cut the steak into small pieces",
+      "audio": {
+        "start": 1048.234,
+        "end": 1057.916
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0058",
+      "unit": 3,
+      "theme": "food",
+      "word": "taste",
+      "pos": "",
+      "definition": "To taste is to sense the flavor of something you are eating or drinking.",
+      "example": "This honey tastes delicious",
+      "audio": {
+        "start": 1058.03,
+        "end": 1069.63
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0059",
+      "unit": 3,
+      "theme": "food",
+      "word": "toast",
+      "pos": "",
+      "definition": "Toast is a bread that has been heated to make it hot and crispy.",
+      "example": "Jeff spreads butter on his toast",
+      "audio": {
+        "start": 1069.735,
+        "end": 1078.564
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0060",
+      "unit": 3,
+      "theme": "food",
+      "word": "yogurt",
+      "pos": "",
+      "definition": "Yogurt is a food made of milk and bacteria.",
+      "example": "Yogurt is a healthy breakfast choice",
+      "audio": {
+        "start": 1078.684,
+        "end": 1089.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0061",
+      "unit": 4,
+      "theme": "food",
+      "word": "biscuit",
+      "pos": "",
+      "definition": "is a type of sweet, soft bread baked in small pieces.",
+      "example": "The baby is eating a biscuit as a snack.",
+      "audio": {
+        "start": 1225.943,
+        "end": 1237.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0062",
+      "unit": 4,
+      "theme": "food",
+      "word": "cereal",
+      "pos": "",
+      "definition": "is a popular breakfast food made from grain and eaten with milk.",
+      "example": "I use a spoon to eat my cereal.",
+      "audio": {
+        "start": 1237.943,
+        "end": 1248.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0063",
+      "unit": 4,
+      "theme": "food",
+      "word": "chopsticks",
+      "pos": "",
+      "definition": "are thin sticks used to pick up and eat food.",
+      "example": "He is picking up the noodles with a pair of chopsticks.",
+      "audio": {
+        "start": 1248.943,
+        "end": 1260.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0064",
+      "unit": 4,
+      "theme": "food",
+      "word": "cream",
+      "pos": "",
+      "definition": "is the thick yellowish white liquid that forms on the top of milk.",
+      "example": "She pours cream into her coffee.",
+      "audio": {
+        "start": 1260.943,
+        "end": 1271.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0065",
+      "unit": 4,
+      "theme": "food",
+      "word": "dessert",
+      "pos": "",
+      "definition": "is sweet food eaten after a meal.",
+      "example": "They are making a chocolate and cherry cake for dessert.",
+      "audio": {
+        "start": 1271.943,
+        "end": 1281.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0066",
+      "unit": 4,
+      "theme": "food",
+      "word": "drink",
+      "pos": "",
+      "definition": "To drink is to take a liquid through the mouth.",
+      "example": "I like to drink hot chocolate in the winter time.",
+      "audio": {
+        "start": 1281.943,
+        "end": 1291.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0067",
+      "unit": 4,
+      "theme": "food",
+      "word": "flour",
+      "pos": "",
+      "definition": "is a powder made from a grain that is used to make bread, cakes and pastry.",
+      "example": "I use flour to make bread.",
+      "audio": {
+        "start": 1291.943,
+        "end": 1302.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0068",
+      "unit": 4,
+      "theme": "food",
+      "word": "jelly",
+      "pos": "",
+      "definition": "A jelly is a sweet and soft food made with sugar and fruit juice.",
+      "example": "Today's lunch is peanut butter and grape jelly sandwiches.",
+      "audio": {
+        "start": 1302.943,
+        "end": 1314.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0069",
+      "unit": 4,
+      "theme": "food",
+      "word": "lettuce",
+      "pos": "",
+      "definition": "is a plant that has large green leaves used in salads.",
+      "example": "I will use this lettuce for my salad.",
+      "audio": {
+        "start": 1314.943,
+        "end": 1325.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0070",
+      "unit": 4,
+      "theme": "food",
+      "word": "lime",
+      "pos": "",
+      "definition": "A lime is a small green fruit that has a sour taste.",
+      "example": "Can you buy some limes at the supermarket?",
+      "audio": {
+        "start": 1325.943,
+        "end": 1335.943
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0071",
+      "unit": 4,
+      "theme": "food",
+      "word": "lunchtime",
+      "pos": "",
+      "definition": "is when people eat in the middle of the day.",
+      "example": "The students enjoy lunchtime together.",
+      "audio": {
+        "start": 1373.833,
+        "end": 1383.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0072",
+      "unit": 4,
+      "theme": "food",
+      "word": "mug",
+      "pos": "",
+      "definition": "A mug is a large cup with a handle.",
+      "example": "He is pouring coffee into his mug.",
+      "audio": {
+        "start": 1383.833,
+        "end": 1391.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0073",
+      "unit": 4,
+      "theme": "food",
+      "word": "nut",
+      "pos": "",
+      "definition": "A nut is a seed or fruit in a shell that you can eat.",
+      "example": "She likes to eat nuts as a snack. Omelette.",
+      "audio": {
+        "start": 1391.833,
+        "end": 1403.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0074",
+      "unit": 4,
+      "theme": "food",
+      "word": "omelet",
+      "pos": "",
+      "definition": "An omelette is a dish made from eggs that have been mixed and fried.",
+      "example": "My father cooked this omelette for my breakfast.",
+      "audio": {
+        "start": 1401.833,
+        "end": 1412.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0075",
+      "unit": 4,
+      "theme": "food",
+      "word": "plate",
+      "pos": "",
+      "definition": "A plate is a flat dish that is used for eating or serving food.",
+      "example": "The girl is helping her mother wash the plate.",
+      "audio": {
+        "start": 1412.833,
+        "end": 1423.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0076",
+      "unit": 4,
+      "theme": "food",
+      "word": "slice",
+      "pos": "",
+      "definition": "A slice is a small piece of food that is cut from something larger.",
+      "example": "Would you like a slice of apple pie for dessert?",
+      "audio": {
+        "start": 1423.833,
+        "end": 1434.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0077",
+      "unit": 4,
+      "theme": "food",
+      "word": "straw",
+      "pos": "",
+      "definition": "A straw is a thin tube that you use for drinking through.",
+      "example": "I drink my orange juice through a straw.",
+      "audio": {
+        "start": 1434.833,
+        "end": 1444.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0078",
+      "unit": 4,
+      "theme": "food",
+      "word": "strawberry",
+      "pos": "",
+      "definition": "is a soft, juicy red fruit with a green leaf at the top.",
+      "example": "We make strawberry jam every summer.",
+      "audio": {
+        "start": 1444.833,
+        "end": 1455.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0079",
+      "unit": 4,
+      "theme": "food",
+      "word": "takeout",
+      "pos": "",
+      "definition": "is food that is cooked at a restaurant and taken by a customer to be eaten at another place.",
+      "example": "They are eating takeout for lunch.",
+      "audio": {
+        "start": 1455.833,
+        "end": 1468.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0080",
+      "unit": 4,
+      "theme": "food",
+      "word": "watermelon",
+      "pos": "",
+      "definition": "is a large round fruit that has a hard green rind and is sweet, red and juicy on the inside.",
+      "example": "The children are eating watermelon in their backyard.",
+      "audio": {
+        "start": 1468.833,
+        "end": 1483.833
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0081",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "ache",
+      "pos": "",
+      "definition": "To ache is to have a continuous pain.",
+      "example": "My tooth aches from eating too much sugar.",
+      "audio": {
+        "start": 1605.575,
+        "end": 1614.255
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0082",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "alive",
+      "pos": "",
+      "definition": "When something is alive, it is living and not dead.",
+      "example": "Maria feels happy to be alive.",
+      "audio": {
+        "start": 1614.255,
+        "end": 1624.455
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0083",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "bleed",
+      "pos": "",
+      "definition": "To bleed is to lose blood because of a cut or injury.",
+      "example": "His knee is bleeding from his fall.",
+      "audio": {
+        "start": 1624.455,
+        "end": 1634.215
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0084",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "blind",
+      "pos": "",
+      "definition": "When someone is blind, they are unable to see.",
+      "example": "The woman helped the blind man cross the street.",
+      "audio": {
+        "start": 1634.215,
+        "end": 1644.135
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0085",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "breath",
+      "pos": "",
+      "definition": "is the air that goes into and out of your lungs.",
+      "example": "Eating garlic can give you bad breath.",
+      "audio": {
+        "start": 1644.135,
+        "end": 1653.735
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0086",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "condition",
+      "pos": "",
+      "definition": "is the particular state that something or someone is in.",
+      "example": "Jane's health is in poor condition.",
+      "audio": {
+        "start": 1653.735,
+        "end": 1664.375
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0087",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "cure",
+      "pos": "",
+      "definition": "To cure is to make someone with a sickness healthy again.",
+      "example": "The doctor is working hard to cure the sick patient.",
+      "audio": {
+        "start": 1664.375,
+        "end": 1674.935
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0088",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "disabled",
+      "pos": "",
+      "definition": "When someone is disabled, they have a condition or injury that makes it difficult to do things.",
+      "example": "This building has disabled access.",
+      "audio": {
+        "start": 1674.935,
+        "end": 1687.135
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0089",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "disease",
+      "pos": "",
+      "definition": "is a sickness that affects a living thing.",
+      "example": "The man suffers from a form of heart disease.",
+      "audio": {
+        "start": 1687.135,
+        "end": 1697.095
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0090",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "fitness",
+      "pos": "",
+      "definition": "is the condition of being physically strong and healthy.",
+      "example": "They jog every morning to improve their fitness.",
+      "audio": {
+        "start": 1697.095,
+        "end": 1707.415
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0091",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "habit",
+      "pos": "",
+      "definition": "A habit is something you do often and regularly.",
+      "example": "Biting your nails is a bad habit.",
+      "audio": {
+        "start": 1742.852,
+        "end": 1751.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0092",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "harm",
+      "pos": "",
+      "definition": "To harm is to cause hurt, injury or damage.",
+      "example": "Smoking harms your lungs.",
+      "audio": {
+        "start": 1751.852,
+        "end": 1760.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0093",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "heal",
+      "pos": "",
+      "definition": "To heal is to become healthy or well again.",
+      "example": "The boy is waiting for his leg to heal.",
+      "audio": {
+        "start": 1760.852,
+        "end": 1769.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0094",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "hip",
+      "pos": "",
+      "definition": "A hip is the part of your body between your waist and legs.",
+      "example": "I heard my hip exercising yesterday.",
+      "audio": {
+        "start": 1770.852,
+        "end": 1780.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0095",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "needle",
+      "pos": "",
+      "definition": "is a thin, sharp metal tube used to take blood out or to put medicine into the body.",
+      "example": "He is afraid of needles.",
+      "audio": {
+        "start": 1780.852,
+        "end": 1792.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0096",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "often",
+      "pos": "",
+      "definition": "When something happens often, it happens over and over.",
+      "example": "Nick is in good shape because he exercises often.",
+      "audio": {
+        "start": 1792.852,
+        "end": 1803.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0097",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "painful",
+      "pos": "",
+      "definition": "If something is painful, it hurts.",
+      "example": "He got a painful neck injury from the car accident.",
+      "audio": {
+        "start": 1803.852,
+        "end": 1812.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0098",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "result",
+      "pos": "",
+      "definition": "is the information you get from an exam, experiment or test.",
+      "example": "The patient received good results in the doctor.",
+      "audio": {
+        "start": 1812.852,
+        "end": 1824.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0099",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "tablet",
+      "pos": "",
+      "definition": "The tablet is a small round piece of medicine.",
+      "example": "The doctor gave me a tablet to take for my pain.",
+      "audio": {
+        "start": 1824.852,
+        "end": 1833.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0100",
+      "unit": 5,
+      "theme": "body and health",
+      "word": "treatment",
+      "pos": "",
+      "definition": "is the use of medicine and exercise to make a person healthy again.",
+      "example": "My father's treatment for his cancer is going well.",
+      "audio": {
+        "start": 1833.852,
+        "end": 1845.852
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0101",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "asleep",
+      "pos": "",
+      "definition": "When someone is asleep, they are sleeping and not awake.",
+      "example": "He fell asleep watching TV.",
+      "audio": {
+        "start": 1973.804,
+        "end": 1983.204
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0102",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "belly",
+      "pos": "",
+      "definition": "A belly is a cute name for the stomach.",
+      "example": "My belly is full from eating takeout for lunch.",
+      "audio": {
+        "start": 1983.204,
+        "end": 1993.124
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0103",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "cast",
+      "pos": "",
+      "definition": "A cast is a hard covering that is put on the body when there is a broken bone.",
+      "example": "Adam broke his arm so he has to wear a cast for a month.",
+      "audio": {
+        "start": 1993.124,
+        "end": 2005.304
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0104",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "chubby",
+      "pos": "",
+      "definition": "means slightly fat in a way that looks healthy.",
+      "example": "Kevin was always chubby as a child.",
+      "audio": {
+        "start": 2005.304,
+        "end": 2015.224
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0105",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "clinic",
+      "pos": "",
+      "definition": "is a place where people get medical help.",
+      "example": "Janet took her daughter to the clinic.",
+      "audio": {
+        "start": 2015.224,
+        "end": 2024.164
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0106",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "cough",
+      "pos": "",
+      "definition": "To cough is to force air through your throat with a short loud noise.",
+      "example": "The man could not stop coughing.",
+      "audio": {
+        "start": 2024.164,
+        "end": 2034.404
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0107",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "deaf",
+      "pos": "",
+      "definition": "When someone is deaf, they are unable to hear.",
+      "example": "Deaf people can communicate using sign language.",
+      "audio": {
+        "start": 2034.404,
+        "end": 2044.084
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0108",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "drug",
+      "pos": "",
+      "definition": "A drug is a substance used as a medicine.",
+      "example": "Scientists are working on a new drug for cancer.",
+      "audio": {
+        "start": 2044.084,
+        "end": 2053.964
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0109",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "emergency",
+      "pos": "",
+      "definition": "is a serious situation that needs immediate action.",
+      "example": "Please call 911. It's an emergency.",
+      "audio": {
+        "start": 2053.964,
+        "end": 2065.924
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0110",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "fever",
+      "pos": "",
+      "definition": "A fever is a body temperature that is much higher than normal.",
+      "example": "The child has a fever.",
+      "audio": {
+        "start": 2065.924,
+        "end": 2073.524
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0111",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "forehead",
+      "pos": "",
+      "definition": "is the part of the face above the eyes and below the hair.",
+      "example": "Sarah is touching her forehead to see if she has a fever.",
+      "audio": {
+        "start": 2111.48,
+        "end": 2122.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0112",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "hunger",
+      "pos": "",
+      "definition": "is the feeling you have when you need to eat.",
+      "example": "She doesn't know what to eat to satisfy her hunger.",
+      "audio": {
+        "start": 2122.48,
+        "end": 2132.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0113",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "illness",
+      "pos": "",
+      "definition": "is a sickness or disease.",
+      "example": "The man has a serious illness and has to stay in the hospital.",
+      "audio": {
+        "start": 2132.48,
+        "end": 2143.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0114",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "muscle",
+      "pos": "",
+      "definition": "is body tissue that can produce movement.",
+      "example": "I hurt my leg muscle while I was running.",
+      "audio": {
+        "start": 2143.48,
+        "end": 2153.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0115",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "nap",
+      "pos": "",
+      "definition": "A nap is a short period of sleep, especially during the day.",
+      "example": "She is taking a nap before she does her homework.",
+      "audio": {
+        "start": 2153.48,
+        "end": 2163.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0116",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "normal",
+      "pos": "",
+      "definition": "When something is normal, it is usual or ordinary.",
+      "example": "It is normal to feel tired after exercising.",
+      "audio": {
+        "start": 2163.48,
+        "end": 2174.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0117",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "operation",
+      "pos": "",
+      "definition": "is an occasion when a doctor cuts someone's body to remove or fix a part of it.",
+      "example": "The doctors prepare for a long operation.",
+      "audio": {
+        "start": 2174.48,
+        "end": 2187.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0118",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "recover",
+      "pos": "",
+      "definition": "is to become healthy after being sick or having an injury.",
+      "example": "The man is recovering from an operation.",
+      "audio": {
+        "start": 2187.48,
+        "end": 2198.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0119",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "virus",
+      "pos": "",
+      "definition": "A virus is a very small organism that causes a disease and spreads.",
+      "example": "The scientist is studying a new virus that is killing birds.",
+      "audio": {
+        "start": 2198.48,
+        "end": 2210.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0120",
+      "unit": 6,
+      "theme": "Body and health",
+      "word": "weight",
+      "pos": "",
+      "definition": "is a measurement of how heavy something is.",
+      "example": "My father needs to lose weight.",
+      "audio": {
+        "start": 2210.48,
+        "end": 2219.48
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0121",
+      "unit": 7,
+      "theme": "work",
+      "word": "agency",
+      "pos": "",
+      "definition": "An agency is a business that provides a particular service.",
+      "example": "I bought my flight tickets at the travel agency.",
+      "audio": {
+        "start": 2347.204,
+        "end": 2359.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0122",
+      "unit": 7,
+      "theme": "work",
+      "word": "baker",
+      "pos": "",
+      "definition": "A baker is someone who bakes bread and cakes.",
+      "example": "The baker sells a lot of bread at his bakery.",
+      "audio": {
+        "start": 2359.204,
+        "end": 2369.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0123",
+      "unit": 7,
+      "theme": "work",
+      "word": "career",
+      "pos": "",
+      "definition": "is a job that someone does for a long time.",
+      "example": "She enjoys her career as a high school counselor.",
+      "audio": {
+        "start": 2369.204,
+        "end": 2379.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0124",
+      "unit": 7,
+      "theme": "work",
+      "word": "company",
+      "pos": "",
+      "definition": "is an organization that makes, buys, and sells something for money.",
+      "example": "Greg works at a software company.",
+      "audio": {
+        "start": 2379.204,
+        "end": 2390.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0125",
+      "unit": 7,
+      "theme": "work",
+      "word": "department",
+      "pos": "",
+      "definition": "is one part of an organization.",
+      "example": "My aunt is working in the accounting department.",
+      "audio": {
+        "start": 2390.204,
+        "end": 2400.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0126",
+      "unit": 7,
+      "theme": "work",
+      "word": "designer",
+      "pos": "",
+      "definition": "is someone who plans how something new will look and be made.",
+      "example": "The designers work together to choose a color.",
+      "audio": {
+        "start": 2400.204,
+        "end": 2411.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0127",
+      "unit": 7,
+      "theme": "work",
+      "word": "employer",
+      "pos": "",
+      "definition": "is a person or organization that employs people.",
+      "example": "She was sent to China by her employer.",
+      "audio": {
+        "start": 2411.204,
+        "end": 2422.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0128",
+      "unit": 7,
+      "theme": "work",
+      "word": "industry",
+      "pos": "",
+      "definition": "is the people and activities involved in one type of business.",
+      "example": "The automobile industry is growing each year.",
+      "audio": {
+        "start": 2422.204,
+        "end": 2434.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0129",
+      "unit": 7,
+      "theme": "work",
+      "word": "librarian",
+      "pos": "",
+      "definition": "is someone who works in a library.",
+      "example": "The librarian is putting away the books.",
+      "audio": {
+        "start": 2434.204,
+        "end": 2443.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0130",
+      "unit": 7,
+      "theme": "work",
+      "word": "manager",
+      "pos": "",
+      "definition": "is someone who is in charge of an organization, a department, or a team.",
+      "example": "The manager of the department led the meeting.",
+      "audio": {
+        "start": 2443.204,
+        "end": 2455.204
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0131",
+      "unit": 7,
+      "theme": "work",
+      "word": "opportunity",
+      "pos": "",
+      "definition": "is a time when a particular situation makes it possible to do something.",
+      "example": "The university graduate is excited about new job opportunities.",
+      "audio": {
+        "start": 2494.494,
+        "end": 2508.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0132",
+      "unit": 7,
+      "theme": "work",
+      "word": "organization",
+      "pos": "",
+      "definition": "is a company or group formed for a particular purpose.",
+      "example": "They work for an organization that helps the elderly.",
+      "audio": {
+        "start": 2508.494,
+        "end": 2520.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0133",
+      "unit": 7,
+      "theme": "work",
+      "word": "professional",
+      "pos": "",
+      "definition": "When someone is a professional, they have special training or education to be paid for what they do.",
+      "example": "My dream is to become a professional singer.",
+      "audio": {
+        "start": 2520.494,
+        "end": 2533.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0134",
+      "unit": 7,
+      "theme": "work",
+      "word": "professor",
+      "pos": "",
+      "definition": "is someone who teaches at a college or university.",
+      "example": "The professor teaches chemistry.",
+      "audio": {
+        "start": 2533.494,
+        "end": 2543.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0135",
+      "unit": 7,
+      "theme": "work",
+      "word": "salary",
+      "pos": "",
+      "definition": "is an amount of money that employees receive for doing their job.",
+      "example": "She received a 10% salary increase for her hard work.",
+      "audio": {
+        "start": 2543.494,
+        "end": 2555.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0136",
+      "unit": 7,
+      "theme": "work",
+      "word": "secretary",
+      "pos": "",
+      "definition": "is someone whose job is to handle communication, letters and records for another person in an office.",
+      "example": "The secretary answers the phone and takes a message.",
+      "audio": {
+        "start": 2555.494,
+        "end": 2569.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0137",
+      "unit": 7,
+      "theme": "work",
+      "word": "staff",
+      "pos": "",
+      "definition": "is a group of people who work for an organization or business.",
+      "example": "The staff are having a meeting before they open the restaurant.",
+      "audio": {
+        "start": 2569.494,
+        "end": 2581.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0138",
+      "unit": 7,
+      "theme": "work",
+      "word": "trade",
+      "pos": "",
+      "definition": "To trade is to buy and sell goods or services.",
+      "example": "The ship is used to trade oil between the countries.",
+      "audio": {
+        "start": 2581.494,
+        "end": 2591.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0139",
+      "unit": 7,
+      "theme": "work",
+      "word": "training",
+      "pos": "",
+      "definition": "is a process of learning the skills you need to do a particular job or activity.",
+      "example": "All new employees have to receive a week of training.",
+      "audio": {
+        "start": 2591.494,
+        "end": 2603.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0140",
+      "unit": 7,
+      "theme": "work",
+      "word": "writer",
+      "pos": "",
+      "definition": "is someone who writes books, poems, stories and articles.",
+      "example": "Jonathan wants to become a writer.",
+      "audio": {
+        "start": 2603.494,
+        "end": 2614.494
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0141",
+      "unit": 8,
+      "theme": "work",
+      "word": "advertise",
+      "pos": "",
+      "definition": "is to tell the public about a product or a service in order to sell it.",
+      "example": "He advertises his business on the internet.",
+      "audio": {
+        "start": 2752.841,
+        "end": 2765.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0142",
+      "unit": 8,
+      "theme": "work",
+      "word": "athlete",
+      "pos": "",
+      "definition": "is someone who is trained in sports.",
+      "example": "William is a professional athlete.",
+      "audio": {
+        "start": 2765.841,
+        "end": 2774.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0143",
+      "unit": 8,
+      "theme": "work",
+      "word": "benefit",
+      "pos": "",
+      "definition": "is a good or helpful result or effect.",
+      "example": "One of the benefits of studying at a university is preparing for a career.",
+      "audio": {
+        "start": 2774.841,
+        "end": 2786.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0144",
+      "unit": 8,
+      "theme": "work",
+      "word": "business",
+      "pos": "",
+      "definition": "is a particular company that buys and sells goods and services.",
+      "example": "Janice runs her own clothing business from her home.",
+      "audio": {
+        "start": 2786.841,
+        "end": 2798.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0145",
+      "unit": 8,
+      "theme": "work",
+      "word": "deal",
+      "pos": "",
+      "definition": "A deal is an agreement, especially in business.",
+      "example": "Alan was happy to make a business deal.",
+      "audio": {
+        "start": 2798.841,
+        "end": 2807.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0146",
+      "unit": 8,
+      "theme": "work",
+      "word": "detective",
+      "pos": "",
+      "definition": "is someone whose job is to find information about a crime.",
+      "example": "The detectives are trying to find the criminal.",
+      "audio": {
+        "start": 2807.841,
+        "end": 2818.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0147",
+      "unit": 8,
+      "theme": "work",
+      "word": "director",
+      "pos": "",
+      "definition": "is someone who tells actors and other people in a movie or theater production what to do.",
+      "example": "The director talked to the camera woman before filming.",
+      "audio": {
+        "start": 2818.841,
+        "end": 2831.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0148",
+      "unit": 8,
+      "theme": "work",
+      "word": "duty",
+      "pos": "",
+      "definition": "A duty is a particular job that has been given to you.",
+      "example": "It is a police officer's duty to protect people.",
+      "audio": {
+        "start": 2831.841,
+        "end": 2841.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0149",
+      "unit": 8,
+      "theme": "work",
+      "word": "firefighter",
+      "pos": "",
+      "definition": "is someone who works to put out fires.",
+      "example": "The firefighter fought the wildfire in the forest.",
+      "audio": {
+        "start": 2841.841,
+        "end": 2852.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0150",
+      "unit": 8,
+      "theme": "work",
+      "word": "journalist",
+      "pos": "",
+      "definition": "is someone who writes news stories.",
+      "example": "The journalist stayed up all night to finish her story.",
+      "audio": {
+        "start": 2852.841,
+        "end": 2862.841
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0151",
+      "unit": 8,
+      "theme": "work",
+      "word": "lawyer",
+      "pos": "",
+      "definition": "is someone whose job is to give advice about the law and speak for their client in court.",
+      "example": "The lawyer spoke to the judge after the trial.",
+      "audio": {
+        "start": 2901.382,
+        "end": 2914.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0152",
+      "unit": 8,
+      "theme": "work",
+      "word": "mayor",
+      "pos": "",
+      "definition": "A mayor is someone who is elected to be the leader who governs a town or city.",
+      "example": "The mayor is giving an interview on TV.",
+      "audio": {
+        "start": 2914.382,
+        "end": 2925.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0153",
+      "unit": 8,
+      "theme": "work",
+      "word": "mechanic",
+      "pos": "",
+      "definition": "A mechanic is someone who repairs machines and keeps them running properly.",
+      "example": "The mechanic is looking for the problem in the engine.",
+      "audio": {
+        "start": 2925.382,
+        "end": 2937.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0154",
+      "unit": 8,
+      "theme": "work",
+      "word": "musician",
+      "pos": "",
+      "definition": "is someone who writes, sings or plays music.",
+      "example": "The talented musician is making music in his studio.",
+      "audio": {
+        "start": 2937.382,
+        "end": 2948.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0155",
+      "unit": 8,
+      "theme": "work",
+      "word": "pilot",
+      "pos": "",
+      "definition": "A pilot is someone who flies an airplane or helicopter.",
+      "example": "Kelly is training to become a pilot.",
+      "audio": {
+        "start": 2948.382,
+        "end": 2957.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0156",
+      "unit": 8,
+      "theme": "work",
+      "word": "pirate",
+      "pos": "",
+      "definition": "is someone who attacks and steals from a ship at sea.",
+      "example": "The children are pretending to be pirates.",
+      "audio": {
+        "start": 2957.382,
+        "end": 2967.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0157",
+      "unit": 8,
+      "theme": "work",
+      "word": "reporter",
+      "pos": "",
+      "definition": "is someone who tells people the news by any form of media, such as TV, radio, newspaper or the internet.",
+      "example": "The reporter is interviewing a businessman.",
+      "audio": {
+        "start": 2967.382,
+        "end": 2982.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0158",
+      "unit": 8,
+      "theme": "work",
+      "word": "salesman",
+      "pos": "",
+      "definition": "is a man whose job is to sell things.",
+      "example": "The car salesman is showing the couple the price.",
+      "audio": {
+        "start": 2982.382,
+        "end": 2992.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0159",
+      "unit": 8,
+      "theme": "work",
+      "word": "senior",
+      "pos": "",
+      "definition": "When someone is senior they have a more important job or position than other people.",
+      "example": "The new employee is learning from the senior manager.",
+      "audio": {
+        "start": 2992.382,
+        "end": 3004.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0160",
+      "unit": 8,
+      "theme": "work",
+      "word": "veterinarian",
+      "pos": "",
+      "definition": "is someone whose job is to give medical care to animals.",
+      "example": "He loves animals, so he is a good veterinarian. Music Music Music Music Music Music",
+      "audio": {
+        "start": 3004.382,
+        "end": 3017.382
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0161",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "clearly",
+      "pos": "",
+      "definition": "When something is done clearly, it is easy to hear, see or understand.",
+      "example": "A news reporter needs to speak clearly to the audience.",
+      "audio": {
+        "start": 3149.554,
+        "end": 3161.325
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0162",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "comment",
+      "pos": "",
+      "definition": "is a spoken or written statement that expresses an opinion.",
+      "example": "He is reading comments about the article.",
+      "audio": {
+        "start": 3161.325,
+        "end": 3171.085
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0163",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "context",
+      "pos": "",
+      "definition": "is the group of words that are used to help to explain the meaning.",
+      "example": "He is using the new word in context to help them understand.",
+      "audio": {
+        "start": 3171.085,
+        "end": 3184.245
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0164",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "conversation",
+      "pos": "",
+      "definition": "is a talk between two or more people.",
+      "example": "The two friends are having a conversation about a book.",
+      "audio": {
+        "start": 3184.245,
+        "end": 3194.885
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0165",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "detail",
+      "pos": "",
+      "definition": "is one of many facts or pieces of information.",
+      "example": "They are talking about the details of their group project.",
+      "audio": {
+        "start": 3194.885,
+        "end": 3205.365
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0166",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "diary",
+      "pos": "",
+      "definition": "A diary is a book in which you write your experiences and thoughts each day.",
+      "example": "Melissa writes in her diary every night.",
+      "audio": {
+        "start": 3205.365,
+        "end": 3216.505
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0167",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "document",
+      "pos": "",
+      "definition": "is an official paper that gives information about something.",
+      "example": "They are looking at the bank documents before signing them.",
+      "audio": {
+        "start": 3216.505,
+        "end": 3227.825
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0168",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "explanation",
+      "pos": "",
+      "definition": "is the detail or reason that someone gives to make something clear.",
+      "example": "The doctor is giving an explanation about how to be healthy.",
+      "audio": {
+        "start": 3227.825,
+        "end": 3240.805
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0169",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "internet",
+      "pos": "",
+      "definition": "The internet is a system that connects computers throughout the world.",
+      "example": "The boy is searching for information on the internet.",
+      "audio": {
+        "start": 3240.805,
+        "end": 3251.665
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0170",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "list",
+      "pos": "",
+      "definition": "A list is a series of names, words or numbers.",
+      "example": "She is writing a list of what she needs to prepare for the presentation.",
+      "audio": {
+        "start": 3251.665,
+        "end": 3262.045
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0171",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "meaning",
+      "pos": "",
+      "definition": "A meaning is the idea that is represented by words or phrases.",
+      "example": "Mr. Trent is teaching us the meaning of rhymes",
+      "audio": {
+        "start": 3298.626,
+        "end": 3309.984
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0172",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "news",
+      "pos": "",
+      "definition": "News is new information about something that has happened recently.",
+      "example": "They received very good news",
+      "audio": {
+        "start": 3310.069,
+        "end": 3319.343
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0173",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "note",
+      "pos": "",
+      "definition": "A note is a short piece of writing that is used to help someone remember something.",
+      "example": "My mother always leaves me a note with my lunch",
+      "audio": {
+        "start": 3319.444,
+        "end": 3330.306
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0174",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "notebook",
+      "pos": "",
+      "definition": "A notebook is a book with blank pages that is used for writing notes.",
+      "example": "The woman is writing down information in her notebook",
+      "audio": {
+        "start": 3330.306,
+        "end": 3343.143
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0175",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "problem",
+      "pos": "",
+      "definition": "A problem is something that is difficult to handle.",
+      "example": "Dennis is dealing with a problem at work",
+      "audio": {
+        "start": 3343.229,
+        "end": 3352.958
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0176",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "repeat",
+      "pos": "",
+      "definition": "To repeat is to say something again.",
+      "example": "The girl is repeating after the teacher",
+      "audio": {
+        "start": 3353.059,
+        "end": 3361.642
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0177",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "shout",
+      "pos": "",
+      "definition": "To shout is to say something very loudly.",
+      "example": "He is shouting because he is upset",
+      "audio": {
+        "start": 3361.745,
+        "end": 3370.369
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0178",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "show",
+      "pos": "",
+      "definition": "To show is to let someone look at something.",
+      "example": "The man is showing his smartphone to the salesman",
+      "audio": {
+        "start": 3370.473,
+        "end": 3377.637
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0179",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "speak",
+      "pos": "",
+      "definition": "To speak is to say words in order to express thoughts and opinions.",
+      "example": "Patrick is speaking to the group about his work experience",
+      "audio": {
+        "start": 3377.732,
+        "end": 3390.767
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0180",
+      "unit": 9,
+      "theme": "Communication",
+      "word": "write",
+      "pos": "",
+      "definition": "To write is to form letters or numbers on a surface with a pen or pencil.",
+      "example": "Betty is writing a story in her journal for homework",
+      "audio": {
+        "start": 3390.868,
+        "end": 3400.609
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0181",
+      "unit": 10,
+      "theme": "communication",
+      "word": "bow",
+      "pos": "",
+      "definition": "To bow is to bend forward at the neck or waist as a form of greeting.",
+      "example": "In Asia, it is polite to bow.",
+      "audio": {
+        "start": 3527.392,
+        "end": 3538.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0182",
+      "unit": 10,
+      "theme": "communication",
+      "word": "envelope",
+      "pos": "",
+      "definition": "is a flat paper container for a letter.",
+      "example": "I am putting a letter in an envelope.",
+      "audio": {
+        "start": 3538.392,
+        "end": 3548.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0183",
+      "unit": 10,
+      "theme": "communication",
+      "word": "forget",
+      "pos": "",
+      "definition": "To forget is to be unable to think of or remember something.",
+      "example": "Jake forgot how to say hello in German.",
+      "audio": {
+        "start": 3548.392,
+        "end": 3558.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0184",
+      "unit": 10,
+      "theme": "communication",
+      "word": "fully",
+      "pos": "",
+      "definition": "When something is fully done, it is completely done.",
+      "example": "Rachel wants to become a fully qualified teacher.",
+      "audio": {
+        "start": 3558.392,
+        "end": 3568.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0185",
+      "unit": 10,
+      "theme": "communication",
+      "word": "greet",
+      "pos": "",
+      "definition": "To greet is to meet someone with friendly and polite words or actions.",
+      "example": "They are greeting each other with a hug.",
+      "audio": {
+        "start": 3568.392,
+        "end": 3579.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0186",
+      "unit": 10,
+      "theme": "communication",
+      "word": "handwriting",
+      "pos": "",
+      "definition": "is the way a person's writing looks.",
+      "example": "The child is practicing his handwriting.",
+      "audio": {
+        "start": 3579.392,
+        "end": 3588.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0187",
+      "unit": 10,
+      "theme": "communication",
+      "word": "ink",
+      "pos": "",
+      "definition": "is a colored liquid that is used for writing and drawing.",
+      "example": "I enjoy writing with a pen and ink.",
+      "audio": {
+        "start": 3588.392,
+        "end": 3598.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0188",
+      "unit": 10,
+      "theme": "communication",
+      "word": "invite",
+      "pos": "",
+      "definition": "To invite is to request that someone attend a scheduled event.",
+      "example": "The Hansen family invited us for dinner.",
+      "audio": {
+        "start": 3598.392,
+        "end": 3608.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0189",
+      "unit": 10,
+      "theme": "communication",
+      "word": "joke",
+      "pos": "",
+      "definition": "A joke is something that someone says to make people laugh.",
+      "example": "They are laughing at their friend's funny joke.",
+      "audio": {
+        "start": 3608.392,
+        "end": 3618.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0190",
+      "unit": 10,
+      "theme": "communication",
+      "word": "maybe",
+      "pos": "",
+      "definition": "is used to show something is possible but not certain.",
+      "example": "There were maybe 100 people at the conference. Thank you for watching.",
+      "audio": {
+        "start": 3618.392,
+        "end": 3633.392
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0191",
+      "unit": 10,
+      "theme": "communication",
+      "word": "meeting",
+      "pos": "",
+      "definition": "is a gathering of people for a particular purpose.",
+      "example": "Our team has a meeting every Monday morning.",
+      "audio": {
+        "start": 3665.56,
+        "end": 3675.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0192",
+      "unit": 10,
+      "theme": "communication",
+      "word": "message",
+      "pos": "",
+      "definition": "is a piece of information that is sent or given to someone.",
+      "example": "Eric is excited to receive a message from a friend.",
+      "audio": {
+        "start": 3675.56,
+        "end": 3686.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0193",
+      "unit": 10,
+      "theme": "communication",
+      "word": "postcard",
+      "pos": "",
+      "definition": "is a card often with a photo or picture on one side that can be sent without an envelope.",
+      "example": "The woman is buying a postcard to send to a friend.",
+      "audio": {
+        "start": 3686.56,
+        "end": 3700.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0194",
+      "unit": 10,
+      "theme": "communication",
+      "word": "print",
+      "pos": "",
+      "definition": "To print is to put words or images on paper using ink and a machine.",
+      "example": "I am printing the document.",
+      "audio": {
+        "start": 3700.56,
+        "end": 3711.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0195",
+      "unit": 10,
+      "theme": "communication",
+      "word": "sorry",
+      "pos": "",
+      "definition": "When someone is sorry they feel sorrow or regret.",
+      "example": "Jane is sorry for spilling coffee on a customer.",
+      "audio": {
+        "start": 3711.56,
+        "end": 3721.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0196",
+      "unit": 10,
+      "theme": "communication",
+      "word": "stamp",
+      "pos": "",
+      "definition": "A stamp is a small piece of paper with glue on it that is used to mail a letter.",
+      "example": "She is sticking the stamp onto the envelope.",
+      "audio": {
+        "start": 3721.56,
+        "end": 3733.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0197",
+      "unit": 10,
+      "theme": "communication",
+      "word": "sure",
+      "pos": "",
+      "definition": "When someone is sure they have no doubt about something.",
+      "example": "Make sure you put a period at the end of each sentence you write.",
+      "audio": {
+        "start": 3733.56,
+        "end": 3744.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0198",
+      "unit": 10,
+      "theme": "communication",
+      "word": "talk",
+      "pos": "",
+      "definition": "To talk is to say words in order to express your thoughts, feelings and opinions.",
+      "example": "The teacher is talking to the little boy.",
+      "audio": {
+        "start": 3744.56,
+        "end": 3755.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0199",
+      "unit": 10,
+      "theme": "communication",
+      "word": "tell",
+      "pos": "",
+      "definition": "To tell is to say something to someone.",
+      "example": "Betty is telling a secret to her daughter.",
+      "audio": {
+        "start": 3755.56,
+        "end": 3764.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0200",
+      "unit": 10,
+      "theme": "communication",
+      "word": "welcome",
+      "pos": "",
+      "definition": "To welcome is to greet in a warm and friendly way.",
+      "example": "My friend is welcoming me into her home.",
+      "audio": {
+        "start": 3764.56,
+        "end": 3801.56
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0201",
+      "unit": 11,
+      "theme": "Education",
+      "word": "academy",
+      "pos": "",
+      "definition": "is a school that provides training in subjects or skills.",
+      "example": "Lisa is taking piano lessons at a music academy.",
+      "audio": {
+        "start": 3908.234,
+        "end": 3922.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0202",
+      "unit": 11,
+      "theme": "Education",
+      "word": "campus",
+      "pos": "",
+      "definition": "is the area and buildings around a school, university or college.",
+      "example": "The students enjoy meeting on campus.",
+      "audio": {
+        "start": 3922.234,
+        "end": 3934.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0203",
+      "unit": 11,
+      "theme": "Education",
+      "word": "childhood",
+      "pos": "",
+      "definition": "is the period of time when someone is a child.",
+      "example": "His childhood dream was to become a famous athlete.",
+      "audio": {
+        "start": 3934.234,
+        "end": 3944.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0204",
+      "unit": 11,
+      "theme": "Education",
+      "word": "course",
+      "pos": "",
+      "definition": "is a series of classes about a particular subject in a school.",
+      "example": "They are taking a computer course.",
+      "audio": {
+        "start": 3944.234,
+        "end": 3954.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0205",
+      "unit": 11,
+      "theme": "Education",
+      "word": "crayon",
+      "pos": "",
+      "definition": "is a stick of colored wax that is used for drawing.",
+      "example": "The little girl is drawing with crayons.",
+      "audio": {
+        "start": 3954.234,
+        "end": 3964.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0206",
+      "unit": 11,
+      "theme": "Education",
+      "word": "difficulty",
+      "pos": "",
+      "definition": "is something that is not easy to do or to deal with.",
+      "example": "Chris is having difficulties with his assignment.",
+      "audio": {
+        "start": 3964.234,
+        "end": 3974.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0207",
+      "unit": 11,
+      "theme": "Education",
+      "word": "eraser",
+      "pos": "",
+      "definition": "An eraser is a small piece of rubber that is used to remove something you have written or drawn on paper.",
+      "example": "He is using an eraser to erase his writing.",
+      "audio": {
+        "start": 3974.234,
+        "end": 3988.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0208",
+      "unit": 11,
+      "theme": "Education",
+      "word": "gym",
+      "pos": "",
+      "definition": "A gym is a building or room with equipment for doing exercises.",
+      "example": "The students are playing basketball in the gym.",
+      "audio": {
+        "start": 3988.234,
+        "end": 3998.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0209",
+      "unit": 11,
+      "theme": "Education",
+      "word": "kindergarten",
+      "pos": "",
+      "definition": "is a school or class for very young children.",
+      "example": "Mike is a student in kindergarten.",
+      "audio": {
+        "start": 3998.234,
+        "end": 4008.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0210",
+      "unit": 11,
+      "theme": "Education",
+      "word": "learn",
+      "pos": "",
+      "definition": "To learn is to gain knowledge or skill by studying, practicing and experiencing something.",
+      "example": "Beth is learning French online.",
+      "audio": {
+        "start": 4008.234,
+        "end": 4020.234
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0211",
+      "unit": 11,
+      "theme": "Education",
+      "word": "lecture",
+      "pos": "",
+      "definition": "is a talk given to a group of people to teach them about a subject.",
+      "example": "The students are taking notes during the lecture.",
+      "audio": {
+        "start": 4059.365,
+        "end": 4071.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0212",
+      "unit": 11,
+      "theme": "Education",
+      "word": "marker",
+      "pos": "",
+      "definition": "is a type of pen that makes wide lines.",
+      "example": "The teacher is writing with a marker.",
+      "audio": {
+        "start": 4071.365,
+        "end": 4080.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0213",
+      "unit": 11,
+      "theme": "Education",
+      "word": "purpose",
+      "pos": "",
+      "definition": "is the reason why something is done or used.",
+      "example": "The purpose of studying is to gain knowledge.",
+      "audio": {
+        "start": 4080.365,
+        "end": 4090.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0214",
+      "unit": 11,
+      "theme": "Education",
+      "word": "rank",
+      "pos": "",
+      "definition": "To rank is to place something or someone in a particular position on a list for reasons such as quality, ability or size.",
+      "example": "He is ranked first in the world.",
+      "audio": {
+        "start": 4090.365,
+        "end": 4104.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0215",
+      "unit": 11,
+      "theme": "Education",
+      "word": "student",
+      "pos": "",
+      "definition": "is a person who is learning at a school.",
+      "example": "They are second-year medical students.",
+      "audio": {
+        "start": 4104.365,
+        "end": 4113.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0216",
+      "unit": 11,
+      "theme": "Education",
+      "word": "teach",
+      "pos": "",
+      "definition": "To teach is to show or explain how to do something.",
+      "example": "Kathy is teaching math to her class.",
+      "audio": {
+        "start": 4113.365,
+        "end": 4123.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0217",
+      "unit": 11,
+      "theme": "Education",
+      "word": "understand",
+      "pos": "",
+      "definition": "is to know why or how something happens or works.",
+      "example": "I don't understand how to do this homework.",
+      "audio": {
+        "start": 4123.365,
+        "end": 4134.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0218",
+      "unit": 11,
+      "theme": "Education",
+      "word": "university",
+      "pos": "",
+      "definition": "is a school where students study at a high level to get a degree.",
+      "example": "She wants to go to university to study biology.",
+      "audio": {
+        "start": 4134.365,
+        "end": 4146.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0219",
+      "unit": 11,
+      "theme": "Education",
+      "word": "vocabulary",
+      "pos": "",
+      "definition": "is all the words in a particular language.",
+      "example": "I like to make a list of new vocabulary words every week.",
+      "audio": {
+        "start": 4146.365,
+        "end": 4158.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0220",
+      "unit": 11,
+      "theme": "Education",
+      "word": "whiteboard",
+      "pos": "",
+      "definition": "A whiteboard is a large board that can be written on with special markers.",
+      "example": "The professor is drawing a diagram on the whiteboard.",
+      "audio": {
+        "start": 4158.365,
+        "end": 4172.365
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0221",
+      "unit": 12,
+      "theme": "Education",
+      "word": "blackboard",
+      "pos": "",
+      "definition": "is a smooth, dark surface that is used for writing on with chalk in a classroom.",
+      "example": "A boy is solving math questions on the blackboard.",
+      "audio": {
+        "start": 4304.758,
+        "end": 4316.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0222",
+      "unit": 12,
+      "theme": "Education",
+      "word": "cafeteria",
+      "pos": "",
+      "definition": "is a place where people get food at a counter and carry it to a table to eat.",
+      "example": "Friends are eating lunch together in the cafeteria.",
+      "audio": {
+        "start": 4316.758,
+        "end": 4329.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0223",
+      "unit": 12,
+      "theme": "Education",
+      "word": "chalk",
+      "pos": "",
+      "definition": "is white or colored sticks used for writing and drawing.",
+      "example": "The kindergarten student is drawing with chalk.",
+      "audio": {
+        "start": 4329.758,
+        "end": 4339.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0224",
+      "unit": 12,
+      "theme": "Education",
+      "word": "check",
+      "pos": "",
+      "definition": "To check is to make sure something is correct.",
+      "example": "The teacher is checking Tom's notebook.",
+      "audio": {
+        "start": 4339.758,
+        "end": 4348.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0225",
+      "unit": 12,
+      "theme": "Education",
+      "word": "classmate",
+      "pos": "",
+      "definition": "is a member of the same class.",
+      "example": "My classmates are helping me finish my workbook questions.",
+      "audio": {
+        "start": 4348.758,
+        "end": 4357.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0226",
+      "unit": 12,
+      "theme": "Education",
+      "word": "club",
+      "pos": "",
+      "definition": "A club is a group of people who meet to participate in an activity.",
+      "example": "The boys are part of an after-school soccer club.",
+      "audio": {
+        "start": 4357.758,
+        "end": 4368.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0227",
+      "unit": 12,
+      "theme": "Education",
+      "word": "dictionary",
+      "pos": "",
+      "definition": "is a book that contains a list of words in alphabetical order with their meanings.",
+      "example": "Ron is looking up words in a dictionary.",
+      "audio": {
+        "start": 4368.758,
+        "end": 4380.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0228",
+      "unit": 12,
+      "theme": "Education",
+      "word": "homework",
+      "pos": "",
+      "definition": "is work that a student is given to do at home.",
+      "example": "Kelly's father is helping her with her English homework.",
+      "audio": {
+        "start": 4380.758,
+        "end": 4391.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0229",
+      "unit": 12,
+      "theme": "Education",
+      "word": "junior",
+      "pos": "",
+      "definition": "When someone is junior, they are in a younger group.",
+      "example": "They are enjoying Junior Science Club.",
+      "audio": {
+        "start": 4391.758,
+        "end": 4400.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0230",
+      "unit": 12,
+      "theme": "Education",
+      "word": "line",
+      "pos": "",
+      "definition": "A line is a long narrow mark on a surface.",
+      "example": "She is drawing a line with a ruler.",
+      "audio": {
+        "start": 4400.758,
+        "end": 4410.758
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0231",
+      "unit": 12,
+      "theme": "Education",
+      "word": "mistake",
+      "pos": "",
+      "definition": "is something that is not correct.",
+      "example": "Mr. Miller is fixing the student's mistake.",
+      "audio": {
+        "start": 4447.722,
+        "end": 4458.802
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0232",
+      "unit": 12,
+      "theme": "Education",
+      "word": "pe",
+      "pos": "",
+      "definition": "PE, physical education, is a sports and exercise class taught as a subject at school.",
+      "example": "We are playing basketball in PE.",
+      "audio": {
+        "start": 4458.802,
+        "end": 4471.322
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0233",
+      "unit": 12,
+      "theme": "Education",
+      "word": "practice",
+      "pos": "",
+      "definition": "is to do something again and again in order to become better at it.",
+      "example": "The students are practicing a song together.",
+      "audio": {
+        "start": 4471.322,
+        "end": 4482.802
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0234",
+      "unit": 12,
+      "theme": "Education",
+      "word": "principal",
+      "pos": "",
+      "definition": "is the person in charge of a school.",
+      "example": "The principal is meeting with the new student and her mother.",
+      "audio": {
+        "start": 4482.802,
+        "end": 4492.402
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0235",
+      "unit": 12,
+      "theme": "Education",
+      "word": "quiz",
+      "pos": "",
+      "definition": "A quiz is a short test.",
+      "example": "They are taking a biology quiz.",
+      "audio": {
+        "start": 4492.402,
+        "end": 4500.162
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0236",
+      "unit": 12,
+      "theme": "Education",
+      "word": "remember",
+      "pos": "",
+      "definition": "is to have or keep an image or idea in your mind.",
+      "example": "She is trying to remember what she'd studied today.",
+      "audio": {
+        "start": 4500.162,
+        "end": 4511.042
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0237",
+      "unit": 12,
+      "theme": "Education",
+      "word": "scissors",
+      "pos": "",
+      "definition": "are a tool used for cutting items such as paper and cloth.",
+      "example": "The girl is cutting a piece of paper with scissors.",
+      "audio": {
+        "start": 4511.042,
+        "end": 4522.562
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0238",
+      "unit": 12,
+      "theme": "Education",
+      "word": "study",
+      "pos": "",
+      "definition": "To study is to read, memorize facts, attend school, and do work in order to learn about a subject.",
+      "example": "Alice is studying her notes in the library after class.",
+      "audio": {
+        "start": 4522.562,
+        "end": 4536.442
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0239",
+      "unit": 12,
+      "theme": "Education",
+      "word": "tape",
+      "pos": "",
+      "definition": "A tape is a long, narrow piece of sticky material used to stick things together.",
+      "example": "I'm using tape to pack my box of books.",
+      "audio": {
+        "start": 4536.442,
+        "end": 4548.402
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0240",
+      "unit": 12,
+      "theme": "Education",
+      "word": "textbook",
+      "pos": "",
+      "definition": "is a book about a particular subject written for students.",
+      "example": "John is reading his textbook while eating lunch.",
+      "audio": {
+        "start": 4548.402,
+        "end": 4557.922
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0241",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "ashamed",
+      "pos": "",
+      "definition": "When someone is ashamed, they feel shame or guilt.",
+      "example": "Paul is ashamed because he failed his test.",
+      "audio": {
+        "start": 4695.706,
+        "end": 4705.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0242",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "astonished",
+      "pos": "",
+      "definition": "someone is to cause a feeling of great wonder or surprise.",
+      "example": "The results of the contest astonished them.",
+      "audio": {
+        "start": 4705.706,
+        "end": 4717.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0243",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "careless",
+      "pos": "",
+      "definition": "When someone is careless, they are not paying enough attention to what they are doing.",
+      "example": "I was careless and spilled my drink on the floor.",
+      "audio": {
+        "start": 4717.706,
+        "end": 4728.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0244",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "clever",
+      "pos": "",
+      "definition": "When someone is clever, they are intelligent and able to learn things quickly.",
+      "example": "The clever child likes to spend time in the library.",
+      "audio": {
+        "start": 4728.706,
+        "end": 4740.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0245",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "congratulations",
+      "pos": "",
+      "definition": "is a message meaning you are happy for someone.",
+      "example": "We said congratulations to each other as we hugged.",
+      "audio": {
+        "start": 4740.706,
+        "end": 4751.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0246",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "creative",
+      "pos": "",
+      "definition": "When someone is creative, they can make new things or think of new ideas.",
+      "example": "The creative group of people is designing a new product.",
+      "audio": {
+        "start": 4751.706,
+        "end": 4763.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0247",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "emotional",
+      "pos": "",
+      "definition": "When someone is emotional, they are easily upset or excited.",
+      "example": "The sad movie is making them very emotional.",
+      "audio": {
+        "start": 4763.706,
+        "end": 4774.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0248",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "fool",
+      "pos": "",
+      "definition": "A fool is a stupid or silly person.",
+      "example": "Fred felt like a fool because he couldn't get up.",
+      "audio": {
+        "start": 4774.706,
+        "end": 4783.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0249",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "happiness",
+      "pos": "",
+      "definition": "is the state of being happy.",
+      "example": "The couple found happiness together.",
+      "audio": {
+        "start": 4783.706,
+        "end": 4792.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0250",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "helpful",
+      "pos": "",
+      "definition": "When someone is helpful, they are willing to help or are useful.",
+      "example": "A helpful man at the tourist office gave me some tips on places to visit.",
+      "audio": {
+        "start": 4792.706,
+        "end": 4804.706
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0251",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "lazy",
+      "pos": "",
+      "definition": "When someone is lazy, they do not work hard or they are inactive.",
+      "example": "Peter likes to be lazy on the weekends.",
+      "audio": {
+        "start": 4843.69,
+        "end": 4854.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0252",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "lovely",
+      "pos": "",
+      "definition": "When something is lovely, it is pleasant, enjoyable or beautiful.",
+      "example": "The children are having a lovely time with their grandmother.",
+      "audio": {
+        "start": 4854.69,
+        "end": 4865.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0253",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "pleased",
+      "pos": "",
+      "definition": "When someone is pleased, they are happy or satisfied.",
+      "example": "The student is very pleased with his grades.",
+      "audio": {
+        "start": 4865.69,
+        "end": 4875.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0254",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "powerful",
+      "pos": "",
+      "definition": "When someone is powerful, they are able to control and influence people.",
+      "example": "The mayor of our city is a powerful man.",
+      "audio": {
+        "start": 4875.69,
+        "end": 4886.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0255",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "scary",
+      "pos": "",
+      "definition": "When something is scary, it causes fear.",
+      "example": "They are reading scary stories in the dark.",
+      "audio": {
+        "start": 4886.69,
+        "end": 4896.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0256",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "serious",
+      "pos": "",
+      "definition": "When someone is serious, they are not joking or intending to be funny.",
+      "example": "My parents are having a serious conversation.",
+      "audio": {
+        "start": 4896.69,
+        "end": 4907.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0257",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "silly",
+      "pos": "",
+      "definition": "When someone is silly, they are not being logical or showing thought.",
+      "example": "My brother made a silly mistake and left his keys in the car.",
+      "audio": {
+        "start": 4907.69,
+        "end": 4919.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0258",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "stupid",
+      "pos": "",
+      "definition": "When someone is stupid, they are not intelligent.",
+      "example": "Ken is known to do stupid things sometimes.",
+      "audio": {
+        "start": 4919.69,
+        "end": 4929.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0259",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "surprised",
+      "pos": "",
+      "definition": "When someone is surprised, they did not expect something to happen.",
+      "example": "Their boss surprised them with good news.",
+      "audio": {
+        "start": 4929.69,
+        "end": 4939.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0260",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "talent",
+      "pos": "",
+      "definition": "is a special ability that allows someone to do something well.",
+      "example": "Jenny's talent surprised her mother.",
+      "audio": {
+        "start": 4939.69,
+        "end": 4950.69
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0261",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "attitude",
+      "pos": "",
+      "definition": "is the way you think and feel about someone or something.",
+      "example": "The teacher is unhappy with Stacey's bad attitude.",
+      "audio": {
+        "start": 5080.323,
+        "end": 5091.563
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0262",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "attract",
+      "pos": "",
+      "definition": "is to cause someone to like or be interested in something.",
+      "example": "Tourists are attracted by the country's beautiful beaches.",
+      "audio": {
+        "start": 5091.563,
+        "end": 5102.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0263",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "background",
+      "pos": "",
+      "definition": "A person's background is their education, family, and experiences.",
+      "example": "The students come from different cultural backgrounds.",
+      "audio": {
+        "start": 5103.843,
+        "end": 5108.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0264",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "boring",
+      "pos": "",
+      "definition": "When something is boring, it is dull and uninteresting.",
+      "example": "The movie is very boring.",
+      "audio": {
+        "start": 5115.843,
+        "end": 5119.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0265",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "bother",
+      "pos": "",
+      "definition": "To bother someone is to cause someone to feel troubled, worried, or concerned.",
+      "example": "Please don't bother me with your questions.",
+      "audio": {
+        "start": 5124.843,
+        "end": 5129.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0266",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "calm",
+      "pos": "",
+      "definition": "When someone is calm, they are peaceful and quiet without any worries.",
+      "example": "The woman feels calm on top of the mountain.",
+      "audio": {
+        "start": 5133.843,
+        "end": 5145.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0267",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "careful",
+      "pos": "",
+      "definition": "When someone is careful, they are paying attention to what they are doing.",
+      "example": "It is important to be careful while you drive.",
+      "audio": {
+        "start": 5145.843,
+        "end": 5156.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0268",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "cheerful",
+      "pos": "",
+      "definition": "When someone is cheerful, they are happy and positive.",
+      "example": "Curtis's grandfather is always cheerful.",
+      "audio": {
+        "start": 5156.843,
+        "end": 5166.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0269",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "enjoyable",
+      "pos": "",
+      "definition": "When something is enjoyable, it makes you feel happy.",
+      "example": "Family dinners are an enjoyable time.",
+      "audio": {
+        "start": 5166.843,
+        "end": 5176.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0270",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "excitement",
+      "pos": "",
+      "definition": "is a feeling of eagerness, enthusiasm and interest.",
+      "example": "There is a lot of excitement at the game.",
+      "audio": {
+        "start": 5176.843,
+        "end": 5187.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0271",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "feeling",
+      "pos": "",
+      "definition": "is an emotional state or reaction.",
+      "example": "The feeling of sadness is too much for Andy.",
+      "audio": {
+        "start": 5225.714,
+        "end": 5235.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0272",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "gentle",
+      "pos": "",
+      "definition": "When someone is gentle, they are kind and careful not to upset or hurt anyone.",
+      "example": "She is being gentle with the dog.",
+      "audio": {
+        "start": 5235.714,
+        "end": 5247.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0273",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "happily",
+      "pos": "",
+      "definition": "When something is done happily, it is done in a happy way.",
+      "example": "The woman is happily baking in her kitchen.",
+      "audio": {
+        "start": 5247.714,
+        "end": 5257.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0274",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "interested",
+      "pos": "",
+      "definition": "When someone is interested, they want to pay attention to something.",
+      "example": "They are interested in learning yoga.",
+      "audio": {
+        "start": 5257.714,
+        "end": 5267.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0275",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "lucky",
+      "pos": "",
+      "definition": "When someone is lucky, good things happen to them by chance.",
+      "example": "The lucky winner received a cash prize.",
+      "audio": {
+        "start": 5267.714,
+        "end": 5278.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0276",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "noisy",
+      "pos": "",
+      "definition": "When something is noisy, it makes a lot of noise or it is an unpleasant noise.",
+      "example": "I can't hear you because it is too noisy.",
+      "audio": {
+        "start": 5278.714,
+        "end": 5290.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0277",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "peaceful",
+      "pos": "",
+      "definition": "When something is peaceful, it is quiet and calm.",
+      "example": "I go to a peaceful park when I feel nervous.",
+      "audio": {
+        "start": 5290.714,
+        "end": 5300.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0278",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "realize",
+      "pos": "",
+      "definition": "is to understand or become aware of something.",
+      "example": "Sally only realized her mistake the next day.",
+      "audio": {
+        "start": 5300.714,
+        "end": 5312.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0279",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "scared",
+      "pos": "",
+      "definition": "When someone is scared, they are afraid, nervous or frightened.",
+      "example": "Lawrence is scared of the dark.",
+      "audio": {
+        "start": 5312.714,
+        "end": 5322.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0280",
+      "unit": 14,
+      "theme": "Emotions",
+      "word": "wish",
+      "pos": "",
+      "definition": "To wish is to want something to be true or to happen.",
+      "example": "I wish that I could go on a trip.",
+      "audio": {
+        "start": 5322.714,
+        "end": 5331.714
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0281",
+      "unit": 15,
+      "theme": "life",
+      "word": "average",
+      "pos": "",
+      "definition": "is a standard or level that is considered to be usual.",
+      "example": "The average age to get married in North America is 30.",
+      "audio": {
+        "start": 5459.995,
+        "end": 5471.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0282",
+      "unit": 15,
+      "theme": "life",
+      "word": "beautiful",
+      "pos": "",
+      "definition": "When something is beautiful, it is very attractive or pleasant.",
+      "example": "Teresa is trying on a beautiful red dress.",
+      "audio": {
+        "start": 5471.995,
+        "end": 5482.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0283",
+      "unit": 15,
+      "theme": "life",
+      "word": "bride",
+      "pos": "",
+      "definition": "A bride is a woman who is getting married.",
+      "example": "The bride is getting ready for her big day.",
+      "audio": {
+        "start": 5482.995,
+        "end": 5491.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0284",
+      "unit": 15,
+      "theme": "life",
+      "word": "brother",
+      "pos": "",
+      "definition": "is a boy or man who has the same parents as you.",
+      "example": "The brothers enjoy playing with each other.",
+      "audio": {
+        "start": 5491.995,
+        "end": 5501.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0285",
+      "unit": 15,
+      "theme": "life",
+      "word": "clap",
+      "pos": "",
+      "definition": "To clap is to hit your hands together several times to show appreciation or enjoyment.",
+      "example": "Clapped after the wedding ceremony.",
+      "audio": {
+        "start": 5501.995,
+        "end": 5513.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0286",
+      "unit": 15,
+      "theme": "life",
+      "word": "couple",
+      "pos": "",
+      "definition": "is two people who are in a marriage or romantic relationship.",
+      "example": "The couple is fighting about not spending enough time together.",
+      "audio": {
+        "start": 5513.995,
+        "end": 5525.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0287",
+      "unit": 15,
+      "theme": "life",
+      "word": "cousin",
+      "pos": "",
+      "definition": "is a child of your aunt or uncle.",
+      "example": "My cousins and I are very close.",
+      "audio": {
+        "start": 5525.995,
+        "end": 5534.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0288",
+      "unit": 15,
+      "theme": "life",
+      "word": "elegant",
+      "pos": "",
+      "definition": "When something or someone is elegant, it is stylish and attractive.",
+      "example": "My aunt is a very elegant woman.",
+      "audio": {
+        "start": 5534.995,
+        "end": 5545.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0289",
+      "unit": 15,
+      "theme": "life",
+      "word": "engagement",
+      "pos": "",
+      "definition": "is an agreement to be married.",
+      "example": "Jeremy is surprising her with an engagement ring.",
+      "audio": {
+        "start": 5545.995,
+        "end": 5555.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0290",
+      "unit": 15,
+      "theme": "life",
+      "word": "forever",
+      "pos": "",
+      "definition": "When something will happen or continue forever, it will continue for an endless amount of time.",
+      "example": "Some people want to live forever, but it is impossible to do.",
+      "audio": {
+        "start": 5555.995,
+        "end": 5569.995
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0291",
+      "unit": 15,
+      "theme": "life",
+      "word": "girlfriend",
+      "pos": "",
+      "definition": "is a woman with whom someone is in a romantic relationship.",
+      "example": "He is asking his girlfriend to be his wife.",
+      "audio": {
+        "start": 5607.321,
+        "end": 5619.521
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0292",
+      "unit": 15,
+      "theme": "life",
+      "word": "gown",
+      "pos": "",
+      "definition": "A gown is a long, formal dress that a woman wears for a special event.",
+      "example": "Nancy designs wedding gowns.",
+      "audio": {
+        "start": 5619.521,
+        "end": 5626.561
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0293",
+      "unit": 15,
+      "theme": "life",
+      "word": "kiss",
+      "pos": "",
+      "definition": "To kiss is to touch the lips or face of another person with your lips, as a greeting or to show love.",
+      "example": "She is kissing her son goodnight.",
+      "audio": {
+        "start": 5626.561,
+        "end": 5644.081
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0294",
+      "unit": 15,
+      "theme": "life",
+      "word": "marry",
+      "pos": "",
+      "definition": "To marry is to legally become a husband or wife of someone.",
+      "example": "Pam married her best friend.",
+      "audio": {
+        "start": 5644.081,
+        "end": 5651.721
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0295",
+      "unit": 15,
+      "theme": "life",
+      "word": "merry",
+      "pos": "",
+      "definition": "When something is Merry, it is cheerful and lively.",
+      "example": "I heard their Merry laughter.",
+      "audio": {
+        "start": 5651.721,
+        "end": 5660.721
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0296",
+      "unit": 15,
+      "theme": "life",
+      "word": "nephew",
+      "pos": "",
+      "definition": "is the son of your brother or sister.",
+      "example": "The woman is taking her nephews on a trip.",
+      "audio": {
+        "start": 5660.721,
+        "end": 5670.201
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0297",
+      "unit": 15,
+      "theme": "life",
+      "word": "party",
+      "pos": "",
+      "definition": "A party is a social event where people enjoy themselves.",
+      "example": "I want to have a party outside for my wedding.",
+      "audio": {
+        "start": 5670.201,
+        "end": 5680.361
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0298",
+      "unit": 15,
+      "theme": "life",
+      "word": "sister",
+      "pos": "",
+      "definition": "is a girl or woman who has the same parents as you.",
+      "example": "Luke loves his little sister.",
+      "audio": {
+        "start": 5680.361,
+        "end": 5690.361
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0299",
+      "unit": 15,
+      "theme": "life",
+      "word": "stepbrother",
+      "pos": "",
+      "definition": "is the son of your stepmother or stepfather.",
+      "example": "Annie is teaching her stepbrother how to use a smartphone.",
+      "audio": {
+        "start": 5690.361,
+        "end": 5701.841
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0300",
+      "unit": 15,
+      "theme": "life",
+      "word": "white",
+      "pos": "",
+      "definition": "When something is white, it has the color of fresh snow or milk.",
+      "example": "Nick is wearing a clean white shirt.",
+      "audio": {
+        "start": 5701.841,
+        "end": 5711.521
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0301",
+      "unit": 16,
+      "theme": "life",
+      "word": "aged",
+      "pos": "",
+      "definition": "When someone is aged, they are very old.",
+      "example": "The aged man is using a cane to walk.",
+      "audio": {
+        "start": 5851.63,
+        "end": 5861.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0302",
+      "unit": 16,
+      "theme": "life",
+      "word": "anniversary",
+      "pos": "",
+      "definition": "is a day on which an important event happened in a previous year.",
+      "example": "They are celebrating their 50th wedding anniversary.",
+      "audio": {
+        "start": 5861.63,
+        "end": 5873.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0303",
+      "unit": 16,
+      "theme": "life",
+      "word": "annual",
+      "pos": "",
+      "definition": "When something is annual, it happens once a year.",
+      "example": "The international company has an annual meeting every February.",
+      "audio": {
+        "start": 5873.63,
+        "end": 5884.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0304",
+      "unit": 16,
+      "theme": "life",
+      "word": "companion",
+      "pos": "",
+      "definition": "is someone with whom you spend a lot of time or go somewhere.",
+      "example": "The women have been close companions since childhood.",
+      "audio": {
+        "start": 5884.63,
+        "end": 5895.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0305",
+      "unit": 16,
+      "theme": "life",
+      "word": "divorce",
+      "pos": "",
+      "definition": "is the ending of a marriage by a legal process.",
+      "example": "The child is sad because his parents are getting a divorce.",
+      "audio": {
+        "start": 5895.63,
+        "end": 5906.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0306",
+      "unit": 16,
+      "theme": "life",
+      "word": "extraordinary",
+      "pos": "",
+      "definition": "When something is extraordinary, it is very special, unusual or strange.",
+      "example": "Jill is telling us about her extraordinary trip.",
+      "audio": {
+        "start": 5906.63,
+        "end": 5918.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0307",
+      "unit": 16,
+      "theme": "life",
+      "word": "father-in-law",
+      "pos": "",
+      "definition": "is the father of your husband or wife.",
+      "example": "Glenn is sharing some good news with his father-in-law.",
+      "audio": {
+        "start": 5918.63,
+        "end": 5928.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0308",
+      "unit": 16,
+      "theme": "life",
+      "word": "gender",
+      "pos": "",
+      "definition": "is the state of being male or female.",
+      "example": "They are finding out the gender of their baby.",
+      "audio": {
+        "start": 5928.63,
+        "end": 5937.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0309",
+      "unit": 16,
+      "theme": "life",
+      "word": "grandparent",
+      "pos": "",
+      "definition": "is a parent of your mother or father.",
+      "example": "Lily is spending time with her grandparents.",
+      "audio": {
+        "start": 5937.63,
+        "end": 5947.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0310",
+      "unit": 16,
+      "theme": "life",
+      "word": "hug",
+      "pos": "",
+      "definition": "To hug is to put your arms around someone to show love or friendship.",
+      "example": "The friends are hugging each other warmly.",
+      "audio": {
+        "start": 5947.63,
+        "end": 5958.63
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0311",
+      "unit": 16,
+      "theme": "life",
+      "word": "marriage",
+      "pos": "",
+      "definition": "is a long-term relationship between a husband and a wife.",
+      "example": "They have a happy marriage.",
+      "audio": {
+        "start": 5995.939,
+        "end": 6005.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0312",
+      "unit": 16,
+      "theme": "life",
+      "word": "newborn",
+      "pos": "",
+      "definition": "When someone is a newborn, they are recently born.",
+      "example": "The father is holding his newborn son,",
+      "audio": {
+        "start": 6005.939,
+        "end": 6015.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0313",
+      "unit": 16,
+      "theme": "life",
+      "word": "niece",
+      "pos": "",
+      "definition": "A niece is the daughter of your brother or sister.",
+      "example": "My niece and I are laughing together.",
+      "audio": {
+        "start": 6015.939,
+        "end": 6024.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0314",
+      "unit": 16,
+      "theme": "life",
+      "word": "pure",
+      "pos": "",
+      "definition": "When something is pure, it is not mixed with anything else.",
+      "example": "My husband gave me a pure gold ring.",
+      "audio": {
+        "start": 6024.939,
+        "end": 6034.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0315",
+      "unit": 16,
+      "theme": "life",
+      "word": "refuse",
+      "pos": "",
+      "definition": "To refuse is to say that you will not accept something.",
+      "example": "My daughter refuses to eat any vegetables during family dinner.",
+      "audio": {
+        "start": 6034.939,
+        "end": 6045.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0316",
+      "unit": 16,
+      "theme": "life",
+      "word": "reveal",
+      "pos": "",
+      "definition": "To reveal is to make something known.",
+      "example": "The woman is revealing a secret to her friend.",
+      "audio": {
+        "start": 6045.939,
+        "end": 6054.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0317",
+      "unit": 16,
+      "theme": "life",
+      "word": "seek",
+      "pos": "",
+      "definition": "To seek is to search for or try to find something.",
+      "example": "Justin is seeking a new job.",
+      "audio": {
+        "start": 6054.939,
+        "end": 6063.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0318",
+      "unit": 16,
+      "theme": "life",
+      "word": "spouse",
+      "pos": "",
+      "definition": "is a husband or a wife.",
+      "example": "I went on a trip with my friends and their spouses.",
+      "audio": {
+        "start": 6063.939,
+        "end": 6072.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0319",
+      "unit": 16,
+      "theme": "life",
+      "word": "twin",
+      "pos": "",
+      "definition": "A twin is one of two babies that are born at the same time to the same mother.",
+      "example": "Erica and Kate are twin sisters.",
+      "audio": {
+        "start": 6072.939,
+        "end": 6083.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0320",
+      "unit": 16,
+      "theme": "life",
+      "word": "widow",
+      "pos": "",
+      "definition": "A widow is a woman whose husband has died and who has not married again.",
+      "example": "Leah lost her husband and is now a widow.",
+      "audio": {
+        "start": 6083.939,
+        "end": 6094.939
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    }
+  ]
 }

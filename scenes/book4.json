@@ -1,0 +1,2707 @@
+{
+  "book": 4,
+  "title": "2000 Core English Words 4",
+  "width": 1280,
+  "height": 720,
+  "scenes": [
+    {
+      "id": "coast",
+      "title": "海岸风光",
+      "units": [
+        1
+      ],
+      "image": "scenes/book4/coast.jpg",
+      "words": [
+        "bay",
+        "cliff",
+        "coast",
+        "coral",
+        "shore",
+        "wave",
+        "scenery"
+      ],
+      "boxes": {
+        "bay": [
+          398,
+          214,
+          1012,
+          512
+        ],
+        "cliff": [
+          0,
+          138,
+          428,
+          556
+        ],
+        "coast": [
+          0,
+          82,
+          924,
+          336
+        ],
+        "coral": [
+          488,
+          468,
+          1278,
+          718
+        ],
+        "shore": [
+          332,
+          268,
+          712,
+          408
+        ],
+        "wave": [
+          636,
+          248,
+          1278,
+          450
+        ],
+        "scenery": [
+          552,
+          128,
+          1278,
+          252
+        ]
+      }
+    },
+    {
+      "id": "land",
+      "title": "陆地自然",
+      "units": [
+        1
+      ],
+      "image": "scenes/book4/land.jpg",
+      "words": [
+        "bloom",
+        "district",
+        "fossil",
+        "pollution",
+        "pond",
+        "region",
+        "soil",
+        "stream"
+      ],
+      "boxes": {
+        "bloom": [
+          0,
+          196,
+          292,
+          718
+        ],
+        "district": [
+          142,
+          158,
+          648,
+          274
+        ],
+        "fossil": [
+          488,
+          284,
+          830,
+          480
+        ],
+        "pollution": [
+          248,
+          12,
+          512,
+          214
+        ],
+        "pond": [
+          548,
+          498,
+          910,
+          680
+        ],
+        "region": [
+          652,
+          86,
+          1248,
+          198
+        ],
+        "soil": [
+          856,
+          168,
+          1278,
+          492
+        ],
+        "stream": [
+          276,
+          196,
+          512,
+          718
+        ]
+      }
+    },
+    {
+      "id": "change",
+      "title": "自然变化",
+      "units": [
+        2
+      ],
+      "image": "scenes/book4/change.jpg",
+      "words": [
+        "adapt",
+        "continent",
+        "flame",
+        "flood",
+        "flow",
+        "freeze",
+        "frozen"
+      ],
+      "boxes": {
+        "adapt": [
+          62,
+          46,
+          422,
+          312
+        ],
+        "continent": [
+          500,
+          6,
+          1198,
+          308
+        ],
+        "flame": [
+          98,
+          392,
+          282,
+          608
+        ],
+        "flood": [
+          222,
+          308,
+          716,
+          532
+        ],
+        "flow": [
+          708,
+          318,
+          1028,
+          508
+        ],
+        "freeze": [
+          408,
+          508,
+          812,
+          718
+        ],
+        "frozen": [
+          828,
+          488,
+          1268,
+          718
+        ]
+      }
+    },
+    {
+      "id": "air",
+      "title": "气候与水下",
+      "units": [
+        2
+      ],
+      "image": "scenes/book4/air.jpg",
+      "words": [
+        "humid",
+        "impact",
+        "landscape",
+        "oxygen",
+        "underwater"
+      ],
+      "boxes": {
+        "humid": [
+          0,
+          0,
+          408,
+          348
+        ],
+        "impact": [
+          88,
+          348,
+          572,
+          652
+        ],
+        "landscape": [
+          328,
+          72,
+          968,
+          408
+        ],
+        "oxygen": [
+          896,
+          16,
+          1266,
+          354
+        ],
+        "underwater": [
+          688,
+          418,
+          1278,
+          718
+        ]
+      }
+    },
+    {
+      "id": "road",
+      "title": "路上出行",
+      "units": [
+        3
+      ],
+      "image": "scenes/book4/road.jpg",
+      "words": [
+        "border",
+        "brake",
+        "crash",
+        "cycle",
+        "entry",
+        "lane",
+        "rail",
+        "route"
+      ],
+      "boxes": {
+        "border": [
+          48,
+          4,
+          572,
+          236
+        ],
+        "brake": [
+          668,
+          4,
+          1256,
+          238
+        ],
+        "crash": [
+          68,
+          248,
+          538,
+          408
+        ],
+        "cycle": [
+          768,
+          232,
+          978,
+          448
+        ],
+        "entry": [
+          22,
+          418,
+          348,
+          708
+        ],
+        "lane": [
+          872,
+          304,
+          1256,
+          460
+        ],
+        "rail": [
+          336,
+          476,
+          852,
+          712
+        ],
+        "route": [
+          844,
+          488,
+          1234,
+          718
+        ]
+      }
+    },
+    {
+      "id": "trip",
+      "title": "度假旅行",
+      "units": [
+        3
+      ],
+      "image": "scenes/book4/trip.jpg",
+      "words": [
+        "convenient",
+        "crew",
+        "eastern",
+        "expedition",
+        "reserve",
+        "resort",
+        "transportation"
+      ],
+      "boxes": {
+        "convenient": [
+          708,
+          248,
+          1236,
+          432
+        ],
+        "crew": [
+          908,
+          96,
+          1188,
+          248
+        ],
+        "eastern": [
+          8,
+          8,
+          400,
+          220
+        ],
+        "expedition": [
+          372,
+          428,
+          708,
+          716
+        ],
+        "reserve": [
+          748,
+          408,
+          1192,
+          718
+        ],
+        "resort": [
+          392,
+          36,
+          708,
+          288
+        ],
+        "transportation": [
+          8,
+          412,
+          428,
+          712
+        ]
+      }
+    },
+    {
+      "id": "sea",
+      "title": "海边假期",
+      "units": [
+        3,
+        4
+      ],
+      "image": "scenes/book4/sea.jpg",
+      "words": [
+        "sailor",
+        "souvenir",
+        "tropical",
+        "wander",
+        "cruise",
+        "destination",
+        "baggage"
+      ],
+      "boxes": {
+        "sailor": [
+          78,
+          158,
+          368,
+          508
+        ],
+        "souvenir": [
+          8,
+          446,
+          498,
+          716
+        ],
+        "tropical": [
+          780,
+          0,
+          1278,
+          380
+        ],
+        "wander": [
+          838,
+          218,
+          1062,
+          648
+        ],
+        "cruise": [
+          392,
+          196,
+          712,
+          312
+        ],
+        "destination": [
+          732,
+          252,
+          902,
+          404
+        ],
+        "baggage": [
+          998,
+          376,
+          1278,
+          718
+        ]
+      }
+    },
+    {
+      "id": "airtravel",
+      "title": "飞行与路程",
+      "units": [
+        4
+      ],
+      "image": "scenes/book4/airtravel.jpg",
+      "words": [
+        "abroad",
+        "ahead",
+        "aircraft",
+        "campsite",
+        "jet",
+        "launch",
+        "rush",
+        "steer",
+        "tunnel",
+        "via"
+      ],
+      "boxes": {
+        "abroad": [
+          78,
+          48,
+          230,
+          322
+        ],
+        "ahead": [
+          618,
+          176,
+          772,
+          292
+        ],
+        "aircraft": [
+          212,
+          18,
+          818,
+          164
+        ],
+        "campsite": [
+          848,
+          68,
+          1232,
+          268
+        ],
+        "jet": [
+          28,
+          308,
+          376,
+          448
+        ],
+        "launch": [
+          518,
+          232,
+          762,
+          542
+        ],
+        "rush": [
+          812,
+          292,
+          978,
+          528
+        ],
+        "steer": [
+          2,
+          428,
+          384,
+          718
+        ],
+        "tunnel": [
+          432,
+          516,
+          754,
+          718
+        ],
+        "via": [
+          918,
+          512,
+          1196,
+          716
+        ]
+      }
+    },
+    {
+      "id": "work",
+      "title": "工作角色",
+      "units": [
+        5
+      ],
+      "image": "scenes/book4/work.jpg",
+      "words": [
+        "client",
+        "manufacture",
+        "minister",
+        "priest",
+        "retire",
+        "specialist"
+      ],
+      "boxes": {
+        "client": [
+          12,
+          76,
+          224,
+          376
+        ],
+        "manufacture": [
+          238,
+          8,
+          864,
+          346
+        ],
+        "minister": [
+          872,
+          32,
+          1268,
+          356
+        ],
+        "priest": [
+          18,
+          392,
+          318,
+          718
+        ],
+        "retire": [
+          444,
+          398,
+          856,
+          716
+        ],
+        "specialist": [
+          868,
+          348,
+          1268,
+          716
+        ]
+      }
+    },
+    {
+      "id": "work2",
+      "title": "职业与合约",
+      "units": [
+        6
+      ],
+      "image": "scenes/book4/work2.jpg",
+      "words": [
+        "barber",
+        "capable",
+        "contract",
+        "profession",
+        "profit",
+        "servant",
+        "signature",
+        "strike"
+      ],
+      "boxes": {
+        "barber": [
+          2,
+          2,
+          372,
+          508
+        ],
+        "capable": [
+          188,
+          288,
+          478,
+          718
+        ],
+        "contract": [
+          418,
+          304,
+          622,
+          416
+        ],
+        "profession": [
+          356,
+          28,
+          742,
+          322
+        ],
+        "profit": [
+          824,
+          186,
+          996,
+          352
+        ],
+        "servant": [
+          592,
+          256,
+          838,
+          716
+        ],
+        "signature": [
+          798,
+          388,
+          1276,
+          718
+        ],
+        "strike": [
+          972,
+          56,
+          1278,
+          592
+        ]
+      }
+    },
+    {
+      "id": "military",
+      "title": "军队装备",
+      "units": [
+        7
+      ],
+      "image": "scenes/book4/military.jpg",
+      "words": [
+        "ally",
+        "armor",
+        "arrow",
+        "defeat",
+        "helmet",
+        "jeep",
+        "military"
+      ],
+      "boxes": {
+        "ally": [
+          296,
+          164,
+          692,
+          660
+        ],
+        "armor": [
+          296,
+          164,
+          528,
+          652
+        ],
+        "arrow": [
+          624,
+          268,
+          696,
+          376
+        ],
+        "defeat": [
+          688,
+          160,
+          1216,
+          564
+        ],
+        "helmet": [
+          364,
+          328,
+          472,
+          420
+        ],
+        "jeep": [
+          4,
+          248,
+          352,
+          536
+        ],
+        "military": [
+          880,
+          136,
+          1272,
+          376
+        ]
+      }
+    },
+    {
+      "id": "navy",
+      "title": "海空与战役",
+      "units": [
+        7,
+        8
+      ],
+      "image": "scenes/book4/navy.jpg",
+      "words": [
+        "argue",
+        "navy",
+        "radar",
+        "soldier",
+        "submarine",
+        "aviation",
+        "battle",
+        "marine"
+      ],
+      "boxes": {
+        "argue": [
+          84,
+          312,
+          476,
+          664
+        ],
+        "navy": [
+          316,
+          188,
+          888,
+          372
+        ],
+        "radar": [
+          44,
+          144,
+          208,
+          332
+        ],
+        "soldier": [
+          1004,
+          260,
+          1256,
+          340
+        ],
+        "submarine": [
+          620,
+          384,
+          912,
+          548
+        ],
+        "aviation": [
+          536,
+          40,
+          932,
+          208
+        ],
+        "battle": [
+          948,
+          228,
+          1272,
+          344
+        ],
+        "marine": [
+          920,
+          440,
+          1272,
+          676
+        ]
+      }
+    },
+    {
+      "id": "politics",
+      "title": "国家与法律",
+      "units": [
+        8,
+        9
+      ],
+      "image": "scenes/book4/politics.jpg",
+      "words": [
+        "charity",
+        "gain",
+        "revolution",
+        "citizen",
+        "domestic",
+        "federal",
+        "parliament",
+        "regulation",
+        "republic"
+      ],
+      "boxes": {
+        "charity": [
+          8,
+          44,
+          360,
+          336
+        ],
+        "gain": [
+          4,
+          528,
+          288,
+          716
+        ],
+        "revolution": [
+          340,
+          16,
+          752,
+          280
+        ],
+        "citizen": [
+          388,
+          484,
+          828,
+          716
+        ],
+        "domestic": [
+          844,
+          44,
+          1272,
+          296
+        ],
+        "federal": [
+          540,
+          224,
+          896,
+          492
+        ],
+        "parliament": [
+          908,
+          240,
+          1276,
+          492
+        ],
+        "regulation": [
+          8,
+          320,
+          476,
+          564
+        ],
+        "republic": [
+          844,
+          480,
+          1272,
+          716
+        ]
+      }
+    },
+    {
+      "id": "crime",
+      "title": "法庭与罪犯",
+      "units": [
+        10
+      ],
+      "image": "scenes/book4/crime.jpg",
+      "words": [
+        "criminal",
+        "guilty",
+        "jail",
+        "punishment",
+        "thief"
+      ],
+      "boxes": {
+        "criminal": [
+          84,
+          224,
+          256,
+          452
+        ],
+        "guilty": [
+          308,
+          284,
+          512,
+          712
+        ],
+        "jail": [
+          36,
+          12,
+          280,
+          464
+        ],
+        "punishment": [
+          612,
+          108,
+          916,
+          564
+        ],
+        "thief": [
+          940,
+          160,
+          1244,
+          596
+        ]
+      }
+    },
+    {
+      "id": "crime2",
+      "title": "指控与证人",
+      "units": [
+        11
+      ],
+      "image": "scenes/book4/crime2.jpg",
+      "words": [
+        "accuse",
+        "cruel",
+        "deliberate",
+        "frighten",
+        "innocent",
+        "penalty",
+        "potential",
+        "shock",
+        "witness"
+      ],
+      "boxes": {
+        "accuse": [
+          4,
+          144,
+          300,
+          536
+        ],
+        "cruel": [
+          244,
+          184,
+          532,
+          516
+        ],
+        "deliberate": [
+          496,
+          324,
+          796,
+          676
+        ],
+        "frighten": [
+          464,
+          4,
+          752,
+          296
+        ],
+        "innocent": [
+          748,
+          64,
+          984,
+          400
+        ],
+        "penalty": [
+          988,
+          16,
+          1272,
+          412
+        ],
+        "potential": [
+          1044,
+          464,
+          1268,
+          680
+        ],
+        "shock": [
+          860,
+          304,
+          1036,
+          652
+        ],
+        "witness": [
+          760,
+          384,
+          856,
+          560
+        ]
+      }
+    },
+    {
+      "id": "math",
+      "title": "数学课",
+      "units": [
+        12
+      ],
+      "image": "scenes/book4/math.jpg",
+      "words": [
+        "arithmetic",
+        "compass",
+        "ordinal",
+        "percent",
+        "subtract"
+      ],
+      "boxes": {
+        "arithmetic": [
+          4,
+          220,
+          340,
+          718
+        ],
+        "compass": [
+          400,
+          392,
+          488,
+          540
+        ],
+        "ordinal": [
+          748,
+          44,
+          1248,
+          340
+        ],
+        "percent": [
+          912,
+          508,
+          1256,
+          712
+        ],
+        "subtract": [
+          628,
+          480,
+          944,
+          712
+        ]
+      }
+    },
+    {
+      "id": "edu",
+      "title": "学习证明",
+      "units": [
+        13
+      ],
+      "image": "scenes/book4/edu.jpg",
+      "words": [
+        "certificate",
+        "creativity",
+        "elementary",
+        "mark",
+        "mentor",
+        "section",
+        "tuition"
+      ],
+      "boxes": {
+        "certificate": [
+          572,
+          544,
+          816,
+          676
+        ],
+        "creativity": [
+          4,
+          464,
+          412,
+          560
+        ],
+        "elementary": [
+          4,
+          180,
+          428,
+          508
+        ],
+        "mark": [
+          636,
+          564,
+          740,
+          652
+        ],
+        "mentor": [
+          608,
+          140,
+          996,
+          508
+        ],
+        "section": [
+          484,
+          196,
+          692,
+          280
+        ],
+        "tuition": [
+          1020,
+          348,
+          1172,
+          456
+        ]
+      }
+    },
+    {
+      "id": "edu2",
+      "title": "大学学业",
+      "units": [
+        14
+      ],
+      "image": "scenes/book4/edu2.jpg",
+      "words": [
+        "curriculum",
+        "diploma",
+        "lecturer",
+        "literacy",
+        "midterm",
+        "minor",
+        "philosophy",
+        "progressive"
+      ],
+      "boxes": {
+        "curriculum": [
+          4,
+          412,
+          896,
+          716
+        ],
+        "diploma": [
+          940,
+          524,
+          1224,
+          680
+        ],
+        "lecturer": [
+          796,
+          44,
+          1084,
+          336
+        ],
+        "literacy": [
+          888,
+          220,
+          1276,
+          536
+        ],
+        "midterm": [
+          444,
+          220,
+          1048,
+          456
+        ],
+        "minor": [
+          20,
+          304,
+          116,
+          464
+        ],
+        "philosophy": [
+          224,
+          84,
+          372,
+          336
+        ],
+        "progressive": [
+          284,
+          444,
+          504,
+          680
+        ]
+      }
+    },
+    {
+      "id": "edu3",
+      "title": "辅导与联盟",
+      "units": [
+        14
+      ],
+      "image": "scenes/book4/edu3.jpg",
+      "words": [
+        "term",
+        "tutor",
+        "union"
+      ],
+      "boxes": {
+        "term": [
+          104,
+          8,
+          756,
+          416
+        ],
+        "tutor": [
+          288,
+          180,
+          856,
+          612
+        ],
+        "union": [
+          716,
+          100,
+          1276,
+          552
+        ]
+      }
+    },
+    {
+      "id": "emotion",
+      "title": "情绪起伏",
+      "units": [
+        15
+      ],
+      "image": "scenes/book4/emotion.jpg",
+      "words": [
+        "belief",
+        "charm",
+        "depressed",
+        "pride",
+        "severe"
+      ],
+      "boxes": {
+        "belief": [
+          8,
+          260,
+          216,
+          556
+        ],
+        "charm": [
+          260,
+          160,
+          500,
+          352
+        ],
+        "depressed": [
+          540,
+          244,
+          756,
+          508
+        ],
+        "pride": [
+          804,
+          160,
+          980,
+          552
+        ],
+        "severe": [
+          992,
+          44,
+          1272,
+          572
+        ]
+      }
+    },
+    {
+      "id": "emotion2",
+      "title": "焦虑与安慰",
+      "units": [
+        16
+      ],
+      "image": "scenes/book4/emotion2.jpg",
+      "words": [
+        "anxiety",
+        "anxious",
+        "appeal",
+        "awkward",
+        "comfort"
+      ],
+      "boxes": {
+        "anxiety": [
+          16,
+          96,
+          276,
+          556
+        ],
+        "anxious": [
+          276,
+          152,
+          528,
+          564
+        ],
+        "appeal": [
+          572,
+          84,
+          832,
+          304
+        ],
+        "awkward": [
+          516,
+          320,
+          868,
+          608
+        ],
+        "comfort": [
+          848,
+          36,
+          1224,
+          604
+        ]
+      }
+    },
+    {
+      "id": "emotion3",
+      "title": "品格与感受",
+      "units": [
+        16
+      ],
+      "image": "scenes/book4/emotion3.jpg",
+      "words": [
+        "esteem",
+        "extreme",
+        "fright",
+        "grief",
+        "sensible",
+        "tense",
+        "thoughtful",
+        "wisdom"
+      ],
+      "boxes": {
+        "esteem": [
+          140,
+          108,
+          456,
+          364
+        ],
+        "extreme": [
+          48,
+          12,
+          332,
+          220
+        ],
+        "fright": [
+          500,
+          36,
+          776,
+          352
+        ],
+        "grief": [
+          780,
+          16,
+          1192,
+          368
+        ],
+        "sensible": [
+          84,
+          368,
+          356,
+          692
+        ],
+        "tense": [
+          448,
+          368,
+          664,
+          712
+        ],
+        "thoughtful": [
+          676,
+          368,
+          916,
+          704
+        ],
+        "wisdom": [
+          928,
+          348,
+          1272,
+          716
+        ]
+      }
+    },
+    {
+      "id": "unit_u01",
+      "title": "Unit 1 · nature 总图",
+      "units": [
+        1
+      ],
+      "image": "scenes/book4/unit/unit_u01.jpg",
+      "words": [
+        "climate",
+        "galaxy",
+        "recycle",
+        "trash",
+        "universe"
+      ],
+      "boxes": {
+        "climate": [
+          8,
+          150,
+          430,
+          500
+        ],
+        "galaxy": [
+          512,
+          8,
+          1004,
+          244
+        ],
+        "recycle": [
+          392,
+          428,
+          790,
+          716
+        ],
+        "trash": [
+          816,
+          468,
+          1068,
+          704
+        ],
+        "universe": [
+          8,
+          4,
+          488,
+          140
+        ]
+      }
+    },
+    {
+      "id": "unit_u02",
+      "title": "Unit 2 · nature 总图",
+      "units": [
+        2
+      ],
+      "image": "scenes/book4/unit/unit_u02.jpg",
+      "words": [
+        "disaster",
+        "environment",
+        "forecast",
+        "global",
+        "peak",
+        "polar",
+        "rise",
+        "root"
+      ],
+      "boxes": {
+        "disaster": [
+          400,
+          288,
+          840,
+          548
+        ],
+        "environment": [
+          8,
+          72,
+          308,
+          384
+        ],
+        "forecast": [
+          88,
+          352,
+          464,
+          708
+        ],
+        "global": [
+          828,
+          16,
+          1072,
+          252
+        ],
+        "peak": [
+          400,
+          16,
+          864,
+          344
+        ],
+        "polar": [
+          984,
+          72,
+          1272,
+          364
+        ],
+        "rise": [
+          428,
+          356,
+          808,
+          640
+        ],
+        "root": [
+          856,
+          424,
+          1204,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u03",
+      "title": "Unit 3 · travel 总图",
+      "units": [
+        3
+      ],
+      "image": "scenes/book4/unit/unit_u03.jpg",
+      "words": [
+        "movement",
+        "tourism"
+      ],
+      "boxes": {
+        "movement": [
+          196,
+          400,
+          492,
+          716
+        ],
+        "tourism": [
+          856,
+          392,
+          1184,
+          716
+        ]
+      }
+    },
+    {
+      "id": "unit_u04",
+      "title": "Unit 4 · travel 总图",
+      "units": [
+        4
+      ],
+      "image": "scenes/book4/unit/unit_u04.jpg",
+      "words": [
+        "fuel",
+        "motor",
+        "signal",
+        "southern",
+        "vehicle",
+        "western"
+      ],
+      "boxes": {
+        "fuel": [
+          288,
+          248,
+          432,
+          564
+        ],
+        "motor": [
+          452,
+          308,
+          644,
+          508
+        ],
+        "signal": [
+          900,
+          132,
+          1012,
+          348
+        ],
+        "southern": [
+          704,
+          0,
+          1276,
+          252
+        ],
+        "vehicle": [
+          500,
+          312,
+          928,
+          644
+        ],
+        "western": [
+          980,
+          200,
+          1220,
+          684
+        ]
+      }
+    },
+    {
+      "id": "unit_u05",
+      "title": "Unit 5 · work 总图",
+      "units": [
+        5
+      ],
+      "image": "scenes/book4/unit/unit_u05.jpg",
+      "words": [
+        "agent",
+        "apply",
+        "assistant",
+        "chief",
+        "committee",
+        "editor",
+        "full-time",
+        "hire",
+        "import",
+        "issue",
+        "officer",
+        "producer",
+        "production",
+        "promotion"
+      ],
+      "boxes": {
+        "agent": [
+          728,
+          276,
+          868,
+          588
+        ],
+        "apply": [
+          428,
+          476,
+          692,
+          716
+        ],
+        "assistant": [
+          248,
+          68,
+          392,
+          308
+        ],
+        "chief": [
+          76,
+          48,
+          260,
+          236
+        ],
+        "committee": [
+          4,
+          272,
+          512,
+          648
+        ],
+        "editor": [
+          988,
+          456,
+          1272,
+          716
+        ],
+        "full-time": [
+          996,
+          252,
+          1184,
+          496
+        ],
+        "hire": [
+          780,
+          356,
+          992,
+          564
+        ],
+        "import": [
+          1140,
+          228,
+          1276,
+          476
+        ],
+        "issue": [
+          624,
+          168,
+          864,
+          364
+        ],
+        "officer": [
+          524,
+          268,
+          684,
+          572
+        ],
+        "producer": [
+          828,
+          36,
+          1064,
+          284
+        ],
+        "production": [
+          1048,
+          8,
+          1276,
+          224
+        ],
+        "promotion": [
+          468,
+          40,
+          664,
+          236
+        ]
+      }
+    },
+    {
+      "id": "unit_u06",
+      "title": "Unit 6 · work 总图",
+      "units": [
+        6
+      ],
+      "image": "scenes/book4/unit/unit_u06.jpg",
+      "words": [
+        "boss",
+        "chart",
+        "debate",
+        "employee",
+        "expert",
+        "guide",
+        "promote",
+        "report",
+        "responsibility",
+        "schedule",
+        "spare",
+        "survey"
+      ],
+      "boxes": {
+        "boss": [
+          296,
+          140,
+          492,
+          412
+        ],
+        "chart": [
+          956,
+          16,
+          1272,
+          272
+        ],
+        "debate": [
+          616,
+          296,
+          932,
+          664
+        ],
+        "employee": [
+          16,
+          328,
+          252,
+          716
+        ],
+        "expert": [
+          468,
+          296,
+          676,
+          544
+        ],
+        "guide": [
+          556,
+          128,
+          732,
+          376
+        ],
+        "promote": [
+          728,
+          128,
+          904,
+          384
+        ],
+        "report": [
+          148,
+          376,
+          432,
+          572
+        ],
+        "responsibility": [
+          1040,
+          128,
+          1244,
+          416
+        ],
+        "schedule": [
+          180,
+          16,
+          572,
+          276
+        ],
+        "spare": [
+          996,
+          484,
+          1244,
+          716
+        ],
+        "survey": [
+          936,
+          308,
+          1164,
+          592
+        ]
+      }
+    },
+    {
+      "id": "unit_u07",
+      "title": "Unit 7 · Military 总图",
+      "units": [
+        7
+      ],
+      "image": "scenes/book4/unit/unit_u07.jpg",
+      "words": [
+        "attack",
+        "attention",
+        "captain",
+        "guard",
+        "gun",
+        "peace",
+        "tank",
+        "weapon"
+      ],
+      "boxes": {
+        "attack": [
+          316,
+          176,
+          704,
+          372
+        ],
+        "attention": [
+          8,
+          276,
+          344,
+          564
+        ],
+        "captain": [
+          248,
+          268,
+          484,
+          712
+        ],
+        "guard": [
+          1072,
+          268,
+          1244,
+          664
+        ],
+        "gun": [
+          816,
+          356,
+          1020,
+          588
+        ],
+        "peace": [
+          708,
+          136,
+          892,
+          328
+        ],
+        "tank": [
+          636,
+          268,
+          884,
+          484
+        ],
+        "weapon": [
+          1088,
+          328,
+          1172,
+          564
+        ]
+      }
+    },
+    {
+      "id": "unit_u08",
+      "title": "Unit 8 · Military 总图",
+      "units": [
+        8
+      ],
+      "image": "scenes/book4/unit/unit_u08.jpg",
+      "words": [
+        "agreement",
+        "army",
+        "capital",
+        "crisis",
+        "government",
+        "independent",
+        "leader",
+        "nation",
+        "national",
+        "official",
+        "president",
+        "public",
+        "social",
+        "society"
+      ],
+      "boxes": {
+        "agreement": [
+          456,
+          376,
+          704,
+          624
+        ],
+        "army": [
+          4,
+          360,
+          504,
+          712
+        ],
+        "capital": [
+          76,
+          136,
+          344,
+          284
+        ],
+        "crisis": [
+          724,
+          376,
+          1060,
+          652
+        ],
+        "government": [
+          340,
+          12,
+          916,
+          368
+        ],
+        "independent": [
+          1076,
+          376,
+          1232,
+          712
+        ],
+        "leader": [
+          516,
+          136,
+          684,
+          364
+        ],
+        "nation": [
+          700,
+          148,
+          904,
+          252
+        ],
+        "national": [
+          8,
+          400,
+          348,
+          628
+        ],
+        "official": [
+          400,
+          248,
+          532,
+          504
+        ],
+        "president": [
+          136,
+          176,
+          344,
+          432
+        ],
+        "public": [
+          560,
+          276,
+          924,
+          504
+        ],
+        "social": [
+          1000,
+          276,
+          1244,
+          492
+        ],
+        "society": [
+          276,
+          556,
+          864,
+          716
+        ]
+      }
+    },
+    {
+      "id": "unit_u09",
+      "title": "Unit 9 · Politics 总图",
+      "units": [
+        9
+      ],
+      "image": "scenes/book4/unit/unit_u09.jpg",
+      "words": [
+        "authority",
+        "blame",
+        "candidate",
+        "council",
+        "democracy",
+        "deny",
+        "election",
+        "govern",
+        "influence",
+        "massive",
+        "policy",
+        "politician",
+        "politics",
+        "royal"
+      ],
+      "boxes": {
+        "authority": [
+          928,
+          176,
+          1124,
+          372
+        ],
+        "blame": [
+          76,
+          248,
+          360,
+          708
+        ],
+        "candidate": [
+          400,
+          276,
+          584,
+          564
+        ],
+        "council": [
+          340,
+          176,
+          864,
+          404
+        ],
+        "democracy": [
+          356,
+          476,
+          544,
+          716
+        ],
+        "deny": [
+          236,
+          276,
+          464,
+          708
+        ],
+        "election": [
+          496,
+          336,
+          724,
+          712
+        ],
+        "govern": [
+          536,
+          176,
+          724,
+          432
+        ],
+        "influence": [
+          4,
+          276,
+          196,
+          524
+        ],
+        "massive": [
+          196,
+          276,
+          400,
+          524
+        ],
+        "policy": [
+          428,
+          328,
+          544,
+          468
+        ],
+        "politician": [
+          696,
+          248,
+          904,
+          624
+        ],
+        "politics": [
+          332,
+          0,
+          928,
+          196
+        ],
+        "royal": [
+          860,
+          248,
+          1276,
+          624
+        ]
+      }
+    },
+    {
+      "id": "unit_u10",
+      "title": "Unit 10 · Crime and Punishment 总图",
+      "units": [
+        10
+      ],
+      "image": "scenes/book4/unit/unit_u10.jpg",
+      "words": [
+        "clue",
+        "crime",
+        "danger",
+        "death",
+        "evidence",
+        "illegal",
+        "justice",
+        "law",
+        "legal",
+        "police",
+        "prison",
+        "prisoner",
+        "punish",
+        "rule",
+        "trick"
+      ],
+      "boxes": {
+        "clue": [
+          400,
+          524,
+          528,
+          644
+        ],
+        "crime": [
+          416,
+          356,
+          704,
+          688
+        ],
+        "danger": [
+          616,
+          496,
+          792,
+          712
+        ],
+        "death": [
+          1156,
+          244,
+          1272,
+          364
+        ],
+        "evidence": [
+          12,
+          492,
+          400,
+          716
+        ],
+        "illegal": [
+          1116,
+          68,
+          1276,
+          248
+        ],
+        "justice": [
+          36,
+          68,
+          232,
+          360
+        ],
+        "law": [
+          0,
+          0,
+          524,
+          360
+        ],
+        "legal": [
+          924,
+          136,
+          1164,
+          364
+        ],
+        "police": [
+          8,
+          276,
+          404,
+          572
+        ],
+        "prison": [
+          676,
+          36,
+          1112,
+          348
+        ],
+        "prisoner": [
+          756,
+          196,
+          876,
+          412
+        ],
+        "punish": [
+          956,
+          196,
+          1104,
+          336
+        ],
+        "rule": [
+          920,
+          156,
+          1164,
+          348
+        ],
+        "trick": [
+          1036,
+          244,
+          1244,
+          684
+        ]
+      }
+    },
+    {
+      "id": "unit_u11",
+      "title": "Unit 11 · Crime and Punishment 总图",
+      "units": [
+        11
+      ],
+      "image": "scenes/book4/unit/unit_u11.jpg",
+      "words": [
+        "armed",
+        "arrest",
+        "bullet",
+        "commit",
+        "fear",
+        "hold",
+        "pretend",
+        "risk",
+        "suspect",
+        "suspicion",
+        "trial"
+      ],
+      "boxes": {
+        "armed": [
+          1048,
+          88,
+          1156,
+          232
+        ],
+        "arrest": [
+          68,
+          136,
+          512,
+          688
+        ],
+        "bullet": [
+          492,
+          300,
+          576,
+          384
+        ],
+        "commit": [
+          456,
+          184,
+          652,
+          704
+        ],
+        "fear": [
+          776,
+          248,
+          940,
+          644
+        ],
+        "hold": [
+          868,
+          308,
+          1072,
+          704
+        ],
+        "pretend": [
+          628,
+          276,
+          812,
+          584
+        ],
+        "risk": [
+          988,
+          20,
+          1184,
+          324
+        ],
+        "suspect": [
+          248,
+          168,
+          444,
+          680
+        ],
+        "suspicion": [
+          1036,
+          316,
+          1276,
+          716
+        ],
+        "trial": [
+          716,
+          76,
+          932,
+          284
+        ]
+      }
+    },
+    {
+      "id": "unit_u12",
+      "title": "Unit 12 · Math 总图",
+      "units": [
+        12
+      ],
+      "image": "scenes/book4/unit/unit_u12.jpg",
+      "words": [
+        "billion",
+        "calculate",
+        "divide",
+        "division",
+        "dozen",
+        "equation",
+        "even",
+        "formula",
+        "fraction",
+        "graph",
+        "less",
+        "minus",
+        "multiply",
+        "plus",
+        "quarter"
+      ],
+      "boxes": {
+        "billion": [
+          668,
+          8,
+          1012,
+          232
+        ],
+        "calculate": [
+          68,
+          140,
+          432,
+          560
+        ],
+        "divide": [
+          508,
+          288,
+          772,
+          464
+        ],
+        "division": [
+          428,
+          216,
+          824,
+          492
+        ],
+        "dozen": [
+          72,
+          536,
+          356,
+          712
+        ],
+        "equation": [
+          956,
+          156,
+          1164,
+          372
+        ],
+        "even": [
+          828,
+          376,
+          1184,
+          584
+        ],
+        "formula": [
+          1140,
+          8,
+          1276,
+          220
+        ],
+        "fraction": [
+          1000,
+          8,
+          1140,
+          212
+        ],
+        "graph": [
+          340,
+          8,
+          672,
+          232
+        ],
+        "less": [
+          856,
+          556,
+          1064,
+          716
+        ],
+        "minus": [
+          488,
+          448,
+          804,
+          716
+        ],
+        "multiply": [
+          1072,
+          428,
+          1276,
+          712
+        ],
+        "plus": [
+          92,
+          324,
+          284,
+          524
+        ],
+        "quarter": [
+          796,
+          208,
+          1032,
+          484
+        ]
+      }
+    },
+    {
+      "id": "unit_u13",
+      "title": "Unit 13 · Education 总图",
+      "units": [
+        13
+      ],
+      "image": "scenes/book4/unit/unit_u13.jpg",
+      "words": [
+        "degree",
+        "demand",
+        "direction",
+        "education",
+        "examination",
+        "focus",
+        "instruction",
+        "intelligence",
+        "knowledge",
+        "major",
+        "master",
+        "solve",
+        "standard"
+      ],
+      "boxes": {
+        "degree": [
+          0,
+          136,
+          340,
+          512
+        ],
+        "demand": [
+          848,
+          176,
+          1064,
+          436
+        ],
+        "direction": [
+          356,
+          88,
+          560,
+          204
+        ],
+        "education": [
+          196,
+          296,
+          704,
+          564
+        ],
+        "examination": [
+          0,
+          396,
+          404,
+          716
+        ],
+        "focus": [
+          496,
+          428,
+          824,
+          716
+        ],
+        "instruction": [
+          876,
+          296,
+          1112,
+          524
+        ],
+        "intelligence": [
+          620,
+          136,
+          824,
+          344
+        ],
+        "knowledge": [
+          556,
+          36,
+          904,
+          364
+        ],
+        "major": [
+          1100,
+          176,
+          1276,
+          504
+        ],
+        "master": [
+          268,
+          88,
+          540,
+          424
+        ],
+        "solve": [
+          348,
+          276,
+          684,
+          564
+        ],
+        "standard": [
+          1068,
+          12,
+          1224,
+          332
+        ]
+      }
+    },
+    {
+      "id": "unit_u14",
+      "title": "Unit 14 · Education 总图",
+      "units": [
+        14
+      ],
+      "image": "scenes/book4/unit/unit_u14.jpg",
+      "words": [
+        "academic",
+        "draft",
+        "educate",
+        "educational",
+        "fail",
+        "graduation",
+        "institution",
+        "reference",
+        "tutorial"
+      ],
+      "boxes": {
+        "academic": [
+          176,
+          168,
+          432,
+          564
+        ],
+        "draft": [
+          0,
+          336,
+          252,
+          652
+        ],
+        "educate": [
+          496,
+          196,
+          744,
+          436
+        ],
+        "educational": [
+          176,
+          8,
+          584,
+          244
+        ],
+        "fail": [
+          396,
+          396,
+          764,
+          716
+        ],
+        "graduation": [
+          900,
+          68,
+          1276,
+          432
+        ],
+        "institution": [
+          556,
+          12,
+          1020,
+          344
+        ],
+        "reference": [
+          736,
+          428,
+          1104,
+          716
+        ],
+        "tutorial": [
+          896,
+          376,
+          1276,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u15",
+      "title": "Unit 15 · Emotions 总图",
+      "units": [
+        15
+      ],
+      "image": "scenes/book4/unit/unit_u15.jpg",
+      "words": [
+        "annoy",
+        "belong",
+        "cheat",
+        "disappoint",
+        "embarrassed",
+        "intelligent",
+        "jealous",
+        "lively",
+        "lonely",
+        "miserable",
+        "negative",
+        "nervous",
+        "positive",
+        "respect",
+        "satisfy"
+      ],
+      "boxes": {
+        "annoy": [
+          140,
+          68,
+          340,
+          352
+        ],
+        "belong": [
+          0,
+          360,
+          400,
+          716
+        ],
+        "cheat": [
+          320,
+          400,
+          680,
+          716
+        ],
+        "disappoint": [
+          420,
+          176,
+          560,
+          380
+        ],
+        "embarrassed": [
+          8,
+          88,
+          172,
+          380
+        ],
+        "intelligent": [
+          640,
+          328,
+          872,
+          564
+        ],
+        "jealous": [
+          900,
+          376,
+          1044,
+          560
+        ],
+        "lively": [
+          848,
+          88,
+          1012,
+          404
+        ],
+        "lonely": [
+          1156,
+          80,
+          1276,
+          300
+        ],
+        "miserable": [
+          1096,
+          496,
+          1280,
+          716
+        ],
+        "negative": [
+          520,
+          0,
+          640,
+          160
+        ],
+        "nervous": [
+          676,
+          496,
+          904,
+          716
+        ],
+        "positive": [
+          640,
+          0,
+          780,
+          160
+        ],
+        "respect": [
+          1000,
+          36,
+          1144,
+          284
+        ],
+        "satisfy": [
+          1020,
+          296,
+          1220,
+          560
+        ]
+      }
+    },
+    {
+      "id": "unit_u16",
+      "title": "Unit 16 · Emotions 总图",
+      "units": [
+        16
+      ],
+      "image": "scenes/book4/unit/unit_u16.jpg",
+      "words": [
+        "anger",
+        "appreciate",
+        "aware",
+        "command",
+        "concern",
+        "confidence",
+        "hopeless"
+      ],
+      "boxes": {
+        "anger": [
+          68,
+          156,
+          292,
+          564
+        ],
+        "appreciate": [
+          248,
+          76,
+          544,
+          436
+        ],
+        "aware": [
+          528,
+          88,
+          684,
+          332
+        ],
+        "command": [
+          616,
+          16,
+          912,
+          452
+        ],
+        "concern": [
+          836,
+          48,
+          1112,
+          424
+        ],
+        "confidence": [
+          1036,
+          88,
+          1252,
+          504
+        ],
+        "hopeless": [
+          896,
+          376,
+          1204,
+          716
+        ]
+      }
+    }
+  ]
+}

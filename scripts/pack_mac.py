@@ -31,13 +31,14 @@ def copy_book_assets(book: int, dest_assets: Path) -> None:
         "transcript_segments.json",
         "track_offsets.json",
         "words.json",
+        "vocab.json",
         "audio_config.json",
     ):
         s = src / name
         if name == "book.seekable.mp3":
             must_exist(s)
         if not s.exists():
-            if name == "words.json":
+            if name in ("words.json", "vocab.json"):
                 (dest_assets / name).write_text(
                     json.dumps({"book": book, "words": []}, indent=2),
                     encoding="utf-8",
@@ -85,8 +86,56 @@ def main() -> None:
     # web shell
     web = staging / "web"
     web.mkdir()
-    for name in ("index.html", "app.js", "styles.css"):
-        shutil.copy2(ROOT / "web" / name, web / name)
+    for name in (
+        "index.html",
+        "app.js",
+        "audio-stop.js",
+        "words.html",
+        "words.js",
+        "notebook.html",
+        "notebook.js",
+        "cards.html",
+        "cards.js",
+        "review.html",
+        "review.js",
+        "roots.html",
+        "roots.js",
+        "stars.js",
+        "hints.js",
+        "markdown.js",
+        "catalog.js",
+        "sentences.js",
+        "word-search.js",
+        "suffix-tip.js",
+        "study-log.js",
+        "stats.html",
+        "stats.js",
+        "today-summary.js",
+        "paw-hd.ico",
+        "styles.css",
+    ):
+        src = ROOT / "web" / name
+        if src.exists():
+            shutil.copy2(src, web / name)
+
+    scenes_src = ROOT / "scenes"
+    if scenes_src.exists():
+        shutil.copytree(
+            scenes_src,
+            staging / "scenes",
+            ignore=shutil.ignore_patterns("more"),
+        )
+
+    roots_src = ROOT / "roots"
+    if roots_src.exists():
+        shutil.copytree(roots_src, staging / "roots")
+
+    sentences_src = ROOT / "sentences"
+    if sentences_src.exists():
+        staging_sentences = staging / "sentences"
+        staging_sentences.mkdir()
+        for src in sorted(sentences_src.glob("*.json")):
+            shutil.copy2(src, staging_sentences / src.name)
 
     # books 1-4 assets only
     for n in (1, 2, 3, 4):
@@ -102,13 +151,56 @@ def main() -> None:
         else:
             dest.write_text(
                 json.dumps(
-                    {"book": n, "type": "passages", "updatedAt": None, "count": 0, "sentences": []},
+                    {"book": n, "type": "words", "updatedAt": None, "count": 0, "words": []},
                     ensure_ascii=False,
                     indent=2,
                 )
                 + "\n",
                 encoding="utf-8",
             )
+
+    stars = staging / "stars"
+    stars.mkdir()
+    for n in (1, 2, 3, 4):
+        src = ROOT / "stars" / f"book{n}.json"
+        dest = stars / f"book{n}.json"
+        if src.exists():
+            shutil.copy2(src, dest)
+        else:
+            dest.write_text(
+                json.dumps(
+                    {"book": n, "updatedAt": None, "stars": {}},
+                    ensure_ascii=False,
+                    indent=2,
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+
+    hints = staging / "hints"
+    hints.mkdir()
+    for n in (1, 2, 3, 4):
+        src = ROOT / "hints" / f"book{n}.json"
+        dest = hints / f"book{n}.json"
+        if src.exists():
+            shutil.copy2(src, dest)
+        else:
+            dest.write_text(
+                json.dumps(
+                    {"book": n, "updatedAt": None, "hints": {}},
+                    ensure_ascii=False,
+                    indent=2,
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+
+    study_src = ROOT / "study"
+    study_dst = staging / "study"
+    study_dst.mkdir()
+    if study_src.is_dir():
+        for src in sorted(study_src.glob("*.json")):
+            shutil.copy2(src, study_dst / src.name)
 
     # clip + range server + skill + docs
     scripts = staging / "scripts"
@@ -136,7 +228,7 @@ python3 scripts/serve.py --port 8765
 # 打开 http://127.0.0.1:8765/web/
 ```
 
-右上角切换 Book 1–4。
+右上角切换 Book 1–4。听读页：`/web/`，单词表：`/web/words.html`，生词本：`/web/notebook.html`，翻卡：`/web/cards.html`，复习：`/web/review.html`。
 
 > 不要用 `python3 -m http.server`：不支持 HTTP Range，点字幕会跳回 0:00。
 

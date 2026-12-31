@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="icon" href="./paw-hd.ico">
+<title>继续学习</title>
+<a href="./">打开学习首页</a>
+<script>
+let target = './';
+try {
+  const saved = JSON.parse(localStorage.getItem('core2000_last_session_v1'));
+  if (/^\/web\/(?:index\.html|cards\.html|review\.html|words\.html|notebook\.html|roots\.html)?(?:\?|$)/.test(saved?.url)) {
+    target = saved.url;
+  }
+} catch {}
+location.replace(target);
+</script>

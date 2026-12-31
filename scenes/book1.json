@@ -1,0 +1,2635 @@
+{
+  "book": 1,
+  "title": "2000 Core English Words 1",
+  "width": 1280,
+  "height": 720,
+  "scenes": [
+    {
+      "id": "health",
+      "title": "看牙",
+      "units": [
+        1,
+        2
+      ],
+      "image": "scenes/book1/health.jpg",
+      "words": [
+        "dentist",
+        "ease",
+        "nail"
+      ],
+      "boxes": {
+        "dentist": [
+          48,
+          8,
+          560,
+          710
+        ],
+        "ease": [
+          688,
+          268,
+          868,
+          498
+        ],
+        "nail": [
+          888,
+          478,
+          1268,
+          712
+        ]
+      }
+    },
+    {
+      "id": "sports",
+      "title": "户外运动",
+      "units": [
+        3,
+        4
+      ],
+      "image": "scenes/book1/sports.jpg",
+      "words": [
+        "snowboard",
+        "puzzle",
+        "racket",
+        "sailing",
+        "skateboard"
+      ],
+      "boxes": {
+        "snowboard": [
+          62,
+          18,
+          428,
+          338
+        ],
+        "puzzle": [
+          198,
+          298,
+          628,
+          568
+        ],
+        "racket": [
+          8,
+          398,
+          198,
+          712
+        ],
+        "sailing": [
+          848,
+          128,
+          1058,
+          358
+        ],
+        "skateboard": [
+          892,
+          488,
+          1228,
+          702
+        ]
+      }
+    },
+    {
+      "id": "living",
+      "title": "客厅与走廊",
+      "units": [
+        5
+      ],
+      "image": "scenes/book1/living.jpg",
+      "words": [
+        "couch",
+        "cupboard",
+        "cushion",
+        "hall",
+        "napkin",
+        "tile",
+        "toothbrush"
+      ],
+      "boxes": {
+        "couch": [
+          4,
+          248,
+          452,
+          688
+        ],
+        "cupboard": [
+          328,
+          22,
+          588,
+          642
+        ],
+        "cushion": [
+          12,
+          308,
+          198,
+          528
+        ],
+        "hall": [
+          638,
+          28,
+          918,
+          498
+        ],
+        "napkin": [
+          368,
+          468,
+          528,
+          702
+        ],
+        "tile": [
+          198,
+          548,
+          918,
+          716
+        ],
+        "toothbrush": [
+          1088,
+          288,
+          1218,
+          428
+        ]
+      }
+    },
+    {
+      "id": "bedroom",
+      "title": "卧室",
+      "units": [
+        6
+      ],
+      "image": "scenes/book1/bedroom.jpg",
+      "words": [
+        "bedding",
+        "carpet",
+        "curtain",
+        "mat",
+        "mattress"
+      ],
+      "boxes": {
+        "bedding": [
+          398,
+          278,
+          918,
+          528
+        ],
+        "carpet": [
+          18,
+          478,
+          738,
+          716
+        ],
+        "curtain": [
+          8,
+          8,
+          428,
+          518
+        ],
+        "mat": [
+          798,
+          528,
+          1224,
+          712
+        ],
+        "mattress": [
+          468,
+          378,
+          1022,
+          638
+        ]
+      }
+    },
+    {
+      "id": "city",
+      "title": "城里的建筑",
+      "units": [
+        7
+      ],
+      "image": "scenes/book1/city.jpg",
+      "words": [
+        "cathedral",
+        "church",
+        "elevator",
+        "guest house",
+        "stadium",
+        "theater",
+        "villa"
+      ],
+      "boxes": {
+        "cathedral": [
+          6,
+          6,
+          268,
+          528
+        ],
+        "church": [
+          192,
+          228,
+          372,
+          558
+        ],
+        "elevator": [
+          382,
+          168,
+          578,
+          528
+        ],
+        "guest house": [
+          528,
+          298,
+          772,
+          568
+        ],
+        "stadium": [
+          728,
+          268,
+          1088,
+          528
+        ],
+        "theater": [
+          1038,
+          208,
+          1272,
+          578
+        ],
+        "villa": [
+          888,
+          88,
+          1142,
+          272
+        ]
+      }
+    },
+    {
+      "id": "breakfast",
+      "title": "厨房早餐",
+      "units": [
+        8
+      ],
+      "image": "scenes/book1/breakfast.jpg",
+      "words": [
+        "bacon",
+        "chop",
+        "jam",
+        "pepper",
+        "sausage",
+        "stove",
+        "vanilla"
+      ],
+      "boxes": {
+        "bacon": [
+          16,
+          350,
+          430,
+          592
+        ],
+        "chop": [
+          208,
+          492,
+          852,
+          716
+        ],
+        "jam": [
+          586,
+          246,
+          778,
+          502
+        ],
+        "pepper": [
+          766,
+          286,
+          872,
+          488
+        ],
+        "sausage": [
+          798,
+          436,
+          1096,
+          608
+        ],
+        "stove": [
+          908,
+          228,
+          1270,
+          430
+        ],
+        "vanilla": [
+          1088,
+          392,
+          1236,
+          698
+        ]
+      }
+    },
+    {
+      "id": "food_a",
+      "title": "烧烤野餐",
+      "units": [
+        9
+      ],
+      "image": "scenes/book1/food_a.jpg",
+      "words": [
+        "avocado",
+        "barbecue",
+        "bagel",
+        "cookie",
+        "grapefruit",
+        "ketchup"
+      ],
+      "boxes": {
+        "avocado": [
+          6,
+          198,
+          252,
+          518
+        ],
+        "barbecue": [
+          178,
+          138,
+          682,
+          622
+        ],
+        "bagel": [
+          618,
+          18,
+          982,
+          282
+        ],
+        "cookie": [
+          678,
+          298,
+          1042,
+          642
+        ],
+        "grapefruit": [
+          978,
+          18,
+          1264,
+          278
+        ],
+        "ketchup": [
+          1058,
+          258,
+          1262,
+          682
+        ]
+      }
+    },
+    {
+      "id": "food_b",
+      "title": "夏日一餐",
+      "units": [
+        9
+      ],
+      "image": "scenes/book1/food_b.jpg",
+      "words": [
+        "melon",
+        "milkshake",
+        "pasta",
+        "salad",
+        "shrimp",
+        "thirsty"
+      ],
+      "boxes": {
+        "melon": [
+          6,
+          158,
+          282,
+          618
+        ],
+        "milkshake": [
+          248,
+          78,
+          462,
+          498
+        ],
+        "pasta": [
+          248,
+          378,
+          682,
+          702
+        ],
+        "salad": [
+          558,
+          238,
+          862,
+          502
+        ],
+        "shrimp": [
+          698,
+          358,
+          1182,
+          682
+        ],
+        "thirsty": [
+          918,
+          18,
+          1272,
+          622
+        ]
+      }
+    },
+    {
+      "id": "shop",
+      "title": "逛街购物",
+      "units": [
+        10,
+        11
+      ],
+      "image": "scenes/book1/shop.jpg",
+      "words": [
+        "cart",
+        "neat",
+        "parking lot",
+        "shopper",
+        "chain",
+        "discount",
+        "fashionable",
+        "jewelry"
+      ],
+      "boxes": {
+        "cart": [
+          238,
+          358,
+          502,
+          712
+        ],
+        "neat": [
+          778,
+          178,
+          982,
+          422
+        ],
+        "parking lot": [
+          38,
+          138,
+          522,
+          398
+        ],
+        "shopper": [
+          138,
+          138,
+          362,
+          702
+        ],
+        "chain": [
+          618,
+          428,
+          862,
+          562
+        ],
+        "discount": [
+          958,
+          6,
+          1272,
+          182
+        ],
+        "fashionable": [
+          1038,
+          78,
+          1242,
+          702
+        ],
+        "jewelry": [
+          558,
+          378,
+          1102,
+          702
+        ]
+      }
+    },
+    {
+      "id": "clothes",
+      "title": "穿衣服",
+      "units": [
+        12
+      ],
+      "image": "scenes/book1/clothes.jpg",
+      "words": [
+        "cardigan",
+        "denim",
+        "pajamas",
+        "sleeve",
+        "sweater",
+        "sweatshirt",
+        "tights"
+      ],
+      "boxes": {
+        "cardigan": [
+          248,
+          78,
+          542,
+          702
+        ],
+        "denim": [
+          318,
+          378,
+          522,
+          682
+        ],
+        "pajamas": [
+          18,
+          278,
+          242,
+          562
+        ],
+        "sleeve": [
+          248,
+          138,
+          382,
+          282
+        ],
+        "sweater": [
+          818,
+          18,
+          1182,
+          322
+        ],
+        "sweatshirt": [
+          538,
+          318,
+          842,
+          642
+        ],
+        "tights": [
+          898,
+          298,
+          1182,
+          702
+        ]
+      }
+    },
+    {
+      "id": "wear_a",
+      "title": "出门装备",
+      "units": [
+        13
+      ],
+      "image": "scenes/book1/wear_a.jpg",
+      "words": [
+        "backpack",
+        "blouse",
+        "boot",
+        "coat",
+        "cotton",
+        "earring",
+        "knit"
+      ],
+      "boxes": {
+        "backpack": [
+          6,
+          78,
+          362,
+          642
+        ],
+        "blouse": [
+          238,
+          18,
+          562,
+          422
+        ],
+        "boot": [
+          338,
+          278,
+          682,
+          682
+        ],
+        "coat": [
+          558,
+          18,
+          982,
+          522
+        ],
+        "cotton": [
+          778,
+          238,
+          1202,
+          562
+        ],
+        "earring": [
+          718,
+          498,
+          862,
+          682
+        ],
+        "knit": [
+          818,
+          538,
+          1262,
+          714
+        ]
+      }
+    },
+    {
+      "id": "wear_b",
+      "title": "配饰",
+      "units": [
+        13
+      ],
+      "image": "scenes/book1/wear_b.jpg",
+      "words": [
+        "necklace",
+        "purse",
+        "sandal",
+        "scarf",
+        "swimsuit",
+        "umbrella",
+        "underwear"
+      ],
+      "boxes": {
+        "necklace": [
+          18,
+          378,
+          262,
+          682
+        ],
+        "purse": [
+          198,
+          78,
+          422,
+          522
+        ],
+        "sandal": [
+          358,
+          278,
+          562,
+          622
+        ],
+        "scarf": [
+          518,
+          258,
+          802,
+          602
+        ],
+        "swimsuit": [
+          758,
+          78,
+          1022,
+          522
+        ],
+        "umbrella": [
+          858,
+          38,
+          1242,
+          482
+        ],
+        "underwear": [
+          898,
+          378,
+          1242,
+          682
+        ]
+      }
+    },
+    {
+      "id": "music_a",
+      "title": "乐队演出",
+      "units": [
+        14
+      ],
+      "image": "scenes/book1/music_a.jpg",
+      "words": [
+        "band",
+        "concert",
+        "drum",
+        "instrument",
+        "jazz"
+      ],
+      "boxes": {
+        "band": [
+          158,
+          78,
+          1082,
+          522
+        ],
+        "concert": [
+          78,
+          38,
+          1202,
+          538
+        ],
+        "drum": [
+          558,
+          238,
+          862,
+          522
+        ],
+        "instrument": [
+          38,
+          178,
+          282,
+          502
+        ],
+        "jazz": [
+          858,
+          38,
+          1142,
+          542
+        ]
+      }
+    },
+    {
+      "id": "music_b",
+      "title": "舞台与乐器",
+      "units": [
+        14
+      ],
+      "image": "scenes/book1/music_b.jpg",
+      "words": [
+        "opera",
+        "painting",
+        "pop",
+        "rap",
+        "violin"
+      ],
+      "boxes": {
+        "opera": [
+          6,
+          6,
+          322,
+          622
+        ],
+        "painting": [
+          278,
+          78,
+          502,
+          562
+        ],
+        "pop": [
+          498,
+          78,
+          762,
+          682
+        ],
+        "rap": [
+          738,
+          78,
+          1062,
+          682
+        ],
+        "violin": [
+          1038,
+          78,
+          1262,
+          622
+        ]
+      }
+    },
+    {
+      "id": "media",
+      "title": "娱乐与创作",
+      "units": [
+        15
+      ],
+      "image": "scenes/book1/media.jpg",
+      "words": [
+        "advertisement",
+        "cinema",
+        "circus",
+        "comic book",
+        "fiction",
+        "painter",
+        "photograph"
+      ],
+      "boxes": {
+        "advertisement": [
+          18,
+          18,
+          382,
+          382
+        ],
+        "cinema": [
+          428,
+          18,
+          822,
+          382
+        ],
+        "circus": [
+          858,
+          18,
+          1262,
+          422
+        ],
+        "comic book": [
+          6,
+          378,
+          342,
+          712
+        ],
+        "fiction": [
+          318,
+          338,
+          622,
+          712
+        ],
+        "painter": [
+          758,
+          278,
+          1102,
+          702
+        ],
+        "photograph": [
+          998,
+          358,
+          1272,
+          702
+        ]
+      }
+    },
+    {
+      "id": "nature",
+      "title": "徒步自然",
+      "units": [
+        16
+      ],
+      "image": "scenes/book1/nature.jpg",
+      "words": [
+        "dirt",
+        "fog",
+        "hike",
+        "jungle",
+        "lightning",
+        "steam",
+        "thunder"
+      ],
+      "boxes": {
+        "dirt": [
+          78,
+          418,
+          422,
+          712
+        ],
+        "fog": [
+          398,
+          278,
+          902,
+          522
+        ],
+        "hike": [
+          138,
+          258,
+          402,
+          702
+        ],
+        "jungle": [
+          2,
+          2,
+          522,
+          522
+        ],
+        "lightning": [
+          858,
+          18,
+          1182,
+          282
+        ],
+        "steam": [
+          818,
+          398,
+          1182,
+          682
+        ],
+        "thunder": [
+          478,
+          2,
+          1272,
+          198
+        ]
+      }
+    },
+    {
+      "id": "unit_u01",
+      "title": "Unit 1 · body and health 总图",
+      "units": [
+        1
+      ],
+      "image": "scenes/book1/unit/unit_u01.jpg",
+      "words": [
+        "blood",
+        "body",
+        "chin",
+        "doctor",
+        "finger",
+        "headache",
+        "healthy",
+        "hurt",
+        "lips",
+        "medicine",
+        "neck",
+        "pain",
+        "sick",
+        "skin",
+        "stomach",
+        "stomachache",
+        "tooth",
+        "toothache"
+      ],
+      "boxes": {
+        "blood": [
+          250,
+          316,
+          276,
+          350
+        ],
+        "body": [
+          8,
+          232,
+          224,
+          718
+        ],
+        "chin": [
+          1072,
+          400,
+          1160,
+          448
+        ],
+        "doctor": [
+          96,
+          8,
+          352,
+          400
+        ],
+        "finger": [
+          246,
+          300,
+          296,
+          404
+        ],
+        "headache": [
+          344,
+          112,
+          520,
+          280
+        ],
+        "healthy": [
+          528,
+          88,
+          952,
+          360
+        ],
+        "hurt": [
+          420,
+          456,
+          468,
+          528
+        ],
+        "lips": [
+          1064,
+          360,
+          1144,
+          400
+        ],
+        "medicine": [
+          868,
+          392,
+          940,
+          492
+        ],
+        "neck": [
+          384,
+          440,
+          456,
+          496
+        ],
+        "pain": [
+          480,
+          272,
+          624,
+          456
+        ],
+        "sick": [
+          784,
+          280,
+          992,
+          472
+        ],
+        "skin": [
+          392,
+          416,
+          488,
+          560
+        ],
+        "stomach": [
+          512,
+          432,
+          624,
+          544
+        ],
+        "stomachache": [
+          632,
+          272,
+          808,
+          640
+        ],
+        "tooth": [
+          872,
+          512,
+          984,
+          640
+        ],
+        "toothache": [
+          1008,
+          248,
+          1264,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u02",
+      "title": "Unit 2 · body and health 总图",
+      "units": [
+        2
+      ],
+      "image": "scenes/book1/unit/unit_u02.jpg",
+      "words": [
+        "accident",
+        "ambulance",
+        "back",
+        "bone",
+        "brain",
+        "cheek",
+        "fat",
+        "fit",
+        "health",
+        "heart",
+        "hospital",
+        "ill",
+        "knee",
+        "nurse",
+        "safety",
+        "shoulder",
+        "slim",
+        "toe",
+        "well"
+      ],
+      "boxes": {
+        "accident": [
+          40,
+          232,
+          288,
+          408
+        ],
+        "ambulance": [
+          272,
+          168,
+          544,
+          368
+        ],
+        "back": [
+          636,
+          248,
+          696,
+          360
+        ],
+        "bone": [
+          668,
+          536,
+          880,
+          688
+        ],
+        "brain": [
+          832,
+          524,
+          1016,
+          672
+        ],
+        "cheek": [
+          48,
+          80,
+          240,
+          220
+        ],
+        "fat": [
+          880,
+          176,
+          1008,
+          488
+        ],
+        "fit": [
+          1104,
+          80,
+          1264,
+          520
+        ],
+        "health": [
+          1016,
+          520,
+          1264,
+          712
+        ],
+        "heart": [
+          688,
+          8,
+          832,
+          152
+        ],
+        "hospital": [
+          496,
+          0,
+          960,
+          288
+        ],
+        "ill": [
+          688,
+          256,
+          816,
+          464
+        ],
+        "knee": [
+          48,
+          400,
+          360,
+          680
+        ],
+        "nurse": [
+          752,
+          176,
+          928,
+          464
+        ],
+        "safety": [
+          488,
+          160,
+          632,
+          464
+        ],
+        "shoulder": [
+          1120,
+          128,
+          1224,
+          232
+        ],
+        "slim": [
+          1000,
+          168,
+          1112,
+          496
+        ],
+        "toe": [
+          632,
+          624,
+          760,
+          720
+        ],
+        "well": [
+          1104,
+          72,
+          1248,
+          248
+        ]
+      }
+    },
+    {
+      "id": "unit_u03",
+      "title": "Unit 3 · Sports and Games 总图",
+      "units": [
+        3
+      ],
+      "image": "scenes/book1/unit/unit_u03.jpg",
+      "words": [
+        "activity",
+        "coach",
+        "final",
+        "meter",
+        "move",
+        "net",
+        "park",
+        "pool",
+        "prize",
+        "race",
+        "skate",
+        "sled",
+        "snowball",
+        "snowman",
+        "swing",
+        "team",
+        "touch",
+        "win",
+        "winner"
+      ],
+      "boxes": {
+        "activity": [
+          40,
+          168,
+          520,
+          560
+        ],
+        "coach": [
+          528,
+          168,
+          688,
+          496
+        ],
+        "final": [
+          648,
+          368,
+          984,
+          448
+        ],
+        "meter": [
+          500,
+          248,
+          544,
+          480
+        ],
+        "move": [
+          736,
+          288,
+          888,
+          536
+        ],
+        "net": [
+          160,
+          328,
+          352,
+          456
+        ],
+        "park": [
+          208,
+          64,
+          520,
+          240
+        ],
+        "pool": [
+          816,
+          240,
+          1200,
+          424
+        ],
+        "prize": [
+          1024,
+          200,
+          1144,
+          296
+        ],
+        "race": [
+          664,
+          280,
+          1040,
+          544
+        ],
+        "skate": [
+          848,
+          544,
+          992,
+          656
+        ],
+        "sled": [
+          968,
+          584,
+          1144,
+          696
+        ],
+        "snowball": [
+          208,
+          544,
+          336,
+          664
+        ],
+        "snowman": [
+          8,
+          368,
+          168,
+          544
+        ],
+        "swing": [
+          48,
+          168,
+          208,
+          368
+        ],
+        "team": [
+          328,
+          232,
+          512,
+          400
+        ],
+        "touch": [
+          288,
+          336,
+          512,
+          568
+        ],
+        "win": [
+          1024,
+          192,
+          1248,
+          512
+        ],
+        "winner": [
+          1072,
+          240,
+          1232,
+          504
+        ]
+      }
+    },
+    {
+      "id": "unit_u04",
+      "title": "Unit 4 · Sports and Games 总图",
+      "units": [
+        4
+      ],
+      "image": "scenes/book1/unit/unit_u04.jpg",
+      "words": [
+        "chess",
+        "climbing",
+        "field",
+        "fishing",
+        "game",
+        "goal",
+        "golf",
+        "hit",
+        "play",
+        "player",
+        "runner",
+        "running",
+        "soccer",
+        "surfing",
+        "tennis",
+        "volleyball"
+      ],
+      "boxes": {
+        "chess": [
+          8,
+          456,
+          280,
+          580
+        ],
+        "climbing": [
+          56,
+          80,
+          184,
+          288
+        ],
+        "field": [
+          200,
+          216,
+          720,
+          480
+        ],
+        "fishing": [
+          336,
+          160,
+          480,
+          264
+        ],
+        "game": [
+          760,
+          320,
+          960,
+          560
+        ],
+        "goal": [
+          160,
+          248,
+          384,
+          408
+        ],
+        "golf": [
+          384,
+          488,
+          592,
+          688
+        ],
+        "hit": [
+          784,
+          344,
+          936,
+          544
+        ],
+        "play": [
+          232,
+          344,
+          480,
+          520
+        ],
+        "player": [
+          848,
+          512,
+          1120,
+          712
+        ],
+        "runner": [
+          488,
+          208,
+          584,
+          296
+        ],
+        "running": [
+          600,
+          208,
+          696,
+          304
+        ],
+        "soccer": [
+          248,
+          352,
+          464,
+          448
+        ],
+        "surfing": [
+          1112,
+          224,
+          1272,
+          344
+        ],
+        "tennis": [
+          816,
+          496,
+          1272,
+          720
+        ],
+        "volleyball": [
+          800,
+          144,
+          1040,
+          312
+        ]
+      }
+    },
+    {
+      "id": "unit_u05",
+      "title": "Unit 5 · Homes 总图",
+      "units": [
+        5
+      ],
+      "image": "scenes/book1/unit/unit_u05.jpg",
+      "words": [
+        "backyard",
+        "basement",
+        "bathtub",
+        "blanket",
+        "ceiling",
+        "downstairs",
+        "drawer",
+        "garage",
+        "living room",
+        "roof",
+        "sink",
+        "toilet",
+        "upstairs"
+      ],
+      "boxes": {
+        "backyard": [
+          0,
+          520,
+          200,
+          720
+        ],
+        "basement": [
+          16,
+          392,
+          256,
+          656
+        ],
+        "bathtub": [
+          200,
+          248,
+          344,
+          368
+        ],
+        "blanket": [
+          496,
+          224,
+          672,
+          312
+        ],
+        "ceiling": [
+          408,
+          40,
+          712,
+          120
+        ],
+        "downstairs": [
+          544,
+          352,
+          688,
+          584
+        ],
+        "drawer": [
+          600,
+          520,
+          728,
+          616
+        ],
+        "garage": [
+          848,
+          496,
+          1144,
+          712
+        ],
+        "living room": [
+          752,
+          176,
+          1016,
+          336
+        ],
+        "roof": [
+          192,
+          24,
+          1120,
+          176
+        ],
+        "sink": [
+          328,
+          248,
+          424,
+          336
+        ],
+        "toilet": [
+          384,
+          488,
+          456,
+          584
+        ],
+        "upstairs": [
+          984,
+          280,
+          1120,
+          456
+        ]
+      }
+    },
+    {
+      "id": "unit_u06",
+      "title": "Unit 6 · homes 总图",
+      "units": [
+        6
+      ],
+      "image": "scenes/book1/unit/unit_u06.jpg",
+      "words": [
+        "bedroom",
+        "build",
+        "cleaner",
+        "dresser",
+        "floor",
+        "furniture",
+        "live",
+        "pillow",
+        "seat",
+        "shelf",
+        "stair",
+        "tool",
+        "wall",
+        "wallpaper",
+        "wood"
+      ],
+      "boxes": {
+        "bedroom": [
+          0,
+          280,
+          424,
+          640
+        ],
+        "build": [
+          352,
+          64,
+          688,
+          432
+        ],
+        "cleaner": [
+          336,
+          488,
+          432,
+          664
+        ],
+        "dresser": [
+          448,
+          432,
+          760,
+          704
+        ],
+        "floor": [
+          0,
+          632,
+          448,
+          720
+        ],
+        "furniture": [
+          800,
+          232,
+          1040,
+          448
+        ],
+        "live": [
+          824,
+          200,
+          1160,
+          480
+        ],
+        "pillow": [
+          24,
+          288,
+          208,
+          376
+        ],
+        "seat": [
+          1072,
+          320,
+          1272,
+          568
+        ],
+        "shelf": [
+          1008,
+          96,
+          1248,
+          400
+        ],
+        "stair": [
+          608,
+          144,
+          880,
+          400
+        ],
+        "tool": [
+          960,
+          520,
+          1200,
+          712
+        ],
+        "wall": [
+          368,
+          64,
+          520,
+          400
+        ],
+        "wallpaper": [
+          848,
+          0,
+          1280,
+          96
+        ],
+        "wood": [
+          672,
+          496,
+          968,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u07",
+      "title": "Unit 7 · buildings 总图",
+      "units": [
+        7
+      ],
+      "image": "scenes/book1/unit/unit_u07.jpg",
+      "words": [
+        "address",
+        "building",
+        "cafe",
+        "center",
+        "entrance",
+        "exit",
+        "gallery",
+        "gate",
+        "hotel",
+        "library",
+        "museum",
+        "outside",
+        "restaurant"
+      ],
+      "boxes": {
+        "address": [
+          200,
+          448,
+          336,
+          648
+        ],
+        "building": [
+          160,
+          32,
+          464,
+          400
+        ],
+        "cafe": [
+          200,
+          320,
+          448,
+          560
+        ],
+        "center": [
+          568,
+          312,
+          768,
+          520
+        ],
+        "entrance": [
+          48,
+          256,
+          176,
+          512
+        ],
+        "exit": [
+          800,
+          432,
+          1040,
+          680
+        ],
+        "gallery": [
+          1104,
+          160,
+          1280,
+          416
+        ],
+        "gate": [
+          928,
+          352,
+          1008,
+          464
+        ],
+        "hotel": [
+          616,
+          160,
+          736,
+          320
+        ],
+        "library": [
+          1000,
+          240,
+          1168,
+          480
+        ],
+        "museum": [
+          704,
+          64,
+          1040,
+          448
+        ],
+        "outside": [
+          400,
+          400,
+          720,
+          680
+        ],
+        "restaurant": [
+          1048,
+          400,
+          1280,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u08",
+      "title": "Unit 8 · food 总图",
+      "units": [
+        8
+      ],
+      "image": "scenes/book1/unit/unit_u08.jpg",
+      "words": [
+        "butter",
+        "coffee",
+        "cup",
+        "eat",
+        "fork",
+        "have",
+        "honey",
+        "marshmallow",
+        "mushroom",
+        "salt",
+        "soup",
+        "tea",
+        "vegetable"
+      ],
+      "boxes": {
+        "butter": [
+          312,
+          544,
+          472,
+          624
+        ],
+        "coffee": [
+          304,
+          424,
+          416,
+          536
+        ],
+        "cup": [
+          320,
+          264,
+          404,
+          388
+        ],
+        "eat": [
+          392,
+          152,
+          656,
+          448
+        ],
+        "fork": [
+          376,
+          608,
+          552,
+          712
+        ],
+        "have": [
+          160,
+          64,
+          1120,
+          400
+        ],
+        "honey": [
+          608,
+          412,
+          760,
+          576
+        ],
+        "marshmallow": [
+          560,
+          576,
+          800,
+          712
+        ],
+        "mushroom": [
+          760,
+          464,
+          920,
+          576
+        ],
+        "salt": [
+          888,
+          544,
+          1008,
+          680
+        ],
+        "soup": [
+          680,
+          320,
+          864,
+          448
+        ],
+        "tea": [
+          1008,
+          400,
+          1256,
+          688
+        ],
+        "vegetable": [
+          0,
+          384,
+          240,
+          656
+        ]
+      }
+    },
+    {
+      "id": "unit_u09",
+      "title": "Unit 9 · Food 总图",
+      "units": [
+        9
+      ],
+      "image": "scenes/book1/unit/unit_u09.jpg",
+      "words": [
+        "cheese",
+        "cook",
+        "full",
+        "hamburger",
+        "lemon",
+        "orange",
+        "snack",
+        "supper"
+      ],
+      "boxes": {
+        "cheese": [
+          168,
+          528,
+          352,
+          640
+        ],
+        "cook": [
+          144,
+          64,
+          432,
+          400
+        ],
+        "full": [
+          608,
+          240,
+          848,
+          512
+        ],
+        "hamburger": [
+          736,
+          512,
+          912,
+          632
+        ],
+        "lemon": [
+          488,
+          592,
+          576,
+          680
+        ],
+        "orange": [
+          584,
+          568,
+          688,
+          664
+        ],
+        "snack": [
+          248,
+          576,
+          448,
+          704
+        ],
+        "supper": [
+          240,
+          400,
+          960,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u10",
+      "title": "Unit 10 · shopping 总图",
+      "units": [
+        10
+      ],
+      "image": "scenes/book1/unit/unit_u10.jpg",
+      "words": [
+        "among",
+        "both",
+        "buyer",
+        "customer",
+        "else",
+        "expensive",
+        "find",
+        "gold",
+        "look",
+        "pick",
+        "price",
+        "sell",
+        "shop",
+        "supermarket",
+        "try",
+        "wonderful"
+      ],
+      "boxes": {
+        "among": [
+          448,
+          344,
+          688,
+          712
+        ],
+        "both": [
+          1000,
+          272,
+          1240,
+          400
+        ],
+        "buyer": [
+          672,
+          112,
+          840,
+          400
+        ],
+        "customer": [
+          336,
+          128,
+          512,
+          560
+        ],
+        "else": [
+          176,
+          112,
+          272,
+          336
+        ],
+        "expensive": [
+          984,
+          256,
+          1280,
+          432
+        ],
+        "find": [
+          40,
+          384,
+          224,
+          560
+        ],
+        "gold": [
+          1008,
+          264,
+          1248,
+          400
+        ],
+        "look": [
+          64,
+          160,
+          184,
+          368
+        ],
+        "pick": [
+          0,
+          400,
+          128,
+          528
+        ],
+        "price": [
+          232,
+          568,
+          312,
+          688
+        ],
+        "sell": [
+          808,
+          64,
+          1024,
+          360
+        ],
+        "shop": [
+          976,
+          0,
+          1280,
+          448
+        ],
+        "supermarket": [
+          0,
+          0,
+          320,
+          640
+        ],
+        "try": [
+          808,
+          432,
+          1088,
+          720
+        ],
+        "wonderful": [
+          1072,
+          112,
+          1272,
+          360
+        ]
+      }
+    },
+    {
+      "id": "unit_u11",
+      "title": "Unit 11 · Shopping 总图",
+      "units": [
+        11
+      ],
+      "image": "scenes/book1/unit/unit_u11.jpg",
+      "words": [
+        "afford",
+        "around",
+        "bookstore",
+        "card",
+        "choose",
+        "closed",
+        "dress",
+        "get",
+        "instead",
+        "label",
+        "mall",
+        "piece",
+        "receipt",
+        "return",
+        "style",
+        "take"
+      ],
+      "boxes": {
+        "afford": [
+          304,
+          512,
+          528,
+          712
+        ],
+        "around": [
+          432,
+          208,
+          640,
+          496
+        ],
+        "bookstore": [
+          0,
+          64,
+          280,
+          560
+        ],
+        "card": [
+          352,
+          512,
+          520,
+          608
+        ],
+        "choose": [
+          656,
+          304,
+          800,
+          584
+        ],
+        "closed": [
+          1104,
+          0,
+          1280,
+          400
+        ],
+        "dress": [
+          748,
+          248,
+          872,
+          456
+        ],
+        "get": [
+          728,
+          472,
+          888,
+          648
+        ],
+        "instead": [
+          704,
+          624,
+          888,
+          718
+        ],
+        "label": [
+          528,
+          536,
+          624,
+          680
+        ],
+        "mall": [
+          280,
+          0,
+          1100,
+          448
+        ],
+        "piece": [
+          752,
+          640,
+          872,
+          704
+        ],
+        "receipt": [
+          512,
+          520,
+          640,
+          712
+        ],
+        "return": [
+          1048,
+          416,
+          1224,
+          552
+        ],
+        "style": [
+          680,
+          400,
+          800,
+          600
+        ],
+        "take": [
+          880,
+          176,
+          1096,
+          456
+        ]
+      }
+    },
+    {
+      "id": "unit_u12",
+      "title": "Unit 12 · Fashion and Clothing 总图",
+      "units": [
+        12
+      ],
+      "image": "scenes/book1/unit/unit_u12.jpg",
+      "words": [
+        "belt",
+        "clothes",
+        "glasses",
+        "jacket",
+        "jeans",
+        "pants",
+        "pocket",
+        "ring",
+        "suit",
+        "tie",
+        "t-shirt",
+        "uniform",
+        "wear"
+      ],
+      "boxes": {
+        "belt": [
+          16,
+          528,
+          176,
+          648
+        ],
+        "clothes": [
+          8,
+          160,
+          440,
+          488
+        ],
+        "glasses": [
+          768,
+          144,
+          852,
+          200
+        ],
+        "jacket": [
+          896,
+          40,
+          1104,
+          264
+        ],
+        "jeans": [
+          912,
+          256,
+          1088,
+          432
+        ],
+        "pants": [
+          760,
+          352,
+          880,
+          704
+        ],
+        "pocket": [
+          832,
+          384,
+          888,
+          448
+        ],
+        "ring": [
+          352,
+          496,
+          464,
+          616
+        ],
+        "suit": [
+          1088,
+          40,
+          1272,
+          304
+        ],
+        "tie": [
+          792,
+          200,
+          848,
+          352
+        ],
+        "t-shirt": [
+          1080,
+          384,
+          1264,
+          568
+        ],
+        "uniform": [
+          736,
+          88,
+          912,
+          712
+        ],
+        "wear": [
+          744,
+          160,
+          904,
+          400
+        ]
+      }
+    },
+    {
+      "id": "unit_u13",
+      "title": "Unit 13 · fashion and clothing 总图",
+      "units": [
+        13
+      ],
+      "image": "scenes/book1/unit/unit_u13.jpg",
+      "words": [
+        "clothing",
+        "glove",
+        "raincoat",
+        "shorts",
+        "skirt",
+        "sunglasses"
+      ],
+      "boxes": {
+        "clothing": [
+          80,
+          440,
+          560,
+          704
+        ],
+        "glove": [
+          576,
+          488,
+          688,
+          576
+        ],
+        "raincoat": [
+          352,
+          8,
+          720,
+          512
+        ],
+        "shorts": [
+          688,
+          536,
+          872,
+          624
+        ],
+        "skirt": [
+          888,
+          504,
+          1144,
+          688
+        ],
+        "sunglasses": [
+          736,
+          600,
+          920,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u14",
+      "title": "Unit 14 · arts and media 总图",
+      "units": [
+        14
+      ],
+      "image": "scenes/book1/unit/unit_u14.jpg",
+      "words": [
+        "album",
+        "channel",
+        "dancer",
+        "musical",
+        "record",
+        "recording",
+        "singer",
+        "singing",
+        "stage",
+        "video"
+      ],
+      "boxes": {
+        "album": [
+          72,
+          32,
+          224,
+          176
+        ],
+        "channel": [
+          32,
+          248,
+          216,
+          440
+        ],
+        "dancer": [
+          200,
+          200,
+          520,
+          704
+        ],
+        "musical": [
+          496,
+          280,
+          688,
+          528
+        ],
+        "record": [
+          128,
+          140,
+          256,
+          216
+        ],
+        "recording": [
+          896,
+          344,
+          1272,
+          712
+        ],
+        "singer": [
+          640,
+          136,
+          864,
+          656
+        ],
+        "singing": [
+          624,
+          376,
+          800,
+          712
+        ],
+        "stage": [
+          856,
+          40,
+          1264,
+          496
+        ],
+        "video": [
+          968,
+          376,
+          1104,
+          520
+        ]
+      }
+    },
+    {
+      "id": "unit_u15",
+      "title": "Unit 15 · Arts and Media 总图",
+      "units": [
+        15
+      ],
+      "image": "scenes/book1/unit/unit_u15.jpg",
+      "words": [
+        "actor",
+        "actress",
+        "art",
+        "cartoon",
+        "chapter",
+        "film",
+        "magazine",
+        "magic",
+        "movie",
+        "picture",
+        "present",
+        "program",
+        "soul"
+      ],
+      "boxes": {
+        "actor": [
+          200,
+          128,
+          400,
+          496
+        ],
+        "actress": [
+          384,
+          192,
+          608,
+          528
+        ],
+        "art": [
+          48,
+          160,
+          232,
+          496
+        ],
+        "cartoon": [
+          136,
+          424,
+          368,
+          592
+        ],
+        "chapter": [
+          272,
+          456,
+          688,
+          712
+        ],
+        "film": [
+          672,
+          424,
+          864,
+          576
+        ],
+        "magazine": [
+          704,
+          528,
+          984,
+          712
+        ],
+        "magic": [
+          776,
+          72,
+          1048,
+          512
+        ],
+        "movie": [
+          912,
+          16,
+          1248,
+          256
+        ],
+        "picture": [
+          104,
+          8,
+          256,
+          168
+        ],
+        "present": [
+          400,
+          64,
+          792,
+          400
+        ],
+        "program": [
+          1088,
+          168,
+          1272,
+          360
+        ],
+        "soul": [
+          976,
+          304,
+          1272,
+          720
+        ]
+      }
+    },
+    {
+      "id": "unit_u16",
+      "title": "Unit 16 · Nature 总图",
+      "units": [
+        16
+      ],
+      "image": "scenes/book1/unit/unit_u16.jpg",
+      "words": [
+        "below",
+        "cave",
+        "cloud",
+        "countryside",
+        "gas",
+        "place",
+        "seed",
+        "snake",
+        "snow",
+        "sunset",
+        "sunshine",
+        "temperature",
+        "wind"
+      ],
+      "boxes": {
+        "below": [
+          0,
+          544,
+          200,
+          720
+        ],
+        "cave": [
+          24,
+          224,
+          184,
+          368
+        ],
+        "cloud": [
+          160,
+          0,
+          480,
+          168
+        ],
+        "countryside": [
+          256,
+          288,
+          848,
+          560
+        ],
+        "gas": [
+          876,
+          288,
+          968,
+          528
+        ],
+        "place": [
+          280,
+          280,
+          392,
+          384
+        ],
+        "seed": [
+          80,
+          600,
+          360,
+          712
+        ],
+        "snake": [
+          912,
+          504,
+          1144,
+          688
+        ],
+        "snow": [
+          848,
+          144,
+          1104,
+          272
+        ],
+        "sunset": [
+          544,
+          224,
+          624,
+          296
+        ],
+        "sunshine": [
+          496,
+          176,
+          688,
+          336
+        ],
+        "temperature": [
+          1112,
+          408,
+          1224,
+          552
+        ],
+        "wind": [
+          976,
+          8,
+          1272,
+          400
+        ]
+      }
+    }
+  ]
+}

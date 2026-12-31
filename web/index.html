@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+  <link rel="icon" href="./paw-hd.ico">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>2000 Core — Desk Study</title>
@@ -9,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
-<body>
+<body data-page="listen">
   <div class="atmosphere" aria-hidden="true"></div>
 
   <header class="topbar">
@@ -18,6 +19,18 @@
       <p class="brand-sub" id="brandSub">English Words</p>
     </div>
     <div class="topbar-actions">
+      <a class="nav-link" id="wordsLink" href="./words.html">单词表</a>
+      <a class="nav-link" id="cardsLink" href="./cards.html">翻卡</a>
+      <a class="nav-link" id="reviewLink" href="./review.html">复习</a>
+      <a class="nav-link" id="rootsLink" href="./roots.html">词根</a>
+      <a class="nav-link" id="statsLink" href="./stats.html">记录</a>
+      <label class="book-pick">
+        系列
+        <select id="seriesSelect" aria-label="选择系列">
+          <option value="2000">2000 Core</option>
+          <option value="4000">4000 Essential</option>
+        </select>
+      </label>
       <label class="book-pick">
         册
         <select id="bookSelect" aria-label="选择册">
@@ -27,11 +40,13 @@
           <option value="4">Book 4</option>
         </select>
       </label>
-      <button type="button" class="notebook-launch" id="openNotebook" aria-expanded="false">
+      <a class="notebook-launch" id="notebookLink" href="./notebook.html">
         生词本 <span id="nbCount">0</span>
-      </button>
+      </a>
     </div>
   </header>
+
+  <section class="today-strip" id="todaySummary" aria-label="今日学习"></section>
 
   <main class="stage">
     <section class="player-panel">
@@ -74,39 +89,28 @@
       <p class="card-ex" id="cardEx"></p>
       <div class="card-actions">
         <button type="button" class="btn ghost" id="replayWord">重听这段原声</button>
-        <button type="button" class="btn primary" id="addWord">加入生词本</button>
+        <a class="btn primary" id="openWords" href="./words.html">去单词表</a>
       </div>
       <p class="card-hint" id="cardHint"></p>
     </aside>
-  </main>
 
-  <section class="cue-list-wrap">
-    <div class="section-head">
-      <h3>字幕轨</h3>
-      <p>右侧卡片跟随播放位置；点「加入生词本」保存当前这段</p>
-    </div>
-    <div class="cue-list" id="cueList"></div>
-  </section>
+    <section class="cue-list-wrap">
+      <div class="section-head">
+        <h3>字幕轨</h3>
+        <p>左下卡片跟随播放位置；生词请到单词表加入生词本</p>
+      </div>
+      <div class="cue-list" id="cueList"></div>
+    </section>
+  </main>
 
   <nav class="unit-rail" id="unitRail" aria-label="Unit 跳转">
     <p class="unit-rail-label">Unit · 上下</p>
     <div class="unit-rail-list" id="unitRailList"></div>
   </nav>
 
-  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
-  <aside class="notebook-drawer" id="notebook" aria-hidden="true">
-    <div class="drawer-head">
-      <h2>生词本</h2>
-      <button type="button" class="icon-btn" id="closeNotebook" aria-label="关闭">×</button>
-    </div>
-    <p class="drawer-lead">保存的是整段原声文本与时间戳，导出后按这段话裁切音频。</p>
-    <ul class="nb-list" id="nbList"></ul>
-    <div class="drawer-actions">
-      <button type="button" class="btn ghost" id="clearNb">清空</button>
-      <button type="button" class="btn primary" id="exportNb">导出 JSON</button>
-    </div>
-  </aside>
-
   <script src="./app.js" type="module"></script>
+  <script src="./today-summary.js" type="module"></script>
+  <script src="./word-search.js" type="module"></script>
+  <script src="./suffix-tip.js" defer></script>
 </body>
 </html>

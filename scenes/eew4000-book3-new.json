@@ -1,0 +1,6263 @@
+{
+  "series": "4000",
+  "book": 3,
+  "title": "4000 Essential English Words 3",
+  "width": 1280,
+  "height": 720,
+  "scenes": [
+    {
+      "id": "nw_e4b3_u1p1_acre",
+      "title": "Unit 1 · acre",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_acre.jpg",
+      "words": [
+        "acre"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_afterlife",
+      "title": "Unit 1 · afterlife",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_afterlife.jpg",
+      "words": [
+        "afterlife"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_archaeology",
+      "title": "Unit 1 · archaeology",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_archaeology.jpg",
+      "words": [
+        "archaeology"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_chamber",
+      "title": "Unit 1 · chamber",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_chamber.jpg",
+      "words": [
+        "chamber"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_channel",
+      "title": "Unit 1 · channel",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_channel.jpg",
+      "words": [
+        "channel"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_core",
+      "title": "Unit 1 · core",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_core.jpg",
+      "words": [
+        "core"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_corridor",
+      "title": "Unit 1 · corridor",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_corridor.jpg",
+      "words": [
+        "corridor"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_distinct",
+      "title": "Unit 1 · distinct",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_distinct.jpg",
+      "words": [
+        "distinct"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_elite",
+      "title": "Unit 1 · elite",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_elite.jpg",
+      "words": [
+        "elite"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p1_engineer",
+      "title": "Unit 1 · engineer",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p1_engineer.jpg",
+      "words": [
+        "engineer"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_pyramid",
+      "title": "Unit 1 · pyramid",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_pyramid.jpg",
+      "words": [
+        "pyramid"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_gap",
+      "title": "Unit 1 · gap",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_gap.jpg",
+      "words": [
+        "gap"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_glory",
+      "title": "Unit 1 · glory",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_glory.jpg",
+      "words": [
+        "glory"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_interior",
+      "title": "Unit 1 · interior",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_interior.jpg",
+      "words": [
+        "interior"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_lion",
+      "title": "Unit 1 · lion",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_lion.jpg",
+      "words": [
+        "lion"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_role",
+      "title": "Unit 1 · role",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_role.jpg",
+      "words": [
+        "role"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_royal",
+      "title": "Unit 1 · royal",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_royal.jpg",
+      "words": [
+        "royal"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_sole",
+      "title": "Unit 1 · sole",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_sole.jpg",
+      "words": [
+        "sole"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_stairs",
+      "title": "Unit 1 · stairs",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_stairs.jpg",
+      "words": [
+        "stairs"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u1p2_surface",
+      "title": "Unit 1 · surface",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u1p2_surface.jpg",
+      "words": [
+        "surface"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_agreement",
+      "title": "Unit 2 · agreement",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_agreement.jpg",
+      "words": [
+        "agreement"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_arise",
+      "title": "Unit 2 · arise",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_arise.jpg",
+      "words": [
+        "arise"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_benefactor",
+      "title": "Unit 2 · benefactor",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_benefactor.jpg",
+      "words": [
+        "benefactor"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_blacksmith",
+      "title": "Unit 2 · blacksmith",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_blacksmith.jpg",
+      "words": [
+        "blacksmith"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_chimney",
+      "title": "Unit 2 · chimney",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_chimney.jpg",
+      "words": [
+        "chimney"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_compensate",
+      "title": "Unit 2 · compensate",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_compensate.jpg",
+      "words": [
+        "compensate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_encounter",
+      "title": "Unit 2 · encounter",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_encounter.jpg",
+      "words": [
+        "encounter"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_exceed",
+      "title": "Unit 2 · exceed",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_exceed.jpg",
+      "words": [
+        "exceed"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_forge",
+      "title": "Unit 2 · forge",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_forge.jpg",
+      "words": [
+        "forge"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p1_humble",
+      "title": "Unit 2 · humble",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p1_humble.jpg",
+      "words": [
+        "humble"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_iron",
+      "title": "Unit 2 · iron",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_iron.jpg",
+      "words": [
+        "iron"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_ladder",
+      "title": "Unit 2 · ladder",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_ladder.jpg",
+      "words": [
+        "ladder"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_modest",
+      "title": "Unit 2 · modest",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_modest.jpg",
+      "words": [
+        "modest"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_occupy",
+      "title": "Unit 2 · occupy",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_occupy.jpg",
+      "words": [
+        "occupy"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_penny",
+      "title": "Unit 2 · penny",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_penny.jpg",
+      "words": [
+        "penny"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_preach",
+      "title": "Unit 2 · preach",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_preach.jpg",
+      "words": [
+        "preach"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_prosper",
+      "title": "Unit 2 · prosper",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_prosper.jpg",
+      "words": [
+        "prosper"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_province",
+      "title": "Unit 2 · province",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_province.jpg",
+      "words": [
+        "province"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_satisfaction",
+      "title": "Unit 2 · satisfaction",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_satisfaction.jpg",
+      "words": [
+        "satisfaction"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u2p2_sustain",
+      "title": "Unit 2 · sustain",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u2p2_sustain.jpg",
+      "words": [
+        "sustain"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_acquire",
+      "title": "Unit 3 · acquire",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_acquire.jpg",
+      "words": [
+        "acquire"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_awkward",
+      "title": "Unit 3 · awkward",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_awkward.jpg",
+      "words": [
+        "awkward"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_caretaker",
+      "title": "Unit 3 · caretaker",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_caretaker.jpg",
+      "words": [
+        "caretaker"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_deceive",
+      "title": "Unit 3 · deceive",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_deceive.jpg",
+      "words": [
+        "deceive"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_discourage",
+      "title": "Unit 3 · discourage",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_discourage.jpg",
+      "words": [
+        "discourage"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_fake",
+      "title": "Unit 3 · fake",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_fake.jpg",
+      "words": [
+        "fake"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_hatred",
+      "title": "Unit 3 · hatred",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_hatred.jpg",
+      "words": [
+        "hatred"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_hut",
+      "title": "Unit 3 · hut",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_hut.jpg",
+      "words": [
+        "hut"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_inferior",
+      "title": "Unit 3 · inferior",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_inferior.jpg",
+      "words": [
+        "inferior"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p1_lodge",
+      "title": "Unit 3 · lodge",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p1_lodge.jpg",
+      "words": [
+        "lodge"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_neglect",
+      "title": "Unit 3 · neglect",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_neglect.jpg",
+      "words": [
+        "neglect"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_newcomer",
+      "title": "Unit 3 · newcomer",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_newcomer.jpg",
+      "words": [
+        "newcomer"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_offense",
+      "title": "Unit 3 · offense",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_offense.jpg",
+      "words": [
+        "offense"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_overlook",
+      "title": "Unit 3 · overlook",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_overlook.jpg",
+      "words": [
+        "overlook"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_repay",
+      "title": "Unit 3 · repay",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_repay.jpg",
+      "words": [
+        "repay"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_ridiculous",
+      "title": "Unit 3 · ridiculous",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_ridiculous.jpg",
+      "words": [
+        "ridiculous"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_satisfactory",
+      "title": "Unit 3 · satisfactory",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_satisfactory.jpg",
+      "words": [
+        "satisfactory"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_shepherd",
+      "title": "Unit 3 · shepherd",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_shepherd.jpg",
+      "words": [
+        "shepherd"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_venture",
+      "title": "Unit 3 · venture",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_venture.jpg",
+      "words": [
+        "venture"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u3p2_wheat",
+      "title": "Unit 3 · wheat",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u3p2_wheat.jpg",
+      "words": [
+        "wheat"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_alley",
+      "title": "Unit 4 · alley",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_alley.jpg",
+      "words": [
+        "alley"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_ax",
+      "title": "Unit 4 · ax",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_ax.jpg",
+      "words": [
+        "ax"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_bunch",
+      "title": "Unit 4 · bunch",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_bunch.jpg",
+      "words": [
+        "bunch"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_chore",
+      "title": "Unit 4 · chore",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_chore.jpg",
+      "words": [
+        "chore"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_decent",
+      "title": "Unit 4 · decent",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_decent.jpg",
+      "words": [
+        "decent"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_disgraceful",
+      "title": "Unit 4 · disgraceful",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_disgraceful.jpg",
+      "words": [
+        "disgraceful"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_elbow",
+      "title": "Unit 4 · elbow",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_elbow.jpg",
+      "words": [
+        "elbow"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_grateful",
+      "title": "Unit 4 · grateful",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_grateful.jpg",
+      "words": [
+        "grateful"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_irritate",
+      "title": "Unit 4 · irritate",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_irritate.jpg",
+      "words": [
+        "irritate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p1_kid",
+      "title": "Unit 4 · kid",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p1_kid.jpg",
+      "words": [
+        "kid"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_loose",
+      "title": "Unit 4 · loose",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_loose.jpg",
+      "words": [
+        "loose"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_offend",
+      "title": "Unit 4 · offend",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_offend.jpg",
+      "words": [
+        "offend"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_overnight",
+      "title": "Unit 4 · overnight",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_overnight.jpg",
+      "words": [
+        "overnight"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_persist",
+      "title": "Unit 4 · persist",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_persist.jpg",
+      "words": [
+        "persist"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_pine",
+      "title": "Unit 4 · pine",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_pine.jpg",
+      "words": [
+        "pine"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_scar",
+      "title": "Unit 4 · scar",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_scar.jpg",
+      "words": [
+        "scar"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_sensation",
+      "title": "Unit 4 · sensation",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_sensation.jpg",
+      "words": [
+        "sensation"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_sled",
+      "title": "Unit 4 · sled",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_sled.jpg",
+      "words": [
+        "sled"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_tease",
+      "title": "Unit 4 · tease",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_tease.jpg",
+      "words": [
+        "tease"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u4p2_valentine",
+      "title": "Unit 4 · valentine",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u4p2_valentine.jpg",
+      "words": [
+        "valentine"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_acquaint",
+      "title": "Unit 5 · acquaint",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_acquaint.jpg",
+      "words": [
+        "acquaint"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_cemetery",
+      "title": "Unit 5 · cemetery",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_cemetery.jpg",
+      "words": [
+        "cemetery"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_creature",
+      "title": "Unit 5 · creature",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_creature.jpg",
+      "words": [
+        "creature"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_curse",
+      "title": "Unit 5 · curse",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_curse.jpg",
+      "words": [
+        "curse"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_disguise",
+      "title": "Unit 5 · disguise",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_disguise.jpg",
+      "words": [
+        "disguise"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_fancy",
+      "title": "Unit 5 · fancy",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_fancy.jpg",
+      "words": [
+        "fancy"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_flashlight",
+      "title": "Unit 5 · flashlight",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_flashlight.jpg",
+      "words": [
+        "flashlight"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_hood",
+      "title": "Unit 5 · hood",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_hood.jpg",
+      "words": [
+        "hood"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_inhabitant",
+      "title": "Unit 5 · inhabitant",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_inhabitant.jpg",
+      "words": [
+        "inhabitant"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p1_nourish",
+      "title": "Unit 5 · nourish",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p1_nourish.jpg",
+      "words": [
+        "nourish"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_pirate",
+      "title": "Unit 5 · pirate",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_pirate.jpg",
+      "words": [
+        "pirate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_publication",
+      "title": "Unit 5 · publication",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_publication.jpg",
+      "words": [
+        "publication"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_riddle",
+      "title": "Unit 5 · riddle",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_riddle.jpg",
+      "words": [
+        "riddle"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_rot",
+      "title": "Unit 5 · rot",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_rot.jpg",
+      "words": [
+        "rot"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_shortly",
+      "title": "Unit 5 · shortly",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_shortly.jpg",
+      "words": [
+        "shortly"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_skeleton",
+      "title": "Unit 5 · skeleton",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_skeleton.jpg",
+      "words": [
+        "skeleton"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_spoil",
+      "title": "Unit 5 · spoil",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_spoil.jpg",
+      "words": [
+        "spoil"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_starve",
+      "title": "Unit 5 · starve",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_starve.jpg",
+      "words": [
+        "starve"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_thrill",
+      "title": "Unit 5 · thrill",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_thrill.jpg",
+      "words": [
+        "thrill"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u5p2_wicked",
+      "title": "Unit 5 · wicked",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u5p2_wicked.jpg",
+      "words": [
+        "wicked"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_alert",
+      "title": "Unit 6 · alert",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_alert.jpg",
+      "words": [
+        "alert"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_broadcast",
+      "title": "Unit 6 · broadcast",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_broadcast.jpg",
+      "words": [
+        "broadcast"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_bulletin",
+      "title": "Unit 6 · bulletin",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_bulletin.jpg",
+      "words": [
+        "bulletin"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_bump",
+      "title": "Unit 6 · bump",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_bump.jpg",
+      "words": [
+        "bump"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_chop",
+      "title": "Unit 6 · chop",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_chop.jpg",
+      "words": [
+        "chop"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_closet",
+      "title": "Unit 6 · closet",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_closet.jpg",
+      "words": [
+        "closet"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_console",
+      "title": "Unit 6 · console",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_console.jpg",
+      "words": [
+        "console"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_district",
+      "title": "Unit 6 · district",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_district.jpg",
+      "words": [
+        "district"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_drawer",
+      "title": "Unit 6 · drawer",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_drawer.jpg",
+      "words": [
+        "drawer"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p1_endure",
+      "title": "Unit 6 · endure",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p1_endure.jpg",
+      "words": [
+        "endure"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_execute",
+      "title": "Unit 6 · execute",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_execute.jpg",
+      "words": [
+        "execute"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_grasp",
+      "title": "Unit 6 · grasp",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_grasp.jpg",
+      "words": [
+        "grasp"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_rear",
+      "title": "Unit 6 · rear",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_rear.jpg",
+      "words": [
+        "rear"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_senator",
+      "title": "Unit 6 · senator",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_senator.jpg",
+      "words": [
+        "senator"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_skull",
+      "title": "Unit 6 · skull",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_skull.jpg",
+      "words": [
+        "skull"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_stir",
+      "title": "Unit 6 · stir",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_stir.jpg",
+      "words": [
+        "stir"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_tap",
+      "title": "Unit 6 · tap",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_tap.jpg",
+      "words": [
+        "tap"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_tremendous",
+      "title": "Unit 6 · tremendous",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_tremendous.jpg",
+      "words": [
+        "tremendous"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_underneath",
+      "title": "Unit 6 · underneath",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_underneath.jpg",
+      "words": [
+        "underneath"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u6p2_worm",
+      "title": "Unit 6 · worm",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u6p2_worm.jpg",
+      "words": [
+        "worm"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_abandon",
+      "title": "Unit 7 · abandon",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_abandon.jpg",
+      "words": [
+        "abandon"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_ambitious",
+      "title": "Unit 7 · ambitious",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_ambitious.jpg",
+      "words": [
+        "ambitious"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_bark",
+      "title": "Unit 7 · bark",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_bark.jpg",
+      "words": [
+        "bark"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_bay",
+      "title": "Unit 7 · bay",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_bay.jpg",
+      "words": [
+        "bay"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_brilliant",
+      "title": "Unit 7 · brilliant",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_brilliant.jpg",
+      "words": [
+        "brilliant"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_chin",
+      "title": "Unit 7 · chin",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_chin.jpg",
+      "words": [
+        "chin"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_complaint",
+      "title": "Unit 7 · complaint",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_complaint.jpg",
+      "words": [
+        "complaint"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_deaf",
+      "title": "Unit 7 · deaf",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_deaf.jpg",
+      "words": [
+        "deaf"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_enthusiastic",
+      "title": "Unit 7 · enthusiastic",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_enthusiastic.jpg",
+      "words": [
+        "enthusiastic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p1_expedition",
+      "title": "Unit 7 · expedition",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p1_expedition.jpg",
+      "words": [
+        "expedition"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_horizon",
+      "title": "Unit 7 · horizon",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_horizon.jpg",
+      "words": [
+        "horizon"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_loyal",
+      "title": "Unit 7 · loyal",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_loyal.jpg",
+      "words": [
+        "loyal"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_mayor",
+      "title": "Unit 7 · mayor",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_mayor.jpg",
+      "words": [
+        "mayor"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_mutual",
+      "title": "Unit 7 · mutual",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_mutual.jpg",
+      "words": [
+        "mutual"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_overweight",
+      "title": "Unit 7 · overweight",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_overweight.jpg",
+      "words": [
+        "overweight"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_refuge",
+      "title": "Unit 7 · refuge",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_refuge.jpg",
+      "words": [
+        "refuge"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_restore",
+      "title": "Unit 7 · restore",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_restore.jpg",
+      "words": [
+        "restore"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_rub",
+      "title": "Unit 7 · rub",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_rub.jpg",
+      "words": [
+        "rub"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_senses",
+      "title": "Unit 7 · senses",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_senses.jpg",
+      "words": [
+        "senses"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u7p2_veterinarian",
+      "title": "Unit 7 · veterinarian",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u7p2_veterinarian.jpg",
+      "words": [
+        "veterinarian"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_anniversary",
+      "title": "Unit 8 · anniversary",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_anniversary.jpg",
+      "words": [
+        "anniversary"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_arithmetic",
+      "title": "Unit 8 · arithmetic",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_arithmetic.jpg",
+      "words": [
+        "arithmetic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_ashamed",
+      "title": "Unit 8 · ashamed",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_ashamed.jpg",
+      "words": [
+        "ashamed"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_burst",
+      "title": "Unit 8 · burst",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_burst.jpg",
+      "words": [
+        "burst"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_carpenter",
+      "title": "Unit 8 · carpenter",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_carpenter.jpg",
+      "words": [
+        "carpenter"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_coal",
+      "title": "Unit 8 · coal",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_coal.jpg",
+      "words": [
+        "coal"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_couch",
+      "title": "Unit 8 · couch",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_couch.jpg",
+      "words": [
+        "couch"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_drip",
+      "title": "Unit 8 · drip",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_drip.jpg",
+      "words": [
+        "drip"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_elegant",
+      "title": "Unit 8 · elegant",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_elegant.jpg",
+      "words": [
+        "elegant"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p1_fabric",
+      "title": "Unit 8 · fabric",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p1_fabric.jpg",
+      "words": [
+        "fabric"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_highlands",
+      "title": "Unit 8 · highlands",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_highlands.jpg",
+      "words": [
+        "highlands"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_ivory",
+      "title": "Unit 8 · ivory",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_ivory.jpg",
+      "words": [
+        "ivory"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_mill",
+      "title": "Unit 8 · mill",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_mill.jpg",
+      "words": [
+        "mill"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_needle",
+      "title": "Unit 8 · needle",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_needle.jpg",
+      "words": [
+        "needle"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_polish",
+      "title": "Unit 8 · polish",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_polish.jpg",
+      "words": [
+        "polish"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_sew",
+      "title": "Unit 8 · sew",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_sew.jpg",
+      "words": [
+        "sew"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_shed",
+      "title": "Unit 8 · shed",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_shed.jpg",
+      "words": [
+        "shed"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_thread",
+      "title": "Unit 8 · thread",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_thread.jpg",
+      "words": [
+        "thread"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_trim",
+      "title": "Unit 8 · trim",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_trim.jpg",
+      "words": [
+        "trim"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u8p2_upwards",
+      "title": "Unit 8 · upwards",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u8p2_upwards.jpg",
+      "words": [
+        "upwards"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_ally",
+      "title": "Unit 9 · ally",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_ally.jpg",
+      "words": [
+        "ally"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_boast",
+      "title": "Unit 9 · boast",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_boast.jpg",
+      "words": [
+        "boast"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_bounce",
+      "title": "Unit 9 · bounce",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_bounce.jpg",
+      "words": [
+        "bounce"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_bully",
+      "title": "Unit 9 · bully",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_bully.jpg",
+      "words": [
+        "bully"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_carbohydrate",
+      "title": "Unit 9 · carbohydrate",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_carbohydrate.jpg",
+      "words": [
+        "carbohydrate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_crawl",
+      "title": "Unit 9 · crawl",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_crawl.jpg",
+      "words": [
+        "crawl"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_defeat",
+      "title": "Unit 9 · defeat",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_defeat.jpg",
+      "words": [
+        "defeat"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_dial",
+      "title": "Unit 9 · dial",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_dial.jpg",
+      "words": [
+        "dial"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_dominant",
+      "title": "Unit 9 · dominant",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_dominant.jpg",
+      "words": [
+        "dominant"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p1_entire",
+      "title": "Unit 9 · entire",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p1_entire.jpg",
+      "words": [
+        "entire"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_mercy",
+      "title": "Unit 9 · mercy",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_mercy.jpg",
+      "words": [
+        "mercy"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_nod",
+      "title": "Unit 9 · nod",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_nod.jpg",
+      "words": [
+        "nod"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_opponent",
+      "title": "Unit 9 · opponent",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_opponent.jpg",
+      "words": [
+        "opponent"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_quarrel",
+      "title": "Unit 9 · quarrel",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_quarrel.jpg",
+      "words": [
+        "quarrel"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_rival",
+      "title": "Unit 9 · rival",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_rival.jpg",
+      "words": [
+        "rival"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_sore",
+      "title": "Unit 9 · sore",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_sore.jpg",
+      "words": [
+        "sore"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_sting",
+      "title": "Unit 9 · sting",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_sting.jpg",
+      "words": [
+        "sting"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_strain",
+      "title": "Unit 9 · strain",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_strain.jpg",
+      "words": [
+        "strain"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_torture",
+      "title": "Unit 9 · torture",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_torture.jpg",
+      "words": [
+        "torture"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u9p2_wrestle",
+      "title": "Unit 9 · wrestle",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u9p2_wrestle.jpg",
+      "words": [
+        "wrestle"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_absence",
+      "title": "Unit 10 · absence",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_absence.jpg",
+      "words": [
+        "absence"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_aloud",
+      "title": "Unit 10 · aloud",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_aloud.jpg",
+      "words": [
+        "aloud"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_bald",
+      "title": "Unit 10 · bald",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_bald.jpg",
+      "words": [
+        "bald"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_blanket",
+      "title": "Unit 10 · blanket",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_blanket.jpg",
+      "words": [
+        "blanket"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_creep",
+      "title": "Unit 10 · creep",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_creep.jpg",
+      "words": [
+        "creep"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_divorce",
+      "title": "Unit 10 · divorce",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_divorce.jpg",
+      "words": [
+        "divorce"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_imitate",
+      "title": "Unit 10 · imitate",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_imitate.jpg",
+      "words": [
+        "imitate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_infant",
+      "title": "Unit 10 · infant",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_infant.jpg",
+      "words": [
+        "infant"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_kidnap",
+      "title": "Unit 10 · kidnap",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_kidnap.jpg",
+      "words": [
+        "kidnap"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p1_nap",
+      "title": "Unit 10 · nap",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p1_nap.jpg",
+      "words": [
+        "nap"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_nowhere",
+      "title": "Unit 10 · nowhere",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_nowhere.jpg",
+      "words": [
+        "nowhere"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_pat",
+      "title": "Unit 10 · pat",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_pat.jpg",
+      "words": [
+        "pat"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_relief",
+      "title": "Unit 10 · relief",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_relief.jpg",
+      "words": [
+        "relief"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_reproduce",
+      "title": "Unit 10 · reproduce",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_reproduce.jpg",
+      "words": [
+        "reproduce"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_rhyme",
+      "title": "Unit 10 · rhyme",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_rhyme.jpg",
+      "words": [
+        "rhyme"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_suck",
+      "title": "Unit 10 · suck",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_suck.jpg",
+      "words": [
+        "suck"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_urgent",
+      "title": "Unit 10 · urgent",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_urgent.jpg",
+      "words": [
+        "urgent"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_vanish",
+      "title": "Unit 10 · vanish",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_vanish.jpg",
+      "words": [
+        "vanish"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_wagon",
+      "title": "Unit 10 · wagon",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_wagon.jpg",
+      "words": [
+        "wagon"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u10p2_wrinkle",
+      "title": "Unit 10 · wrinkle",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u10p2_wrinkle.jpg",
+      "words": [
+        "wrinkle"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_architecture",
+      "title": "Unit 11 · architecture",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_architecture.jpg",
+      "words": [
+        "architecture"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_basket",
+      "title": "Unit 11 · basket",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_basket.jpg",
+      "words": [
+        "basket"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_bloom",
+      "title": "Unit 11 · bloom",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_bloom.jpg",
+      "words": [
+        "bloom"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_canoe",
+      "title": "Unit 11 · canoe",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_canoe.jpg",
+      "words": [
+        "canoe"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_carpet",
+      "title": "Unit 11 · carpet",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_carpet.jpg",
+      "words": [
+        "carpet"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_cousin",
+      "title": "Unit 11 · cousin",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_cousin.jpg",
+      "words": [
+        "cousin"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_desk",
+      "title": "Unit 11 · desk",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_desk.jpg",
+      "words": [
+        "desk"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_gallery",
+      "title": "Unit 11 · gallery",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_gallery.jpg",
+      "words": [
+        "gallery"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_guest",
+      "title": "Unit 11 · guest",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_guest.jpg",
+      "words": [
+        "guest"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p1_host",
+      "title": "Unit 11 · host",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p1_host.jpg",
+      "words": [
+        "host"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_july",
+      "title": "Unit 11 · july",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_july.jpg",
+      "words": [
+        "july"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_modern",
+      "title": "Unit 11 · modern",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_modern.jpg",
+      "words": [
+        "modern"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_museum",
+      "title": "Unit 11 · museum",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_museum.jpg",
+      "words": [
+        "museum"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_pink",
+      "title": "Unit 11 · pink",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_pink.jpg",
+      "words": [
+        "pink"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_plane",
+      "title": "Unit 11 · plane",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_plane.jpg",
+      "words": [
+        "plane"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_refrigerator",
+      "title": "Unit 11 · refrigerator",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_refrigerator.jpg",
+      "words": [
+        "refrigerator"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_temperature",
+      "title": "Unit 11 · temperature",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_temperature.jpg",
+      "words": [
+        "temperature"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_theater",
+      "title": "Unit 11 · theater",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_theater.jpg",
+      "words": [
+        "theater"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_upper",
+      "title": "Unit 11 · upper",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_upper.jpg",
+      "words": [
+        "upper"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u11p2_welcome",
+      "title": "Unit 11 · welcome",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u11p2_welcome.jpg",
+      "words": [
+        "welcome"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_anticipate",
+      "title": "Unit 12 · anticipate",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_anticipate.jpg",
+      "words": [
+        "anticipate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_barrel",
+      "title": "Unit 12 · barrel",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_barrel.jpg",
+      "words": [
+        "barrel"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_beam",
+      "title": "Unit 12 · beam",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_beam.jpg",
+      "words": [
+        "beam"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_casual",
+      "title": "Unit 12 · casual",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_casual.jpg",
+      "words": [
+        "casual"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_caution",
+      "title": "Unit 12 · caution",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_caution.jpg",
+      "words": [
+        "caution"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_contrary",
+      "title": "Unit 12 · contrary",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_contrary.jpg",
+      "words": [
+        "contrary"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_deliberate",
+      "title": "Unit 12 · deliberate",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_deliberate.jpg",
+      "words": [
+        "deliberate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_dissolve",
+      "title": "Unit 12 · dissolve",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_dissolve.jpg",
+      "words": [
+        "dissolve"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_explode",
+      "title": "Unit 12 · explode",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_explode.jpg",
+      "words": [
+        "explode"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p1_fasten",
+      "title": "Unit 12 · fasten",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p1_fasten.jpg",
+      "words": [
+        "fasten"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_germ",
+      "title": "Unit 12 · germ",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_germ.jpg",
+      "words": [
+        "germ"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_kit",
+      "title": "Unit 12 · kit",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_kit.jpg",
+      "words": [
+        "kit"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_puff",
+      "title": "Unit 12 · puff",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_puff.jpg",
+      "words": [
+        "puff"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_rag",
+      "title": "Unit 12 · rag",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_rag.jpg",
+      "words": [
+        "rag"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_scatter",
+      "title": "Unit 12 · scatter",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_scatter.jpg",
+      "words": [
+        "scatter"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_scent",
+      "title": "Unit 12 · scent",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_scent.jpg",
+      "words": [
+        "scent"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_steel",
+      "title": "Unit 12 · steel",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_steel.jpg",
+      "words": [
+        "steel"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_swift",
+      "title": "Unit 12 · swift",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_swift.jpg",
+      "words": [
+        "swift"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_toss",
+      "title": "Unit 12 · toss",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_toss.jpg",
+      "words": [
+        "toss"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u12p2_triumph",
+      "title": "Unit 12 · triumph",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u12p2_triumph.jpg",
+      "words": [
+        "triumph"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_aboard",
+      "title": "Unit 13 · aboard",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_aboard.jpg",
+      "words": [
+        "aboard"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_bitter",
+      "title": "Unit 13 · bitter",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_bitter.jpg",
+      "words": [
+        "bitter"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_bullet",
+      "title": "Unit 13 · bullet",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_bullet.jpg",
+      "words": [
+        "bullet"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_devil",
+      "title": "Unit 13 · devil",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_devil.jpg",
+      "words": [
+        "devil"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_drift",
+      "title": "Unit 13 · drift",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_drift.jpg",
+      "words": [
+        "drift"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_enforce",
+      "title": "Unit 13 · enforce",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_enforce.jpg",
+      "words": [
+        "enforce"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_fountain",
+      "title": "Unit 13 · fountain",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_fountain.jpg",
+      "words": [
+        "fountain"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_harbor",
+      "title": "Unit 13 · harbor",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_harbor.jpg",
+      "words": [
+        "harbor"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_inhabit",
+      "title": "Unit 13 · inhabit",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_inhabit.jpg",
+      "words": [
+        "inhabit"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p1_march",
+      "title": "Unit 13 · march",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p1_march.jpg",
+      "words": [
+        "march"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_millionaire",
+      "title": "Unit 13 · millionaire",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_millionaire.jpg",
+      "words": [
+        "millionaire"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_port",
+      "title": "Unit 13 · port",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_port.jpg",
+      "words": [
+        "port"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_sheriff",
+      "title": "Unit 13 · sheriff",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_sheriff.jpg",
+      "words": [
+        "sheriff"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_startle",
+      "title": "Unit 13 · startle",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_startle.jpg",
+      "words": [
+        "startle"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_sweat",
+      "title": "Unit 13 · sweat",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_sweat.jpg",
+      "words": [
+        "sweat"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_trigger",
+      "title": "Unit 13 · trigger",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_trigger.jpg",
+      "words": [
+        "trigger"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_unify",
+      "title": "Unit 13 · unify",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_unify.jpg",
+      "words": [
+        "unify"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_vessel",
+      "title": "Unit 13 · vessel",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_vessel.jpg",
+      "words": [
+        "vessel"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_voyage",
+      "title": "Unit 13 · voyage",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_voyage.jpg",
+      "words": [
+        "voyage"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u13p2_worship",
+      "title": "Unit 13 · worship",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u13p2_worship.jpg",
+      "words": [
+        "worship"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_apprentice",
+      "title": "Unit 14 · apprentice",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_apprentice.jpg",
+      "words": [
+        "apprentice"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_assure",
+      "title": "Unit 14 · assure",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_assure.jpg",
+      "words": [
+        "assure"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_bandage",
+      "title": "Unit 14 · bandage",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_bandage.jpg",
+      "words": [
+        "bandage"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_bleed",
+      "title": "Unit 14 · bleed",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_bleed.jpg",
+      "words": [
+        "bleed"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_bond",
+      "title": "Unit 14 · bond",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_bond.jpg",
+      "words": [
+        "bond"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_chef",
+      "title": "Unit 14 · chef",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_chef.jpg",
+      "words": [
+        "chef"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_crown",
+      "title": "Unit 14 · crown",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_crown.jpg",
+      "words": [
+        "crown"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_departure",
+      "title": "Unit 14 · departure",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_departure.jpg",
+      "words": [
+        "departure"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_diligent",
+      "title": "Unit 14 · diligent",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_diligent.jpg",
+      "words": [
+        "diligent"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p1_emperor",
+      "title": "Unit 14 · emperor",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p1_emperor.jpg",
+      "words": [
+        "emperor"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_fiber",
+      "title": "Unit 14 · fiber",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_fiber.jpg",
+      "words": [
+        "fiber"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_horrible",
+      "title": "Unit 14 · horrible",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_horrible.jpg",
+      "words": [
+        "horrible"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_impolite",
+      "title": "Unit 14 · impolite",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_impolite.jpg",
+      "words": [
+        "impolite"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_kneel",
+      "title": "Unit 14 · kneel",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_kneel.jpg",
+      "words": [
+        "kneel"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_luxury",
+      "title": "Unit 14 · luxury",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_luxury.jpg",
+      "words": [
+        "luxury"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_massive",
+      "title": "Unit 14 · massive",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_massive.jpg",
+      "words": [
+        "massive"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_panic",
+      "title": "Unit 14 · panic",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_panic.jpg",
+      "words": [
+        "panic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_priority",
+      "title": "Unit 14 · priority",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_priority.jpg",
+      "words": [
+        "priority"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u14p2_scold",
+      "title": "Unit 14 · scold",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u14p2_scold.jpg",
+      "words": [
+        "scold"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u15p1_affair",
+      "title": "Unit 15 · affair",
+      "units": [
+        15
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u15p1_affair.jpg",
+      "words": [
+        "affair"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u15p1_assembly",
+      "title": "Unit 15 · assembly",
+      "units": [
+        15
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u15p1_assembly.jpg",
+      "words": [
+        "assembly"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b3_u15p1_cereal",
+      "title": "Unit 15 · cereal",
+      "units": [
+        15
+      ],
+      "image": "scenes/eew4000-book3-new/e4b3_u15p1_cereal.jpg",
+      "words": [
+        "cereal"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "unit_u14",
+      "title": "Unit 14 · The Helpful Apprentice 总图",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u14.jpg",
+      "words": [
+        "robe"
+      ],
+      "boxes": {
+        "apprentice": [
+          496,
+          196,
+          704,
+          524
+        ],
+        "assure": [
+          416,
+          88,
+          688,
+          328
+        ],
+        "bandage": [
+          496,
+          316,
+          572,
+          384
+        ],
+        "bleed": [
+          500,
+          320,
+          564,
+          376
+        ],
+        "bond": [
+          596,
+          216,
+          688,
+          312
+        ],
+        "chef": [
+          412,
+          84,
+          704,
+          400
+        ],
+        "crown": [
+          264,
+          48,
+          388,
+          136
+        ],
+        "departure": [
+          700,
+          196,
+          848,
+          400
+        ],
+        "diligent": [
+          704,
+          408,
+          1024,
+          716
+        ],
+        "emperor": [
+          176,
+          48,
+          508,
+          520
+        ],
+        "fiber": [
+          828,
+          616,
+          1016,
+          716
+        ],
+        "horrible": [
+          496,
+          312,
+          580,
+          388
+        ],
+        "impolite": [
+          420,
+          152,
+          504,
+          276
+        ],
+        "kneel": [
+          700,
+          408,
+          1020,
+          716
+        ],
+        "luxury": [
+          8,
+          360,
+          700,
+          640
+        ],
+        "massive": [
+          256,
+          360,
+          608,
+          460
+        ],
+        "panic": [
+          1096,
+          144,
+          1280,
+          404
+        ],
+        "priority": [
+          176,
+          360,
+          608,
+          520
+        ],
+        "robe": [
+          188,
+          132,
+          504,
+          484
+        ],
+        "scold": [
+          416,
+          88,
+          688,
+          328
+        ]
+      },
+      "notes": {
+        "apprentice": "厨师指导白衣学徒 → apprentice（学徒）。",
+        "assure": "厨师向别人解释保证 → assure（保证）。",
+        "bandage": "人正在包扎手部伤口 → bandage（绷带）。",
+        "bleed": "手指受伤流血 → bleed（流血）。",
+        "bond": "人物与另一人交谈，建立友谊纽带 → bond（纽带、建立关系）。",
+        "departure": "长袍人物从门口离开 → departure（离开）。",
+        "diligent": "男人低头认真刷洗，十分勤勉 → diligent（勤勉的）。",
+        "emperor": "人物穿华丽服饰戴皇冠，威严 → emperor（皇帝）。",
+        "impolite": "人物表情严肃说话指示，显得无礼 → impolite（无礼的）。",
+        "luxury": "满桌食物水果面包，不必要但奢华 → luxury（奢侈）。",
+        "massive": "手拿叉子指向一大盘食物，分量巨大 → massive（大而重的）。",
+        "panic": "厨师在锅前手忙脚乱地翻炒 → panic（使惊慌、恐慌）。",
+        "scold": "厨师指责年轻人 → scold（责骂）。"
+      }
+    },
+    {
+      "id": "unit_u15",
+      "title": "Unit 15 · Why Monkey Has No Home 总图",
+      "units": [
+        15
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u15.jpg",
+      "words": [
+        "bless",
+        "cheerful",
+        "diameter",
+        "exploit",
+        "famine",
+        "harvest",
+        "merry",
+        "nut",
+        "pardon",
+        "pharaoh",
+        "ripe",
+        "roast",
+        "routine",
+        "scheme",
+        "slim",
+        "stove",
+        "theft"
+      ],
+      "boxes": {
+        "affair": [
+          8,
+          240,
+          420,
+          640
+        ],
+        "assembly": [
+          0,
+          240,
+          420,
+          640
+        ],
+        "bless": [
+          0,
+          392,
+          208,
+          716
+        ],
+        "cereal": [
+          828,
+          568,
+          968,
+          680
+        ],
+        "cheerful": [
+          160,
+          312,
+          400,
+          540
+        ],
+        "diameter": [
+          412,
+          448,
+          560,
+          560
+        ],
+        "exploit": [
+          400,
+          420,
+          568,
+          688
+        ],
+        "famine": [
+          1088,
+          460,
+          1280,
+          716
+        ],
+        "harvest": [
+          1000,
+          320,
+          1280,
+          500
+        ],
+        "merry": [
+          168,
+          320,
+          396,
+          532
+        ],
+        "nut": [
+          920,
+          496,
+          1040,
+          564
+        ],
+        "pardon": [
+          400,
+          420,
+          568,
+          688
+        ],
+        "pharaoh": [
+          64,
+          272,
+          280,
+          716
+        ],
+        "ripe": [
+          1008,
+          328,
+          1280,
+          456
+        ],
+        "roast": [
+          748,
+          512,
+          868,
+          652
+        ],
+        "routine": [
+          640,
+          360,
+          820,
+          560
+        ],
+        "scheme": [
+          512,
+          520,
+          760,
+          712
+        ],
+        "slim": [
+          400,
+          420,
+          568,
+          688
+        ],
+        "stove": [
+          740,
+          488,
+          864,
+          660
+        ],
+        "theft": [
+          800,
+          240,
+          980,
+          500
+        ]
+      },
+      "notes": {
+        "affair": "人物向另一人行礼，像有事件发生 → affair（事件）。",
+        "assembly": "一群人在金字塔前聚集 → assembly（与会者、集会）。",
+        "bless": "人物向另一人祈祷祝福 → bless（祝福）。",
+        "cheerful": "人物开心微笑 → cheerful（快活的）。",
+        "diameter": "猴子手持长杖，横过圆心 → diameter（直径）。",
+        "exploit": "猴子拿棍子，贪婪地利用它 → exploit（开发、利用）。",
+        "famine": "土地干裂，传统服饰人背水壶，缺粮 → famine（饥荒）。",
+        "harvest": "两人弯腰收割成熟麦穗 → harvest（收获）。",
+        "merry": "人物开心微笑 → merry（愉快的）。",
+        "pardon": "猴子拿棍子向人道歉 → pardon（宽恕）。",
+        "pharaoh": "人物穿古埃及服装 → pharaoh（法老）。",
+        "ripe": "两人扛着装满粮食的陶罐，收获完毕可吃 → ripe（成熟的）。",
+        "roast": "人用木柴点炉火，里面食物在烤 → roast（烤）。",
+        "routine": "两人烤食物，是日常常规活动 → routine（常规）。",
+        "scheme": "人在画三角形，像设计方案 → scheme（方案）。",
+        "slim": "猴子身体细长 → slim（瘦的）。",
+        "theft": "人背大包，像盗窃 → theft（盗窃）。"
+      }
+    },
+    {
+      "id": "unit_u16",
+      "title": "Unit 16 · Matthew Learns a Lesson 总图",
+      "units": [
+        16
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u16.jpg",
+      "words": [
+        "adolescent",
+        "aptitude",
+        "compliment",
+        "hinder",
+        "journalism",
+        "jury",
+        "justice",
+        "liberty",
+        "literary",
+        "pharmacy",
+        "pill",
+        "presume",
+        "privacy",
+        "punishment",
+        "sensible",
+        "slice",
+        "sorrow",
+        "straw",
+        "swell",
+        "tidy"
+      ],
+      "boxes": {
+        "adolescent": [
+          496,
+          120,
+          640,
+          564
+        ],
+        "aptitude": [
+          500,
+          128,
+          636,
+          400
+        ],
+        "compliment": [
+          636,
+          72,
+          844,
+          560
+        ],
+        "hinder": [
+          556,
+          436,
+          724,
+          704
+        ],
+        "journalism": [
+          956,
+          80,
+          1160,
+          560
+        ],
+        "jury": [
+          8,
+          80,
+          448,
+          220
+        ],
+        "justice": [
+          48,
+          24,
+          280,
+          224
+        ],
+        "liberty": [
+          876,
+          36,
+          1120,
+          400
+        ],
+        "literary": [
+          1120,
+          76,
+          1276,
+          560
+        ],
+        "pharmacy": [
+          1024,
+          396,
+          1268,
+          548
+        ],
+        "pill": [
+          952,
+          496,
+          1204,
+          716
+        ],
+        "presume": [
+          792,
+          292,
+          980,
+          680
+        ],
+        "privacy": [
+          704,
+          40,
+          876,
+          248
+        ],
+        "punishment": [
+          800,
+          288,
+          980,
+          684
+        ],
+        "sensible": [
+          500,
+          128,
+          636,
+          368
+        ],
+        "slice": [
+          40,
+          520,
+          200,
+          620
+        ],
+        "sorrow": [
+          176,
+          216,
+          404,
+          540
+        ],
+        "straw": [
+          12,
+          264,
+          260,
+          580
+        ],
+        "swell": [
+          8,
+          320,
+          220,
+          560
+        ],
+        "tidy": [
+          360,
+          556,
+          700,
+          716
+        ]
+      },
+      "notes": {
+        "adolescent": "两个孩子，一个穿青春期男孩衣服 → adolescent（青春期的、青少年）。",
+        "aptitude": "人物穿水手服，显得自然舒适，有天赋 → aptitude（资质）。",
+        "compliment": "人物对小孩说话，像称赞 → compliment（称赞）。",
+        "hinder": "小木椅被挡着，阻碍通行 → hinder（阻碍）。",
+        "journalism": "人拿相机拍摄新闻报道 → journalism（新闻业）。",
+        "jury": "人们在听证会听证据判断是否定罪 → jury（陪审团）。",
+        "liberty": "一人拿相机一人拿文件，自由表达 → liberty（自由）。",
+        "literary": "人拿白纸阅读写作 → literary（文学的）。",
+        "presume": "古装男孩捂脸，假装不知道答案、假定 → presume（假定）。",
+        "privacy": "男人与孩子在门边私下交谈 → privacy（隐私）。",
+        "punishment": "孩子用手捂脸，受罚 → punishment（处罚）。",
+        "sensible": "男孩穿朴素衣服，显得懂事明智 → sensible（明智的）。",
+        "slice": "一块蛋糕，是整块切下的薄片 → slice（薄的切片）。",
+        "sorrow": "人物表情悲伤像在哭 → sorrow（悲伤）。",
+        "straw": "小孩拿吸管喝饮料 → straw（吸管）。",
+        "swell": "小男孩喝饮料，肚子会膨胀 → swell（增大）。"
+      }
+    },
+    {
+      "id": "unit_u17",
+      "title": "Unit 17 · The Magic Cup 总图",
+      "units": [
+        17
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u17.jpg",
+      "words": [
+        "affection",
+        "agency",
+        "ash",
+        "confine",
+        "dismiss",
+        "erupt",
+        "fate",
+        "lava",
+        "miserable",
+        "navigate",
+        "originate",
+        "remainder",
+        "retrieve",
+        "shallow",
+        "slope",
+        "span",
+        "superstition",
+        "sympathy",
+        "vibrate",
+        "wander"
+      ],
+      "boxes": {
+        "affection": [
+          160,
+          320,
+          324,
+          604
+        ],
+        "agency": [
+          0,
+          168,
+          224,
+          404
+        ],
+        "ash": [
+          440,
+          0,
+          804,
+          196
+        ],
+        "confine": [
+          320,
+          500,
+          560,
+          716
+        ],
+        "dismiss": [
+          1080,
+          300,
+          1264,
+          644
+        ],
+        "erupt": [
+          536,
+          0,
+          820,
+          84
+        ],
+        "fate": [
+          500,
+          0,
+          860,
+          160
+        ],
+        "lava": [
+          500,
+          56,
+          904,
+          300
+        ],
+        "miserable": [
+          880,
+          476,
+          1100,
+          700
+        ],
+        "navigate": [
+          940,
+          320,
+          1124,
+          404
+        ],
+        "originate": [
+          0,
+          164,
+          280,
+          524
+        ],
+        "remainder": [
+          800,
+          600,
+          980,
+          704
+        ],
+        "retrieve": [
+          560,
+          480,
+          800,
+          704
+        ],
+        "shallow": [
+          540,
+          500,
+          864,
+          716
+        ],
+        "slope": [
+          280,
+          60,
+          1000,
+          320
+        ],
+        "span": [
+          560,
+          340,
+          904,
+          520
+        ],
+        "superstition": [
+          320,
+          296,
+          624,
+          504
+        ],
+        "sympathy": [
+          164,
+          324,
+          320,
+          600
+        ],
+        "vibrate": [
+          480,
+          8,
+          900,
+          240
+        ],
+        "wander": [
+          1088,
+          304,
+          1260,
+          636
+        ]
+      },
+      "notes": {
+        "affection": "两人紧紧拥抱，表达喜爱 → affection（喜爱）。",
+        "agency": "两人交谈一只羊，像在讨论旅行事宜 → agency（机构）。",
+        "ash": "火山喷发冒出烟雾和灰 → ash（灰）。",
+        "confine": "人物被限制在狭窄空间 → confine（限制）。",
+        "dismiss": "人物挥手，表示某事不重要 → dismiss（解散、不予考虑）。",
+        "lava": "红色高温岩浆从火山口流出 → lava（熔岩）。",
+        "miserable": "人物非常悲伤，经历不幸 → miserable（悲惨的）。",
+        "navigate": "人在船上挥手指挥引导船只 → navigate（航行、导航）。",
+        "originate": "两人紧拥，情感从这里起源 → originate（创始、起源）。",
+        "remainder": "面包切开，露出剩余部分 → remainder（剩余物）。",
+        "retrieve": "男人拿回发光球体 → retrieve（取回）。",
+        "shallow": "人手拿发光球体，水浅的感觉 → shallow（水浅的地方、浅的）。",
+        "slope": "火山喷发，地面倾斜不平 → slope（倾斜、斜坡）。",
+        "span": "人物手势表示延伸跨越 → span（以手指测量、跨度）。",
+        "superstition": "五个古装人物背景火山爆发，像迷信传说 → superstition（迷信）。",
+        "sympathy": "一人抱着安慰另一人 → sympathy（同情）。",
+        "vibrate": "火山喷发岩浆烟雾剧烈涌动，强烈震动 → vibrate（振动）。",
+        "wander": "长袍人向远处伸手，漫无目的游荡 → wander（游荡）。"
+      }
+    },
+    {
+      "id": "unit_u18",
+      "title": "Unit 18 · The Knight's Plan 总图",
+      "units": [
+        18
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u18.jpg",
+      "words": [
+        "armor",
+        "blaze",
+        "boom",
+        "cliff",
+        "flame",
+        "independence",
+        "invasion",
+        "knight",
+        "lightning",
+        "rebel",
+        "retreat",
+        "revolution",
+        "spear",
+        "steep",
+        "summit",
+        "thunder",
+        "troops",
+        "warrior",
+        "withdraw",
+        "yield"
+      ],
+      "boxes": {
+        "armor": [
+          816,
+          276,
+          948,
+          524
+        ],
+        "blaze": [
+          980,
+          300,
+          1204,
+          604
+        ],
+        "boom": [
+          64,
+          192,
+          280,
+          340
+        ],
+        "cliff": [
+          400,
+          156,
+          804,
+          640
+        ],
+        "flame": [
+          988,
+          316,
+          1184,
+          588
+        ],
+        "independence": [
+          748,
+          8,
+          920,
+          96
+        ],
+        "invasion": [
+          0,
+          456,
+          364,
+          716
+        ],
+        "knight": [
+          796,
+          244,
+          984,
+          644
+        ],
+        "lightning": [
+          980,
+          36,
+          1216,
+          224
+        ],
+        "rebel": [
+          748,
+          8,
+          920,
+          96
+        ],
+        "retreat": [
+          0,
+          500,
+          280,
+          716
+        ],
+        "revolution": [
+          740,
+          4,
+          928,
+          100
+        ],
+        "spear": [
+          748,
+          164,
+          812,
+          584
+        ],
+        "steep": [
+          512,
+          240,
+          780,
+          520
+        ],
+        "summit": [
+          636,
+          88,
+          1012,
+          184
+        ],
+        "thunder": [
+          0,
+          0,
+          400,
+          220
+        ],
+        "troops": [
+          540,
+          260,
+          764,
+          484
+        ],
+        "warrior": [
+          400,
+          484,
+          704,
+          716
+        ],
+        "withdraw": [
+          0,
+          516,
+          272,
+          716
+        ],
+        "yield": [
+          400,
+          488,
+          700,
+          716
+        ]
+      },
+      "notes": {
+        "blaze": "岩石上火焰熊熊燃烧 → blaze（燃烧）。",
+        "cliff": "人物持长矛站在悬崖边，背后高峰城堡 → cliff（悬崖）。",
+        "independence": "人们举旗，象征自由独立 → independence（独立）。",
+        "invasion": "士兵在山地前进，城堡在前，像入侵 → invasion（侵犯）。",
+        "rebel": "人们举旗反抗政府 → rebel（叛徒、反叛者）。",
+        "retreat": "士兵持武器向左跑，背景城堡山丘，撤退 → retreat（撤退）。",
+        "revolution": "旗帜在风中飘扬，政治变革 → revolution（革命）。",
+        "spear": "士兵手持长矛 → spear（矛）。",
+        "steep": "人在陡峭山壁上攀爬 → steep（陡峭的）。",
+        "summit": "人物站在山顶，背景山峰天空 → summit（顶点）。",
+        "troops": "士兵们攀爬山崖 → troops（军队）。",
+        "warrior": "手持长矛的人，战士准备战斗 → warrior（战士）。",
+        "withdraw": "一群士兵撤退 → withdraw（撤回）。",
+        "yield": "男人拿长矛推动岩石，像要放弃控制 → yield（出产、屈服、让出）。"
+      }
+    },
+    {
+      "id": "unit_u19",
+      "title": "Unit 19 · The Magic Pear Tree 总图",
+      "units": [
+        19
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u19.jpg",
+      "words": [
+        "bench",
+        "daisy",
+        "dispute",
+        "empty",
+        "horror",
+        "incident",
+        "mist",
+        "object",
+        "orphan",
+        "plot",
+        "pregnant",
+        "rage",
+        "revenge",
+        "shame",
+        "sigh",
+        "sneak",
+        "spare",
+        "stem",
+        "supper",
+        "tender"
+      ],
+      "boxes": {
+        "bench": [
+          24,
+          352,
+          372,
+          564
+        ],
+        "daisy": [
+          0,
+          576,
+          220,
+          716
+        ],
+        "dispute": [
+          608,
+          188,
+          1016,
+          576
+        ],
+        "empty": [
+          192,
+          524,
+          360,
+          668
+        ],
+        "horror": [
+          832,
+          136,
+          1016,
+          400
+        ],
+        "incident": [
+          448,
+          296,
+          720,
+          632
+        ],
+        "mist": [
+          0,
+          176,
+          400,
+          320
+        ],
+        "object": [
+          544,
+          588,
+          684,
+          704
+        ],
+        "orphan": [
+          448,
+          296,
+          640,
+          632
+        ],
+        "plot": [
+          832,
+          148,
+          1008,
+          320
+        ],
+        "pregnant": [
+          608,
+          188,
+          820,
+          640
+        ],
+        "rage": [
+          832,
+          136,
+          1016,
+          576
+        ],
+        "revenge": [
+          448,
+          296,
+          640,
+          632
+        ],
+        "shame": [
+          960,
+          332,
+          1220,
+          640
+        ],
+        "sigh": [
+          1000,
+          164,
+          1168,
+          560
+        ],
+        "sneak": [
+          1140,
+          216,
+          1276,
+          460
+        ],
+        "spare": [
+          592,
+          328,
+          720,
+          420
+        ],
+        "stem": [
+          200,
+          80,
+          480,
+          400
+        ],
+        "supper": [
+          756,
+          364,
+          1004,
+          504
+        ],
+        "tender": [
+          592,
+          336,
+          676,
+          416
+        ]
+      },
+      "notes": {
+        "dispute": "两个人在争吵，孩子站在旁边 → dispute（争论）。",
+        "horror": "人物表情非常害怕震惊 → horror（恐怖、恐惧）。",
+        "incident": "女人拿梨子和小孩互动，发生不愉快事件 → incident（事件）。",
+        "object": "一颗钻石，是可见可摸的物体 → object（物体）。",
+        "orphan": "小孩和成年人在树下，显得无助 → orphan（孤儿）。",
+        "plot": "男人愤怒挥拳，像暗中策划 → plot（情节、密谋）。",
+        "rage": "人物双手握拳张嘴大喊，非常愤怒 → rage（愤怒）。",
+        "revenge": "小孩向成年人要梨子，像要报复 → revenge（报仇）。",
+        "shame": "两个男孩，一个双手抱胸，感到羞愧 → shame（羞耻）。",
+        "sigh": "人物叹气，显得疲劳无聊悲伤 → sigh（叹息）。",
+        "sneak": "人物悄悄移动，怕被看见 → sneak（鬼鬼祟祟做事）。",
+        "spare": "一只手拿梨，另一只手伸向它，多出来的可以给 → spare（备用的、让给）。",
+        "stem": "大树树干树枝清晰，长满叶果 → stem（茎、树干）。",
+        "supper": "人物穿着像晚餐时的衣服 → supper（晚餐）。",
+        "tender": "手握新鲜梨子，容易咬 → tender（嫩的）。"
+      }
+    },
+    {
+      "id": "unit_u20",
+      "title": "Unit 20 · Little Wolf and Mother Wolf 总图",
+      "units": [
+        20
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u20.jpg",
+      "words": [
+        "beneath",
+        "cub",
+        "dawn",
+        "dissatisfied",
+        "ease",
+        "evident",
+        "hail",
+        "howl",
+        "leap",
+        "magnificent",
+        "necessity",
+        "outcome",
+        "pile",
+        "profound",
+        "seize",
+        "squeeze",
+        "supreme",
+        "terrific",
+        "trait",
+        "vital"
+      ],
+      "boxes": {
+        "beneath": [
+          680,
+          540,
+          1120,
+          716
+        ],
+        "cub": [
+          168,
+          120,
+          300,
+          260
+        ],
+        "dawn": [
+          636,
+          88,
+          740,
+          172
+        ],
+        "dissatisfied": [
+          808,
+          340,
+          960,
+          504
+        ],
+        "ease": [
+          684,
+          308,
+          804,
+          416
+        ],
+        "evident": [
+          16,
+          352,
+          432,
+          640
+        ],
+        "hail": [
+          400,
+          16,
+          880,
+          112
+        ],
+        "howl": [
+          172,
+          120,
+          296,
+          228
+        ],
+        "leap": [
+          348,
+          184,
+          520,
+          312
+        ],
+        "magnificent": [
+          280,
+          120,
+          980,
+          284
+        ],
+        "necessity": [
+          348,
+          184,
+          520,
+          312
+        ],
+        "outcome": [
+          280,
+          120,
+          980,
+          360
+        ],
+        "pile": [
+          0,
+          272,
+          208,
+          424
+        ],
+        "profound": [
+          300,
+          140,
+          960,
+          360
+        ],
+        "seize": [
+          248,
+          480,
+          432,
+          640
+        ],
+        "squeeze": [
+          696,
+          328,
+          788,
+          412
+        ],
+        "supreme": [
+          16,
+          352,
+          432,
+          640
+        ],
+        "terrific": [
+          268,
+          116,
+          992,
+          288
+        ],
+        "trait": [
+          24,
+          360,
+          280,
+          600
+        ],
+        "vital": [
+          1072,
+          296,
+          1240,
+          500
+        ]
+      },
+      "notes": {
+        "beneath": "狐狸躺在雪地木头下面，被遮挡 → beneath（在...下方）。",
+        "dawn": "太阳刚从地平线升起 → dawn（破晓）。",
+        "dissatisfied": "幼狼坐在雪地，表情不高兴 → dissatisfied（不满的）。",
+        "ease": "小动物在雪地，状态轻松 → ease（减轻、轻松）。",
+        "magnificent": "狼崽在岩石上休息，背景壮丽 → magnificent（华丽的）。",
+        "necessity": "狼在雪地奔跑，生存必需 → necessity（需要、必需品）。",
+        "outcome": "狼崽在雪地跳跃，动作的结果 → outcome（结果）。",
+        "pile": "一堆木头叠在一起 → pile（堆）。",
+        "profound": "幼狼雪地跳跃，背景广阔，显得深刻 → profound（极深的）。",
+        "squeeze": "小狼从洞穴探头，被挤着 → squeeze（紧握、挤压）。",
+        "supreme": "狼正在吃鱼，处于最高享受 → supreme（至高）。",
+        "terrific": "狼崽雪地跳跃，感觉非常棒 → terrific（非常好的）。",
+        "trait": "狼在雪地休息，显示习性特征 → trait（特征）。",
+        "vital": "幼崽从洞中探头，关系生命 → vital（生命的、至关重要的）。"
+      }
+    },
+    {
+      "id": "unit_u21",
+      "title": "Unit 21 · Genes and Cancer 总图",
+      "units": [
+        21
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u21.jpg",
+      "words": [
+        "attack",
+        "breast",
+        "cancer",
+        "cancerous",
+        "cell",
+        "cigarette",
+        "code",
+        "cure",
+        "destruction",
+        "dna",
+        "extensive",
+        "female",
+        "furthermore",
+        "gene",
+        "inherit",
+        "link",
+        "male",
+        "population",
+        "result",
+        "sugar"
+      ],
+      "boxes": {
+        "attack": [
+          528,
+          80,
+          648,
+          248
+        ],
+        "breast": [
+          568,
+          424,
+          656,
+          548
+        ],
+        "cancer": [
+          496,
+          32,
+          752,
+          304
+        ],
+        "cancerous": [
+          528,
+          80,
+          640,
+          200
+        ],
+        "cell": [
+          496,
+          32,
+          752,
+          304
+        ],
+        "cigarette": [
+          1008,
+          628,
+          1112,
+          668
+        ],
+        "code": [
+          792,
+          116,
+          912,
+          240
+        ],
+        "cure": [
+          848,
+          64,
+          1104,
+          400
+        ],
+        "destruction": [
+          956,
+          616,
+          1112,
+          704
+        ],
+        "dna": [
+          328,
+          8,
+          504,
+          416
+        ],
+        "extensive": [
+          1008,
+          16,
+          1276,
+          280
+        ],
+        "female": [
+          432,
+          256,
+          712,
+          640
+        ],
+        "furthermore": [
+          48,
+          192,
+          416,
+          720
+        ],
+        "gene": [
+          276,
+          0,
+          520,
+          436
+        ],
+        "inherit": [
+          432,
+          240,
+          960,
+          632
+        ],
+        "link": [
+          544,
+          464,
+          1056,
+          608
+        ],
+        "male": [
+          632,
+          224,
+          848,
+          560
+        ],
+        "population": [
+          1008,
+          16,
+          1276,
+          280
+        ],
+        "result": [
+          976,
+          640,
+          1072,
+          688
+        ],
+        "sugar": [
+          372,
+          608,
+          504,
+          708
+        ]
+      },
+      "notes": {
+        "breast": "人物拿着粉色丝带放在胸前 → breast（胸部）。",
+        "cancer": "胚胎细胞在生长，用来记细胞异常增生的 cancer（癌）。",
+        "cancerous": "人物像在接受治疗手术 → cancerous（癌的）。",
+        "code": "日历上的安排，用来记编码信息 → code（代码）。",
+        "cure": "医生拿着药丸治疗糖尿病 → cure（治疗）。",
+        "destruction": "烟灰缸里的烟蒂烧过痕迹，暗示毁灭 → destruction（破坏）。",
+        "female": "穿粉色上衣、拿粉丝带的女性 → female（女性）。",
+        "furthermore": "医生向病人解释DNA，还补充更多信息 → furthermore（此外）。",
+        "inherit": "家庭成员互动，继承得到 → inherit（继承）。",
+        "result": "烟灰缸烟蒂，是实验的结果 → result（结果）。",
+        "sugar": "图里是豆子，把让食物变甜的糖记成 sugar（糖）。"
+      }
+    },
+    {
+      "id": "unit_u22",
+      "title": "Unit 22 · The Circus 总图",
+      "units": [
+        22
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u22.jpg",
+      "words": [
+        "accommodate",
+        "circus",
+        "coincide",
+        "commission",
+        "dose",
+        "dye",
+        "extent",
+        "gender",
+        "headline",
+        "informal",
+        "inquire",
+        "messenger",
+        "peer",
+        "portrait",
+        "pose",
+        "ranch",
+        "steer",
+        "stripe",
+        "tame",
+        "tempt"
+      ],
+      "boxes": {
+        "accommodate": [
+          512,
+          224,
+          800,
+          360
+        ],
+        "circus": [
+          0,
+          0,
+          1280,
+          360
+        ],
+        "coincide": [
+          48,
+          512,
+          512,
+          720
+        ],
+        "commission": [
+          1088,
+          96,
+          1264,
+          320
+        ],
+        "dose": [
+          1104,
+          432,
+          1160,
+          512
+        ],
+        "dye": [
+          800,
+          288,
+          900,
+          416
+        ],
+        "extent": [
+          0,
+          0,
+          1280,
+          192
+        ],
+        "gender": [
+          48,
+          512,
+          248,
+          720
+        ],
+        "headline": [
+          80,
+          384,
+          152,
+          456
+        ],
+        "informal": [
+          48,
+          512,
+          248,
+          720
+        ],
+        "inquire": [
+          720,
+          480,
+          864,
+          720
+        ],
+        "messenger": [
+          56,
+          288,
+          224,
+          528
+        ],
+        "peer": [
+          1104,
+          304,
+          1272,
+          512
+        ],
+        "portrait": [
+          1088,
+          96,
+          1264,
+          320
+        ],
+        "pose": [
+          1112,
+          120,
+          1248,
+          288
+        ],
+        "ranch": [
+          16,
+          64,
+          384,
+          336
+        ],
+        "steer": [
+          176,
+          152,
+          304,
+          288
+        ],
+        "stripe": [
+          520,
+          328,
+          760,
+          488
+        ],
+        "tame": [
+          512,
+          320,
+          784,
+          496
+        ],
+        "tempt": [
+          960,
+          384,
+          1168,
+          640
+        ]
+      },
+      "notes": {
+        "accommodate": "穿华丽服装的男子指向老虎，有空间容纳 → accommodate（使适应、容纳）。",
+        "circus": "老虎在表演，观众在旁看 → circus（马戏团）。",
+        "coincide": "四个孩子一起演奏乐器，动作同时进行 → coincide（一致、同时发生）。",
+        "commission": "一幅蓝礼服女性的画，像受委托创作 → commission（委任）。",
+        "dose": "一瓶药，每次服用一定剂量 → dose（剂量）。",
+        "dye": "女士把蓝色染料倒入大罐子 → dye（染）。",
+        "extent": "人物做伸展动作，展示范围 → extent（范围）。",
+        "gender": "男孩女孩面对面站，性别不同 → gender（性别）。",
+        "headline": "穿牛仔裤皮腰包的人物，像头条新闻记者 → headline（大标题）。",
+        "informal": "两个孩子面对面随意交谈 → informal（非正式的）。",
+        "inquire": "人物拿勺子询问或检查某物 → inquire（询问）。",
+        "messenger": "蓝衣男孩背包，传递信息 → messenger（报信者）。",
+        "peer": "孩子用望远镜仔细观察 → peer（凝视）。",
+        "portrait": "一幅穿蓝礼服女性的肖像画 → portrait（肖像）。",
+        "pose": "蓝礼服女性保持不动摆姿势 → pose（摆姿势）。",
+        "ranch": "一匹马拉着马车，像牧场 → ranch（大牧场）。",
+        "steer": "人物控制马车方向 → steer（转向）。",
+        "tame": "老虎平静躺着，不怕人 → tame（驯服的）。",
+        "tempt": "人拿着诱人食物，被诱惑 → tempt（诱惑）。"
+      }
+    },
+    {
+      "id": "unit_u23",
+      "title": "Unit 23 · Lazy Hans 总图",
+      "units": [
+        23
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u23.jpg",
+      "words": [
+        "van",
+        "cautious",
+        "confess",
+        "cottage",
+        "daytime",
+        "desperate",
+        "exhausting",
+        "fade",
+        "fierce",
+        "gamble",
+        "lawn",
+        "mow",
+        "outlaw",
+        "prospect",
+        "purse",
+        "rod",
+        "seldom",
+        "shave",
+        "terrified",
+        "wizard"
+      ],
+      "boxes": {
+        "van": [
+          1088,
+          192,
+          1280,
+          400
+        ],
+        "cautious": [
+          800,
+          240,
+          952,
+          704
+        ],
+        "confess": [
+          432,
+          496,
+          576,
+          720
+        ],
+        "cottage": [
+          0,
+          8,
+          288,
+          368
+        ],
+        "daytime": [
+          640,
+          0,
+          1280,
+          192
+        ],
+        "desperate": [
+          0,
+          416,
+          336,
+          648
+        ],
+        "exhausting": [
+          168,
+          232,
+          336,
+          432
+        ],
+        "fade": [
+          720,
+          80,
+          1272,
+          208
+        ],
+        "fierce": [
+          528,
+          448,
+          760,
+          664
+        ],
+        "gamble": [
+          792,
+          448,
+          1088,
+          704
+        ],
+        "lawn": [
+          0,
+          368,
+          640,
+          720
+        ],
+        "mow": [
+          232,
+          360,
+          336,
+          432
+        ],
+        "outlaw": [
+          1008,
+          448,
+          1276,
+          704
+        ],
+        "prospect": [
+          720,
+          80,
+          1272,
+          280
+        ],
+        "purse": [
+          848,
+          392,
+          928,
+          472
+        ],
+        "rod": [
+          700,
+          176,
+          768,
+          320
+        ],
+        "seldom": [
+          0,
+          416,
+          336,
+          648
+        ],
+        "shave": [
+          864,
+          248,
+          1056,
+          520
+        ],
+        "terrified": [
+          432,
+          496,
+          576,
+          720
+        ],
+        "wizard": [
+          512,
+          176,
+          752,
+          512
+        ]
+      },
+      "notes": {
+        "van": "图里马车和骑马的人，记 van（货车；用货车搬运）。",
+        "cautious": "人物穿朴素衣服，显得谨慎 → cautious（谨慎的）。",
+        "confess": "小孩惊讶看着某物，像要承认 → confess（承认）。",
+        "cottage": "茅草屋顶的小屋 → cottage（小屋）。",
+        "daytime": "人物手持火把，但画面是白天 → daytime（白天）。",
+        "desperate": "男孩躺草地，表情姿态像不顾一切 → desperate（不顾一切的）。",
+        "exhausting": "人推大割草机，很费力 → exhausting（使耗尽的）。",
+        "fierce": "狗张嘴露牙，很凶猛 → fierce（凶猛的）。",
+        "lawn": "一片草地，有人躺在上面 → lawn（草地）。",
+        "mow": "人推割草机在草地割草 → mow（割草）。",
+        "outlaw": "人躺在地上，疲惫像逃犯 → outlaw（被剥夺法律保护的人、逃犯）。",
+        "prospect": "人物拿火把，暗示前景景象 → prospect（景色、前景）。",
+        "purse": "蓝裙人物拿棕色手提包 → purse（手提包）。",
+        "seldom": "小男孩在草地休息，不常来 → seldom（不常的）。",
+        "shave": "人用碗和毛巾洗头/修面 → shave（修面）。",
+        "terrified": "男孩眼睛睁大嘴微张，极度害怕 → terrified（受惊吓的）。"
+      }
+    },
+    {
+      "id": "unit_u24",
+      "title": "Unit 24 · Travel Writers 总图",
+      "units": [
+        24
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u24.jpg",
+      "words": [
+        "abroad",
+        "airline",
+        "audience",
+        "bargain",
+        "brief",
+        "currency",
+        "data",
+        "domestic",
+        "draft",
+        "gather",
+        "hobby",
+        "income",
+        "jet",
+        "maximum",
+        "official",
+        "recommend",
+        "refer",
+        "remote",
+        "sleepless",
+        "volume"
+      ],
+      "boxes": {
+        "abroad": [
+          256,
+          48,
+          960,
+          320
+        ],
+        "airline": [
+          384,
+          112,
+          640,
+          200
+        ],
+        "audience": [
+          744,
+          400,
+          1280,
+          704
+        ],
+        "bargain": [
+          1088,
+          184,
+          1280,
+          352
+        ],
+        "brief": [
+          624,
+          240,
+          752,
+          336
+        ],
+        "currency": [
+          208,
+          328,
+          360,
+          384
+        ],
+        "data": [
+          208,
+          336,
+          704,
+          544
+        ],
+        "domestic": [
+          208,
+          112,
+          560,
+          432
+        ],
+        "draft": [
+          8,
+          352,
+          220,
+          416
+        ],
+        "gather": [
+          176,
+          112,
+          720,
+          432
+        ],
+        "hobby": [
+          864,
+          240,
+          1104,
+          456
+        ],
+        "income": [
+          176,
+          112,
+          368,
+          368
+        ],
+        "jet": [
+          384,
+          112,
+          640,
+          200
+        ],
+        "maximum": [
+          448,
+          368,
+          704,
+          544
+        ],
+        "official": [
+          608,
+          128,
+          848,
+          368
+        ],
+        "recommend": [
+          1088,
+          96,
+          1280,
+          352
+        ],
+        "refer": [
+          624,
+          240,
+          752,
+          336
+        ],
+        "remote": [
+          256,
+          64,
+          800,
+          160
+        ],
+        "sleepless": [
+          96,
+          416,
+          544,
+          704
+        ],
+        "volume": [
+          368,
+          224,
+          544,
+          336
+        ]
+      },
+      "notes": {
+        "abroad": "人物读书，书里讲国外的事 → abroad（往国外）。",
+        "airline": "人物在机场看飞机起飞 → airline（航线、航空公司）。",
+        "audience": "图里是聚集观看的人群 → audience（观众）。",
+        "bargain": "展示蓝色花纹陶瓷器皿，价格划算 → bargain（交易）。",
+        "brief": "人物用印章，动作短暂 → brief（摘要、短暂的）。",
+        "data": "人在电脑上保存数据 → data（数据）。",
+        "domestic": "人阅读打开的书，讲国内的事 → domestic（国内的、家庭的）。",
+        "draft": "手握笔在纸上写草稿 → draft（草稿）。",
+        "gather": "人物专注阅读，把知识聚在一起 → gather（聚集）。",
+        "hobby": "人专注画画，背景观众观看 → hobby（嗜好）。",
+        "income": "女性正在数硬币，计算收入 → income（收入）。",
+        "jet": "一架飞机飞过山脉建筑 → jet（喷气式飞机）。",
+        "maximum": "手提箱贴满纸片地图，装到最大 → maximum（极点、最大量）。",
+        "official": "穿制服拿文件笔签署文件 → official（官员、官方的）。",
+        "recommend": "人向另一人推荐物品 → recommend（推荐）。",
+        "refer": "人物用印章，把某事提交/指向 → refer（提交、提及）。",
+        "remote": "飞机停在跑道，背景山脉天空，很遥远 → remote（遥远的）。",
+        "sleepless": "人长时间坐桌前拿笔看书和杯子，彻夜未眠 → sleepless（不睡眠的）。",
+        "volume": "一本书占据显著位置，书的卷册/音量 → volume（音量、卷、总量）。"
+      }
+    },
+    {
+      "id": "unit_u25",
+      "title": "Unit 25 · How Did Greenland Get Its Name? 总图",
+      "units": [
+        25
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u25.jpg",
+      "words": [
+        "circulate",
+        "consequent",
+        "derive",
+        "drown",
+        "dynasty",
+        "fraction",
+        "frost",
+        "illusion",
+        "invade",
+        "lieutenant",
+        "marine",
+        "merit",
+        "navy",
+        "polar",
+        "ray",
+        "resign",
+        "suicide",
+        "tremble",
+        "underlying",
+        "via"
+      ],
+      "boxes": {
+        "circulate": [
+          512,
+          352,
+          896,
+          608
+        ],
+        "consequent": [
+          528,
+          384,
+          848,
+          608
+        ],
+        "derive": [
+          880,
+          112,
+          1088,
+          288
+        ],
+        "drown": [
+          528,
+          384,
+          848,
+          608
+        ],
+        "dynasty": [
+          896,
+          176,
+          1232,
+          512
+        ],
+        "fraction": [
+          640,
+          560,
+          800,
+          704
+        ],
+        "frost": [
+          640,
+          560,
+          880,
+          704
+        ],
+        "illusion": [
+          1032,
+          32,
+          1168,
+          120
+        ],
+        "invade": [
+          512,
+          144,
+          848,
+          360
+        ],
+        "lieutenant": [
+          320,
+          128,
+          448,
+          320
+        ],
+        "marine": [
+          448,
+          320,
+          896,
+          608
+        ],
+        "merit": [
+          176,
+          192,
+          368,
+          416
+        ],
+        "navy": [
+          160,
+          192,
+          368,
+          416
+        ],
+        "polar": [
+          848,
+          80,
+          1280,
+          400
+        ],
+        "ray": [
+          888,
+          0,
+          1016,
+          72
+        ],
+        "resign": [
+          304,
+          400,
+          512,
+          688
+        ],
+        "suicide": [
+          560,
+          480,
+          704,
+          608
+        ],
+        "tremble": [
+          8,
+          192,
+          168,
+          512
+        ],
+        "underlying": [
+          168,
+          352,
+          420,
+          496
+        ],
+        "via": [
+          512,
+          144,
+          848,
+          344
+        ]
+      },
+      "notes": {
+        "consequent": "两人在水中帮助落水者，这是随后发生的事 → consequent（随后发生的事情）。",
+        "derive": "狐狸站在雪山，像从寒冷地方来 → derive（得自、源自）。",
+        "drown": "人在水中挣扎被淹没，无法呼吸 → drown（淹死）。",
+        "dynasty": "两人坐在王座上，象征同家族统治 → dynasty（朝代）。",
+        "fraction": "人在水中挣扎，只是整体一小部分 → fraction（分数、小部分）。",
+        "frost": "一块冰在寒冷天气形成霜冻 → frost（霜）。",
+        "illusion": "一只北极狼在雪地，像幻影 → illusion（幻影）。",
+        "invade": "两艘船在水中航行，像入侵 → invade（侵入）。",
+        "lieutenant": "穿军装持长矛的人，是军官 → lieutenant（中尉）。",
+        "marine": "人物穿类似海军制服，与海洋有关 → marine（海军陆战队员、海洋的）。",
+        "merit": "军装人物指地图讨论，优点值得考虑 → merit（优点）。",
+        "navy": "人物穿海军制服看地图 → navy（海军）。",
+        "polar": "冰川与北极熊前的极地景象 → polar（两极的）。",
+        "ray": "光亮的线条代表太阳光线 → ray（光线）。",
+        "resign": "人物阅读文件思考，像要辞职 → resign（辞职）。",
+        "suicide": "人在水中挣扎，像要自尽 → suicide（自杀）。",
+        "tremble": "人物双手抱胸，冷得颤抖 → tremble（战栗）。",
+        "underlying": "人物低头沉思，探究深层原因 → underlying（在下面的、潜在的）。",
+        "via": "三艘船航行，经由水路 → via（经由）。"
+      }
+    },
+    {
+      "id": "unit_u26",
+      "title": "Unit 26 · Everyone Is Special 总图",
+      "units": [
+        26
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u26.jpg",
+      "words": [
+        "alter",
+        "aside",
+        "autumn",
+        "blend",
+        "collapse",
+        "crush",
+        "curve",
+        "disgusting",
+        "drain",
+        "embrace",
+        "envy",
+        "fireworks",
+        "flour",
+        "fuse",
+        "jealous",
+        "ginger",
+        "paste",
+        "receipt",
+        "wipe",
+        "wire"
+      ],
+      "boxes": {
+        "alter": [
+          288,
+          480,
+          536,
+          608
+        ],
+        "aside": [
+          752,
+          192,
+          960,
+          400
+        ],
+        "autumn": [
+          0,
+          0,
+          192,
+          144
+        ],
+        "blend": [
+          0,
+          128,
+          272,
+          512
+        ],
+        "collapse": [
+          768,
+          432,
+          968,
+          640
+        ],
+        "crush": [
+          1104,
+          400,
+          1280,
+          688
+        ],
+        "curve": [
+          560,
+          400,
+          864,
+          640
+        ],
+        "disgusting": [
+          768,
+          560,
+          1088,
+          704
+        ],
+        "drain": [
+          328,
+          560,
+          448,
+          688
+        ],
+        "embrace": [
+          540,
+          248,
+          760,
+          500
+        ],
+        "envy": [
+          992,
+          432,
+          1120,
+          720
+        ],
+        "fireworks": [
+          832,
+          8,
+          1168,
+          128
+        ],
+        "flour": [
+          0,
+          488,
+          176,
+          656
+        ],
+        "fuse": [
+          992,
+          96,
+          1088,
+          224
+        ],
+        "jealous": [
+          1040,
+          248,
+          1184,
+          512
+        ],
+        "ginger": [
+          0,
+          616,
+          176,
+          704
+        ],
+        "paste": [
+          8,
+          432,
+          256,
+          512
+        ],
+        "receipt": [
+          304,
+          208,
+          400,
+          256
+        ],
+        "wipe": [
+          288,
+          320,
+          536,
+          608
+        ],
+        "wire": [
+          448,
+          544,
+          560,
+          640
+        ]
+      },
+      "notes": {
+        "alter": "手揉面团，面团形状被改变 → alter（改变）。",
+        "aside": "两个女人和孩子交谈，像在旁边小声说话 → aside（小声说的话、在旁边）。",
+        "blend": "人用木勺搅拌面糊，混合在一起 → blend（混合）。",
+        "collapse": "木箱倒在地上，果实散落 → collapse（倒塌）。",
+        "crush": "人用锤子敲打木桶里的坚果 → crush（压破）。",
+        "disgusting": "散落的水果坚果看起来脏，令人恶心 → disgusting（令人厌恶的）。",
+        "envy": "小男孩哭泣，羡慕别人有的东西 → envy（羡慕）。",
+        "flour": "图里是面粉/面糊 → flour（面粉）。",
+        "fuse": "火箭尾部燃烧火焰烟雾，像引信点燃 → fuse（保险丝、引信）。",
+        "jealous": "孩子皱眉，嫉妒另一个孩子的东西 → jealous（嫉妒的）。",
+        "ginger": "图里是姜，用来调味 → ginger（姜）。",
+        "paste": "搅拌大碗中的面糊，浓稠糊状 → paste（面团、糊）。",
+        "receipt": "两人交换文件纸张，像收据 → receipt（收据）。",
+        "wipe": "人洗碗，用布擦拭 → wipe（擦）。"
+      }
+    },
+    {
+      "id": "unit_u27",
+      "title": "Unit 27 · Pizarro and the Inca Gold 总图",
+      "units": [
+        27
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u27.jpg",
+      "words": [
+        "acknowledge",
+        "ambassador",
+        "blonde",
+        "conquer",
+        "drag",
+        "exaggerate",
+        "heritage",
+        "insult",
+        "meanwhile",
+        "necklace",
+        "noble",
+        "precious",
+        "prejudice",
+        "rumor",
+        "sin",
+        "spectacle",
+        "stack",
+        "suspicious",
+        "tin",
+        "vase"
+      ],
+      "boxes": {
+        "acknowledge": [
+          448,
+          280,
+          624,
+          528
+        ],
+        "ambassador": [
+          80,
+          96,
+          320,
+          384
+        ],
+        "blonde": [
+          448,
+          280,
+          528,
+          352
+        ],
+        "conquer": [
+          80,
+          96,
+          320,
+          384
+        ],
+        "drag": [
+          672,
+          272,
+          1000,
+          520
+        ],
+        "exaggerate": [
+          680,
+          160,
+          912,
+          400
+        ],
+        "heritage": [
+          336,
+          192,
+          512,
+          520
+        ],
+        "insult": [
+          1056,
+          208,
+          1168,
+          400
+        ],
+        "meanwhile": [
+          672,
+          272,
+          1000,
+          520
+        ],
+        "necklace": [
+          16,
+          480,
+          208,
+          688
+        ],
+        "noble": [
+          336,
+          192,
+          512,
+          520
+        ],
+        "precious": [
+          496,
+          656,
+          608,
+          716
+        ],
+        "prejudice": [
+          864,
+          160,
+          1280,
+          432
+        ],
+        "rumor": [
+          864,
+          160,
+          1280,
+          432
+        ],
+        "sin": [
+          1008,
+          440,
+          1224,
+          704
+        ],
+        "spectacle": [
+          384,
+          160,
+          800,
+          716
+        ],
+        "stack": [
+          480,
+          480,
+          800,
+          716
+        ],
+        "suspicious": [
+          1008,
+          440,
+          1224,
+          704
+        ],
+        "tin": [
+          800,
+          560,
+          1024,
+          708
+        ],
+        "vase": [
+          216,
+          448,
+          336,
+          688
+        ]
+      },
+      "notes": {
+        "acknowledge": "人物低头看地上物品，承认接受 → acknowledge（承认）。",
+        "ambassador": "穿盔甲持旗帜的人，象征大使 → ambassador（大使）。",
+        "blonde": "人物有金色头发 → blonde（亚麻色的、金发的）。",
+        "conquer": "盔甲人物持旗帜指挥战斗，征服 → conquer（克服、征服）。",
+        "drag": "人用力拉箱子，在地上拖 → drag（拖累、拖）。",
+        "exaggerate": "人物举起双手，像在夸大描述 → exaggerate（夸大）。",
+        "heritage": "人物穿华丽服饰持旗帜，背景山峦日落，像文化遗产 → heritage（遗产）。",
+        "insult": "人物在说话，像在侮辱别人 → insult（损害、侮辱）。",
+        "meanwhile": "人物搬运箱子，同一时间做另一件事 → meanwhile（其时、同时）。",
+        "noble": "人物穿华丽服饰，显得高贵有权 → noble（贵族、高贵的）。",
+        "prejudice": "人物穿不同风格衣服，代表偏见 → prejudice（偏见）。",
+        "rumor": "人物像在传播信息故事 → rumor（谣言）。",
+        "sin": "跪地的人双手合十忏悔，宗教上的罪 → sin（罪）。",
+        "spectacle": "人物和一堆金色物品非常显眼，引人注目的景象 → spectacle（引人羡慕的东西、景象）。",
+        "suspicious": "跪地人的表情姿态像在怀疑不信任 → suspicious（可疑的）。",
+        "tin": "图里是锡制罐头，记 tin（锡）。"
+      }
+    },
+    {
+      "id": "unit_u28",
+      "title": "Unit 28 · The Boy Who Saved the Town 总图",
+      "units": [
+        28
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u28.jpg",
+      "words": [
+        "ache",
+        "arctic",
+        "canal",
+        "chemist",
+        "chill",
+        "congress",
+        "dairy",
+        "descend",
+        "grocer",
+        "hesitate",
+        "institution",
+        "jog",
+        "merchant",
+        "poke",
+        "postpone",
+        "splash",
+        "stubborn",
+        "suburb",
+        "tide",
+        "tragedy"
+      ],
+      "boxes": {
+        "ache": [
+          1040,
+          432,
+          1248,
+          720
+        ],
+        "arctic": [
+          176,
+          64,
+          384,
+          208
+        ],
+        "canal": [
+          0,
+          176,
+          368,
+          360
+        ],
+        "chemist": [
+          928,
+          216,
+          1120,
+          420
+        ],
+        "chill": [
+          1040,
+          432,
+          1248,
+          720
+        ],
+        "congress": [
+          656,
+          88,
+          960,
+          208
+        ],
+        "dairy": [
+          1104,
+          208,
+          1280,
+          432
+        ],
+        "descend": [
+          400,
+          448,
+          544,
+          720
+        ],
+        "grocer": [
+          600,
+          224,
+          792,
+          416
+        ],
+        "hesitate": [
+          512,
+          400,
+          656,
+          720
+        ],
+        "institution": [
+          496,
+          8,
+          704,
+          220
+        ],
+        "jog": [
+          192,
+          176,
+          368,
+          368
+        ],
+        "merchant": [
+          800,
+          208,
+          960,
+          416
+        ],
+        "poke": [
+          272,
+          288,
+          368,
+          336
+        ],
+        "postpone": [
+          1088,
+          64,
+          1280,
+          208
+        ],
+        "splash": [
+          0,
+          200,
+          208,
+          360
+        ],
+        "stubborn": [
+          640,
+          416,
+          848,
+          720
+        ],
+        "suburb": [
+          288,
+          144,
+          512,
+          256
+        ],
+        "tide": [
+          0,
+          176,
+          368,
+          704
+        ],
+        "tragedy": [
+          848,
+          416,
+          1104,
+          720
+        ]
+      },
+      "notes": {
+        "ache": "人从木门探出头，表情痛苦 → ache（痛）。",
+        "arctic": "人物穿厚重冬衣，背景寒冷北极风光 → arctic（北极的）。",
+        "canal": "小男孩站在海边看水波，像运河 → canal（运河）。",
+        "chemist": "人使用烧瓶漏斗等化学仪器 → chemist（化学家）。",
+        "chill": "人物从木门探头，环境潮湿寒冷 → chill（寒冷）。",
+        "congress": "九位穿长袍的男性，代表政府领导人 → congress（国会）。",
+        "dairy": "人在挤奶，与牛奶有关 → dairy（牛奶公司、乳制品）。",
+        "descend": "深蓝长袍人正下楼梯 → descend（下降）。",
+        "grocer": "人摆摊卖苹果梨子 → grocer（食品商）。",
+        "hesitate": "男人手摆弄什么，犹豫不决 → hesitate（犹豫）。",
+        "institution": "穿长袍的人站在台阶上，像机构 → institution（机构）。",
+        "jog": "男孩在石墙上轻推东西，像慢跑 → jog（轻推、慢跑）。",
+        "merchant": "人展示出售布料 → merchant（商人）。",
+        "poke": "人用棍子快速戳地面 → poke（戳）。",
+        "postpone": "男人关窗户，像把事件推迟 → postpone（延迟）。",
+        "stubborn": "人物双手交叉胸前表情严肃，坚持己见 → stubborn（顽固的）。",
+        "suburb": "一排排房屋街道，像市郊住宅区 → suburb（市郊住宅区）。",
+        "tragedy": "母亲抱着棕色外套孩子，显得无助，悲剧 → tragedy（悲剧）。"
+      }
+    },
+    {
+      "id": "unit_u29",
+      "title": "Unit 29 · An Interesting Life 总图",
+      "units": [
+        29
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u29.jpg",
+      "words": [
+        "bomb",
+        "certificate",
+        "circumstance",
+        "coffin",
+        "cope",
+        "criticism",
+        "devastate",
+        "frown",
+        "gaze",
+        "glance",
+        "grief",
+        "groom",
+        "license",
+        "microscope",
+        "nuclear",
+        "portray",
+        "rotate",
+        "souvenir",
+        "submarine",
+        "trace"
+      ],
+      "boxes": {
+        "bomb": [
+          424,
+          656,
+          512,
+          704
+        ],
+        "certificate": [
+          648,
+          528,
+          936,
+          712
+        ],
+        "circumstance": [
+          0,
+          48,
+          560,
+          384
+        ],
+        "coffin": [
+          1120,
+          272,
+          1280,
+          512
+        ],
+        "cope": [
+          0,
+          240,
+          176,
+          512
+        ],
+        "criticism": [
+          176,
+          208,
+          352,
+          384
+        ],
+        "devastate": [
+          0,
+          48,
+          272,
+          280
+        ],
+        "frown": [
+          176,
+          208,
+          352,
+          384
+        ],
+        "gaze": [
+          400,
+          80,
+          528,
+          352
+        ],
+        "glance": [
+          432,
+          128,
+          560,
+          368
+        ],
+        "grief": [
+          1040,
+          208,
+          1208,
+          512
+        ],
+        "groom": [
+          880,
+          140,
+          1040,
+          500
+        ],
+        "license": [
+          888,
+          528,
+          1056,
+          632
+        ],
+        "microscope": [
+          288,
+          448,
+          400,
+          672
+        ],
+        "nuclear": [
+          512,
+          512,
+          672,
+          688
+        ],
+        "portray": [
+          672,
+          140,
+          864,
+          520
+        ],
+        "rotate": [
+          392,
+          448,
+          544,
+          656
+        ],
+        "souvenir": [
+          1128,
+          464,
+          1248,
+          688
+        ],
+        "submarine": [
+          248,
+          112,
+          416,
+          192
+        ],
+        "trace": [
+          48,
+          400,
+          320,
+          672
+        ]
+      },
+      "notes": {
+        "circumstance": "两人在海边观察潜艇的情形 → circumstance（环境、情形）。",
+        "coffin": "带把手装饰的木制棺材 → coffin（棺材）。",
+        "cope": "人物正在处理困难紧张的情况 → cope（应对、处理）。",
+        "criticism": "人物仔细检查石头，像在找问题批评 → criticism（批评）。",
+        "devastate": "两人查看破损的地图，一片狼藉 → devastate（毁坏）。",
+        "frown": "人物皱着眉头，不开心 → frown（皱眉头）。",
+        "gaze": "两人在阳台长时间注视大海 → gaze（注视）。",
+        "glance": "两人背对观众快速看远方海景 → glance（扫视）。",
+        "groom": "一对新婚夫妇，新郎拿花 → groom（马夫、新郎）。",
+        "license": "空白证书，是官方许可文件 → license（执照）。",
+        "nuclear": "原子模型小球代表原子核 → nuclear（核子的）。",
+        "portray": "人用画笔在画布作画，描绘 → portray（描绘）。",
+        "rotate": "手转动桌上的地球仪 → rotate（使旋转）。",
+        "souvenir": "灯塔模型，用来纪念某地 → souvenir（纪念品）。",
+        "trace": "人手指着画作，沿线条追踪 → trace（追踪）。"
+      }
+    },
+    {
+      "id": "unit_u30",
+      "title": "Unit 30 · The Island 总图",
+      "units": [
+        30
+      ],
+      "image": "scenes/eew4000-book3/unit/unit_u30.jpg",
+      "words": [
+        "coastline",
+        "deter",
+        "devise",
+        "distance",
+        "expertise",
+        "fracture",
+        "headache",
+        "implement",
+        "insight",
+        "limb",
+        "might",
+        "optimism",
+        "proficient",
+        "raft",
+        "ridge",
+        "shoulder",
+        "shove",
+        "spouse",
+        "thrust",
+        "tolerate"
+      ],
+      "boxes": {
+        "coastline": [
+          224,
+          192,
+          768,
+          416
+        ],
+        "deter": [
+          1048,
+          480,
+          1168,
+          704
+        ],
+        "devise": [
+          640,
+          432,
+          976,
+          704
+        ],
+        "distance": [
+          256,
+          128,
+          768,
+          256
+        ],
+        "expertise": [
+          752,
+          240,
+          912,
+          448
+        ],
+        "fracture": [
+          0,
+          480,
+          288,
+          720
+        ],
+        "headache": [
+          1040,
+          288,
+          1168,
+          480
+        ],
+        "implement": [
+          368,
+          352,
+          688,
+          496
+        ],
+        "insight": [
+          832,
+          48,
+          976,
+          192
+        ],
+        "limb": [
+          0,
+          0,
+          640,
+          160
+        ],
+        "might": [
+          928,
+          144,
+          1104,
+          320
+        ],
+        "optimism": [
+          1104,
+          208,
+          1248,
+          360
+        ],
+        "proficient": [
+          752,
+          240,
+          912,
+          448
+        ],
+        "raft": [
+          368,
+          352,
+          544,
+          448
+        ],
+        "ridge": [
+          640,
+          128,
+          960,
+          224
+        ],
+        "shoulder": [
+          928,
+          144,
+          1104,
+          320
+        ],
+        "shove": [
+          544,
+          352,
+          688,
+          496
+        ],
+        "spouse": [
+          64,
+          176,
+          288,
+          448
+        ],
+        "thrust": [
+          512,
+          368,
+          576,
+          496
+        ],
+        "tolerate": [
+          1120,
+          352,
+          1248,
+          464
+        ]
+      },
+      "notes": {
+        "coastline": "人物划船靠近海岸线 → coastline（海岸线）。",
+        "deter": "豹子在雨中行走，像被阻止 → deter（制止）。",
+        "devise": "人在地上画圆形图案，设计 → devise（设计）。",
+        "distance": "两人在海边看日落，彼此有距离 → distance（距离）。",
+        "expertise": "人熟练划船，有经验技能 → expertise（专家意见、专长）。",
+        "headache": "男人用手捂头，头疼 → headache（头痛）。",
+        "implement": "两人在沙滩搬运木头，实施计划 → implement（实现）。",
+        "insight": "人物指向远方，像有深刻见解 → insight（察看、洞察力）。",
+        "limb": "人物和树干，树干像大树肢体 → limb（四肢、大树枝）。",
+        "might": "人背两根木头，有力量 → might（力量）。",
+        "optimism": "女性的表情姿态充满希望乐观 → optimism（乐观主义）。",
+        "proficient": "人用力划船，熟练有力 → proficient（高手、熟练的）。",
+        "ridge": "人扛木头，木头像山脊 → ridge（脊、山脊）。",
+        "shoulder": "男人背着两根木头，靠肩膀 → shoulder（肩膀）。",
+        "shove": "人物用力推长棍 → shove（推挤）。",
+        "spouse": "一对男女背对镜头手牵手站海边 → spouse（配偶）。",
+        "thrust": "手臂用力挥动棍子，推入 → thrust（插入、猛推）。",
+        "tolerate": "女人在雨中哭泣，仍要忍受 → tolerate（宽容、忍受）。"
+      }
+    }
+  ],
+  "count": 299,
+  "imageVersion": "new"
+}

@@ -1,0 +1,2661 @@
+{
+  "book": 2,
+  "title": "2000 Core English Words 2",
+  "width": 1280,
+  "height": 720,
+  "scenes": [
+    {
+      "id": "travel_city",
+      "title": "城里出行",
+      "units": [
+        1
+      ],
+      "image": "scenes/book2/travel_city.jpg",
+      "words": [
+        "downtown",
+        "harbor",
+        "plane",
+        "railroad",
+        "scooter",
+        "sidewalk"
+      ],
+      "boxes": {
+        "downtown": [
+          160,
+          28,
+          900,
+          310
+        ],
+        "harbor": [
+          620,
+          278,
+          1268,
+          498
+        ],
+        "plane": [
+          848,
+          8,
+          1136,
+          148
+        ],
+        "railroad": [
+          72,
+          278,
+          528,
+          502
+        ],
+        "scooter": [
+          28,
+          368,
+          328,
+          708
+        ],
+        "sidewalk": [
+          632,
+          408,
+          1148,
+          712
+        ]
+      }
+    },
+    {
+      "id": "travel_trip",
+      "title": "出发旅行",
+      "units": [
+        1,
+        2
+      ],
+      "image": "scenes/book2/travel_trip.jpg",
+      "words": [
+        "sightseeing",
+        "suitcase",
+        "terminal",
+        "transit",
+        "camping",
+        "depart",
+        "tire"
+      ],
+      "boxes": {
+        "sightseeing": [
+          8,
+          168,
+          348,
+          498
+        ],
+        "suitcase": [
+          268,
+          338,
+          508,
+          712
+        ],
+        "terminal": [
+          398,
+          168,
+          798,
+          358
+        ],
+        "transit": [
+          418,
+          268,
+          748,
+          478
+        ],
+        "camping": [
+          868,
+          168,
+          1218,
+          408
+        ],
+        "depart": [
+          748,
+          178,
+          928,
+          558
+        ],
+        "tire": [
+          828,
+          448,
+          1272,
+          718
+        ]
+      }
+    },
+    {
+      "id": "food_cook",
+      "title": "厨房备菜",
+      "units": [
+        3
+      ],
+      "image": "scenes/book2/food_cook.jpg",
+      "words": [
+        "chef",
+        "chili",
+        "cracker",
+        "fried",
+        "garlic",
+        "ginger",
+        "ham",
+        "jar"
+      ],
+      "boxes": {
+        "chef": [
+          38,
+          8,
+          498,
+          488
+        ],
+        "chili": [
+          8,
+          518,
+          308,
+          708
+        ],
+        "cracker": [
+          328,
+          468,
+          608,
+          688
+        ],
+        "fried": [
+          0,
+          378,
+          328,
+          538
+        ],
+        "garlic": [
+          568,
+          438,
+          748,
+          658
+        ],
+        "ginger": [
+          738,
+          458,
+          968,
+          658
+        ],
+        "ham": [
+          908,
+          488,
+          1168,
+          688
+        ],
+        "jar": [
+          1072,
+          298,
+          1272,
+          548
+        ]
+      }
+    },
+    {
+      "id": "food_meal",
+      "title": "一餐饭",
+      "units": [
+        3,
+        4
+      ],
+      "image": "scenes/book2/food_meal.jpg",
+      "words": [
+        "steak",
+        "toast",
+        "yogurt",
+        "cereal",
+        "chopsticks",
+        "cream",
+        "mug"
+      ],
+      "boxes": {
+        "steak": [
+          8,
+          278,
+          408,
+          538
+        ],
+        "toast": [
+          328,
+          168,
+          648,
+          348
+        ],
+        "yogurt": [
+          418,
+          368,
+          708,
+          558
+        ],
+        "cereal": [
+          668,
+          228,
+          1008,
+          488
+        ],
+        "chopsticks": [
+          508,
+          538,
+          868,
+          688
+        ],
+        "cream": [
+          868,
+          428,
+          1108,
+          658
+        ],
+        "mug": [
+          1032,
+          298,
+          1272,
+          568
+        ]
+      }
+    },
+    {
+      "id": "food_sweet",
+      "title": "甜点与配菜",
+      "units": [
+        4
+      ],
+      "image": "scenes/book2/food_sweet.jpg",
+      "words": [
+        "dessert",
+        "flour",
+        "jelly",
+        "lettuce",
+        "lime",
+        "nut",
+        "omelet",
+        "slice",
+        "straw",
+        "takeout"
+      ],
+      "boxes": {
+        "dessert": [
+          4,
+          208,
+          288,
+          508
+        ],
+        "flour": [
+          228,
+          78,
+          478,
+          368
+        ],
+        "jelly": [
+          178,
+          428,
+          408,
+          608
+        ],
+        "lettuce": [
+          328,
+          198,
+          648,
+          468
+        ],
+        "lime": [
+          368,
+          498,
+          628,
+          698
+        ],
+        "nut": [
+          568,
+          388,
+          788,
+          568
+        ],
+        "omelet": [
+          638,
+          278,
+          888,
+          468
+        ],
+        "slice": [
+          768,
+          388,
+          1048,
+          628
+        ],
+        "straw": [
+          868,
+          158,
+          1112,
+          368
+        ],
+        "takeout": [
+          988,
+          228,
+          1276,
+          608
+        ]
+      }
+    },
+    {
+      "id": "health_clinic",
+      "title": "诊所看病",
+      "units": [
+        5
+      ],
+      "image": "scenes/book2/health_clinic.jpg",
+      "words": [
+        "ache",
+        "alive",
+        "bleed",
+        "blind",
+        "cure",
+        "fitness",
+        "heal",
+        "hip",
+        "tablet",
+        "treatment"
+      ],
+      "boxes": {
+        "ache": [
+          8,
+          8,
+          262,
+          352
+        ],
+        "alive": [
+          258,
+          8,
+          512,
+          352
+        ],
+        "bleed": [
+          498,
+          8,
+          758,
+          352
+        ],
+        "blind": [
+          748,
+          8,
+          1012,
+          352
+        ],
+        "cure": [
+          998,
+          8,
+          1272,
+          352
+        ],
+        "fitness": [
+          8,
+          348,
+          262,
+          712
+        ],
+        "heal": [
+          258,
+          348,
+          512,
+          712
+        ],
+        "hip": [
+          498,
+          348,
+          758,
+          712
+        ],
+        "tablet": [
+          748,
+          348,
+          1012,
+          712
+        ],
+        "treatment": [
+          998,
+          348,
+          1272,
+          712
+        ]
+      }
+    },
+    {
+      "id": "health_home",
+      "title": "生病在家",
+      "units": [
+        6
+      ],
+      "image": "scenes/book2/health_home.jpg",
+      "words": [
+        "belly",
+        "cast",
+        "chubby",
+        "clinic",
+        "cough",
+        "deaf",
+        "fever",
+        "forehead",
+        "illness",
+        "nap"
+      ],
+      "boxes": {
+        "belly": [
+          18,
+          18,
+          428,
+          288
+        ],
+        "cast": [
+          398,
+          18,
+          638,
+          248
+        ],
+        "chubby": [
+          618,
+          8,
+          868,
+          288
+        ],
+        "clinic": [
+          838,
+          8,
+          1268,
+          288
+        ],
+        "cough": [
+          8,
+          268,
+          388,
+          508
+        ],
+        "deaf": [
+          378,
+          248,
+          708,
+          508
+        ],
+        "fever": [
+          748,
+          248,
+          1198,
+          508
+        ],
+        "forehead": [
+          4,
+          498,
+          348,
+          712
+        ],
+        "illness": [
+          348,
+          498,
+          728,
+          712
+        ],
+        "nap": [
+          748,
+          498,
+          1258,
+          712
+        ]
+      }
+    },
+    {
+      "id": "work_office",
+      "title": "办公室工作",
+      "units": [
+        7
+      ],
+      "image": "scenes/book2/work_office.jpg",
+      "words": [
+        "agency",
+        "baker",
+        "designer",
+        "industry",
+        "librarian",
+        "secretary",
+        "staff",
+        "trade"
+      ],
+      "boxes": {
+        "agency": [
+          0,
+          0,
+          248,
+          488
+        ],
+        "baker": [
+          228,
+          78,
+          468,
+          508
+        ],
+        "designer": [
+          448,
+          78,
+          688,
+          568
+        ],
+        "industry": [
+          638,
+          0,
+          968,
+          308
+        ],
+        "librarian": [
+          638,
+          278,
+          868,
+          568
+        ],
+        "secretary": [
+          828,
+          278,
+          1068,
+          568
+        ],
+        "staff": [
+          958,
+          48,
+          1276,
+          308
+        ],
+        "trade": [
+          1012,
+          278,
+          1276,
+          708
+        ]
+      }
+    },
+    {
+      "id": "work_jobs",
+      "title": "各种职业",
+      "units": [
+        8
+      ],
+      "image": "scenes/book2/work_jobs.jpg",
+      "words": [
+        "advertise",
+        "athlete",
+        "detective",
+        "firefighter",
+        "journalist",
+        "mayor",
+        "mechanic",
+        "musician"
+      ],
+      "boxes": {
+        "advertise": [
+          8,
+          28,
+          288,
+          628
+        ],
+        "athlete": [
+          318,
+          258,
+          568,
+          688
+        ],
+        "detective": [
+          538,
+          198,
+          768,
+          568
+        ],
+        "firefighter": [
+          718,
+          238,
+          908,
+          518
+        ],
+        "journalist": [
+          848,
+          68,
+          1048,
+          348
+        ],
+        "mayor": [
+          998,
+          48,
+          1188,
+          348
+        ],
+        "mechanic": [
+          1072,
+          198,
+          1276,
+          528
+        ],
+        "musician": [
+          848,
+          418,
+          1148,
+          712
+        ]
+      }
+    },
+    {
+      "id": "work_more",
+      "title": "更多职业",
+      "units": [
+        8
+      ],
+      "image": "scenes/book2/work_more.jpg",
+      "words": [
+        "pirate",
+        "senior",
+        "veterinarian"
+      ],
+      "boxes": {
+        "pirate": [
+          0,
+          28,
+          408,
+          712
+        ],
+        "senior": [
+          378,
+          38,
+          798,
+          568
+        ],
+        "veterinarian": [
+          808,
+          68,
+          1276,
+          708
+        ]
+      }
+    },
+    {
+      "id": "comm_mail",
+      "title": "写信与交流",
+      "units": [
+        9,
+        10
+      ],
+      "image": "scenes/book2/comm_mail.jpg",
+      "words": [
+        "context",
+        "diary",
+        "explanation",
+        "shout",
+        "bow",
+        "envelope",
+        "fully",
+        "ink",
+        "postcard",
+        "stamp"
+      ],
+      "boxes": {
+        "context": [
+          478,
+          28,
+          668,
+          228
+        ],
+        "diary": [
+          8,
+          238,
+          588,
+          508
+        ],
+        "explanation": [
+          618,
+          18,
+          908,
+          428
+        ],
+        "shout": [
+          878,
+          98,
+          1108,
+          428
+        ],
+        "bow": [
+          1038,
+          178,
+          1276,
+          508
+        ],
+        "envelope": [
+          458,
+          458,
+          828,
+          688
+        ],
+        "fully": [
+          758,
+          338,
+          948,
+          548
+        ],
+        "ink": [
+          938,
+          398,
+          1108,
+          568
+        ],
+        "postcard": [
+          808,
+          498,
+          1108,
+          708
+        ],
+        "stamp": [
+          1078,
+          498,
+          1248,
+          688
+        ]
+      }
+    },
+    {
+      "id": "edu_class",
+      "title": "课堂学习",
+      "units": [
+        11
+      ],
+      "image": "scenes/book2/edu_class.jpg",
+      "words": [
+        "childhood",
+        "crayon",
+        "difficulty",
+        "eraser",
+        "kindergarten",
+        "lecture",
+        "vocabulary",
+        "whiteboard"
+      ],
+      "boxes": {
+        "childhood": [
+          8,
+          298,
+          348,
+          648
+        ],
+        "crayon": [
+          168,
+          348,
+          588,
+          712
+        ],
+        "difficulty": [
+          508,
+          448,
+          908,
+          712
+        ],
+        "eraser": [
+          568,
+          598,
+          748,
+          692
+        ],
+        "kindergarten": [
+          8,
+          78,
+          648,
+          328
+        ],
+        "lecture": [
+          848,
+          38,
+          1198,
+          468
+        ],
+        "vocabulary": [
+          1008,
+          398,
+          1272,
+          708
+        ],
+        "whiteboard": [
+          668,
+          0,
+          1276,
+          348
+        ]
+      }
+    },
+    {
+      "id": "edu_school",
+      "title": "校园生活",
+      "units": [
+        12
+      ],
+      "image": "scenes/book2/edu_school.jpg",
+      "words": [
+        "cafeteria",
+        "chalk",
+        "junior",
+        "pe",
+        "principal",
+        "tape",
+        "textbook"
+      ],
+      "boxes": {
+        "cafeteria": [
+          0,
+          8,
+          468,
+          288
+        ],
+        "chalk": [
+          428,
+          0,
+          908,
+          208
+        ],
+        "junior": [
+          448,
+          218,
+          648,
+          548
+        ],
+        "pe": [
+          808,
+          168,
+          1276,
+          528
+        ],
+        "principal": [
+          8,
+          298,
+          408,
+          708
+        ],
+        "tape": [
+          528,
+          518,
+          768,
+          688
+        ],
+        "textbook": [
+          828,
+          498,
+          1188,
+          712
+        ]
+      }
+    },
+    {
+      "id": "emotion_self",
+      "title": "心情与性格",
+      "units": [
+        13,
+        14
+      ],
+      "image": "scenes/book2/emotion_self.jpg",
+      "words": [
+        "ashamed",
+        "astonished",
+        "careless",
+        "clever",
+        "creative",
+        "talent",
+        "attract"
+      ],
+      "boxes": {
+        "ashamed": [
+          8,
+          238,
+          208,
+          508
+        ],
+        "astonished": [
+          198,
+          178,
+          348,
+          508
+        ],
+        "careless": [
+          318,
+          178,
+          528,
+          528
+        ],
+        "clever": [
+          498,
+          218,
+          688,
+          508
+        ],
+        "creative": [
+          618,
+          138,
+          868,
+          488
+        ],
+        "talent": [
+          808,
+          138,
+          1028,
+          508
+        ],
+        "attract": [
+          888,
+          8,
+          1276,
+          528
+        ]
+      }
+    },
+    {
+      "id": "emotion_mood",
+      "title": "相处与心情",
+      "units": [
+        14
+      ],
+      "image": "scenes/book2/emotion_mood.jpg",
+      "words": [
+        "bother",
+        "cheerful",
+        "enjoyable",
+        "excitement",
+        "gentle",
+        "peaceful"
+      ],
+      "boxes": {
+        "bother": [
+          8,
+          8,
+          388,
+          348
+        ],
+        "cheerful": [
+          378,
+          8,
+          828,
+          368
+        ],
+        "enjoyable": [
+          848,
+          28,
+          1272,
+          368
+        ],
+        "excitement": [
+          0,
+          348,
+          488,
+          712
+        ],
+        "gentle": [
+          468,
+          348,
+          808,
+          712
+        ],
+        "peaceful": [
+          798,
+          348,
+          1276,
+          712
+        ]
+      }
+    },
+    {
+      "id": "life_wedding",
+      "title": "婚礼与家人",
+      "units": [
+        15
+      ],
+      "image": "scenes/book2/life_wedding.jpg",
+      "words": [
+        "average",
+        "bride",
+        "clap",
+        "cousin",
+        "elegant",
+        "engagement",
+        "gown",
+        "merry"
+      ],
+      "boxes": {
+        "average": [
+          0,
+          0,
+          328,
+          408
+        ],
+        "bride": [
+          268,
+          138,
+          708,
+          708
+        ],
+        "clap": [
+          228,
+          138,
+          488,
+          518
+        ],
+        "cousin": [
+          288,
+          318,
+          448,
+          588
+        ],
+        "elegant": [
+          808,
+          78,
+          1032,
+          708
+        ],
+        "engagement": [
+          968,
+          298,
+          1248,
+          568
+        ],
+        "gown": [
+          328,
+          278,
+          688,
+          708
+        ],
+        "merry": [
+          778,
+          0,
+          1276,
+          288
+        ]
+      }
+    },
+    {
+      "id": "life_family",
+      "title": "家庭成员",
+      "units": [
+        15,
+        16
+      ],
+      "image": "scenes/book2/life_family.jpg",
+      "words": [
+        "nephew",
+        "stepbrother",
+        "aged",
+        "anniversary",
+        "annual",
+        "companion",
+        "extraordinary",
+        "father-in-law"
+      ],
+      "boxes": {
+        "nephew": [
+          8,
+          278,
+          188,
+          568
+        ],
+        "stepbrother": [
+          168,
+          178,
+          388,
+          548
+        ],
+        "aged": [
+          388,
+          198,
+          748,
+          712
+        ],
+        "anniversary": [
+          78,
+          418,
+          328,
+          688
+        ],
+        "annual": [
+          318,
+          8,
+          968,
+          288
+        ],
+        "companion": [
+          748,
+          278,
+          1008,
+          608
+        ],
+        "extraordinary": [
+          968,
+          168,
+          1168,
+          408
+        ],
+        "father-in-law": [
+          988,
+          28,
+          1272,
+          712
+        ]
+      }
+    },
+    {
+      "id": "life_more",
+      "title": "人生片段",
+      "units": [
+        16
+      ],
+      "image": "scenes/book2/life_more.jpg",
+      "words": [
+        "gender",
+        "newborn",
+        "niece",
+        "refuse",
+        "reveal",
+        "spouse",
+        "twin",
+        "widow"
+      ],
+      "boxes": {
+        "gender": [
+          8,
+          8,
+          328,
+          348
+        ],
+        "newborn": [
+          318,
+          8,
+          648,
+          348
+        ],
+        "niece": [
+          638,
+          8,
+          968,
+          348
+        ],
+        "refuse": [
+          958,
+          8,
+          1276,
+          348
+        ],
+        "reveal": [
+          4,
+          348,
+          348,
+          712
+        ],
+        "spouse": [
+          338,
+          348,
+          688,
+          712
+        ],
+        "twin": [
+          638,
+          348,
+          968,
+          712
+        ],
+        "widow": [
+          958,
+          348,
+          1276,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u01",
+      "title": "Unit 1 · travel 总图",
+      "units": [
+        1
+      ],
+      "image": "scenes/book2/unit/unit_u01.jpg",
+      "words": [
+        "guidebook",
+        "lost",
+        "passport",
+        "platform",
+        "subway",
+        "taxi",
+        "ticket",
+        "tour",
+        "tourist",
+        "traveler"
+      ],
+      "boxes": {
+        "guidebook": [
+          132,
+          396,
+          280,
+          528
+        ],
+        "lost": [
+          268,
+          176,
+          616,
+          720
+        ],
+        "passport": [
+          508,
+          484,
+          676,
+          692
+        ],
+        "platform": [
+          152,
+          236,
+          312,
+          424
+        ],
+        "subway": [
+          176,
+          156,
+          528,
+          292
+        ],
+        "taxi": [
+          1104,
+          268,
+          1280,
+          600
+        ],
+        "ticket": [
+          720,
+          496,
+          1052,
+          640
+        ],
+        "tour": [
+          700,
+          200,
+          1040,
+          540
+        ],
+        "tourist": [
+          928,
+          168,
+          1188,
+          708
+        ],
+        "traveler": [
+          0,
+          168,
+          232,
+          718
+        ]
+      }
+    },
+    {
+      "id": "unit_u02",
+      "title": "Unit 2 · travel 总图",
+      "units": [
+        2
+      ],
+      "image": "scenes/book2/unit/unit_u02.jpg",
+      "words": [
+        "adventure",
+        "arrive",
+        "away",
+        "corner",
+        "driver",
+        "helicopter",
+        "highway",
+        "motorcycle",
+        "north",
+        "parking",
+        "passenger",
+        "south",
+        "stay",
+        "toward",
+        "traffic",
+        "vacation",
+        "visitor"
+      ],
+      "boxes": {
+        "adventure": [
+          8,
+          176,
+          296,
+          548
+        ],
+        "arrive": [
+          792,
+          400,
+          1072,
+          708
+        ],
+        "away": [
+          1088,
+          200,
+          1272,
+          400
+        ],
+        "corner": [
+          620,
+          188,
+          820,
+          320
+        ],
+        "driver": [
+          420,
+          228,
+          512,
+          296
+        ],
+        "helicopter": [
+          784,
+          4,
+          1088,
+          140
+        ],
+        "highway": [
+          500,
+          176,
+          1020,
+          420
+        ],
+        "motorcycle": [
+          348,
+          388,
+          540,
+          548
+        ],
+        "north": [
+          8,
+          488,
+          176,
+          668
+        ],
+        "parking": [
+          604,
+          636,
+          796,
+          718
+        ],
+        "passenger": [
+          596,
+          468,
+          712,
+          564
+        ],
+        "south": [
+          148,
+          548,
+          320,
+          712
+        ],
+        "stay": [
+          808,
+          272,
+          1120,
+          548
+        ],
+        "toward": [
+          400,
+          400,
+          764,
+          700
+        ],
+        "traffic": [
+          520,
+          268,
+          880,
+          432
+        ],
+        "vacation": [
+          880,
+          520,
+          1080,
+          708
+        ],
+        "visitor": [
+          1160,
+          428,
+          1280,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u03",
+      "title": "Unit 3 · food 总图",
+      "units": [
+        3
+      ],
+      "image": "scenes/book2/unit/unit_u03.jpg",
+      "words": [
+        "cooking",
+        "make",
+        "menu",
+        "noodle",
+        "oil",
+        "pizza",
+        "sandwich",
+        "smell",
+        "taste"
+      ],
+      "boxes": {
+        "cooking": [
+          200,
+          20,
+          520,
+          500
+        ],
+        "make": [
+          620,
+          60,
+          880,
+          360
+        ],
+        "menu": [
+          860,
+          16,
+          1180,
+          280
+        ],
+        "noodle": [
+          456,
+          432,
+          728,
+          640
+        ],
+        "oil": [
+          4,
+          276,
+          168,
+          660
+        ],
+        "pizza": [
+          88,
+          500,
+          508,
+          708
+        ],
+        "sandwich": [
+          628,
+          536,
+          936,
+          716
+        ],
+        "smell": [
+          148,
+          148,
+          240,
+          336
+        ],
+        "taste": [
+          1000,
+          280,
+          1280,
+          720
+        ]
+      }
+    },
+    {
+      "id": "unit_u04",
+      "title": "Unit 4 · food 总图",
+      "units": [
+        4
+      ],
+      "image": "scenes/book2/unit/unit_u04.jpg",
+      "words": [
+        "biscuit",
+        "drink",
+        "lunchtime",
+        "plate",
+        "strawberry",
+        "watermelon"
+      ],
+      "boxes": {
+        "biscuit": [
+          588,
+          492,
+          860,
+          644
+        ],
+        "drink": [
+          312,
+          216,
+          456,
+          344
+        ],
+        "lunchtime": [
+          500,
+          320,
+          708,
+          508
+        ],
+        "plate": [
+          836,
+          520,
+          1124,
+          668
+        ],
+        "strawberry": [
+          852,
+          524,
+          1104,
+          648
+        ],
+        "watermelon": [
+          812,
+          368,
+          1188,
+          548
+        ]
+      }
+    },
+    {
+      "id": "unit_u05",
+      "title": "Unit 5 · body and health 总图",
+      "units": [
+        5
+      ],
+      "image": "scenes/book2/unit/unit_u05.jpg",
+      "words": [
+        "breath",
+        "condition",
+        "disabled",
+        "disease",
+        "habit",
+        "harm",
+        "needle",
+        "often",
+        "painful",
+        "result"
+      ],
+      "boxes": {
+        "breath": [
+          280,
+          80,
+          500,
+          540
+        ],
+        "condition": [
+          500,
+          236,
+          688,
+          688
+        ],
+        "disabled": [
+          0,
+          180,
+          280,
+          720
+        ],
+        "disease": [
+          904,
+          512,
+          1020,
+          588
+        ],
+        "habit": [
+          780,
+          120,
+          960,
+          520
+        ],
+        "harm": [
+          700,
+          280,
+          860,
+          680
+        ],
+        "needle": [
+          1012,
+          104,
+          1076,
+          228
+        ],
+        "often": [
+          812,
+          8,
+          960,
+          148
+        ],
+        "painful": [
+          1000,
+          300,
+          1280,
+          720
+        ],
+        "result": [
+          868,
+          500,
+          1076,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u06",
+      "title": "Unit 6 · Body and health 总图",
+      "units": [
+        6
+      ],
+      "image": "scenes/book2/unit/unit_u06.jpg",
+      "words": [
+        "asleep",
+        "drug",
+        "emergency",
+        "hunger",
+        "muscle",
+        "normal",
+        "operation",
+        "recover",
+        "virus",
+        "weight"
+      ],
+      "boxes": {
+        "asleep": [
+          0,
+          250,
+          280,
+          460
+        ],
+        "drug": [
+          8,
+          500,
+          340,
+          720
+        ],
+        "emergency": [
+          384,
+          12,
+          456,
+          72
+        ],
+        "hunger": [
+          760,
+          360,
+          1100,
+          720
+        ],
+        "muscle": [
+          270,
+          120,
+          480,
+          700
+        ],
+        "normal": [
+          500,
+          70,
+          660,
+          660
+        ],
+        "operation": [
+          740,
+          20,
+          1200,
+          400
+        ],
+        "recover": [
+          640,
+          96,
+          816,
+          576
+        ],
+        "virus": [
+          928,
+          264,
+          1056,
+          396
+        ],
+        "weight": [
+          1160,
+          160,
+          1280,
+          720
+        ]
+      }
+    },
+    {
+      "id": "unit_u07",
+      "title": "Unit 7 · work 总图",
+      "units": [
+        7
+      ],
+      "image": "scenes/book2/unit/unit_u07.jpg",
+      "words": [
+        "career",
+        "company",
+        "department",
+        "employer",
+        "manager",
+        "opportunity",
+        "organization",
+        "professional",
+        "professor",
+        "salary",
+        "training",
+        "writer"
+      ],
+      "boxes": {
+        "career": [
+          80,
+          80,
+          372,
+          276
+        ],
+        "company": [
+          344,
+          148,
+          616,
+          412
+        ],
+        "department": [
+          820,
+          150,
+          1200,
+          400
+        ],
+        "employer": [
+          600,
+          108,
+          804,
+          500
+        ],
+        "manager": [
+          416,
+          160,
+          552,
+          284
+        ],
+        "opportunity": [
+          628,
+          4,
+          860,
+          248
+        ],
+        "organization": [
+          40,
+          320,
+          400,
+          540
+        ],
+        "professional": [
+          752,
+          392,
+          1000,
+          715
+        ],
+        "professor": [
+          352,
+          312,
+          560,
+          700
+        ],
+        "salary": [
+          140,
+          520,
+          360,
+          712
+        ],
+        "training": [
+          1080,
+          70,
+          1280,
+          370
+        ],
+        "writer": [
+          8,
+          352,
+          328,
+          680
+        ]
+      }
+    },
+    {
+      "id": "unit_u08",
+      "title": "Unit 8 · work 总图",
+      "units": [
+        8
+      ],
+      "image": "scenes/book2/unit/unit_u08.jpg",
+      "words": [
+        "benefit",
+        "business",
+        "deal",
+        "director",
+        "duty",
+        "lawyer",
+        "pilot",
+        "reporter",
+        "salesman"
+      ],
+      "boxes": {
+        "benefit": [
+          8,
+          220,
+          360,
+          560
+        ],
+        "business": [
+          360,
+          240,
+          600,
+          712
+        ],
+        "deal": [
+          520,
+          240,
+          800,
+          560
+        ],
+        "director": [
+          680,
+          280,
+          880,
+          660
+        ],
+        "duty": [
+          820,
+          240,
+          980,
+          640
+        ],
+        "lawyer": [
+          940,
+          280,
+          1120,
+          720
+        ],
+        "pilot": [
+          968,
+          196,
+          1072,
+          348
+        ],
+        "reporter": [
+          1020,
+          300,
+          1180,
+          720
+        ],
+        "salesman": [
+          1172,
+          276,
+          1280,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u09",
+      "title": "Unit 9 · Communication 总图",
+      "units": [
+        9
+      ],
+      "image": "scenes/book2/unit/unit_u09.jpg",
+      "words": [
+        "clearly",
+        "comment",
+        "conversation",
+        "detail",
+        "document",
+        "internet",
+        "list",
+        "meaning",
+        "news",
+        "note",
+        "notebook",
+        "problem",
+        "repeat",
+        "show",
+        "speak",
+        "write"
+      ],
+      "boxes": {
+        "clearly": [
+          336,
+          500,
+          640,
+          648
+        ],
+        "comment": [
+          280,
+          180,
+          480,
+          540
+        ],
+        "conversation": [
+          470,
+          230,
+          790,
+          520
+        ],
+        "detail": [
+          340,
+          500,
+          556,
+          616
+        ],
+        "document": [
+          40,
+          460,
+          340,
+          712
+        ],
+        "internet": [
+          1096,
+          176,
+          1280,
+          400
+        ],
+        "list": [
+          528,
+          32,
+          668,
+          240
+        ],
+        "meaning": [
+          904,
+          428,
+          1072,
+          548
+        ],
+        "news": [
+          820,
+          148,
+          980,
+          320
+        ],
+        "note": [
+          240,
+          20,
+          428,
+          208
+        ],
+        "notebook": [
+          420,
+          360,
+          660,
+          508
+        ],
+        "problem": [
+          848,
+          8,
+          1216,
+          320
+        ],
+        "repeat": [
+          360,
+          100,
+          528,
+          360
+        ],
+        "show": [
+          860,
+          392,
+          1208,
+          588
+        ],
+        "speak": [
+          40,
+          100,
+          320,
+          500
+        ],
+        "write": [
+          580,
+          380,
+          880,
+          712
+        ]
+      }
+    },
+    {
+      "id": "unit_u10",
+      "title": "Unit 10 · communication 总图",
+      "units": [
+        10
+      ],
+      "image": "scenes/book2/unit/unit_u10.jpg",
+      "words": [
+        "forget",
+        "greet",
+        "handwriting",
+        "invite",
+        "joke",
+        "maybe",
+        "meeting",
+        "message",
+        "print",
+        "sorry",
+        "sure",
+        "talk",
+        "tell",
+        "welcome"
+      ],
+      "boxes": {
+        "forget": [
+          428,
+          416,
+          640,
+          712
+        ],
+        "greet": [
+          268,
+          148,
+          508,
+          540
+        ],
+        "handwriting": [
+          420,
+          600,
+          628,
+          712
+        ],
+        "invite": [
+          748,
+          420,
+          832,
+          516
+        ],
+        "joke": [
+          700,
+          88,
+          868,
+          268
+        ],
+        "maybe": [
+          628,
+          88,
+          728,
+          280
+        ],
+        "meeting": [
+          848,
+          68,
+          1264,
+          400
+        ],
+        "message": [
+          452,
+          120,
+          520,
+          192
+        ],
+        "print": [
+          1076,
+          536,
+          1280,
+          720
+        ],
+        "sorry": [
+          80,
+          260,
+          360,
+          688
+        ],
+        "sure": [
+          776,
+          276,
+          984,
+          680
+        ],
+        "talk": [
+          968,
+          288,
+          1264,
+          680
+        ],
+        "tell": [
+          676,
+          248,
+          868,
+          500
+        ],
+        "welcome": [
+          400,
+          40,
+          680,
+          420
+        ]
+      }
+    },
+    {
+      "id": "unit_u11",
+      "title": "Unit 11 · Education 总图",
+      "units": [
+        11
+      ],
+      "image": "scenes/book2/unit/unit_u11.jpg",
+      "words": [
+        "academy",
+        "campus",
+        "course",
+        "gym",
+        "learn",
+        "marker",
+        "purpose",
+        "rank",
+        "student",
+        "teach",
+        "understand",
+        "university"
+      ],
+      "boxes": {
+        "academy": [
+          24,
+          56,
+          340,
+          336
+        ],
+        "campus": [
+          80,
+          200,
+          980,
+          500
+        ],
+        "course": [
+          140,
+          256,
+          560,
+          500
+        ],
+        "gym": [
+          1024,
+          64,
+          1280,
+          372
+        ],
+        "learn": [
+          0,
+          448,
+          392,
+          720
+        ],
+        "marker": [
+          468,
+          512,
+          580,
+          572
+        ],
+        "purpose": [
+          496,
+          516,
+          652,
+          644
+        ],
+        "rank": [
+          620,
+          284,
+          884,
+          536
+        ],
+        "student": [
+          836,
+          300,
+          1040,
+          712
+        ],
+        "teach": [
+          352,
+          440,
+          572,
+          720
+        ],
+        "understand": [
+          1048,
+          484,
+          1280,
+          720
+        ],
+        "university": [
+          724,
+          8,
+          1112,
+          292
+        ]
+      }
+    },
+    {
+      "id": "unit_u12",
+      "title": "Unit 12 · Education 总图",
+      "units": [
+        12
+      ],
+      "image": "scenes/book2/unit/unit_u12.jpg",
+      "words": [
+        "blackboard",
+        "check",
+        "classmate",
+        "club",
+        "dictionary",
+        "homework",
+        "line",
+        "mistake",
+        "practice",
+        "quiz",
+        "remember",
+        "scissors",
+        "study"
+      ],
+      "boxes": {
+        "blackboard": [
+          260,
+          8,
+          910,
+          250
+        ],
+        "check": [
+          388,
+          36,
+          700,
+          460
+        ],
+        "classmate": [
+          12,
+          148,
+          400,
+          392
+        ],
+        "club": [
+          880,
+          48,
+          1140,
+          360
+        ],
+        "dictionary": [
+          8,
+          500,
+          368,
+          712
+        ],
+        "homework": [
+          560,
+          280,
+          800,
+          500
+        ],
+        "line": [
+          388,
+          108,
+          792,
+          164
+        ],
+        "mistake": [
+          528,
+          548,
+          736,
+          672
+        ],
+        "practice": [
+          1098,
+          40,
+          1280,
+          360
+        ],
+        "quiz": [
+          720,
+          292,
+          980,
+          528
+        ],
+        "remember": [
+          800,
+          380,
+          1100,
+          680
+        ],
+        "scissors": [
+          444,
+          324,
+          564,
+          396
+        ],
+        "study": [
+          1072,
+          328,
+          1280,
+          640
+        ]
+      }
+    },
+    {
+      "id": "unit_u13",
+      "title": "Unit 13 · Emotions 总图",
+      "units": [
+        13
+      ],
+      "image": "scenes/book2/unit/unit_u13.jpg",
+      "words": [
+        "congratulations",
+        "emotional",
+        "fool",
+        "happiness",
+        "helpful",
+        "lazy",
+        "lovely",
+        "pleased",
+        "powerful",
+        "scary",
+        "serious",
+        "silly",
+        "stupid",
+        "surprised"
+      ],
+      "boxes": {
+        "congratulations": [
+          108,
+          284,
+          260,
+          444
+        ],
+        "emotional": [
+          300,
+          168,
+          500,
+          500
+        ],
+        "fool": [
+          948,
+          140,
+          1112,
+          340
+        ],
+        "happiness": [
+          488,
+          188,
+          760,
+          540
+        ],
+        "helpful": [
+          628,
+          88,
+          780,
+          340
+        ],
+        "lazy": [
+          648,
+          228,
+          1012,
+          540
+        ],
+        "lovely": [
+          92,
+          164,
+          220,
+          400
+        ],
+        "pleased": [
+          0,
+          152,
+          124,
+          430
+        ],
+        "powerful": [
+          928,
+          8,
+          1152,
+          280
+        ],
+        "scary": [
+          1072,
+          288,
+          1264,
+          560
+        ],
+        "serious": [
+          1128,
+          48,
+          1280,
+          420
+        ],
+        "silly": [
+          388,
+          88,
+          600,
+          488
+        ],
+        "stupid": [
+          948,
+          340,
+          1144,
+          720
+        ],
+        "surprised": [
+          1140,
+          448,
+          1280,
+          720
+        ]
+      }
+    },
+    {
+      "id": "unit_u14",
+      "title": "Unit 14 · Emotions 总图",
+      "units": [
+        14
+      ],
+      "image": "scenes/book2/unit/unit_u14.jpg",
+      "words": [
+        "attitude",
+        "background",
+        "boring",
+        "calm",
+        "careful",
+        "feeling",
+        "happily",
+        "interested",
+        "lucky",
+        "noisy",
+        "realize",
+        "scared",
+        "wish"
+      ],
+      "boxes": {
+        "attitude": [
+          300,
+          100,
+          500,
+          500
+        ],
+        "background": [
+          284,
+          0,
+          536,
+          440
+        ],
+        "boring": [
+          180,
+          328,
+          420,
+          680
+        ],
+        "calm": [
+          360,
+          308,
+          560,
+          620
+        ],
+        "careful": [
+          720,
+          348,
+          940,
+          660
+        ],
+        "feeling": [
+          560,
+          248,
+          720,
+          420
+        ],
+        "happily": [
+          500,
+          148,
+          740,
+          520
+        ],
+        "interested": [
+          860,
+          128,
+          1060,
+          400
+        ],
+        "lucky": [
+          888,
+          460,
+          964,
+          528
+        ],
+        "noisy": [
+          40,
+          160,
+          380,
+          480
+        ],
+        "realize": [
+          900,
+          360,
+          1120,
+          680
+        ],
+        "scared": [
+          1148,
+          228,
+          1280,
+          440
+        ],
+        "wish": [
+          1048,
+          400,
+          1280,
+          720
+        ]
+      }
+    },
+    {
+      "id": "unit_u15",
+      "title": "Unit 15 · life 总图",
+      "units": [
+        15
+      ],
+      "image": "scenes/book2/unit/unit_u15.jpg",
+      "words": [
+        "beautiful",
+        "brother",
+        "couple",
+        "forever",
+        "girlfriend",
+        "kiss",
+        "marry",
+        "party",
+        "sister",
+        "white"
+      ],
+      "boxes": {
+        "beautiful": [
+          668,
+          108,
+          856,
+          712
+        ],
+        "brother": [
+          20,
+          56,
+          240,
+          640
+        ],
+        "couple": [
+          340,
+          100,
+          600,
+          720
+        ],
+        "forever": [
+          500,
+          340,
+          800,
+          720
+        ],
+        "girlfriend": [
+          180,
+          100,
+          400,
+          720
+        ],
+        "kiss": [
+          400,
+          108,
+          580,
+          280
+        ],
+        "marry": [
+          656,
+          88,
+          980,
+          700
+        ],
+        "party": [
+          1040,
+          0,
+          1280,
+          440
+        ],
+        "sister": [
+          40,
+          268,
+          260,
+          720
+        ],
+        "white": [
+          816,
+          456,
+          1232,
+          716
+        ]
+      }
+    },
+    {
+      "id": "unit_u16",
+      "title": "Unit 16 · life 总图",
+      "units": [
+        16
+      ],
+      "image": "scenes/book2/unit/unit_u16.jpg",
+      "words": [
+        "divorce",
+        "grandparent",
+        "hug",
+        "marriage",
+        "pure",
+        "seek"
+      ],
+      "boxes": {
+        "divorce": [
+          1032,
+          168,
+          1280,
+          640
+        ],
+        "grandparent": [
+          180,
+          148,
+          480,
+          500
+        ],
+        "hug": [
+          328,
+          348,
+          712,
+          720
+        ],
+        "marriage": [
+          136,
+          8,
+          376,
+          232
+        ],
+        "pure": [
+          600,
+          272,
+          828,
+          500
+        ],
+        "seek": [
+          8,
+          432,
+          292,
+          708
+        ]
+      }
+    }
+  ]
+}

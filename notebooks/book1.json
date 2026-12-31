@@ -1,7 +1,2763 @@
 {
   "book": 1,
-  "type": "passages",
-  "updatedAt": null,
-  "count": 0,
-  "sentences": []
+  "type": "words",
+  "updatedAt": "2026-12-27T08:02:23.309084+00:00",
+  "count": 145,
+  "words": [
+    {
+      "id": "b1_u1p1_dentist",
+      "word": "dentist",
+      "description": "is a doctor who takes care of teeth.",
+      "example": "People should see a dentist twice a year.",
+      "zh": "牙科医生",
+      "zhAudio": "./zh/b1_u1p1_dentist.mp3",
+      "phonetic": "/ˈdɛntɪst/",
+      "phoneticUS": "/ˈdɛntɪst/",
+      "phoneticUK": "/ˈdentɪst/",
+      "unit": 1,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track03.mp3",
+      "audio": {
+        "start": 102.016,
+        "end": 112.016
+      }
+    },
+    {
+      "id": "b1_u1p1_ease",
+      "word": "ease",
+      "description": "To ease something is to make it hurt less or bother you less.",
+      "example": "If a part of your body hurts, ice can ease the pain.",
+      "zh": "减轻",
+      "zhAudio": "./zh/b1_u1p1_ease.mp3",
+      "phonetic": "/iz/",
+      "phoneticUS": "/iz/",
+      "phoneticUK": "/iːz/",
+      "unit": 1,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track03.mp3",
+      "audio": {
+        "start": 122.016,
+        "end": 134.016
+      }
+    },
+    {
+      "id": "b1_u2p2_nail",
+      "word": "nail",
+      "description": "A nail is one of the hard surfaces at the ends of your fingers and toes.",
+      "example": "She painted one nail gold.",
+      "zh": "指甲",
+      "zhAudio": "./zh/b1_u2p2_nail.mp3",
+      "phonetic": "/neɪl/",
+      "phoneticUS": "/neɪl/",
+      "phoneticUK": "/neɪl/",
+      "unit": 2,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track10.mp3",
+      "audio": {
+        "start": 611.148,
+        "end": 622.148
+      }
+    },
+    {
+      "id": "b1_u3p2_snowboard",
+      "word": "snowboard",
+      "description": "is a flat board for riding on snow.",
+      "example": "He can go fast on his snowboard.",
+      "zh": "滑雪板",
+      "zhAudio": "./zh/b1_u3p2_snowboard.mp3",
+      "phonetic": "/ˈsnoʊˌbɔrd/",
+      "phoneticUS": "/ˈsnoʊˌbɔrd/",
+      "phoneticUK": "/ˈsnəʊbɔːd/",
+      "unit": 3,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 976.417,
+        "end": 986.417
+      }
+    },
+    {
+      "id": "b1_u4p2_puzzle",
+      "word": "puzzle",
+      "description": "is a game or toy with pieces that you have to fit together.",
+      "example": "This is the last piece of the puzzle.",
+      "zh": "拼图",
+      "zhAudio": "./zh/b1_u4p2_puzzle.mp3",
+      "phonetic": "/ˈpʌzəl/",
+      "phoneticUS": "/ˈpʌzəl/",
+      "phoneticUK": "/ˈpʌzl/",
+      "unit": 4,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1336.381,
+        "end": 1348.381
+      }
+    },
+    {
+      "id": "b1_u4p2_racket",
+      "word": "racket",
+      "description": "is a type of bat with strings used to hit a ball.",
+      "example": "She loves her new racket.",
+      "zh": "球拍",
+      "zhAudio": "./zh/b1_u4p2_racket.mp3",
+      "phonetic": "/ˈrækɪt/",
+      "phoneticUS": "/ˈrækɪt/",
+      "phoneticUK": "/ˈrækɪt/",
+      "unit": 4,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1348.381,
+        "end": 1358.381
+      }
+    },
+    {
+      "id": "b1_u4p2_sailing",
+      "word": "sailing",
+      "description": "is the sport or activity of traveling in a boat with sails.",
+      "example": "Sailing is a good way to enjoy the ocean.",
+      "zh": "帆船运动",
+      "zhAudio": "./zh/b1_u4p2_sailing.mp3",
+      "phonetic": "/ˈseɪlɪŋ/",
+      "phoneticUS": "/ˈseɪlɪŋ/",
+      "phoneticUK": "/ˈseɪlɪŋ/",
+      "unit": 4,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1379.381,
+        "end": 1391.381
+      }
+    },
+    {
+      "id": "b1_u4p2_skateboard",
+      "word": "skateboard",
+      "description": "is a short board with wheels on it.",
+      "example": "It's fun to watch him on a skateboard.",
+      "zh": "溜冰板",
+      "zhAudio": "./zh/b1_u4p2_skateboard.mp3",
+      "phonetic": "/ˈskeɪtbɔrd/",
+      "phoneticUS": "/ˈskeɪtbɔrd/",
+      "phoneticUK": "/ˈskeɪtbɔːd/",
+      "unit": 4,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1391.381,
+        "end": 1400.381
+      }
+    },
+    {
+      "id": "b1_u5p1_couch",
+      "word": "couch",
+      "description": "A couch is a piece of furniture on which two or more people can sit.",
+      "example": "The whole family can fit on the couch.",
+      "zh": "长沙发",
+      "zhAudio": "./zh/b1_u5p1_couch.mp3",
+      "phonetic": "/kaʊtʃ/",
+      "phoneticUS": "/kaʊtʃ/",
+      "phoneticUK": "/kaʊtʃ/",
+      "unit": 5,
+      "part": 1,
+      "theme": "Homes",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1662.244,
+        "end": 1673.244
+      }
+    },
+    {
+      "id": "b1_u5p1_cupboard",
+      "word": "cupboard",
+      "description": "is a piece of furniture with doors used for storing things.",
+      "example": "She's looking for something in the cupboard.",
+      "zh": "橱柜",
+      "zhAudio": "./zh/b1_u5p1_cupboard.mp3",
+      "phonetic": "/ˈkʌbərd/",
+      "phoneticUS": "/ˈkʌbərd/",
+      "phoneticUK": "/ˈkʌbəd/",
+      "unit": 5,
+      "part": 1,
+      "theme": "Homes",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1673.244,
+        "end": 1684.244
+      }
+    },
+    {
+      "id": "b1_u5p1_cushion",
+      "word": "cushion",
+      "description": "is a soft cloth bag filled with soft material and is used for sitting or leaning on.",
+      "example": "This couch has three cushions.",
+      "zh": "垫子",
+      "zhAudio": "./zh/b1_u5p1_cushion.mp3",
+      "phonetic": "/ˈkʊʃən/",
+      "phoneticUS": "/ˈkʊʃən/",
+      "phoneticUK": "/ˈkʊʃn/",
+      "unit": 5,
+      "part": 1,
+      "theme": "Homes",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1684.244,
+        "end": 1696.244
+      }
+    },
+    {
+      "id": "b1_u5p2_hall",
+      "word": "hall",
+      "description": "A hall is a narrow passage in a building that leads from room to room.",
+      "example": "My room is at the end of the hall.",
+      "zh": "走廊",
+      "zhAudio": "./zh/b1_u5p2_hall.mp3",
+      "phonetic": "/hɔl/",
+      "phoneticUS": "/hɔl/",
+      "phoneticUK": "/hɔːl/",
+      "unit": 5,
+      "part": 2,
+      "theme": "Homes",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1768.505,
+        "end": 1779.505
+      }
+    },
+    {
+      "id": "b1_u5p2_napkin",
+      "word": "napkin",
+      "description": "is a piece of cloth or paper for wiping a person's hands and mouth.",
+      "example": "Put the knife and fork on the napkin.",
+      "zh": "餐巾",
+      "zhAudio": "./zh/b1_u5p2_napkin.mp3",
+      "phonetic": "/ˈnæpˌkɪn/",
+      "phoneticUS": "/ˈnæpˌkɪn/",
+      "phoneticUK": "/ˈnæpkɪn/",
+      "unit": 5,
+      "part": 2,
+      "theme": "Homes",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1791.505,
+        "end": 1803.505
+      }
+    },
+    {
+      "id": "b1_u5p2_tile",
+      "word": "tile",
+      "description": "A tile is one of the flat pieces that are used to cover roofs, floors or walls.",
+      "example": "The bathroom has wall tiles.",
+      "zh": "瓷砖",
+      "zhAudio": "./zh/b1_u5p2_tile.mp3",
+      "phonetic": "/ˈtaɪəl/",
+      "phoneticUS": "/ˈtaɪəl/",
+      "phoneticUK": "/taɪl/",
+      "unit": 5,
+      "part": 2,
+      "theme": "Homes",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1826.505,
+        "end": 1838.505
+      }
+    },
+    {
+      "id": "b1_u5p2_toothbrush",
+      "word": "toothbrush",
+      "description": "is a small brush that you use for cleaning your teeth.",
+      "example": "They keep their toothbrushes in a glass.",
+      "zh": "牙刷",
+      "zhAudio": "./zh/b1_u5p2_toothbrush.mp3",
+      "phonetic": "/ˈtuθbrʌʃ/",
+      "phoneticUS": "/ˈtuθbrʌʃ/",
+      "phoneticUK": "/ˈtuːθbrʌʃ/",
+      "unit": 5,
+      "part": 2,
+      "theme": "Homes",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1849.505,
+        "end": 1860.505
+      }
+    },
+    {
+      "id": "b1_u6p1_bedding",
+      "word": "bedding",
+      "description": "is the sheets and blankets that you put on a bed.",
+      "example": "The bedding is all white.",
+      "zh": "被褥",
+      "zhAudio": "./zh/b1_u6p1_bedding.mp3",
+      "phonetic": "/ˈbɛdɪŋ/",
+      "phoneticUS": "/ˈbɛdɪŋ/",
+      "phoneticUK": "/ˈbedɪŋ/",
+      "unit": 6,
+      "part": 1,
+      "theme": "homes",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2008.392,
+        "end": 2020.392
+      }
+    },
+    {
+      "id": "b1_u6p1_carpet",
+      "word": "carpet",
+      "description": "is a covering for floors made of a thick material.",
+      "example": "The carpet needs cleaning.",
+      "zh": "地毯",
+      "zhAudio": "./zh/b1_u6p1_carpet.mp3",
+      "phonetic": "/ˈkɑrpət/",
+      "phoneticUS": "/ˈkɑrpət/",
+      "phoneticUK": "/ˈkɑːpɪt/",
+      "unit": 6,
+      "part": 1,
+      "theme": "homes",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2038.392,
+        "end": 2048.392
+      }
+    },
+    {
+      "id": "b1_u6p1_curtain",
+      "word": "curtain",
+      "description": "is a piece of cloth that hangs down over a window to cover it.",
+      "example": "She opens the curtains in the morning.",
+      "zh": "窗帘",
+      "zhAudio": "./zh/b1_u6p1_curtain.mp3",
+      "phonetic": "/ˈkɜrtən/",
+      "phoneticUS": "/ˈkɜrtən/",
+      "phoneticUK": "/ˈkɜːtn/",
+      "unit": 6,
+      "part": 1,
+      "theme": "homes",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2059.392,
+        "end": 2070.392
+      }
+    },
+    {
+      "id": "b1_u6p2_mat",
+      "word": "mat",
+      "description": "A mat is a piece of thick, rough material that covers part of a floor.",
+      "example": "There's a mat in front of the door.",
+      "zh": "垫",
+      "zhAudio": "./zh/b1_u6p2_mat.mp3",
+      "phonetic": "/mæt/",
+      "phoneticUS": "/mæt/",
+      "phoneticUK": "/mæt/",
+      "unit": 6,
+      "part": 2,
+      "theme": "homes",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2150,
+        "end": 2161
+      }
+    },
+    {
+      "id": "b1_u6p2_mattress",
+      "word": "mattress",
+      "description": "is the soft part of a bed that you lie on.",
+      "example": "She's buying a new mattress.",
+      "zh": "床垫",
+      "zhAudio": "./zh/b1_u6p2_mattress.mp3",
+      "phonetic": "/ˈmætrɪs/",
+      "phoneticUS": "/ˈmætrɪs/",
+      "phoneticUK": "/ˈmætrəs/",
+      "unit": 6,
+      "part": 2,
+      "theme": "homes",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2161,
+        "end": 2171
+      }
+    },
+    {
+      "id": "b1_u7p1_cathedral",
+      "word": "cathedral",
+      "description": "is the main church of a particular area.",
+      "example": "We saw a famous cathedral in Italy.",
+      "zh": "大教堂",
+      "zhAudio": "./zh/b1_u7p1_cathedral.mp3",
+      "phonetic": "/kəˈθidrəl/",
+      "phoneticUS": "/kəˈθidrəl/",
+      "phoneticUK": "/kəˈθiːdrəl/",
+      "unit": 7,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2425.141,
+        "end": 2435.141
+      }
+    },
+    {
+      "id": "b1_u7p1_church",
+      "word": "church",
+      "description": "is a building where Christians go to worship.",
+      "example": "The small town has one little church.",
+      "zh": "教堂",
+      "zhAudio": "./zh/b1_u7p1_church.mp3",
+      "phonetic": "/tʃɜrtʃ/",
+      "phoneticUS": "/tʃɜrtʃ/",
+      "phoneticUK": "/tʃɜːtʃ/",
+      "unit": 7,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2445.141,
+        "end": 2455.141
+      }
+    },
+    {
+      "id": "b1_u7p1_elevator",
+      "word": "elevator",
+      "description": "is a machine that carries people up and down in tall buildings.",
+      "example": "He wants to take the elevator, not the stairs.",
+      "zh": "电梯",
+      "zhAudio": "./zh/b1_u7p1_elevator.mp3",
+      "phonetic": "/ˈɛləˌveɪtər/",
+      "phoneticUS": "/ˈɛləˌveɪtər/",
+      "phoneticUK": "/ˈelɪveɪtə/",
+      "unit": 7,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2455.141,
+        "end": 2467.141
+      }
+    },
+    {
+      "id": "b1_u7p2_guesthouse",
+      "word": "guest house",
+      "description": "is a small house where guests pay to stay, like a small hotel.",
+      "example": "A backpacker arrives at the guesthouse.",
+      "zh": "宾馆",
+      "zhAudio": "./zh/b1_u7p2_guesthouse.mp3",
+      "phonetic": "/ˈɡɛsthaʊs/",
+      "phoneticUS": "/ˈɡɛsthaʊs/",
+      "phoneticUK": "/ˈɡest haʊs/",
+      "unit": 7,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2556.465,
+        "end": 2569.465
+      }
+    },
+    {
+      "id": "b1_u7p2_stadium",
+      "word": "stadium",
+      "description": "is a building for public events, especially sports.",
+      "example": "This stadium is for soccer.",
+      "zh": "露天大型运动场",
+      "zhAudio": "./zh/b1_u7p2_stadium.mp3",
+      "phonetic": "/ˈsteɪdiəm/",
+      "phoneticUS": "/ˈsteɪdiəm/",
+      "phoneticUK": "/ˈsteɪdiəm/",
+      "unit": 7,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2624.465,
+        "end": 2634.465
+      }
+    },
+    {
+      "id": "b1_u7p2_theater",
+      "word": "theater",
+      "description": "is a building or place with a stage where people can watch plays and shows.",
+      "example": "The theater has comfortable seats.",
+      "zh": "戏院",
+      "zhAudio": "./zh/b1_u7p2_theater.mp3",
+      "phonetic": "/ˈθiətər/",
+      "phoneticUS": "/ˈθiətər/",
+      "phoneticUK": "/ˈsɪnəmə/",
+      "unit": 7,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2634.465,
+        "end": 2646.465
+      }
+    },
+    {
+      "id": "b1_u7p2_villa",
+      "word": "villa",
+      "description": "A villa is a large house where people stay when visiting a warm country.",
+      "example": "They own a beautiful villa with a pool.",
+      "zh": "别墅",
+      "zhAudio": "./zh/b1_u7p2_villa.mp3",
+      "phonetic": "/ˈvɪlə/",
+      "phoneticUS": "/ˈvɪlə/",
+      "phoneticUK": "/ˈvɪlə/",
+      "unit": 7,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2646.465,
+        "end": 2658.465
+      }
+    },
+    {
+      "id": "b1_u8p1_bacon",
+      "word": "bacon",
+      "description": "is meat from a pig cut into long, thin slices.",
+      "example": "The bacon looks ready.",
+      "zh": "熏猪肉",
+      "zhAudio": "./zh/b1_u8p1_bacon.mp3",
+      "phonetic": "/ˈbeɪkən/",
+      "phoneticUS": "/ˈbeɪkən/",
+      "phoneticUK": "/ˈbeɪkən/",
+      "unit": 8,
+      "part": 1,
+      "theme": "food",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 2821.177,
+        "end": 2832.177
+      }
+    },
+    {
+      "id": "b1_u8p1_chop",
+      "word": "chop",
+      "description": "To chop something is to cut it into smaller pieces.",
+      "example": "He chops the tomatoes and broccoli.",
+      "zh": "切碎",
+      "zhAudio": "./zh/b1_u8p1_chop.mp3",
+      "phonetic": "/tʃɑp/",
+      "phoneticUS": "/tʃɑp/",
+      "phoneticUK": "/tʃɒp/",
+      "unit": 8,
+      "part": 1,
+      "theme": "food",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 2841.177,
+        "end": 2851.177
+      }
+    },
+    {
+      "id": "b1_u8p1_jam",
+      "word": "jam",
+      "description": "is a sweet food made from fruit.",
+      "example": "Strawberry jam tastes good.",
+      "zh": "果酱",
+      "zhAudio": "./zh/b1_u8p1_jam.mp3",
+      "phonetic": "/ˈdʒæm/",
+      "phoneticUS": "/ˈdʒæm/",
+      "phoneticUK": "/dʒæm/",
+      "unit": 8,
+      "part": 1,
+      "theme": "food",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 2907.177,
+        "end": 2916.177
+      }
+    },
+    {
+      "id": "b1_u8p2_pepper",
+      "word": "pepper",
+      "description": "is a black, gray or red powder that gives food a spicy flavor.",
+      "example": "Please pass the black pepper.",
+      "zh": "胡椒粉",
+      "zhAudio": "./zh/b1_u8p2_pepper.mp3",
+      "phonetic": "/ˈpɛpər/",
+      "phoneticUS": "/ˈpɛpər/",
+      "phoneticUK": "/ˈpepə/",
+      "unit": 8,
+      "part": 2,
+      "theme": "food",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 2976.54,
+        "end": 2987.54
+      }
+    },
+    {
+      "id": "b1_u8p2_sausage",
+      "word": "sausage",
+      "description": "is a mix of meat and spices pressed into a long tube.",
+      "example": "We're having sausages for breakfast.",
+      "zh": "香肠",
+      "zhAudio": "./zh/b1_u8p2_sausage.mp3",
+      "phonetic": "/ˈsɔsɪdʒ/",
+      "phoneticUS": "/ˈsɔsɪdʒ/",
+      "phoneticUK": "/ˈsɒsɪdʒ/",
+      "unit": 8,
+      "part": 2,
+      "theme": "food",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 2998.54,
+        "end": 3009.54
+      }
+    },
+    {
+      "id": "b1_u8p2_stove",
+      "word": "stove",
+      "description": "A stove is a piece of equipment that you cook on.",
+      "example": "The pan is on the stove.",
+      "zh": "炉灶",
+      "zhAudio": "./zh/b1_u8p2_stove.mp3",
+      "phonetic": "/stoʊv/",
+      "phoneticUS": "/stoʊv/",
+      "phoneticUK": "/stəʊv/",
+      "unit": 8,
+      "part": 2,
+      "theme": "food",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3019.54,
+        "end": 3028.54
+      }
+    },
+    {
+      "id": "b1_u8p2_vanilla",
+      "word": "vanilla",
+      "description": "is a substance made from the seeds of a tropical plant used to give flavor to sweet foods.",
+      "example": "I would like to have a vanilla ice cream.",
+      "zh": "香草",
+      "zhAudio": "./zh/b1_u8p2_vanilla.mp3",
+      "phonetic": "/vəˈnɪlə/",
+      "phoneticUS": "/vəˈnɪlə/",
+      "phoneticUK": "/vəˈnɪlə/",
+      "unit": 8,
+      "part": 2,
+      "theme": "food",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3037.54,
+        "end": 3050.54
+      }
+    },
+    {
+      "id": "b1_u9p1_avocado",
+      "word": "avocado",
+      "description": "is a fruit with a thick green or purple skin and a large seed in the middle.",
+      "example": "You can eat avocado on bread.",
+      "zh": "鳄梨",
+      "zhAudio": "./zh/b1_u9p1_avocado.mp3",
+      "phonetic": "/ˌɑvəˈkɑdoʊ/",
+      "phoneticUS": "/ˌɑvəˈkɑdoʊ/",
+      "phoneticUK": "/ˌævəˈkɑːdəʊ/",
+      "unit": 9,
+      "part": 1,
+      "theme": "Food",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3196.112,
+        "end": 3209.112
+      }
+    },
+    {
+      "id": "b1_u9p1_barbecue",
+      "word": "barbecue",
+      "description": "is a meal or party during which food is cooked over a fire.",
+      "example": "They're having a family barbecue.",
+      "zh": "烤肉",
+      "zhAudio": "./zh/b1_u9p1_barbecue.mp3",
+      "phonetic": "/ˈbɑrbɪˌkju/",
+      "phoneticUS": "/ˈbɑrbɪˌkju/",
+      "phoneticUK": "/ˈbɑːbɪkjuː/",
+      "unit": 9,
+      "part": 1,
+      "theme": "Food",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3209.112,
+        "end": 3220.112
+      }
+    },
+    {
+      "id": "b1_u9p1_bagel",
+      "word": "bagel",
+      "description": "A bagel is a small ring-shaped type of bread.",
+      "example": "I'd like to have a half of a bagel please.",
+      "zh": "百吉饼",
+      "zhAudio": "./zh/b1_u9p1_bagel.mp3",
+      "phonetic": "/ˈbeɪɡəl/",
+      "phoneticUS": "/ˈbeɪɡəl/",
+      "phoneticUK": "/ˈbeɪɡl/",
+      "unit": 9,
+      "part": 1,
+      "theme": "Food",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3220.112,
+        "end": 3230.112
+      }
+    },
+    {
+      "id": "b1_u9p1_cookie",
+      "word": "cookie",
+      "description": "is a small, flat and sweet cake.",
+      "example": "The cookies are almost ready.",
+      "zh": "饼干",
+      "zhAudio": "./zh/b1_u9p1_cookie.mp3",
+      "phonetic": "/ˈkʊki/",
+      "phoneticUS": "/ˈkʊki/",
+      "phoneticUK": "/ˈkʊki/",
+      "unit": 9,
+      "part": 1,
+      "theme": "Food",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3249.112,
+        "end": 3258.112
+      }
+    },
+    {
+      "id": "b1_u9p1_grapefruit",
+      "word": "grapefruit",
+      "description": "is a round yellow fruit with a thick skin, like a large orange.",
+      "example": "The grapefruit is red on the inside.",
+      "zh": "葡萄柚",
+      "zhAudio": "./zh/b1_u9p1_grapefruit.mp3",
+      "phonetic": "/ˈɡreɪpfrut/",
+      "phoneticUS": "/ˈɡreɪpfrut/",
+      "phoneticUK": "/ˈɡreɪpfruːt/",
+      "unit": 9,
+      "part": 1,
+      "theme": "Food",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3269.112,
+        "end": 3281.112
+      }
+    },
+    {
+      "id": "b1_u9p1_ketchup",
+      "word": "ketchup",
+      "description": "is a thick, cold red sauce made from tomatoes.",
+      "example": "Ketchup tastes good on a hamburger.",
+      "zh": "蕃茄酱",
+      "zhAudio": "./zh/b1_u9p1_ketchup.mp3",
+      "phonetic": "/ˈkɛtʃəp/",
+      "phoneticUS": "/ˈkɛtʃəp/",
+      "phoneticUK": "/ˈketʃʌp/",
+      "unit": 9,
+      "part": 1,
+      "theme": "Food",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3293.112,
+        "end": 3303.112
+      }
+    },
+    {
+      "id": "b1_u9p2_melon",
+      "word": "melon",
+      "description": "A melon is a large round fruit with sweet juicy flesh.",
+      "example": "I'd like a slice of melon, please.",
+      "zh": "瓜",
+      "zhAudio": "./zh/b1_u9p2_melon.mp3",
+      "phonetic": "/ˈmɛlən/",
+      "phoneticUS": "/ˈmɛlən/",
+      "phoneticUK": "/ˈmelən/",
+      "unit": 9,
+      "part": 2,
+      "theme": "Food",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3352.266,
+        "end": 3362.346
+      }
+    },
+    {
+      "id": "b1_u9p2_milkshake",
+      "word": "milkshake",
+      "description": "A milkshake is a sweet drink made of milk and chocolate or fruit.",
+      "example": "They're enjoying their milkshakes.",
+      "zh": "奶昔",
+      "zhAudio": "./zh/b1_u9p2_milkshake.mp3",
+      "phonetic": "/ˈmɪlkʃeɪk/",
+      "phoneticUS": "/ˈmɪlkʃeɪk/",
+      "phoneticUK": "/ˈmɪlkʃeɪk/",
+      "unit": 9,
+      "part": 2,
+      "theme": "Food",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3362.346,
+        "end": 3372.466
+      }
+    },
+    {
+      "id": "b1_u9p2_pasta",
+      "word": "pasta",
+      "description": "Pasta is an Italian food made from flour, eggs and water and cut into different shapes.",
+      "example": "Today's lunch is pasta with tomato sauce.",
+      "zh": "意大利面食",
+      "zhAudio": "./zh/b1_u9p2_pasta.mp3",
+      "phonetic": "/ˈpɑstə/",
+      "phoneticUS": "/ˈpɑstə/",
+      "phoneticUK": "/ˈpæstə/",
+      "unit": 9,
+      "part": 2,
+      "theme": "Food",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3384.266,
+        "end": 3397.186
+      }
+    },
+    {
+      "id": "b1_u9p2_salad",
+      "word": "salad",
+      "description": "Salad is a mix of raw vegetables, especially lettuce and tomato.",
+      "example": "That salad looks delicious.",
+      "zh": "沙拉",
+      "zhAudio": "./zh/b1_u9p2_salad.mp3",
+      "phonetic": "/ˈsæləd/",
+      "phoneticUS": "/ˈsæləd/",
+      "phoneticUK": "/ˈsæləd/",
+      "unit": 9,
+      "part": 2,
+      "theme": "Food",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3397.186,
+        "end": 3408.146
+      }
+    },
+    {
+      "id": "b1_u9p2_shrimp",
+      "word": "shrimp",
+      "description": "A shrimp is a small sea animal with a shell and legs that you can eat.",
+      "example": "You can cook shrimp in a pan.",
+      "zh": "虾",
+      "zhAudio": "./zh/b1_u9p2_shrimp.mp3",
+      "phonetic": "/ʃrɪmp/",
+      "phoneticUS": "/ʃrɪmp/",
+      "phoneticUK": "/ʃrɪmp/",
+      "unit": 9,
+      "part": 2,
+      "theme": "Food",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3408.146,
+        "end": 3418.506
+      }
+    },
+    {
+      "id": "b1_u9p2_thirsty",
+      "word": "thirsty",
+      "description": "If someone is thirsty, they want or need a drink.",
+      "example": "Hot weather makes people thirsty.",
+      "zh": "口渴的",
+      "zhAudio": "./zh/b1_u9p2_thirsty.mp3",
+      "phonetic": "/ˈθɜrsti/",
+      "phoneticUS": "/ˈθɜrsti/",
+      "phoneticUK": "/ˈθɜːsti/",
+      "unit": 9,
+      "part": 2,
+      "theme": "Food",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3437.986,
+        "end": 3446.386
+      }
+    },
+    {
+      "id": "b1_u10p1_cart",
+      "word": "cart",
+      "description": "A cart is a large basket on wheels that you use in a supermarket.",
+      "example": "Her cart is empty.",
+      "zh": "购物车",
+      "zhAudio": "./zh/b1_u10p1_cart.mp3",
+      "phonetic": "/kɑrt/",
+      "phoneticUS": "/kɑrt/",
+      "phoneticUK": "/kɑːt/",
+      "unit": 10,
+      "part": 1,
+      "theme": "shopping",
+      "track": "Track48.mp3",
+      "audio": {
+        "start": 3610.944,
+        "end": 3620.944
+      }
+    },
+    {
+      "id": "b1_u10p2_neat",
+      "word": "neat",
+      "description": "If something is neat, it is tidy and clean.",
+      "example": "The store's shelves are very neat.",
+      "zh": "整洁的",
+      "zhAudio": "./zh/b1_u10p2_neat.mp3",
+      "phonetic": "/ˈniːt/",
+      "phoneticUS": "/ˈniːt/",
+      "phoneticUK": "/niːt/",
+      "unit": 10,
+      "part": 2,
+      "theme": "shopping",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 3723.028,
+        "end": 3732.028
+      }
+    },
+    {
+      "id": "b1_u10p2_parkinglot",
+      "word": "parking lot",
+      "description": "A parking lot is an open area for cars to park in.",
+      "example": "There are a lot of cars in the parking lot.",
+      "zh": "停车场",
+      "zhAudio": "./zh/b1_u10p2_parkinglot.mp3",
+      "phonetic": "/ˈpɑrkɪŋ lɑt/",
+      "phoneticUS": "/ˈpɑrkɪŋ lɑt/",
+      "phoneticUK": "/ˈpɑːkɪŋ lɒt/",
+      "unit": 10,
+      "part": 2,
+      "theme": "shopping",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 3732.028,
+        "end": 3743.028
+      }
+    },
+    {
+      "id": "b1_u10p2_shopper",
+      "word": "shopper",
+      "description": "is someone who buys things in stores.",
+      "example": "The store is filled with shoppers.",
+      "zh": "购物者",
+      "zhAudio": "./zh/b1_u10p2_shopper.mp3",
+      "phonetic": "/ˈʃɑpər/",
+      "phoneticUS": "/ˈʃɑpər/",
+      "phoneticUK": "/ˈʃɒpə/",
+      "unit": 10,
+      "part": 2,
+      "theme": "shopping",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 3777.028,
+        "end": 3786.028
+      }
+    },
+    {
+      "id": "b1_u11p1_chain",
+      "word": "chain",
+      "description": "The chain is a number of stores or hotels owned by the same company or person.",
+      "example": "Most fast food restaurants are chains.",
+      "zh": "连锁店",
+      "zhAudio": "./zh/b1_u11p1_chain.mp3",
+      "phonetic": "/ˈtʃeɪn/",
+      "phoneticUS": "/ˈtʃeɪn/",
+      "phoneticUK": "/tʃeɪn/",
+      "unit": 11,
+      "part": 1,
+      "theme": "Shopping",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 3998.801,
+        "end": 4010.801
+      }
+    },
+    {
+      "id": "b1_u11p1_discount",
+      "word": "discount",
+      "description": "is a special lower price for something.",
+      "example": "This store is offering big discounts.",
+      "zh": "折扣",
+      "zhAudio": "./zh/b1_u11p1_discount.mp3",
+      "phonetic": "/dɪˈskaʊnt/",
+      "phoneticUS": "/dɪˈskaʊnt/",
+      "phoneticUK": "/ˈdɪskaʊnt/",
+      "unit": 11,
+      "part": 1,
+      "theme": "Shopping",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4031.801,
+        "end": 4041.801
+      }
+    },
+    {
+      "id": "b1_u11p1_fashionable",
+      "word": "fashionable",
+      "description": "If something is fashionable, it is popular at a certain time.",
+      "example": "You can see fashionable clothes at a fashion show.",
+      "zh": "时髦的",
+      "zhAudio": "./zh/b1_u11p1_fashionable.mp3",
+      "phonetic": "/ˈfæʃənəbl̩/",
+      "phoneticUS": "/ˈfæʃənəbl̩/",
+      "phoneticUK": "/ˈfæʃnəbl/",
+      "unit": 11,
+      "part": 1,
+      "theme": "Shopping",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4054.801,
+        "end": 4065.801
+      }
+    },
+    {
+      "id": "b1_u11p2_jewelry",
+      "word": "jewelry",
+      "description": "Jewelry is a small thing that you wear for decoration, such as a ring or a necklace.",
+      "example": "This store has some nice jewelry.",
+      "zh": "珠宝",
+      "zhAudio": "./zh/b1_u11p2_jewelry.mp3",
+      "phonetic": "/ˈdʒuːəlri/",
+      "phoneticUS": "/ˈdʒuːəlri/",
+      "phoneticUK": "/ˈdʒuːəlri/",
+      "unit": 11,
+      "part": 2,
+      "theme": "Shopping",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4126.232,
+        "end": 4137.872
+      }
+    },
+    {
+      "id": "b1_u12p1_cardigan",
+      "word": "cardigan",
+      "description": "is a sweater that buttons at the front.",
+      "example": "Her cardigan keeps her warm.",
+      "zh": "开襟毛衣",
+      "zhAudio": "./zh/b1_u12p1_cardigan.mp3",
+      "phonetic": "/ˈkɑrdɪɡən/",
+      "phoneticUS": "/ˈkɑrdɪɡən/",
+      "phoneticUK": "/ˈkɑːdɪɡən/",
+      "unit": 12,
+      "part": 1,
+      "theme": "Fashion and Clothing",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4368.72,
+        "end": 4377.72
+      }
+    },
+    {
+      "id": "b1_u12p1_denim",
+      "word": "denim",
+      "description": "is a thick, strong cotton cloth, often blue, which is used to make clothes.",
+      "example": "The dress I am making is made out of denim.",
+      "zh": "斜纹粗棉布",
+      "zhAudio": "./zh/b1_u12p1_denim.mp3",
+      "phonetic": "/ˈdɛnəm/",
+      "phoneticUS": "/ˈdɛnəm/",
+      "phoneticUK": "/ˈdenɪm/",
+      "unit": 12,
+      "part": 1,
+      "theme": "Fashion and Clothing",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4388.72,
+        "end": 4401.72
+      }
+    },
+    {
+      "id": "b1_u12p1_pajamas",
+      "word": "pajamas",
+      "description": "are a shirt and pants that you wear in bed.",
+      "example": "The kids are in their pajamas.",
+      "zh": "睡衣",
+      "zhAudio": "./zh/b1_u12p1_pajamas.mp3",
+      "phonetic": "/pəˈdʒɑməz/",
+      "phoneticUS": "/pəˈdʒɑməz/",
+      "phoneticUK": "/pəˈdʒɑːməz/",
+      "unit": 12,
+      "part": 1,
+      "theme": "Fashion and Clothing",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4431.72,
+        "end": 4441.72
+      }
+    },
+    {
+      "id": "b1_u12p2_sleeve",
+      "word": "sleeve",
+      "description": "is the part of a jacket or shirt that covers your arm.",
+      "example": "Most of my shirts have long sleeves.",
+      "zh": "袖子",
+      "zhAudio": "./zh/b1_u12p2_sleeve.mp3",
+      "phonetic": "/sliv/",
+      "phoneticUS": "/sliv/",
+      "phoneticUK": "/sliːv/",
+      "unit": 12,
+      "part": 2,
+      "theme": "Fashion and Clothing",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4511.124,
+        "end": 4521.124
+      }
+    },
+    {
+      "id": "b1_u12p2_sweater",
+      "word": "sweater",
+      "description": "is a warm piece of clothing that covers the top of your body.",
+      "example": "She has a new pink sweater.",
+      "zh": "毛衣",
+      "zhAudio": "./zh/b1_u12p2_sweater.mp3",
+      "phonetic": "/ˈswɛtər/",
+      "phoneticUS": "/ˈswɛtər/",
+      "phoneticUK": "/ˈswetə/",
+      "unit": 12,
+      "part": 2,
+      "theme": "Fashion and Clothing",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4532.124,
+        "end": 4542.124
+      }
+    },
+    {
+      "id": "b1_u12p2_sweatshirt",
+      "word": "sweatshirt",
+      "description": "is a simple piece of soft clothing with long sleeves that you wear on top.",
+      "example": "Sweatshirts are often gray.",
+      "zh": "园领长袖运动衫",
+      "zhAudio": "./zh/b1_u12p2_sweatshirt.mp3",
+      "phonetic": "/ˈswɛtʃəːt/",
+      "phoneticUS": "/ˈswɛtʃəːt/",
+      "phoneticUK": "/ˈswetʃɜːt/",
+      "unit": 12,
+      "part": 2,
+      "theme": "Fashion and Clothing",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4542.124,
+        "end": 4553.124
+      }
+    },
+    {
+      "id": "b1_u12p2_tights",
+      "word": "tights",
+      "description": "are a piece of clothing made of thin material that covers the legs.",
+      "example": "This store sells tights.",
+      "zh": "紧身衣裤",
+      "zhAudio": "./zh/b1_u12p2_tights.mp3",
+      "phonetic": "/taɪts/",
+      "phoneticUS": "/taɪts/",
+      "phoneticUK": "/taɪts/",
+      "unit": 12,
+      "part": 2,
+      "theme": "Fashion and Clothing",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4565.124,
+        "end": 4575.124
+      }
+    },
+    {
+      "id": "b1_u13p1_backpack",
+      "word": "backpack",
+      "description": "is a bag that you carry on your back.",
+      "example": "She takes her backpack to school.",
+      "zh": "背包",
+      "zhAudio": "./zh/b1_u13p1_backpack.mp3",
+      "phonetic": "/ˈbækpæk/",
+      "phoneticUS": "/ˈbækpæk/",
+      "phoneticUK": "/ˈbækpæk/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4750.932,
+        "end": 4760.932
+      }
+    },
+    {
+      "id": "b1_u13p1_blouse",
+      "word": "blouse",
+      "description": "is a piece of clothing like a shirt that women wear.",
+      "example": "Her blouse has short sleeves.",
+      "zh": "女衬衫",
+      "zhAudio": "./zh/b1_u13p1_blouse.mp3",
+      "phonetic": "/ˈblaʊs/",
+      "phoneticUS": "/ˈblaʊs/",
+      "phoneticUK": "/blaʊz/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4760.932,
+        "end": 4770.932
+      }
+    },
+    {
+      "id": "b1_u13p1_boot",
+      "word": "boot",
+      "description": "A boot is a type of shoe that covers your whole foot and the lower part of your leg.",
+      "example": "Please leave your boots by the door.",
+      "zh": "靴子",
+      "zhAudio": "./zh/b1_u13p1_boot.mp3",
+      "phonetic": "/but/",
+      "phoneticUS": "/but/",
+      "phoneticUK": "/buːt/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4770.932,
+        "end": 4782.932
+      }
+    },
+    {
+      "id": "b1_u13p1_coat",
+      "word": "coat",
+      "description": "A coat is a piece of clothing with long sleeves that is worn over your clothes to keep you warm in cold weather.",
+      "example": "Her coat is very warm.",
+      "zh": "外套",
+      "zhAudio": "./zh/b1_u13p1_coat.mp3",
+      "phonetic": "/ˈkoʊt/",
+      "phoneticUS": "/ˈkoʊt/",
+      "phoneticUK": "/kəʊt/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4790.932,
+        "end": 4803.932
+      }
+    },
+    {
+      "id": "b1_u13p1_cotton",
+      "word": "cotton",
+      "description": "is cloth or thread made of the white hair of the cotton plant.",
+      "example": "These sweaters are made of cotton.",
+      "zh": "棉布",
+      "zhAudio": "./zh/b1_u13p1_cotton.mp3",
+      "phonetic": "/ˈkɑtn̩/",
+      "phoneticUS": "/ˈkɑtn̩/",
+      "phoneticUK": "/ˈkɒtn/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4803.932,
+        "end": 4813.932
+      }
+    },
+    {
+      "id": "b1_u13p1_earring",
+      "word": "earring",
+      "description": "is a piece of jewelry that you wear in your ear.",
+      "example": "Her earrings are sparkling.",
+      "zh": "耳环",
+      "zhAudio": "./zh/b1_u13p1_earring.mp3",
+      "phonetic": "/ˈɪrɪŋ/",
+      "phoneticUS": "/ˈɪrɪŋ/",
+      "phoneticUK": "/ˈɪərɪŋ/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4813.932,
+        "end": 4823.932
+      }
+    },
+    {
+      "id": "b1_u13p1_knit",
+      "word": "knit",
+      "description": "To knit something is to make it out of yarn using two knitting needles.",
+      "example": "He's trying to knit a scarf.",
+      "zh": "编织",
+      "zhAudio": "./zh/b1_u13p1_knit.mp3",
+      "phonetic": "/nɪt/",
+      "phoneticUS": "/nɪt/",
+      "phoneticUK": "/nɪt/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4835.932,
+        "end": 4845.932
+      }
+    },
+    {
+      "id": "b1_u13p1_necklace",
+      "word": "necklace",
+      "description": "is a piece of jewelry that you wear around your neck.",
+      "example": "I wear this necklace every day.",
+      "zh": "项链",
+      "zhAudio": "./zh/b1_u13p1_necklace.mp3",
+      "phonetic": "/ˈnɛkləs/",
+      "phoneticUS": "/ˈnɛkləs/",
+      "phoneticUK": "/ˈnekləs/",
+      "unit": 13,
+      "part": 1,
+      "theme": "fashion and clothing",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 4845.932,
+        "end": 4854.932
+      }
+    },
+    {
+      "id": "b1_u13p2_purse",
+      "word": "purse",
+      "description": "A purse is a bag in which a woman carries her money and personal things.",
+      "example": "She carries a big black purse.",
+      "zh": "手提包",
+      "zhAudio": "./zh/b1_u13p2_purse.mp3",
+      "phonetic": "/pərs/",
+      "phoneticUS": "/pərs/",
+      "phoneticUK": "/pɜːs/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4895.997,
+        "end": 4906.997
+      }
+    },
+    {
+      "id": "b1_u13p2_sandal",
+      "word": "sandal",
+      "description": "is a light shoe that is worn in warm weather.",
+      "example": "He wears sandals in the summer.",
+      "zh": "凉鞋",
+      "zhAudio": "./zh/b1_u13p2_sandal.mp3",
+      "phonetic": "/ˈsændəl/",
+      "phoneticUS": "/ˈsændəl/",
+      "phoneticUK": "/ˈsændl/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4916.997,
+        "end": 4925.997
+      }
+    },
+    {
+      "id": "b1_u13p2_scarf",
+      "word": "scarf",
+      "description": "A scarf is a piece of cloth that you wear around your neck or face to keep warm.",
+      "example": "She's wearing her favorite scarf.",
+      "zh": "围巾",
+      "zhAudio": "./zh/b1_u13p2_scarf.mp3",
+      "phonetic": "/skɑrf/",
+      "phoneticUS": "/skɑrf/",
+      "phoneticUK": "/skɑːf/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4925.997,
+        "end": 4936.997
+      }
+    },
+    {
+      "id": "b1_u13p2_swimsuit",
+      "word": "swimsuit",
+      "description": "is a piece of clothing that you wear to go swimming.",
+      "example": "I got a new green and white swimsuit.",
+      "zh": "游泳衣",
+      "zhAudio": "./zh/b1_u13p2_swimsuit.mp3",
+      "phonetic": "/ˈswɪmsjut/",
+      "phoneticUS": "/ˈswɪmsjut/",
+      "phoneticUK": "/ˈswɪmsuːt/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4969.997,
+        "end": 4979.997
+      }
+    },
+    {
+      "id": "b1_u13p2_umbrella",
+      "word": "umbrella",
+      "description": "is a thing that you hold over your head when it is raining.",
+      "example": "They're sharing an umbrella.",
+      "zh": "伞",
+      "zhAudio": "./zh/b1_u13p2_umbrella.mp3",
+      "phonetic": "/ʌmˈbrɛlə/",
+      "phoneticUS": "/ʌmˈbrɛlə/",
+      "phoneticUK": "/ʌmˈbrelə/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4979.997,
+        "end": 4989.997
+      }
+    },
+    {
+      "id": "b1_u13p2_underwear",
+      "word": "underwear",
+      "description": "is the clothing that you wear under your clothes.",
+      "example": "This shop sells underwear for men and boys.",
+      "zh": "内衣",
+      "zhAudio": "./zh/b1_u13p2_underwear.mp3",
+      "phonetic": "/ˈʌndərˌwɛr/",
+      "phoneticUS": "/ˈʌndərˌwɛr/",
+      "phoneticUK": "/ˈʌndəweə/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4989.997,
+        "end": 5000.997
+      }
+    },
+    {
+      "id": "b1_u14p1_band",
+      "word": "band",
+      "description": "A band is a group of musicians or singers who perform together.",
+      "example": "The band practices after school.",
+      "zh": "乐队",
+      "zhAudio": "./zh/b1_u14p1_band.mp3",
+      "phonetic": "/bænd/",
+      "phoneticUS": "/bænd/",
+      "phoneticUK": "/bænd/",
+      "unit": 14,
+      "part": 1,
+      "theme": "arts and media",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5143.357,
+        "end": 5154.357
+      }
+    },
+    {
+      "id": "b1_u14p1_concert",
+      "word": "concert",
+      "description": "is a performance of music by one or more musicians or singers.",
+      "example": "We're really enjoying the concert.",
+      "zh": "音乐会",
+      "zhAudio": "./zh/b1_u14p1_concert.mp3",
+      "phonetic": "/kənˈsɜrt/",
+      "phoneticUS": "/kənˈsɜrt/",
+      "phoneticUK": "/ˈkɒnsət/",
+      "unit": 14,
+      "part": 1,
+      "theme": "arts and media",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5162.357,
+        "end": 5173.357
+      }
+    },
+    {
+      "id": "b1_u14p1_drum",
+      "word": "drum",
+      "description": "A drum is a musical instrument played by hitting it with the hand or a stick.",
+      "example": "She can play the drums.",
+      "zh": "鼓",
+      "zhAudio": "./zh/b1_u14p1_drum.mp3",
+      "phonetic": "/drʌm/",
+      "phoneticUS": "/drʌm/",
+      "phoneticUK": "/drʌm/",
+      "unit": 14,
+      "part": 1,
+      "theme": "arts and media",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5183.357,
+        "end": 5194.357
+      }
+    },
+    {
+      "id": "b1_u14p1_instrument",
+      "word": "instrument",
+      "description": "is an object such as a piano or a drum that is played to make musical sounds.",
+      "example": "What instrument are you learning?",
+      "zh": "乐器",
+      "zhAudio": "./zh/b1_u14p1_instrument.mp3",
+      "phonetic": "/ˈɪnstrəmənt/",
+      "phoneticUS": "/ˈɪnstrəmənt/",
+      "phoneticUK": "/ˈɪnstrəmənt/",
+      "unit": 14,
+      "part": 1,
+      "theme": "arts and media",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5194.357,
+        "end": 5206.357
+      }
+    },
+    {
+      "id": "b1_u14p1_jazz",
+      "word": "jazz",
+      "description": "is a kind of music where musicians make up what they play.",
+      "example": "We heard a jazz band play.",
+      "zh": "爵士乐",
+      "zhAudio": "./zh/b1_u14p1_jazz.mp3",
+      "phonetic": "/dʒæz/",
+      "phoneticUS": "/dʒæz/",
+      "phoneticUK": "/dʒæz/",
+      "unit": 14,
+      "part": 1,
+      "theme": "arts and media",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5206.357,
+        "end": 5216.357
+      }
+    },
+    {
+      "id": "b1_u14p1_opera",
+      "word": "opera",
+      "description": "An opera is a musical play in which most of the words are sung.",
+      "example": "She is a famous opera singer.",
+      "zh": "歌剧",
+      "zhAudio": "./zh/b1_u14p1_opera.mp3",
+      "phonetic": "/ˈɑpərə/",
+      "phoneticUS": "/ˈɑpərə/",
+      "phoneticUK": "/ˈɒprə/",
+      "unit": 14,
+      "part": 1,
+      "theme": "arts and media",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5226.357,
+        "end": 5236.357
+      }
+    },
+    {
+      "id": "b1_u14p2_painting",
+      "word": "painting",
+      "description": "is a painted picture that you put on a wall for people to see.",
+      "example": "This is a painting of some mountains and a river.",
+      "zh": "画",
+      "zhAudio": "./zh/b1_u14p2_painting.mp3",
+      "phonetic": "/ˈpeɪntɪŋ/",
+      "phoneticUS": "/ˈpeɪntɪŋ/",
+      "phoneticUK": "/ˈpeɪntɪŋ/",
+      "unit": 14,
+      "part": 2,
+      "theme": "arts and media",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5273.773,
+        "end": 5284.773
+      }
+    },
+    {
+      "id": "b1_u14p2_pop",
+      "word": "pop",
+      "description": "is a modern music that is popular, especially with young people.",
+      "example": "I like pop, but my parents don't.",
+      "zh": "流行音乐",
+      "zhAudio": "./zh/b1_u14p2_pop.mp3",
+      "phonetic": "/pɒp/",
+      "phoneticUS": "/pɒp/",
+      "phoneticUK": "/pɒp/",
+      "unit": 14,
+      "part": 2,
+      "theme": "arts and media",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5284.773,
+        "end": 5295.773
+      }
+    },
+    {
+      "id": "b1_u14p2_rap",
+      "word": "rap",
+      "description": "is a type of popular music in which the words of a song are spoken.",
+      "example": "We went to a rap concert last night.",
+      "zh": "说唱",
+      "zhAudio": "./zh/b1_u14p2_rap.mp3",
+      "phonetic": "/ræp/",
+      "phoneticUS": "/ræp/",
+      "phoneticUK": "/ræp/",
+      "unit": 14,
+      "part": 2,
+      "theme": "arts and media",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5295.773,
+        "end": 5306.773
+      }
+    },
+    {
+      "id": "b1_u14p2_violin",
+      "word": "violin",
+      "description": "is a musical instrument with four strings that you play with a bow.",
+      "example": "He's playing the violin.",
+      "zh": "小提琴",
+      "zhAudio": "./zh/b1_u14p2_violin.mp3",
+      "phonetic": "/ˌvaɪəˈlɪn/",
+      "phoneticUS": "/ˌvaɪəˈlɪn/",
+      "phoneticUK": "/ˌvaɪəˈlɪn/",
+      "unit": 14,
+      "part": 2,
+      "theme": "arts and media",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5368.773,
+        "end": 5378.773
+      }
+    },
+    {
+      "id": "b1_u15p1_advertisement",
+      "word": "advertisement",
+      "description": "is a picture, short movie or song that says people should buy a product or service.",
+      "example": "There's an advertisement on TV to sell cereal.",
+      "zh": "广告",
+      "zhAudio": "./zh/b1_u15p1_advertisement.mp3",
+      "phonetic": "/ˈædvərˌtaɪzmənt/",
+      "phoneticUS": "/ˈædvərˌtaɪzmənt/",
+      "phoneticUK": "/ədˈvɜːtɪsmənt/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5541.157,
+        "end": 5555.157
+      }
+    },
+    {
+      "id": "b1_u15p1_cinema",
+      "word": "cinema",
+      "description": "is the movies or the art or business of making movies.",
+      "example": "Hollywood is the home of U.S. cinema.",
+      "zh": "电影",
+      "zhAudio": "./zh/b1_u15p1_cinema.mp3",
+      "phonetic": "/ˈsɪnəmə/",
+      "phoneticUS": "/ˈsɪnəmə/",
+      "phoneticUK": "/ˈsɪnəmə/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5587.157,
+        "end": 5598.157
+      }
+    },
+    {
+      "id": "b1_u15p1_circus",
+      "word": "circus",
+      "description": "is a show in which a group of people perform inside a large tent.",
+      "example": "A big circus is in town.",
+      "zh": "马戏团",
+      "zhAudio": "./zh/b1_u15p1_circus.mp3",
+      "phonetic": "/ˈsɜrkəs/",
+      "phoneticUS": "/ˈsɜrkəs/",
+      "phoneticUK": "/ˈsɜːkəs/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5598.157,
+        "end": 5608.157
+      }
+    },
+    {
+      "id": "b1_u15p1_comicbook",
+      "word": "comic book",
+      "description": "A comic book is a thin book with a story told in pictures.",
+      "example": "This store sells comic books.",
+      "zh": "连环漫画册",
+      "zhAudio": "./zh/b1_u15p1_comicbook.mp3",
+      "phonetic": "/ˈkɑmɪk bʊk/",
+      "phoneticUS": "/ˈkɑmɪk bʊk/",
+      "phoneticUK": "/ˈkɒmɪk/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5608.157,
+        "end": 5618.157
+      }
+    },
+    {
+      "id": "b1_u15p1_fiction",
+      "word": "fiction",
+      "description": "is books and stories about people and events that are not real or based on fact.",
+      "example": "Many books for kids are fiction.",
+      "zh": "小说",
+      "zhAudio": "./zh/b1_u15p1_fiction.mp3",
+      "phonetic": "/ˈfɪkʃən/",
+      "phoneticUS": "/ˈfɪkʃən/",
+      "phoneticUK": "/ˈfɪkʃn/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5618.157,
+        "end": 5630.157
+      }
+    },
+    {
+      "id": "b1_u15p2_painter",
+      "word": "painter",
+      "description": "A painter is someone who paints pictures.",
+      "example": "She's a very good painter.",
+      "zh": "画家",
+      "zhAudio": "./zh/b1_u15p2_painter.mp3",
+      "phonetic": "/ˈpeɪntər/",
+      "phoneticUS": "/ˈpeɪntər/",
+      "phoneticUK": "/ˈpeɪntə/",
+      "unit": 15,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 5711.29,
+        "end": 5719.21
+      }
+    },
+    {
+      "id": "b1_u15p2_photograph",
+      "word": "photograph",
+      "description": "A photograph is a picture made by using a camera.",
+      "example": "They're looking at photographs.",
+      "zh": "相片",
+      "zhAudio": "./zh/b1_u15p2_photograph.mp3",
+      "phonetic": "/ˈfoʊtəˌɡræf/",
+      "phoneticUS": "/ˈfoʊtəˌɡræf/",
+      "phoneticUK": "/ˈfəʊtəɡrɑːf/",
+      "unit": 15,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 5719.21,
+        "end": 5728.37
+      }
+    },
+    {
+      "id": "b1_u16p1_dirt",
+      "word": "dirt",
+      "description": "is anything that makes things not clean, such as earth or soil.",
+      "example": "They're playing in the dirt.",
+      "zh": "灰尘",
+      "zhAudio": "./zh/b1_u16p1_dirt.mp3",
+      "phonetic": "/dɜːt/",
+      "phoneticUS": "/dɜːt/",
+      "phoneticUK": "/dɜːt/",
+      "unit": 16,
+      "part": 1,
+      "theme": "Nature",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 5930.423,
+        "end": 5940.423
+      }
+    },
+    {
+      "id": "b1_u16p1_fog",
+      "word": "fog",
+      "description": "is a thick cloud just above the ground or sea, which is hard to see through.",
+      "example": "There's fog over the countryside.",
+      "zh": "雾",
+      "zhAudio": "./zh/b1_u16p1_fog.mp3",
+      "phonetic": "/fɑɡ/",
+      "phoneticUS": "/fɑɡ/",
+      "phoneticUK": "/fɒɡ/",
+      "unit": 16,
+      "part": 1,
+      "theme": "Nature",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 5940.423,
+        "end": 5951.423
+      }
+    },
+    {
+      "id": "b1_u16p1_hike",
+      "word": "hike",
+      "description": "To hike is to take a long walk, usually in the countryside.",
+      "example": "She's hiking in the mountains.",
+      "zh": "步行",
+      "zhAudio": "./zh/b1_u16p1_hike.mp3",
+      "phonetic": "/haɪk/",
+      "phoneticUS": "/haɪk/",
+      "phoneticUK": "/haɪk/",
+      "unit": 16,
+      "part": 1,
+      "theme": "Nature",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 5962.423,
+        "end": 5972.423
+      }
+    },
+    {
+      "id": "b1_u16p1_jungle",
+      "word": "jungle",
+      "description": "is a thick forest in a hot country, with many large plants growing close together.",
+      "example": "Some tigers live in the jungle.",
+      "zh": "丛林",
+      "zhAudio": "./zh/b1_u16p1_jungle.mp3",
+      "phonetic": "/ˈdʒʌŋɡəl/",
+      "phoneticUS": "/ˈdʒʌŋɡəl/",
+      "phoneticUK": "/ˈdʒʌŋɡl/",
+      "unit": 16,
+      "part": 1,
+      "theme": "Nature",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 5972.423,
+        "end": 5984.423
+      }
+    },
+    {
+      "id": "b1_u16p1_lightning",
+      "word": "lightning",
+      "description": "is a sudden flash of light in the sky caused by electricity during a storm.",
+      "example": "Lightning hits the tree.",
+      "zh": "闪电",
+      "zhAudio": "./zh/b1_u16p1_lightning.mp3",
+      "phonetic": "/ˈlaɪtnɪŋ/",
+      "phoneticUS": "/ˈlaɪtnɪŋ/",
+      "phoneticUK": "/ˈlaɪtnɪŋ/",
+      "unit": 16,
+      "part": 1,
+      "theme": "Nature",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 5984.423,
+        "end": 5995.423
+      }
+    },
+    {
+      "id": "b1_u16p2_steam",
+      "word": "steam",
+      "description": "is the hot mist that water produces when it is boiled.",
+      "example": "Hot water from the ground makes steam.",
+      "zh": "蒸汽",
+      "zhAudio": "./zh/b1_u16p2_steam.mp3",
+      "phonetic": "/stiːm/",
+      "phoneticUS": "/stiːm/",
+      "phoneticUK": "/stiːm/",
+      "unit": 16,
+      "part": 2,
+      "theme": "Nature",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6074.948,
+        "end": 6085.948
+      }
+    },
+    {
+      "id": "b1_u16p2_thunder",
+      "word": "thunder",
+      "description": "is the loud noise that you hear during a storm, usually after lightning.",
+      "example": "There was a big storm with thunder and lightning.",
+      "zh": "雷",
+      "zhAudio": "./zh/b1_u16p2_thunder.mp3",
+      "phonetic": "/ˈθʌndər/",
+      "phoneticUS": "/ˈθʌndər/",
+      "phoneticUK": "/ˈθʌndə/",
+      "unit": 16,
+      "part": 2,
+      "theme": "Nature",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6114.948,
+        "end": 6126.948
+      }
+    },
+    {
+      "id": "b1_u1p1_chin",
+      "word": "chin",
+      "description": "The chin is the bottom part of your face below your mouth.",
+      "example": "There is some food on your chin.",
+      "zh": "下巴",
+      "zhAudio": "./zh/b1_u1p1_chin.mp3",
+      "phonetic": "/ˈtʃɪn/",
+      "phoneticUS": "/ˈtʃɪn/",
+      "phoneticUK": "/tʃɪn/",
+      "unit": 1,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track03.mp3",
+      "audio": {
+        "start": 92.016,
+        "end": 102.016
+      }
+    },
+    {
+      "id": "b1_u1p2_lips",
+      "word": "lips",
+      "description": "The lips are the two soft parts around one's mouth.",
+      "example": "My lips are dry because of the cold weather.",
+      "zh": "嘴唇",
+      "zhAudio": "./zh/b1_u1p2_lips.mp3",
+      "phonetic": "/lɪps/",
+      "phoneticUS": "/lɪps/",
+      "phoneticUK": "/lɪp/",
+      "unit": 1,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 209.725,
+        "end": 220.725
+      }
+    },
+    {
+      "id": "b1_u1p2_neck",
+      "word": "neck",
+      "description": "The neck is the body part between one's head and shoulders.",
+      "example": "She is touching her neck.",
+      "zh": "脖子",
+      "zhAudio": "./zh/b1_u1p2_neck.mp3",
+      "phonetic": "/nɛk/",
+      "phoneticUS": "/nɛk/",
+      "phoneticUK": "/nek/",
+      "unit": 1,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 231.725,
+        "end": 240.725
+      }
+    },
+    {
+      "id": "b1_u1p2_skin",
+      "word": "skin",
+      "description": "is the outer part of a person's whole body.",
+      "example": "They take care of their skin.",
+      "zh": "皮肤",
+      "zhAudio": "./zh/b1_u1p2_skin.mp3",
+      "phonetic": "/skɪn/",
+      "phoneticUS": "/skɪn/",
+      "phoneticUK": "/skɪn/",
+      "unit": 1,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 260.725,
+        "end": 269.725
+      }
+    },
+    {
+      "id": "b1_u2p1_ambulance",
+      "word": "ambulance",
+      "description": "is a truck used to take people to the hospital.",
+      "example": "The ambulance is speeding down the road.",
+      "zh": "救护车",
+      "zhAudio": "./zh/b1_u2p1_ambulance.mp3",
+      "phonetic": "/ˈæmbjələns/",
+      "phoneticUS": "/ˈæmbjələns/",
+      "phoneticUK": "/ˈæmbjələns/",
+      "unit": 2,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track08.mp3",
+      "audio": {
+        "start": 457.511,
+        "end": 468.511
+      }
+    },
+    {
+      "id": "b1_u2p1_cheek",
+      "word": "cheek",
+      "description": "A cheek is the part of your face just below your eye.",
+      "example": "She is touching her cheeks.",
+      "zh": "脸颊",
+      "zhAudio": "./zh/b1_u2p1_cheek.mp3",
+      "phonetic": "/tʃiːk/",
+      "phoneticUS": "/tʃiːk/",
+      "phoneticUK": "/tʃiːk/",
+      "unit": 2,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track08.mp3",
+      "audio": {
+        "start": 500.511,
+        "end": 509.511
+      }
+    },
+    {
+      "id": "b1_u2p2_knee",
+      "word": "knee",
+      "description": "Your knee is the middle part of your leg, where it bends.",
+      "example": "His knee hurt after running.",
+      "zh": "膝盖",
+      "zhAudio": "./zh/b1_u2p2_knee.mp3",
+      "phonetic": "/ni/",
+      "phoneticUS": "/ni/",
+      "phoneticUK": "/niː/",
+      "unit": 2,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track10.mp3",
+      "audio": {
+        "start": 602.148,
+        "end": 611.148
+      }
+    },
+    {
+      "id": "b1_u2p2_shoulder",
+      "word": "shoulder",
+      "description": "Your shoulder is where your arm joins your body next to your neck.",
+      "example": "His shoulder hurts from playing tennis.",
+      "zh": "肩膀",
+      "zhAudio": "./zh/b1_u2p2_shoulder.mp3",
+      "phonetic": "/ˈʃoʊldər/",
+      "phoneticUS": "/ˈʃoʊldər/",
+      "phoneticUK": "/ˈʃəʊldə/",
+      "unit": 2,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track10.mp3",
+      "audio": {
+        "start": 643.148,
+        "end": 654.148
+      }
+    },
+    {
+      "id": "b1_u3p1_pool",
+      "word": "pool",
+      "description": "A pool is an area of water that is made for people to swim in.",
+      "example": "He's having fun in the pool.",
+      "zh": "泳池",
+      "zhAudio": "./zh/b1_u3p1_pool.mp3",
+      "phonetic": "/pul/",
+      "phoneticUS": "/pul/",
+      "phoneticUK": "/puːl/",
+      "unit": 3,
+      "part": 1,
+      "theme": "Sports and Games",
+      "track": "Track13.mp3",
+      "audio": {
+        "start": 875.791,
+        "end": 885.791
+      }
+    },
+    {
+      "id": "b1_u3p2_skate",
+      "word": "skate",
+      "description": "A skate is a boot with a steel blade that you wear to move on ice.",
+      "example": "She's putting on her skates.",
+      "zh": "冰鞋",
+      "zhAudio": "./zh/b1_u3p2_skate.mp3",
+      "phonetic": "/skeɪt/",
+      "phoneticUS": "/skeɪt/",
+      "phoneticUK": "/skeɪt/",
+      "unit": 3,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 945.417,
+        "end": 956.417
+      }
+    },
+    {
+      "id": "b1_u3p2_sled",
+      "word": "sled",
+      "description": "A sled is a small vehicle for moving on snow.",
+      "example": "Their mom is pulling them on a sled.",
+      "zh": "雪橇",
+      "zhAudio": "./zh/b1_u3p2_sled.mp3",
+      "phonetic": "/ˈslɛd/",
+      "phoneticUS": "/ˈslɛd/",
+      "phoneticUK": "/sled/",
+      "unit": 3,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 956.417,
+        "end": 966.417
+      }
+    },
+    {
+      "id": "b1_u3p2_swing",
+      "word": "swing",
+      "description": "A swing is a chair hanging on two ropes.",
+      "example": "The little girl is enjoying the swing.",
+      "zh": "秋千",
+      "zhAudio": "./zh/b1_u3p2_swing.mp3",
+      "phonetic": "/ˈswɪŋ/",
+      "phoneticUS": "/ˈswɪŋ/",
+      "phoneticUK": "/swɪŋ/",
+      "unit": 3,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 996.417,
+        "end": 1005.417
+      }
+    },
+    {
+      "id": "b1_u4p1_field",
+      "word": "field",
+      "description": "a field is an area of ground where some sports are played.",
+      "example": "they're practicing on the soccer field.",
+      "zh": "场地",
+      "zhAudio": "./zh/b1_u4p1_field.mp3",
+      "phonetic": "/fild/",
+      "phoneticUS": "/fild/",
+      "phoneticUK": "/fiːld/",
+      "unit": 4,
+      "part": 1,
+      "theme": "Sports and Games",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1213.048,
+        "end": 1223.048
+      }
+    },
+    {
+      "id": "b1_u4p1_player",
+      "word": "player",
+      "description": "is someone who takes part in a sport or game.",
+      "example": "she's the best player on the team.",
+      "zh": "运动员",
+      "zhAudio": "./zh/b1_u4p1_player.mp3",
+      "phonetic": "/ˈpleɪər/",
+      "phoneticUS": "/ˈpleɪər/",
+      "phoneticUK": "/ˈpleɪə/",
+      "unit": 4,
+      "part": 1,
+      "theme": "Sports and Games",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1286.048,
+        "end": 1297.048
+      }
+    },
+    {
+      "id": "b1_u4p2_tennis",
+      "word": "tennis",
+      "description": "is a sport in which people hit a small ball back and forth over a net.",
+      "example": "He's teaching his daughter to play tennis.",
+      "zh": "网球",
+      "zhAudio": "./zh/b1_u4p2_tennis.mp3",
+      "phonetic": "/ˈtɛnɪs/",
+      "phoneticUS": "/ˈtɛnɪs/",
+      "phoneticUK": "/ˈtenɪs/",
+      "unit": 4,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1423.381,
+        "end": 1435.381
+      }
+    },
+    {
+      "id": "b1_u4p2_volleyball",
+      "word": "volleyball",
+      "description": "is a sport in which two teams hit a ball over a high net.",
+      "example": "People play volleyball on the beach.",
+      "zh": "排球",
+      "zhAudio": "./zh/b1_u4p2_volleyball.mp3",
+      "phonetic": "/ˈvɒlibɒl/",
+      "phoneticUS": "/ˈvɒlibɒl/",
+      "phoneticUK": "/ˈvɒlibɔːl/",
+      "unit": 4,
+      "part": 2,
+      "theme": "Sports and Games",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1435.381,
+        "end": 1447.381
+      }
+    },
+    {
+      "id": "b1_u5p1_basement",
+      "word": "basement",
+      "description": "is a room or area in a building that is under the ground.",
+      "example": "There is nothing in the basement.",
+      "zh": "地下室",
+      "zhAudio": "./zh/b1_u5p1_basement.mp3",
+      "phonetic": "/ˈbeɪsmənt/",
+      "phoneticUS": "/ˈbeɪsmənt/",
+      "phoneticUK": "/ˈbeɪsmənt/",
+      "unit": 5,
+      "part": 1,
+      "theme": "Homes",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1620.244,
+        "end": 1630.244
+      }
+    },
+    {
+      "id": "b1_u5p1_bathtub",
+      "word": "bathtub",
+      "description": "is a large container that you sit or lie in to wash your body.",
+      "example": "The bathtub is very clean.",
+      "zh": "浴缸",
+      "zhAudio": "./zh/b1_u5p1_bathtub.mp3",
+      "phonetic": "/ˈbæθtʌb/",
+      "phoneticUS": "/ˈbæθtʌb/",
+      "phoneticUK": "/ˈbɑːθtʌb/",
+      "unit": 5,
+      "part": 1,
+      "theme": "Homes",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1631.244,
+        "end": 1642.244
+      }
+    },
+    {
+      "id": "b1_u5p1_blanket",
+      "word": "blanket",
+      "description": "is a thick warm cover that you sleep under.",
+      "example": "The dog likes sleeping under the blanket.",
+      "zh": "毛毯",
+      "zhAudio": "./zh/b1_u5p1_blanket.mp3",
+      "phonetic": "/ˈblæŋkɪt/",
+      "phoneticUS": "/ˈblæŋkɪt/",
+      "phoneticUK": "/ˈblæŋkɪt/",
+      "unit": 5,
+      "part": 1,
+      "theme": "Homes",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1642.244,
+        "end": 1652.244
+      }
+    },
+    {
+      "id": "b1_u5p1_drawer",
+      "word": "drawer",
+      "description": "is a box that slides into and out of a piece of furniture.",
+      "example": "The spoons are in this drawer.",
+      "zh": "抽屉",
+      "zhAudio": "./zh/b1_u5p1_drawer.mp3",
+      "phonetic": "/drɔr/",
+      "phoneticUS": "/drɔr/",
+      "phoneticUK": "/drɔː/",
+      "unit": 5,
+      "part": 1,
+      "theme": "Homes",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1707.244,
+        "end": 1718.244
+      }
+    },
+    {
+      "id": "b1_u5p2_livingroom",
+      "word": "living room",
+      "description": "A living room is a room in a house where people sit to relax.",
+      "example": "They're relaxing in the living room.",
+      "zh": "客厅",
+      "zhAudio": "./zh/b1_u5p2_livingroom.mp3",
+      "phonetic": "/ˈlɪvɪŋ ruːm/",
+      "phoneticUS": "/ˈlɪvɪŋ ruːm/",
+      "phoneticUK": "/ˈlɪvɪŋ ruːm/",
+      "unit": 5,
+      "part": 2,
+      "theme": "Homes",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1779.505,
+        "end": 1791.505
+      }
+    },
+    {
+      "id": "b1_u5p2_sink",
+      "word": "sink",
+      "description": "A sink is a bowl that is attached to the wall in a kitchen or bathroom and used for washing dishes or hands, etc.",
+      "example": "She washes her hands at the sink.",
+      "zh": "水槽",
+      "zhAudio": "./zh/b1_u5p2_sink.mp3",
+      "phonetic": "/ˈsɪŋk/",
+      "phoneticUS": "/ˈsɪŋk/",
+      "phoneticUK": "/sɪŋk/",
+      "unit": 5,
+      "part": 2,
+      "theme": "Homes",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1812.505,
+        "end": 1826.505
+      }
+    },
+    {
+      "id": "b1_u6p1_cleaner",
+      "word": "cleaner",
+      "description": "is a product, often a liquid, used for cleaning.",
+      "example": "He's using glass cleaner on the window.",
+      "zh": "清洁剂",
+      "zhAudio": "./zh/b1_u6p1_cleaner.mp3",
+      "phonetic": "/ˈklinər/",
+      "phoneticUS": "/ˈklinər/",
+      "phoneticUK": "/ˈkliːnə/",
+      "unit": 6,
+      "part": 1,
+      "theme": "homes",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2048.392,
+        "end": 2059.392
+      }
+    },
+    {
+      "id": "b1_u6p1_dresser",
+      "word": "dresser",
+      "description": "is a large piece of furniture with drawers for storing clothes.",
+      "example": "This dresser has four drawers.",
+      "zh": "五斗柜",
+      "zhAudio": "./zh/b1_u6p1_dresser.mp3",
+      "phonetic": "/ˈdrɛsɜr/",
+      "phoneticUS": "/ˈdrɛsɜr/",
+      "phoneticUK": "/ˈdresə/",
+      "unit": 6,
+      "part": 1,
+      "theme": "homes",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2070.392,
+        "end": 2081.392
+      }
+    },
+    {
+      "id": "b1_u6p2_pillow",
+      "word": "pillow",
+      "description": "is a soft, filled cloth bag that you put your head on to sleep.",
+      "example": "There are lots of pillows on the bed.",
+      "zh": "枕头",
+      "zhAudio": "./zh/b1_u6p2_pillow.mp3",
+      "phonetic": "/ˈpɪloʊ/",
+      "phoneticUS": "/ˈpɪloʊ/",
+      "phoneticUK": "/ˈpɪləʊ/",
+      "unit": 6,
+      "part": 2,
+      "theme": "homes",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2171,
+        "end": 2181
+      }
+    },
+    {
+      "id": "b1_u6p2_shelf",
+      "word": "shelf",
+      "description": "A shelf is a flat, narrow board used to put things on, often attached to a wall.",
+      "example": "I keep my books on that shelf.",
+      "zh": "架子",
+      "zhAudio": "./zh/b1_u6p2_shelf.mp3",
+      "phonetic": "/ʃɛlf/",
+      "phoneticUS": "/ʃɛlf/",
+      "phoneticUK": "/ʃelf/",
+      "unit": 6,
+      "part": 2,
+      "theme": "homes",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2189,
+        "end": 2201
+      }
+    },
+    {
+      "id": "b1_u6p2_stair",
+      "word": "stair",
+      "description": "A stair is a step in a set of stairs from one level to another.",
+      "example": "The baby can't climb the stairs.",
+      "zh": "梯级",
+      "zhAudio": "./zh/b1_u6p2_stair.mp3",
+      "phonetic": "/stɛər/",
+      "phoneticUS": "/stɛər/",
+      "phoneticUK": "/steə/",
+      "unit": 6,
+      "part": 2,
+      "theme": "homes",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2201,
+        "end": 2212
+      }
+    },
+    {
+      "id": "b1_u9p1_cheese",
+      "word": "cheese",
+      "description": "is a solid food made from milk which can be soft or hard.",
+      "example": "We have many kinds of cheese.",
+      "zh": "奶酪",
+      "zhAudio": "./zh/b1_u9p1_cheese.mp3",
+      "phonetic": "/tʃiz/",
+      "phoneticUS": "/tʃiz/",
+      "phoneticUK": "/tʃiːz/",
+      "unit": 9,
+      "part": 1,
+      "theme": "Food",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3230.112,
+        "end": 3240.112
+      }
+    },
+    {
+      "id": "b1_u9p2_supper",
+      "word": "supper",
+      "description": "Supper is a meal that you eat in the evening.",
+      "example": "The family is eating supper together.",
+      "zh": "晚餐",
+      "zhAudio": "./zh/b1_u9p2_supper.mp3",
+      "phonetic": "/ˈsʌpər/",
+      "phoneticUS": "/ˈsʌpər/",
+      "phoneticUK": "/ˈsʌpə/",
+      "unit": 9,
+      "part": 2,
+      "theme": "Food",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3428.986,
+        "end": 3437.986
+      }
+    },
+    {
+      "id": "b1_u10p2_supermarket",
+      "word": "supermarket",
+      "description": "is a large store that sells food, drinks and other things people need in their homes.",
+      "example": "This supermarket is huge.",
+      "zh": "超级市场",
+      "zhAudio": "./zh/b1_u10p2_supermarket.mp3",
+      "phonetic": "/ˈsupərˌmɑrkət/",
+      "phoneticUS": "/ˈsupərˌmɑrkət/",
+      "phoneticUK": "/ˈsuːpəmɑːkɪt/",
+      "unit": 10,
+      "part": 2,
+      "theme": "shopping",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 3786.028,
+        "end": 3798.028
+      }
+    },
+    {
+      "id": "b1_u11p1_around",
+      "word": "around",
+      "description": "To go around an area is to move to many places or parts of it.",
+      "example": "They're walking around the mall.",
+      "zh": "四处",
+      "zhAudio": "./zh/b1_u11p1_around.mp3",
+      "phonetic": "/əˈraʊnd/",
+      "phoneticUS": "/əˈraʊnd/",
+      "phoneticUK": "/əˈraʊnd/",
+      "unit": 11,
+      "part": 1,
+      "theme": "Shopping",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 3966.801,
+        "end": 3977.801
+      }
+    },
+    {
+      "id": "b1_u11p1_dress",
+      "word": "dress",
+      "description": "A dress is a piece of clothing, usually for women or girls, that covers the top of the body and hangs down over the legs.",
+      "example": "She's wearing a new pink dress.",
+      "zh": "连衣裙",
+      "zhAudio": "./zh/b1_u11p1_dress.mp3",
+      "phonetic": "/drɛs/",
+      "phoneticUS": "/drɛs/",
+      "phoneticUK": "/dres/",
+      "unit": 11,
+      "part": 1,
+      "theme": "Shopping",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4041.801,
+        "end": 4054.801
+      }
+    },
+    {
+      "id": "b1_u11p2_receipt",
+      "word": "receipt",
+      "description": "is a piece of paper that shows you have paid for something.",
+      "example": "Your receipt shows how much money you spent.",
+      "zh": "收据",
+      "zhAudio": "./zh/b1_u11p2_receipt.mp3",
+      "phonetic": "/rɪˈsit/",
+      "phoneticUS": "/rɪˈsit/",
+      "phoneticUK": "/rɪˈsiːt/",
+      "unit": 11,
+      "part": 2,
+      "theme": "Shopping",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4168.512,
+        "end": 4178.592
+      }
+    },
+    {
+      "id": "b1_u12p1_belt",
+      "word": "belt",
+      "description": "A belt is a long, thin piece of leather, cloth or plastic that you wear around your waist.",
+      "example": "I usually wear a brown belt.",
+      "zh": "带子",
+      "zhAudio": "./zh/b1_u12p1_belt.mp3",
+      "phonetic": "/ˈbɛlt/",
+      "phoneticUS": "/ˈbɛlt/",
+      "phoneticUK": "/belt/",
+      "unit": 12,
+      "part": 1,
+      "theme": "Fashion and Clothing",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4355.72,
+        "end": 4368.72
+      }
+    },
+    {
+      "id": "b1_u12p1_jeans",
+      "word": "jeans",
+      "description": "are pants made of denim.",
+      "example": "Which of these jeans do you like?",
+      "zh": "牛仔裤",
+      "zhAudio": "./zh/b1_u12p1_jeans.mp3",
+      "phonetic": "/dʒiːnz/",
+      "phoneticUS": "/dʒiːnz/",
+      "phoneticUK": "/dʒiːnz/",
+      "unit": 12,
+      "part": 1,
+      "theme": "Fashion and Clothing",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4423.72,
+        "end": 4431.72
+      }
+    },
+    {
+      "id": "b1_u12p2_ring",
+      "word": "ring",
+      "description": "A ring is a round piece of jewelry that you wear on your finger.",
+      "example": "She wears a lot of rings.",
+      "zh": "戒指",
+      "zhAudio": "./zh/b1_u12p2_ring.mp3",
+      "phonetic": "/rɪŋ/",
+      "phoneticUS": "/rɪŋ/",
+      "phoneticUK": "/rɪŋ/",
+      "unit": 12,
+      "part": 2,
+      "theme": "Fashion and Clothing",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4501.124,
+        "end": 4511.124
+      }
+    },
+    {
+      "id": "b1_u13p2_shorts",
+      "word": "shorts",
+      "description": "are short pants that stop above the knees.",
+      "example": "They play soccer in shorts.",
+      "zh": "短裤",
+      "zhAudio": "./zh/b1_u13p2_shorts.mp3",
+      "phonetic": "/ˈʃɔrts/",
+      "phoneticUS": "/ˈʃɔrts/",
+      "phoneticUK": "/ʃɔːts/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4936.997,
+        "end": 4946.997
+      }
+    },
+    {
+      "id": "b1_u13p2_skirt",
+      "word": "skirt",
+      "description": "A skirt is a piece of clothing that hangs down from the waist like a dress.",
+      "example": "Let's look at those skirts.",
+      "zh": "裙子",
+      "zhAudio": "./zh/b1_u13p2_skirt.mp3",
+      "phonetic": "/skɜːt/",
+      "phoneticUS": "/skɜːt/",
+      "phoneticUK": "/skɜːt/",
+      "unit": 13,
+      "part": 2,
+      "theme": "fashion and clothing",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 4946.997,
+        "end": 4957.997
+      }
+    },
+    {
+      "id": "b1_u14p1_album",
+      "word": "album",
+      "description": "An album is several pieces of music collected into a single item.",
+      "example": "I bought this album on a CD.",
+      "zh": "专辑",
+      "zhAudio": "./zh/b1_u14p1_album.mp3",
+      "phonetic": "/ˈælbəm/",
+      "phoneticUS": "/ˈælbəm/",
+      "phoneticUK": "/ˈælbəm/",
+      "unit": 14,
+      "part": 1,
+      "theme": "arts and media",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5132.357,
+        "end": 5143.357
+      }
+    },
+    {
+      "id": "b1_u15p1_actress",
+      "word": "actress",
+      "description": "is a woman who performs in a play or movie.",
+      "example": "The actress is ready to begin.",
+      "zh": "女演员",
+      "zhAudio": "./zh/b1_u15p1_actress.mp3",
+      "phonetic": "/ˈæktrɪs/",
+      "phoneticUS": "/ˈæktrɪs/",
+      "phoneticUK": "/ˈæktrəs/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5531.157,
+        "end": 5541.157
+      }
+    },
+    {
+      "id": "b1_u15p1_cartoon",
+      "word": "cartoon",
+      "description": "is a funny, animated story that appears on TV, in the newspaper, in comic books or on the internet.",
+      "example": "The baby is watching a cartoon.",
+      "zh": "卡通画",
+      "zhAudio": "./zh/b1_u15p1_cartoon.mp3",
+      "phonetic": "/kɑrˈtun/",
+      "phoneticUS": "/kɑrˈtun/",
+      "phoneticUK": "/kɑːˈtuːn/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5564.157,
+        "end": 5578.157
+      }
+    },
+    {
+      "id": "b1_u15p1_chapter",
+      "word": "chapter",
+      "description": "is one of the parts into which a book is divided.",
+      "example": "I'm reading the first chapter of the book.",
+      "zh": "章",
+      "zhAudio": "./zh/b1_u15p1_chapter.mp3",
+      "phonetic": "/ˈtʃæptər/",
+      "phoneticUS": "/ˈtʃæptər/",
+      "phoneticUK": "/ˈtʃæptə/",
+      "unit": 15,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5578.157,
+        "end": 5587.157
+      }
+    },
+    {
+      "id": "b1_u15p2_film",
+      "word": "film",
+      "description": "A film is a story that is told with sound and moving pictures.",
+      "example": "The actress is making a film.",
+      "zh": "电影",
+      "zhAudio": "./zh/b1_u15p2_film.mp3",
+      "phonetic": "/fɪlm/",
+      "phoneticUS": "/fɪlm/",
+      "phoneticUK": "/fɪlm/",
+      "unit": 15,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 5668.49,
+        "end": 5680.09
+      }
+    },
+    {
+      "id": "b1_u16p1_countryside",
+      "word": "countryside",
+      "description": "The countryside is land that is not in towns or cities and has farms and fields.",
+      "example": "He likes biking through the countryside.",
+      "zh": "乡下地方",
+      "zhAudio": "./zh/b1_u16p1_countryside.mp3",
+      "phonetic": "/ˈkʌntriˌsaɪd/",
+      "phoneticUS": "/ˈkʌntriˌsaɪd/",
+      "phoneticUK": "/ˈkʌntrisaɪd/",
+      "unit": 16,
+      "part": 1,
+      "theme": "Nature",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 5918.423,
+        "end": 5930.423
+      }
+    },
+    {
+      "id": "b1_u16p1_gas",
+      "word": "gas",
+      "description": "is a substance such as air, which is neither solid nor liquid.",
+      "example": "Gas is coming out of a hole in the earth.",
+      "zh": "气体",
+      "zhAudio": "./zh/b1_u16p1_gas.mp3",
+      "phonetic": "/ɡæs/",
+      "phoneticUS": "/ɡæs/",
+      "phoneticUK": "/ɡæs/",
+      "unit": 16,
+      "part": 1,
+      "theme": "Nature",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 5951.423,
+        "end": 5962.423
+      }
+    },
+    {
+      "id": "b1_u16p2_sunshine",
+      "word": "sunshine",
+      "description": "is the light and heat from the sun.",
+      "example": "I love summer sunshine.",
+      "zh": "阳光",
+      "zhAudio": "./zh/b1_u16p2_sunshine.mp3",
+      "phonetic": "/ˈsʌnʃaɪn/",
+      "phoneticUS": "/ˈsʌnʃaɪn/",
+      "phoneticUK": "/ˈsʌnʃaɪn/",
+      "unit": 16,
+      "part": 2,
+      "theme": "Nature",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6095.948,
+        "end": 6104.948
+      }
+    }
+  ]
 }

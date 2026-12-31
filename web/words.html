@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="icon" href="./paw-hd.ico">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2000 Core — 单词表</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="words-page" data-page="words">
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <p class="brand-mark">2000 Core</p>
+      <p class="brand-sub" id="brandSub">单词表</p>
+    </div>
+    <div class="topbar-actions">
+      <a class="nav-link" id="listenLink" href="./index.html">听读</a>
+      <a class="nav-link current" id="wordsLink" href="./words.html" aria-current="page">单词表</a>
+      <a class="nav-link" id="cardsLink" href="./cards.html">翻卡</a>
+      <a class="nav-link" id="reviewLink" href="./review.html">复习</a>
+      <a class="nav-link" id="rootsLink" href="./roots.html">词根</a>
+      <a class="nav-link" id="statsLink" href="./stats.html">记录</a>
+      <label class="book-pick">
+        系列
+        <select id="seriesSelect" aria-label="选择系列">
+          <option value="2000">2000 Core</option>
+          <option value="4000">4000 Essential</option>
+        </select>
+      </label>
+      <label class="book-pick">
+        册
+        <select id="bookSelect" aria-label="选择册">
+          <option value="1">Book 1</option>
+          <option value="2">Book 2</option>
+          <option value="3">Book 3</option>
+          <option value="4">Book 4</option>
+        </select>
+      </label>
+      <a class="notebook-launch" id="notebookLink" href="./notebook.html">
+        生词本 <span id="nbCount">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="words-stage">
+    <audio id="audio" preload="auto"></audio>
+    <audio id="zhAudio" preload="auto"></audio>
+    <div class="words-toolbar">
+      <div>
+        <h1 id="pageTitle">单元单词</h1>
+        <p id="pageLead">只收录每单元的单词、音标、描述和中文意思，可加入生词本。</p>
+      </div>
+      <div class="words-toolbar-side">
+        <label class="words-search">
+          查找
+          <input type="search" id="wordSearch" placeholder="单词、描述或中文" />
+        </label>
+        <label class="words-search">
+          星标
+          <select id="starSelect" aria-label="星标筛选">
+            <option value="all" selected>全部</option>
+            <option value="one">只看一星</option>
+            <option value="two">只看二星</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="words-status" id="wordsStatus">正在加载单词…</p>
+    <div id="wordsRoot"></div>
+  </main>
+
+  <nav class="unit-rail" id="unitRail" aria-label="Unit 跳转">
+    <p class="unit-rail-label">Unit · 上下</p>
+    <div class="unit-rail-list" id="unitRailList"></div>
+  </nav>
+
+  <script src="./words.js" type="module"></script>
+  <script src="./word-search.js" type="module"></script>
+  <script src="./suffix-tip.js" defer></script>
+</body>
+</html>

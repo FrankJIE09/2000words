@@ -1,4 +1,5126 @@
 {
-  "book": 4,
-  "words": []
+  "book": "2000 Core English Words 4",
+  "wordCount": 320,
+  "words": [
+    {
+      "id": "w0001",
+      "unit": 1,
+      "theme": "nature",
+      "word": "bay",
+      "pos": "",
+      "definition": "A bay is a large area of water that is part of an ocean or lake and partially surrounded by land.",
+      "example": "We went swimming in the bay.",
+      "audio": {
+        "start": 90.713,
+        "end": 103.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0002",
+      "unit": 1,
+      "theme": "nature",
+      "word": "bloom",
+      "pos": "",
+      "definition": "To bloom is to produce flowers on a tree or plant.",
+      "example": "The flower seemed to bloom overnight.",
+      "audio": {
+        "start": 103.713,
+        "end": 113.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0003",
+      "unit": 1,
+      "theme": "nature",
+      "word": "cliff",
+      "pos": "",
+      "definition": "A cliff is a high area of rock with a very steep side, often at the edge of the sea or ocean.",
+      "example": "I can see from miles when I stand on this cliff.",
+      "audio": {
+        "start": 113.713,
+        "end": 127.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0004",
+      "unit": 1,
+      "theme": "nature",
+      "word": "climate",
+      "pos": "",
+      "definition": "The climate is the weather conditions and patterns in a region.",
+      "example": "The climate was too cold for me to live in.",
+      "audio": {
+        "start": 127.713,
+        "end": 138.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0005",
+      "unit": 1,
+      "theme": "nature",
+      "word": "coast",
+      "pos": "",
+      "definition": "A coast is the land along the sea or ocean.",
+      "example": "The coast is lined with soft white sand.",
+      "audio": {
+        "start": 138.713,
+        "end": 148.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0006",
+      "unit": 1,
+      "theme": "nature",
+      "word": "coral",
+      "pos": "",
+      "definition": "is the hard red white or pink substance formed by small sea creatures.",
+      "example": "We dove down in the water to look at the pretty coral.",
+      "audio": {
+        "start": 148.713,
+        "end": 161.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0007",
+      "unit": 1,
+      "theme": "nature",
+      "word": "district",
+      "pos": "",
+      "definition": "is a particular section of a city, town or country.",
+      "example": "The suburban district has the best scenery in the city.",
+      "audio": {
+        "start": 161.713,
+        "end": 174.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0008",
+      "unit": 1,
+      "theme": "nature",
+      "word": "fossil",
+      "pos": "",
+      "definition": "is the remains of an ancient plant or animal.",
+      "example": "My brother found a small dinosaur fossil.",
+      "audio": {
+        "start": 174.713,
+        "end": 185.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0009",
+      "unit": 1,
+      "theme": "nature",
+      "word": "galaxy",
+      "pos": "",
+      "definition": "is a single large group of stars that is part of the universe.",
+      "example": "I sometimes wonder if there is life in another galaxy.",
+      "audio": {
+        "start": 185.713,
+        "end": 198.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0010",
+      "unit": 1,
+      "theme": "nature",
+      "word": "pollution",
+      "pos": "",
+      "definition": "is anything that makes the air or water dirty.",
+      "example": "There was so much pollution from the factory that it was difficult to breathe. A A A A A A A A A A A A A",
+      "audio": {
+        "start": 198.713,
+        "end": 211.713
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0011",
+      "unit": 1,
+      "theme": "nature",
+      "word": "pond",
+      "pos": "",
+      "definition": "A pond is a body of water that is smaller than a lake and surrounded by land.",
+      "example": "The pond is in the park.",
+      "audio": {
+        "start": 250.721,
+        "end": 261.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0012",
+      "unit": 1,
+      "theme": "nature",
+      "word": "recycle",
+      "pos": "",
+      "definition": "is to use something old to make something new.",
+      "example": "Our family recycles plastic, glass and newspapers.",
+      "audio": {
+        "start": 261.721,
+        "end": 273.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0013",
+      "unit": 1,
+      "theme": "nature",
+      "word": "region",
+      "pos": "",
+      "definition": "is a large or particular area of a country or of the world.",
+      "example": "The southern region of the country is very beautiful.",
+      "audio": {
+        "start": 273.721,
+        "end": 286.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0014",
+      "unit": 1,
+      "theme": "nature",
+      "word": "scenery",
+      "pos": "",
+      "definition": "The scenery is the view of natural features such as mountains, forests and valleys.",
+      "example": "I like to drive into the mountains to enjoy the scenery.",
+      "audio": {
+        "start": 286.721,
+        "end": 300.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0015",
+      "unit": 1,
+      "theme": "nature",
+      "word": "shore",
+      "pos": "",
+      "definition": "The shore is where the sea or ocean meets the land.",
+      "example": "You can find many seashells when walking on the shore.",
+      "audio": {
+        "start": 300.721,
+        "end": 311.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0016",
+      "unit": 1,
+      "theme": "nature",
+      "word": "soil",
+      "pos": "",
+      "definition": "The soil is the top layer of earth in which plants grow.",
+      "example": "The soil in our garden was very sandy.",
+      "audio": {
+        "start": 311.721,
+        "end": 322.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0017",
+      "unit": 1,
+      "theme": "nature",
+      "word": "stream",
+      "pos": "",
+      "definition": "is a body of water that flows and is smaller than a river.",
+      "example": "The stream is full of fish.",
+      "audio": {
+        "start": 322.721,
+        "end": 332.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0018",
+      "unit": 1,
+      "theme": "nature",
+      "word": "trash",
+      "pos": "",
+      "definition": "is something you throw away because you no longer use or need it.",
+      "example": "The trash in the street was dirty and unhealthy.",
+      "audio": {
+        "start": 332.721,
+        "end": 344.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0019",
+      "unit": 1,
+      "theme": "nature",
+      "word": "universe",
+      "pos": "",
+      "definition": "The universe is everything that exists in space.",
+      "example": "There are billions of stars in the universe.",
+      "audio": {
+        "start": 344.721,
+        "end": 355.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0020",
+      "unit": 1,
+      "theme": "nature",
+      "word": "wave",
+      "pos": "",
+      "definition": "A wave is a long area of water that rises and moves toward the shore.",
+      "example": "The giant wave knocked me down and under the water.",
+      "audio": {
+        "start": 355.721,
+        "end": 367.721
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0021",
+      "unit": 2,
+      "theme": "nature",
+      "word": "adapt",
+      "pos": "",
+      "definition": "To adapt is to change something to make it easier to live in a certain place.",
+      "example": "This animal found a way to adapt to its surroundings.",
+      "audio": {
+        "start": 508.521,
+        "end": 521.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0022",
+      "unit": 2,
+      "theme": "nature",
+      "word": "continent",
+      "pos": "",
+      "definition": "is one of the major divisions of land on Earth.",
+      "example": "There are seven continents in the world.",
+      "audio": {
+        "start": 521.521,
+        "end": 533.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0023",
+      "unit": 2,
+      "theme": "nature",
+      "word": "disaster",
+      "pos": "",
+      "definition": "is a sudden event that happens, such as a flood or tornado, and causes much destruction.",
+      "example": "The tornado was the worst disaster to ever hit the city.",
+      "audio": {
+        "start": 533.521,
+        "end": 549.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0024",
+      "unit": 2,
+      "theme": "nature",
+      "word": "environment",
+      "pos": "",
+      "definition": "The environment is the natural world in which people, animals and plants live.",
+      "example": "A rainforest needs a moist environment in order to thrive.",
+      "audio": {
+        "start": 549.521,
+        "end": 562.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0025",
+      "unit": 2,
+      "theme": "nature",
+      "word": "flame",
+      "pos": "",
+      "definition": "A flame is a burning gas you can see when there is a fire.",
+      "example": "The flames burned hot in the fireplace.",
+      "audio": {
+        "start": 562.521,
+        "end": 573.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0026",
+      "unit": 2,
+      "theme": "nature",
+      "word": "flood",
+      "pos": "",
+      "definition": "A flood happens when a large amount of water from a storm covers an area that is usually dry.",
+      "example": "The water from the flood reached the top of our front door.",
+      "audio": {
+        "start": 573.521,
+        "end": 587.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0027",
+      "unit": 2,
+      "theme": "nature",
+      "word": "flow",
+      "pos": "",
+      "definition": "To flow is to move in a steady continuous stream.",
+      "example": "We watched the water flow over the rocks.",
+      "audio": {
+        "start": 587.521,
+        "end": 598.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0028",
+      "unit": 2,
+      "theme": "nature",
+      "word": "forecast",
+      "pos": "",
+      "definition": "is the weather that you think might happen in the future.",
+      "example": "The forecast calls for rain on Wednesday.",
+      "audio": {
+        "start": 598.521,
+        "end": 609.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0029",
+      "unit": 2,
+      "theme": "nature",
+      "word": "freeze",
+      "pos": "",
+      "definition": "To freeze something is to bring its temperature to or below zero degrees Celsius.",
+      "example": "Water will freeze at zero degrees Celsius.",
+      "audio": {
+        "start": 609.521,
+        "end": 622.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0030",
+      "unit": 2,
+      "theme": "nature",
+      "word": "frozen",
+      "pos": "",
+      "definition": "means that something is turned into ice.",
+      "example": "The frozen lake shimmered like diamonds.",
+      "audio": {
+        "start": 622.521,
+        "end": 632.521
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0031",
+      "unit": 2,
+      "theme": "nature",
+      "word": "global",
+      "pos": "",
+      "definition": "means that it involves the whole world.",
+      "example": "Pollution and air quality is a global problem.",
+      "audio": {
+        "start": 670.875,
+        "end": 680.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0032",
+      "unit": 2,
+      "theme": "nature",
+      "word": "humid",
+      "pos": "",
+      "definition": "means that it has a lot of moisture in the air.",
+      "example": "It was so humid outside that water dripped down the window.",
+      "audio": {
+        "start": 680.875,
+        "end": 691.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0033",
+      "unit": 2,
+      "theme": "nature",
+      "word": "impact",
+      "pos": "",
+      "definition": "An impact is a powerful force, effect or influence.",
+      "example": "The high winds had a terrible impact on the tall trees.",
+      "audio": {
+        "start": 691.875,
+        "end": 703.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0034",
+      "unit": 2,
+      "theme": "nature",
+      "word": "landscape",
+      "pos": "",
+      "definition": "The landscape of a place is its distinct quality or appearance.",
+      "example": "The landscape we saw on our trip through England was incredibly beautiful.",
+      "audio": {
+        "start": 703.875,
+        "end": 716.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0035",
+      "unit": 2,
+      "theme": "nature",
+      "word": "oxygen",
+      "pos": "",
+      "definition": "is a chemical in the air that is necessary for breathing.",
+      "example": "The woman put on an oxygen mask because it was hard for her to breathe.",
+      "audio": {
+        "start": 716.875,
+        "end": 729.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0036",
+      "unit": 2,
+      "theme": "nature",
+      "word": "peak",
+      "pos": "",
+      "definition": "A peak is the pointed top of a mountain.",
+      "example": "I could see the mountain peak above the clouds.",
+      "audio": {
+        "start": 729.875,
+        "end": 739.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0037",
+      "unit": 2,
+      "theme": "nature",
+      "word": "polar",
+      "pos": "",
+      "definition": "means relating to the north or south pole.",
+      "example": "This bear gets its name because it lives in a polar region of the world.",
+      "audio": {
+        "start": 739.875,
+        "end": 751.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0038",
+      "unit": 2,
+      "theme": "nature",
+      "word": "rise",
+      "pos": "",
+      "definition": "To rise is to move upward.",
+      "example": "We watch the water rise an inch an hour.",
+      "audio": {
+        "start": 751.875,
+        "end": 760.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0039",
+      "unit": 2,
+      "theme": "nature",
+      "word": "root",
+      "pos": "",
+      "definition": "A root is the part of a plant that usually grows under the ground.",
+      "example": "The giant root of the tree began growing above ground.",
+      "audio": {
+        "start": 760.875,
+        "end": 772.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0040",
+      "unit": 2,
+      "theme": "nature",
+      "word": "underwater",
+      "pos": "",
+      "definition": "means that something is located or takes place under the surface of the water.",
+      "example": "My dog decided to take a swim underwater.",
+      "audio": {
+        "start": 772.875,
+        "end": 784.875
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0041",
+      "unit": 3,
+      "theme": "travel",
+      "word": "border",
+      "pos": "",
+      "definition": "is a line that separates one country, city, town or neighborhood from another.",
+      "example": "We had to cross the border to get back home.",
+      "audio": {
+        "start": 937.014,
+        "end": 950.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0042",
+      "unit": 3,
+      "theme": "travel",
+      "word": "brake",
+      "pos": "",
+      "definition": "The brake is the part of a vehicle that makes it stop.",
+      "example": "I had to adjust the front brake on my bike.",
+      "audio": {
+        "start": 950.014,
+        "end": 960.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0043",
+      "unit": 3,
+      "theme": "travel",
+      "word": "convenient",
+      "pos": "",
+      "definition": "means that something is easy, useful or suitable for a particular purpose.",
+      "example": "It was more convenient for us to fly than to drive.",
+      "audio": {
+        "start": 960.014,
+        "end": 973.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0044",
+      "unit": 3,
+      "theme": "travel",
+      "word": "crash",
+      "pos": "",
+      "definition": "A crash is an accident between vehicles that causes damage or injury.",
+      "example": "No one seemed to be hurt in the crash.",
+      "audio": {
+        "start": 973.014,
+        "end": 985.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0045",
+      "unit": 3,
+      "theme": "travel",
+      "word": "crew",
+      "pos": "",
+      "definition": "The crew is the people who work on a ship, plane or train.",
+      "example": "This crew is walking through the airport to get to their plane.",
+      "audio": {
+        "start": 985.014,
+        "end": 997.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0046",
+      "unit": 3,
+      "theme": "travel",
+      "word": "cycle",
+      "pos": "",
+      "definition": "To cycle is to ride a bicycle.",
+      "example": "My sister does not drive, so she cycles to work every day.",
+      "audio": {
+        "start": 997.014,
+        "end": 1008.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0047",
+      "unit": 3,
+      "theme": "travel",
+      "word": "eastern",
+      "pos": "",
+      "definition": "Convenient means in or from the east of a region, state or country.",
+      "example": "Somalia is at the very eastern part of Africa.",
+      "audio": {
+        "start": 1008.014,
+        "end": 1020.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0048",
+      "unit": 3,
+      "theme": "travel",
+      "word": "entry",
+      "pos": "",
+      "definition": "An entry is a door, gate, etc. by which you enter a place.",
+      "example": "The security entry at the airport was easy to get through.",
+      "audio": {
+        "start": 1020.014,
+        "end": 1033.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0049",
+      "unit": 3,
+      "theme": "travel",
+      "word": "expedition",
+      "pos": "",
+      "definition": "is a journey taken by people for a specific purpose.",
+      "example": "We had to cross some rough land on our expedition.",
+      "audio": {
+        "start": 1033.014,
+        "end": 1045.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0050",
+      "unit": 3,
+      "theme": "travel",
+      "word": "movement",
+      "pos": "",
+      "definition": "is an act of moving the location or position of something.",
+      "example": "The movement of the bus made me very sleepy.",
+      "audio": {
+        "start": 1045.014,
+        "end": 1056.014
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0051",
+      "unit": 3,
+      "theme": "travel",
+      "word": "rail",
+      "pos": "",
+      "definition": "A rail is the system of transportation that uses trains.",
+      "example": "I travelled by rail to get to the stadium.",
+      "audio": {
+        "start": 1094.99,
+        "end": 1105.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0052",
+      "unit": 3,
+      "theme": "travel",
+      "word": "reserve",
+      "pos": "",
+      "definition": "something is to make prior arrangements to use it.",
+      "example": "We needed to reserve our tickets before we could get on the train.",
+      "audio": {
+        "start": 1105.99,
+        "end": 1116.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0053",
+      "unit": 3,
+      "theme": "travel",
+      "word": "resort",
+      "pos": "",
+      "definition": "is a place that offers a lot to do when you go on vacation.",
+      "example": "I relaxed by the pool at the resort we stayed at on our trip.",
+      "audio": {
+        "start": 1116.99,
+        "end": 1129.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0054",
+      "unit": 3,
+      "theme": "travel",
+      "word": "route",
+      "pos": "",
+      "definition": "A route is a way to get from one place to another.",
+      "example": "The route to get to my aunt's house had a lot of turns.",
+      "audio": {
+        "start": 1129.99,
+        "end": 1139.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0055",
+      "unit": 3,
+      "theme": "travel",
+      "word": "sailor",
+      "pos": "",
+      "definition": "is a person who works as part of a crew on a boat or ship.",
+      "example": "My uncle is a sailor on his friend's sailboat.",
+      "audio": {
+        "start": 1139.99,
+        "end": 1151.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0056",
+      "unit": 3,
+      "theme": "travel",
+      "word": "souvenir",
+      "pos": "",
+      "definition": "is a thing you buy or keep to help you remember a holiday or special event.",
+      "example": "I bought a souvenir to bring to my parents.",
+      "audio": {
+        "start": 1151.99,
+        "end": 1163.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0057",
+      "unit": 3,
+      "theme": "travel",
+      "word": "tourism",
+      "pos": "",
+      "definition": "is the act of visiting a place for fun or in order to see the sights.",
+      "example": "Tourism is the most popular reason people visit Spain.",
+      "audio": {
+        "start": 1163.99,
+        "end": 1176.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0058",
+      "unit": 3,
+      "theme": "travel",
+      "word": "transportation",
+      "pos": "",
+      "definition": "is a system used to move people from one place to another.",
+      "example": "I can take public transportation to get to work.",
+      "audio": {
+        "start": 1176.99,
+        "end": 1189.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0059",
+      "unit": 3,
+      "theme": "travel",
+      "word": "tropical",
+      "pos": "",
+      "definition": "If a place is tropical, it is very hot, humid and often near a beach.",
+      "example": "I put this tropical scene on my phone to remind me of our vacation.",
+      "audio": {
+        "start": 1189.99,
+        "end": 1203.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0060",
+      "unit": 3,
+      "theme": "travel",
+      "word": "wander",
+      "pos": "",
+      "definition": "To wander is to walk someplace with no particular destination.",
+      "example": "My mother wanted to wander through the town.",
+      "audio": {
+        "start": 1203.99,
+        "end": 1214.99
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0061",
+      "unit": 4,
+      "theme": "travel",
+      "word": "abroad",
+      "pos": "",
+      "definition": "To go abroad is to go to a foreign country.",
+      "example": "Cassie traveled abroad to learn about a new culture.",
+      "audio": {
+        "start": 1363.605,
+        "end": 1374.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0062",
+      "unit": 4,
+      "theme": "travel",
+      "word": "ahead",
+      "pos": "",
+      "definition": "To be ahead is to be in front of or closer to the front.",
+      "example": "There were lots of people ahead of me in the security line.",
+      "audio": {
+        "start": 1374.605,
+        "end": 1386.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0063",
+      "unit": 4,
+      "theme": "travel",
+      "word": "aircraft",
+      "pos": "",
+      "definition": "is a machine such as a plane or helicopter that flies through the air.",
+      "example": "This aircraft needs servicing before it can fly again.",
+      "audio": {
+        "start": 1386.605,
+        "end": 1399.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0064",
+      "unit": 4,
+      "theme": "travel",
+      "word": "baggage",
+      "pos": "",
+      "definition": "All the personal items that you take on a trip is called your baggage.",
+      "example": "We had to wait for our baggage before we could go home.",
+      "audio": {
+        "start": 1399.605,
+        "end": 1411.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0065",
+      "unit": 4,
+      "theme": "travel",
+      "word": "campsite",
+      "pos": "",
+      "definition": "is a place where you put up your tent when you go camping.",
+      "example": "Our campsite was very simple and very peaceful.",
+      "audio": {
+        "start": 1411.605,
+        "end": 1422.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0066",
+      "unit": 4,
+      "theme": "travel",
+      "word": "cruise",
+      "pos": "",
+      "definition": "To cruise is to travel on a big ship, usually for a vacation.",
+      "example": "I would like to cruise across the ocean and just relax.",
+      "audio": {
+        "start": 1422.605,
+        "end": 1434.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0067",
+      "unit": 4,
+      "theme": "travel",
+      "word": "destination",
+      "pos": "",
+      "definition": "is the place someone or something is going.",
+      "example": "This was the only bus I could take to get to my destination.",
+      "audio": {
+        "start": 1435.605,
+        "end": 1447.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0068",
+      "unit": 4,
+      "theme": "travel",
+      "word": "fuel",
+      "pos": "",
+      "definition": "is a material that can be burned for energy.",
+      "example": "I had to put fuel in the car before we could continue our trip.",
+      "audio": {
+        "start": 1447.605,
+        "end": 1458.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0069",
+      "unit": 4,
+      "theme": "travel",
+      "word": "jet",
+      "pos": "",
+      "definition": "is a fast airplane with one or two engines.",
+      "example": "My CEO flew us to Tokyo on his private jet.",
+      "audio": {
+        "start": 1458.605,
+        "end": 1469.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0070",
+      "unit": 4,
+      "theme": "travel",
+      "word": "lane",
+      "pos": "",
+      "definition": "A lane is a part of a road that is separated by painted lines.",
+      "example": "This highway has three lanes going each way.",
+      "audio": {
+        "start": 1469.605,
+        "end": 1480.605
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0071",
+      "unit": 4,
+      "theme": "travel",
+      "word": "launch",
+      "pos": "",
+      "definition": "To launch something is to shoot it into the air or into space.",
+      "example": "The rocket was launched into the sky.",
+      "audio": {
+        "start": 1517.75,
+        "end": 1528.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0072",
+      "unit": 4,
+      "theme": "travel",
+      "word": "motor",
+      "pos": "",
+      "definition": "A motor is a machine that makes power or motion.",
+      "example": "The mechanic had to fix the motor because my car wouldn't start.",
+      "audio": {
+        "start": 1528.75,
+        "end": 1539.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0073",
+      "unit": 4,
+      "theme": "travel",
+      "word": "rush",
+      "pos": "",
+      "definition": "To rush is to do something in a hurry.",
+      "example": "We had to rush to the gate so we wouldn't miss our flight.",
+      "audio": {
+        "start": 1539.75,
+        "end": 1550.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0074",
+      "unit": 4,
+      "theme": "travel",
+      "word": "signal",
+      "pos": "",
+      "definition": "is an act that gives information or tells someone about something.",
+      "example": "The man gave the pilot a signal as she approached the gate.",
+      "audio": {
+        "start": 1550.75,
+        "end": 1562.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0075",
+      "unit": 4,
+      "theme": "travel",
+      "word": "southern",
+      "pos": "",
+      "definition": "means in or from the south of a region, state or country.",
+      "example": "South Africa is at the southern end of the continent.",
+      "audio": {
+        "start": 1562.75,
+        "end": 1575.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0076",
+      "unit": 4,
+      "theme": "travel",
+      "word": "steer",
+      "pos": "",
+      "definition": "To steer something is to control the direction it goes in.",
+      "example": "The car was hard to steer in the high winds.",
+      "audio": {
+        "start": 1575.75,
+        "end": 1585.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0077",
+      "unit": 4,
+      "theme": "travel",
+      "word": "tunnel",
+      "pos": "",
+      "definition": "is an underground passage through which cars, trains and people can pass.",
+      "example": "The longest tunnel in the world is under the Swiss Alps.",
+      "audio": {
+        "start": 1585.75,
+        "end": 1599.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0078",
+      "unit": 4,
+      "theme": "travel",
+      "word": "vehicle",
+      "pos": "",
+      "definition": "is a machine that carries people or cargo from one place to another.",
+      "example": "A car is only one kind of vehicle on the road.",
+      "audio": {
+        "start": 1599.75,
+        "end": 1611.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0079",
+      "unit": 4,
+      "theme": "travel",
+      "word": "via",
+      "pos": "",
+      "definition": "means traveling through a place on the way to a destination.",
+      "example": "We could only get to New Zealand via Australia.",
+      "audio": {
+        "start": 1611.75,
+        "end": 1622.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0080",
+      "unit": 4,
+      "theme": "travel",
+      "word": "western",
+      "pos": "",
+      "definition": "means in or from the west of a region, state or country.",
+      "example": "The western part of Africa is shown in blue on this map.",
+      "audio": {
+        "start": 1622.75,
+        "end": 1635.75
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0081",
+      "unit": 5,
+      "theme": "work",
+      "word": "agent",
+      "pos": "",
+      "definition": "An agent is a person who works on behalf of someone else.",
+      "example": "The real estate agent led the family into the empty house.",
+      "audio": {
+        "start": 1790.561,
+        "end": 1802.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0082",
+      "unit": 5,
+      "theme": "work",
+      "word": "apply",
+      "pos": "",
+      "definition": "To apply is to ask for something formally. It usually requires some type of paperwork.",
+      "example": "I went online to apply for the job opening.",
+      "audio": {
+        "start": 1802.561,
+        "end": 1815.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0083",
+      "unit": 5,
+      "theme": "work",
+      "word": "assistant",
+      "pos": "",
+      "definition": "is a person who helps someone else.",
+      "example": "My sister works as a nursing assistant at a home for the elderly.",
+      "audio": {
+        "start": 1815.561,
+        "end": 1826.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0084",
+      "unit": 5,
+      "theme": "work",
+      "word": "chief",
+      "pos": "",
+      "definition": "The chief is the person who is in charge of a group or company.",
+      "example": "The police chief spoke to the crowd after the tragedy.",
+      "audio": {
+        "start": 1826.561,
+        "end": 1837.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0085",
+      "unit": 5,
+      "theme": "work",
+      "word": "client",
+      "pos": "",
+      "definition": "is a person who pays for a service done by a professional.",
+      "example": "Sarah Shekhan's with a new client she signed up.",
+      "audio": {
+        "start": 1837.561,
+        "end": 1848.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0086",
+      "unit": 5,
+      "theme": "work",
+      "word": "committee",
+      "pos": "",
+      "definition": "is a group of people who get together to make decisions.",
+      "example": "The committee listened as Marianne gave her report.",
+      "audio": {
+        "start": 1848.561,
+        "end": 1859.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0087",
+      "unit": 5,
+      "theme": "work",
+      "word": "editor",
+      "pos": "",
+      "definition": "An editor is a person who makes changes or corrects mistakes in a printed, online or video production.",
+      "example": "The video editor worked with the footage to get it just right.",
+      "audio": {
+        "start": 1859.561,
+        "end": 1874.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0088",
+      "unit": 5,
+      "theme": "work",
+      "word": "full-time",
+      "pos": "",
+      "definition": "means to do something for the same number of hours that are considered standard or normal for a job.",
+      "example": "Brian stays home with his son full time while his wife works.",
+      "audio": {
+        "start": 1874.561,
+        "end": 1890.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0089",
+      "unit": 5,
+      "theme": "work",
+      "word": "hire",
+      "pos": "",
+      "definition": "To hire is to give someone a particular job.",
+      "example": "I need to hire another salesperson at my job.",
+      "audio": {
+        "start": 1890.561,
+        "end": 1900.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0090",
+      "unit": 5,
+      "theme": "work",
+      "word": "import",
+      "pos": "",
+      "definition": "To import something is to bring a product into a country to be sold.",
+      "example": "The company has to import the needed parts from China.",
+      "audio": {
+        "start": 1900.561,
+        "end": 1912.561
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0091",
+      "unit": 5,
+      "theme": "work",
+      "word": "issue",
+      "pos": "",
+      "definition": "An issue is an important topic that people are concerned about.",
+      "example": "They meant to discuss the issue of working conditions at the factory.",
+      "audio": {
+        "start": 1953.046,
+        "end": 1966.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0092",
+      "unit": 5,
+      "theme": "work",
+      "word": "manufacture",
+      "pos": "",
+      "definition": "is to use machines to make large amounts of something.",
+      "example": "There are many countries that manufacture cars.",
+      "audio": {
+        "start": 1966.046,
+        "end": 1977.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0093",
+      "unit": 5,
+      "theme": "work",
+      "word": "minister",
+      "pos": "",
+      "definition": "is a person who leads a church and performs services or ceremonies.",
+      "example": "The minister at our wedding listened while we said our vows.",
+      "audio": {
+        "start": 1977.046,
+        "end": 1990.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0094",
+      "unit": 5,
+      "theme": "work",
+      "word": "officer",
+      "pos": "",
+      "definition": "is a person who holds a position of authority in a company or organization.",
+      "example": "The police officer gave me a warning to slow down.",
+      "audio": {
+        "start": 1990.046,
+        "end": 2003.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0095",
+      "unit": 5,
+      "theme": "work",
+      "word": "priest",
+      "pos": "",
+      "definition": "is a person who has been trained to perform religious duties in a Christian church.",
+      "example": "The priest said a long and meaningful prayer.",
+      "audio": {
+        "start": 2003.046,
+        "end": 2016.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0096",
+      "unit": 5,
+      "theme": "work",
+      "word": "producer",
+      "pos": "",
+      "definition": "is a person who is in charge of making a movie, play or record.",
+      "example": "She is a very competent producer.",
+      "audio": {
+        "start": 2016.046,
+        "end": 2028.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0097",
+      "unit": 5,
+      "theme": "work",
+      "word": "production",
+      "pos": "",
+      "definition": "is the process of making something that will be sold.",
+      "example": "I work on an automobile production line.",
+      "audio": {
+        "start": 2028.046,
+        "end": 2038.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0098",
+      "unit": 5,
+      "theme": "work",
+      "word": "promotion",
+      "pos": "",
+      "definition": "is a move up to a better position in a company.",
+      "example": "Mary was thrilled about getting the promotion she'd worked so hard for.",
+      "audio": {
+        "start": 2038.046,
+        "end": 2050.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0099",
+      "unit": 5,
+      "theme": "work",
+      "word": "retire",
+      "pos": "",
+      "definition": "To retire is to stop working after a long time.",
+      "example": "When I'm old enough to retire, I want to relax instead of rushing off to work.",
+      "audio": {
+        "start": 2050.046,
+        "end": 2062.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0100",
+      "unit": 5,
+      "theme": "work",
+      "word": "specialist",
+      "pos": "",
+      "definition": "is a person who has great skill in a particular area of study.",
+      "example": "My brother is a security specialist at a large company.",
+      "audio": {
+        "start": 2062.046,
+        "end": 2075.046
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0101",
+      "unit": 6,
+      "theme": "work",
+      "word": "barber",
+      "pos": "",
+      "definition": "is a person who cuts men's hair and beards.",
+      "example": "The barber trimmed my beard very carefully.",
+      "audio": {
+        "start": 2201.228,
+        "end": 2212.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0102",
+      "unit": 6,
+      "theme": "work",
+      "word": "boss",
+      "pos": "",
+      "definition": "A boss is a person in charge who tells employees what to do.",
+      "example": "We listened as our boss outlined his new plan of operation.",
+      "audio": {
+        "start": 2212.228,
+        "end": 2224.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0103",
+      "unit": 6,
+      "theme": "work",
+      "word": "capable",
+      "pos": "",
+      "definition": "means you have the ability to do something successfully.",
+      "example": "She is a hard worker and very capable in her job.",
+      "audio": {
+        "start": 2224.228,
+        "end": 2236.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0104",
+      "unit": 6,
+      "theme": "work",
+      "word": "chart",
+      "pos": "",
+      "definition": "A chart is information presented in a form such as a table or diagram.",
+      "example": "Ben's chart clearly showed how the sale of the stocks increased and decreased.",
+      "audio": {
+        "start": 2236.228,
+        "end": 2250.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0105",
+      "unit": 6,
+      "theme": "work",
+      "word": "contract",
+      "pos": "",
+      "definition": "is a legal agreement between two people or companies.",
+      "example": "Once we signed the contract, the business was ours.",
+      "audio": {
+        "start": 2250.228,
+        "end": 2262.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0106",
+      "unit": 6,
+      "theme": "work",
+      "word": "debate",
+      "pos": "",
+      "definition": "is a discussion between people who have different views on something.",
+      "example": "The debate focused on who should pay for the changes.",
+      "audio": {
+        "start": 2262.228,
+        "end": 2274.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0107",
+      "unit": 6,
+      "theme": "work",
+      "word": "employee",
+      "pos": "",
+      "definition": "To employ someone is to give someone a job.",
+      "example": "Mr. Monroe decided to employ me as the company's tech specialist.",
+      "audio": {
+        "start": 2274.228,
+        "end": 2285.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0108",
+      "unit": 6,
+      "theme": "work",
+      "word": "expert",
+      "pos": "",
+      "definition": "An expert is a person who knows a lot about a subject or topic.",
+      "example": "We listened as the expert gave his opinion about how to increase our business.",
+      "audio": {
+        "start": 2285.228,
+        "end": 2298.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0109",
+      "unit": 6,
+      "theme": "work",
+      "word": "guide",
+      "pos": "",
+      "definition": "A guide is a person who shows visitors interesting places.",
+      "example": "I'm very happy with my job as a tour guide.",
+      "audio": {
+        "start": 2298.228,
+        "end": 2309.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0110",
+      "unit": 6,
+      "theme": "work",
+      "word": "profession",
+      "pos": "",
+      "definition": "is a job that requires special training or skills.",
+      "example": "I'd like to decide on a profession before I take more classes.",
+      "audio": {
+        "start": 2309.228,
+        "end": 2321.228
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0111",
+      "unit": 6,
+      "theme": "work",
+      "word": "profit",
+      "pos": "",
+      "definition": "The profit is the money a business makes after all expenses have been paid.",
+      "example": "I'm going to spend the profit I made when I sold my business.",
+      "audio": {
+        "start": 2360.924,
+        "end": 2373.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0112",
+      "unit": 6,
+      "theme": "work",
+      "word": "promote",
+      "pos": "",
+      "definition": "something is to make people more aware of its existence.",
+      "example": "The company sent out an ad to promote its new discounts.",
+      "audio": {
+        "start": 2373.924,
+        "end": 2385.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0113",
+      "unit": 6,
+      "theme": "work",
+      "word": "report",
+      "pos": "",
+      "definition": "is a spoken or written description of an event or situation.",
+      "example": "All of the information I gathered went into my report.",
+      "audio": {
+        "start": 2385.924,
+        "end": 2398.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0114",
+      "unit": 6,
+      "theme": "work",
+      "word": "responsibility",
+      "pos": "",
+      "definition": "is a task, job or duty that you are required to do.",
+      "example": "It was our group's responsibility to clean up the company grounds.",
+      "audio": {
+        "start": 2398.924,
+        "end": 2412.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0115",
+      "unit": 6,
+      "theme": "work",
+      "word": "schedule",
+      "pos": "",
+      "definition": "is a plan of how and when things will be done.",
+      "example": "I added one more task to my very busy schedule.",
+      "audio": {
+        "start": 2412.924,
+        "end": 2423.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0116",
+      "unit": 6,
+      "theme": "work",
+      "word": "servant",
+      "pos": "",
+      "definition": "is someone whose job is to cook or clean in someone else's home.",
+      "example": "She has servants who do all of her household chores for her.",
+      "audio": {
+        "start": 2423.924,
+        "end": 2436.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0117",
+      "unit": 6,
+      "theme": "work",
+      "word": "signature",
+      "pos": "",
+      "definition": "is a person's name, written by that same person.",
+      "example": "I put my signature at the end of the document.",
+      "audio": {
+        "start": 2436.924,
+        "end": 2447.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0118",
+      "unit": 6,
+      "theme": "work",
+      "word": "spare",
+      "pos": "",
+      "definition": "means something that is extra and not currently used.",
+      "example": "I don't have any spare time because of work.",
+      "audio": {
+        "start": 2447.924,
+        "end": 2458.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0119",
+      "unit": 6,
+      "theme": "work",
+      "word": "strike",
+      "pos": "",
+      "definition": "To strike is to stop work in order to get your demands met.",
+      "example": "The workers decided to strike in order to get better pay.",
+      "audio": {
+        "start": 2458.924,
+        "end": 2470.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0120",
+      "unit": 6,
+      "theme": "work",
+      "word": "survey",
+      "pos": "",
+      "definition": "is a questionnaire in which many people are asked about their opinions.",
+      "example": "They collected the survey data and then began to analyze it.",
+      "audio": {
+        "start": 2470.924,
+        "end": 2482.924
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0121",
+      "unit": 7,
+      "theme": "Military",
+      "word": "ally",
+      "pos": "",
+      "definition": "An ally is a country that helps another country in a time of war.",
+      "example": "Great Britain was an ally of France in World War II.",
+      "audio": {
+        "start": 2626.099,
+        "end": 2639.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0122",
+      "unit": 7,
+      "theme": "Military",
+      "word": "argue",
+      "pos": "",
+      "definition": "To argue is to disagree about something.",
+      "example": "There are some people who argue that fighting is not the way to change things.",
+      "audio": {
+        "start": 2639.099,
+        "end": 2650.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0123",
+      "unit": 7,
+      "theme": "Military",
+      "word": "armor",
+      "pos": "",
+      "definition": "is special clothing that soldiers wear to protect their bodies.",
+      "example": "Knights wore heavy metal armor when they fought in battles.",
+      "audio": {
+        "start": 2650.099,
+        "end": 2662.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0124",
+      "unit": 7,
+      "theme": "Military",
+      "word": "arrow",
+      "pos": "",
+      "definition": "An arrow is a type of weapon with a pointy end.",
+      "example": "The arrow hit the target right in its center.",
+      "audio": {
+        "start": 2662.099,
+        "end": 2672.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0125",
+      "unit": 7,
+      "theme": "Military",
+      "word": "attack",
+      "pos": "",
+      "definition": "To attack something is to try to hurt or destroy it in a violent way.",
+      "example": "The men were ready to attack the hiding terrorists.",
+      "audio": {
+        "start": 2672.099,
+        "end": 2684.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0126",
+      "unit": 7,
+      "theme": "Military",
+      "word": "attention",
+      "pos": "",
+      "definition": "To stand at attention is to stand with your body stiff and straight.",
+      "example": "The soldiers stood at attention before they were given the signal to march.",
+      "audio": {
+        "start": 2684.099,
+        "end": 2697.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0127",
+      "unit": 7,
+      "theme": "Military",
+      "word": "captain",
+      "pos": "",
+      "definition": "is an officer of high rank in an army.",
+      "example": "Our old captain joined us at the war remembrance.",
+      "audio": {
+        "start": 2697.099,
+        "end": 2708.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0128",
+      "unit": 7,
+      "theme": "Military",
+      "word": "defeat",
+      "pos": "",
+      "definition": "To defeat someone or something is to win in a game or war.",
+      "example": "The soldiers were excited to defeat their enemy.",
+      "audio": {
+        "start": 2708.099,
+        "end": 2719.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0129",
+      "unit": 7,
+      "theme": "Military",
+      "word": "guard",
+      "pos": "",
+      "definition": "A guard is a person who protects something or someone.",
+      "example": "The guard stands outside the building.",
+      "audio": {
+        "start": 2719.099,
+        "end": 2729.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0130",
+      "unit": 7,
+      "theme": "Military",
+      "word": "gun",
+      "pos": "",
+      "definition": "A gun is a weapon that shoots bullets.",
+      "example": "The soldier has to carry a gun to protect herself.",
+      "audio": {
+        "start": 2729.099,
+        "end": 2739.099
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0131",
+      "unit": 7,
+      "theme": "Military",
+      "word": "helmet",
+      "pos": "",
+      "definition": "A helmet is a kind of hat you wear to protect your head.",
+      "example": "The helmet made his head sweat in the hot sun.",
+      "audio": {
+        "start": 2775.291,
+        "end": 2786.931
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0132",
+      "unit": 7,
+      "theme": "Military",
+      "word": "jeep",
+      "pos": "",
+      "definition": "A Jeep is a small truck that can go over rough surfaces and roads.",
+      "example": "The Allies drove a Jeep to the peace talks.",
+      "audio": {
+        "start": 2786.931,
+        "end": 2798.771
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0133",
+      "unit": 7,
+      "theme": "Military",
+      "word": "military",
+      "pos": "",
+      "definition": "Military means related to the armed services of a country.",
+      "example": "Both of this boy's parents are wearing military uniforms.",
+      "audio": {
+        "start": 2798.771,
+        "end": 2810.291
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0134",
+      "unit": 7,
+      "theme": "Military",
+      "word": "navy",
+      "pos": "",
+      "definition": "A country's Navy is the branch of the military that uses ships, submarines and planes.",
+      "example": "My brother is in the Navy and works on this aircraft carrier.",
+      "audio": {
+        "start": 2810.291,
+        "end": 2824.611
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0135",
+      "unit": 7,
+      "theme": "Military",
+      "word": "peace",
+      "pos": "",
+      "definition": "When there is peace, there is no war or fighting.",
+      "example": "As soon as peace was declared, the soldiers were able to go home.",
+      "audio": {
+        "start": 2824.611,
+        "end": 2836.371
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0136",
+      "unit": 7,
+      "theme": "Military",
+      "word": "radar",
+      "pos": "",
+      "definition": "Radar is a detection system that sends out signals and receives their echoes.",
+      "example": "The radar equipment on the ship could easily locate incoming aircraft.",
+      "audio": {
+        "start": 2836.371,
+        "end": 2850.171
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0137",
+      "unit": 7,
+      "theme": "Military",
+      "word": "soldier",
+      "pos": "",
+      "definition": "A soldier is a person who is a member of the military.",
+      "example": "This soldier is happy to serve his country.",
+      "audio": {
+        "start": 2850.171,
+        "end": 2860.531
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0138",
+      "unit": 7,
+      "theme": "Military",
+      "word": "submarine",
+      "pos": "",
+      "definition": "A submarine is a ship that moves under the water.",
+      "example": "The submarine stayed under water for a week.",
+      "audio": {
+        "start": 2860.531,
+        "end": 2870.811
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0139",
+      "unit": 7,
+      "theme": "Military",
+      "word": "tank",
+      "pos": "",
+      "definition": "A tank is a military vehicle that is covered with armor and rolls on two big belts.",
+      "example": "A tank can easily move over almost any kind of surface.",
+      "audio": {
+        "start": 2870.811,
+        "end": 2884.091
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0140",
+      "unit": 7,
+      "theme": "Military",
+      "word": "weapon",
+      "pos": "",
+      "definition": "A weapon is anything that can be used in fighting, such as a gun, a sword or a knife.",
+      "example": "A long time ago, soldiers used these cannons as weapons.",
+      "audio": {
+        "start": 2884.091,
+        "end": 2896.491
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0141",
+      "unit": 8,
+      "theme": "Military",
+      "word": "agreement",
+      "pos": "",
+      "definition": "is a situation in which people have the same opinions.",
+      "example": "The soldiers came to an agreement about how to handle the situation.",
+      "audio": {
+        "start": 3031.406,
+        "end": 3044.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0142",
+      "unit": 8,
+      "theme": "Military",
+      "word": "army",
+      "pos": "",
+      "definition": "An army is a large group of soldiers who fight on the ground.",
+      "example": "These soldiers are members of the South Korean army.",
+      "audio": {
+        "start": 3044.406,
+        "end": 3055.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0143",
+      "unit": 8,
+      "theme": "Military",
+      "word": "aviation",
+      "pos": "",
+      "definition": "is the practice or business of flying airplanes or helicopters.",
+      "example": "My brother joined the Air Force because he loves anything to do with aviation.",
+      "audio": {
+        "start": 3055.406,
+        "end": 3069.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0144",
+      "unit": 8,
+      "theme": "Military",
+      "word": "battle",
+      "pos": "",
+      "definition": "is a military fight between groups of soldiers.",
+      "example": "As the tanks approached the battle, they fired their weapons.",
+      "audio": {
+        "start": 3069.406,
+        "end": 3081.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0145",
+      "unit": 8,
+      "theme": "Military",
+      "word": "capital",
+      "pos": "",
+      "definition": "is the city where a country or region has its government.",
+      "example": "The tanks rolled down the streets in a parade through the capital.",
+      "audio": {
+        "start": 3081.406,
+        "end": 3093.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0146",
+      "unit": 8,
+      "theme": "Military",
+      "word": "charity",
+      "pos": "",
+      "definition": "is an organization that helps people.",
+      "example": "Everyone brought something they no longer wanted and donated it to charity.",
+      "audio": {
+        "start": 3093.406,
+        "end": 3105.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0147",
+      "unit": 8,
+      "theme": "Military",
+      "word": "crisis",
+      "pos": "",
+      "definition": "is a situation that needs immediate attention.",
+      "example": "The military was called in when the crisis escalated.",
+      "audio": {
+        "start": 3105.406,
+        "end": 3117.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0148",
+      "unit": 8,
+      "theme": "Military",
+      "word": "gain",
+      "pos": "",
+      "definition": "To gain is to get something you value or want.",
+      "example": "The protesters wanted to gain equal rights for everyone.",
+      "audio": {
+        "start": 3117.406,
+        "end": 3128.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0149",
+      "unit": 8,
+      "theme": "Military",
+      "word": "government",
+      "pos": "",
+      "definition": "The government is the group of people who make decisions for a state or a country.",
+      "example": "The government controls who can enter the country.",
+      "audio": {
+        "start": 3128.406,
+        "end": 3140.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0150",
+      "unit": 8,
+      "theme": "Military",
+      "word": "independent",
+      "pos": "",
+      "definition": "means not controlled by others.",
+      "example": "These Panamanians are celebrating the day they became independent from Spain.",
+      "audio": {
+        "start": 3140.406,
+        "end": 3153.406
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0151",
+      "unit": 8,
+      "theme": "Military",
+      "word": "leader",
+      "pos": "",
+      "definition": "is someone who guides or leads other people.",
+      "example": "The leader of New Zealand responded immediately to the crisis.",
+      "audio": {
+        "start": 3193.959,
+        "end": 3204.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0152",
+      "unit": 8,
+      "theme": "Military",
+      "word": "marine",
+      "pos": "",
+      "definition": "is a soldier who serves both on shipboard and on land.",
+      "example": "This marine has to carry a tremendous amount of gear.",
+      "audio": {
+        "start": 3204.959,
+        "end": 3216.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0153",
+      "unit": 8,
+      "theme": "Military",
+      "word": "nation",
+      "pos": "",
+      "definition": "is a large area of land that is led by its own government.",
+      "example": "These soldiers belong to the nation of Canada.",
+      "audio": {
+        "start": 3216.959,
+        "end": 3227.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0154",
+      "unit": 8,
+      "theme": "Military",
+      "word": "national",
+      "pos": "",
+      "definition": "means relating to a whole country or nation.",
+      "example": "Veterans Day is a national holiday in the US.",
+      "audio": {
+        "start": 3227.959,
+        "end": 3238.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0155",
+      "unit": 8,
+      "theme": "Military",
+      "word": "official",
+      "pos": "",
+      "definition": "means being approved by the authorities.",
+      "example": "This official postage stamp shows soldiers from the old Spanish army.",
+      "audio": {
+        "start": 3238.959,
+        "end": 3250.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0156",
+      "unit": 8,
+      "theme": "Military",
+      "word": "president",
+      "pos": "",
+      "definition": "is the elected head of some governments.",
+      "example": "George Washington was the first president of the US.",
+      "audio": {
+        "start": 3250.959,
+        "end": 3261.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0157",
+      "unit": 8,
+      "theme": "Military",
+      "word": "public",
+      "pos": "",
+      "definition": "means affecting all the people in a community.",
+      "example": "The country's leader made a public announcement about the budget for defense.",
+      "audio": {
+        "start": 3261.959,
+        "end": 3272.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0158",
+      "unit": 8,
+      "theme": "Military",
+      "word": "revolution",
+      "pos": "",
+      "definition": "is an attempt to end the rule of a government in power.",
+      "example": "The town had to be rebuilt after the end of the revolution.",
+      "audio": {
+        "start": 3272.959,
+        "end": 3284.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0159",
+      "unit": 8,
+      "theme": "Military",
+      "word": "social",
+      "pos": "",
+      "definition": "Social describes anything relating to society.",
+      "example": "When people are social, they enjoy doing activities with other people.",
+      "audio": {
+        "start": 3284.959,
+        "end": 3296.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0160",
+      "unit": 8,
+      "theme": "Military",
+      "word": "society",
+      "pos": "",
+      "definition": "is a group of people who live together in organized communities.",
+      "example": "People in the military are respected by our society.",
+      "audio": {
+        "start": 3296.959,
+        "end": 3309.959
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0161",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "authority",
+      "pos": "",
+      "definition": "is the power to make decisions, direct or control someone, or give orders.",
+      "example": "In a courtroom, the judge has authority over everyone else.",
+      "audio": {
+        "start": 3479.063,
+        "end": 3494.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0162",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "blame",
+      "pos": "",
+      "definition": "To blame is to say or think that someone or something is responsible for something bad.",
+      "example": "The mayor wants to blame the city council for making a mess of the local election.",
+      "audio": {
+        "start": 3494.063,
+        "end": 3509.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0163",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "candidate",
+      "pos": "",
+      "definition": "is a person who is trying to get elected to an office.",
+      "example": "The candidate shook hands with all of his supporters.",
+      "audio": {
+        "start": 3509.063,
+        "end": 3520.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0164",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "citizen",
+      "pos": "",
+      "definition": "is a person who legally belongs to a country.",
+      "example": "My Aunt Essie is a proud citizen of Australia.",
+      "audio": {
+        "start": 3520.063,
+        "end": 3531.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0165",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "council",
+      "pos": "",
+      "definition": "is a group of people who are chosen to make rules, laws or decisions.",
+      "example": "Each member of the council had an equal vote.",
+      "audio": {
+        "start": 3531.063,
+        "end": 3543.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0166",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "democracy",
+      "pos": "",
+      "definition": "is a form of government in which the people vote for their officials.",
+      "example": "Elections are the most important way for people to practice democracy.",
+      "audio": {
+        "start": 3543.063,
+        "end": 3556.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0167",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "deny",
+      "pos": "",
+      "definition": "To deny something is to say it is not true.",
+      "example": "The man tried to deny that he had anything to do with leaking the information.",
+      "audio": {
+        "start": 3556.063,
+        "end": 3568.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0168",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "domestic",
+      "pos": "",
+      "definition": "means something is found within the home country.",
+      "example": "The candidate claimed that he will strengthen their domestic market.",
+      "audio": {
+        "start": 3568.063,
+        "end": 3579.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0169",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "election",
+      "pos": "",
+      "definition": "is a vote to choose someone to serve as a public official.",
+      "example": "I voted in our local election to choose the new mayor.",
+      "audio": {
+        "start": 3579.063,
+        "end": 3590.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0170",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "federal",
+      "pos": "",
+      "definition": "means something that has to do with the central government of a country.",
+      "example": "This building is where federal laws are proposed and voted on.",
+      "audio": {
+        "start": 3590.063,
+        "end": 3602.063
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0171",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "govern",
+      "pos": "",
+      "definition": "To govern is to lead and make decisions that affect a group.",
+      "example": "People are happy to govern themselves.",
+      "audio": {
+        "start": 3639.811,
+        "end": 3649.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0172",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "influence",
+      "pos": "",
+      "definition": "is the power to change something without forcing it to happen.",
+      "example": "The speaker had an influence on the audience's ideas.",
+      "audio": {
+        "start": 3649.811,
+        "end": 3661.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0173",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "massive",
+      "pos": "",
+      "definition": "means something is large in size, amount or degree.",
+      "example": "There was a massive number of people at the protest.",
+      "audio": {
+        "start": 3661.811,
+        "end": 3672.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0174",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "parliament",
+      "pos": "",
+      "definition": "is a group of people who make the laws in some kinds of governments.",
+      "example": "It was the first meeting of the parliament in the new year.",
+      "audio": {
+        "start": 3672.811,
+        "end": 3684.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0175",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "policy",
+      "pos": "",
+      "definition": "is an accepted set of ideas or rules about the way things are done.",
+      "example": "The new policy affected all of the staff.",
+      "audio": {
+        "start": 3684.811,
+        "end": 3696.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0176",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "politician",
+      "pos": "",
+      "definition": "is someone who is active in government and is usually an elected official.",
+      "example": "Each politician spoke about how they would change the law.",
+      "audio": {
+        "start": 3696.811,
+        "end": 3708.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0177",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "politics",
+      "pos": "",
+      "definition": "are the activities involved with the government.",
+      "example": "My sister decided to enter politics and run for office.",
+      "audio": {
+        "start": 3708.811,
+        "end": 3719.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0178",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "regulation",
+      "pos": "",
+      "definition": "is an official law or rule.",
+      "example": "I looked for a regulation about how the council makes rules.",
+      "audio": {
+        "start": 3719.811,
+        "end": 3730.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0179",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "republic",
+      "pos": "",
+      "definition": "is a country run by elected officials rather than by a king or queen.",
+      "example": "India is the largest republic in the world.",
+      "audio": {
+        "start": 3730.811,
+        "end": 3742.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0180",
+      "unit": 9,
+      "theme": "Politics",
+      "word": "royal",
+      "pos": "",
+      "definition": "means something that is related to a king or queen.",
+      "example": "Only a member of the royal family can wear this crown.",
+      "audio": {
+        "start": 3742.811,
+        "end": 3753.811
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0181",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "clue",
+      "pos": "",
+      "definition": "A clue is an object or piece of information that helps to solve problems.",
+      "example": "The police thought the footprints on the floor might have been a clue.",
+      "audio": {
+        "start": 3892.189,
+        "end": 3906.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0182",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "crime",
+      "pos": "",
+      "definition": "A crime is an act that breaks rules or laws.",
+      "example": "The robber committed a terrible crime.",
+      "audio": {
+        "start": 3906.189,
+        "end": 3915.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0183",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "criminal",
+      "pos": "",
+      "definition": "is a person who has committed a crime.",
+      "example": "The criminal was photographed by the police.",
+      "audio": {
+        "start": 3915.189,
+        "end": 3925.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0184",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "danger",
+      "pos": "",
+      "definition": "is something that puts a person at risk.",
+      "example": "Policemen face many dangers at work.",
+      "audio": {
+        "start": 3925.189,
+        "end": 3935.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0185",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "death",
+      "pos": "",
+      "definition": "is what happens when living things reach the end of their lives.",
+      "example": "After death, a body is often covered up with a sheet.",
+      "audio": {
+        "start": 3935.189,
+        "end": 3946.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0186",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "evidence",
+      "pos": "",
+      "definition": "is anything used to prove that something is true.",
+      "example": "They sealed the evidence in a plastic bag.",
+      "audio": {
+        "start": 3946.189,
+        "end": 3957.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0187",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "guilty",
+      "pos": "",
+      "definition": "means being responsible for a crime.",
+      "example": "The judge said the man was guilty of stealing.",
+      "audio": {
+        "start": 3957.189,
+        "end": 3967.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0188",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "illegal",
+      "pos": "",
+      "definition": "means something is against the law and you might be punished for doing it.",
+      "example": "It is illegal to steal someone's phone.",
+      "audio": {
+        "start": 3967.189,
+        "end": 3978.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0189",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "jail",
+      "pos": "",
+      "definition": "A jail is a place where criminals are kept.",
+      "example": "The jail is dark and scary.",
+      "audio": {
+        "start": 3978.189,
+        "end": 3986.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0190",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "justice",
+      "pos": "",
+      "definition": "is the process of making things fair after a crime.",
+      "example": "They felt that justice had been done.",
+      "audio": {
+        "start": 3986.189,
+        "end": 3997.189
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0191",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "law",
+      "pos": "",
+      "definition": "A law is a rule which everyone must follow.",
+      "example": "Jane broke the law by driving too fast.",
+      "audio": {
+        "start": 4030.931,
+        "end": 4040.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0192",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "legal",
+      "pos": "",
+      "definition": "means you are allowed to do it by law.",
+      "example": "My dad is a lawyer so people always ask for legal advice.",
+      "audio": {
+        "start": 4040.931,
+        "end": 4051.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0193",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "police",
+      "pos": "",
+      "definition": "The police are a group of people whose job is to stop others from breaking rules and laws.",
+      "example": "The police wear uniforms and often carry guns.",
+      "audio": {
+        "start": 4051.931,
+        "end": 4064.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0194",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "prison",
+      "pos": "",
+      "definition": "is a building where criminals are locked away.",
+      "example": "The prison has high walls and bars on the windows.",
+      "audio": {
+        "start": 4064.931,
+        "end": 4074.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0195",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "prisoner",
+      "pos": "",
+      "definition": "is a person who is locked away in a prison or jail.",
+      "example": "The prisoner was locked away for 10 years.",
+      "audio": {
+        "start": 4074.931,
+        "end": 4085.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0196",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "punish",
+      "pos": "",
+      "definition": "To punish someone is to make them suffer in some way because they have done something wrong.",
+      "example": "To punish the man, the judge made him pay $500.",
+      "audio": {
+        "start": 4085.931,
+        "end": 4098.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0197",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "punishment",
+      "pos": "",
+      "definition": "is the act of punishing someone.",
+      "example": "His punishment for stealing was one year in prison.",
+      "audio": {
+        "start": 4098.931,
+        "end": 4108.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0198",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "rule",
+      "pos": "",
+      "definition": "A rule is a fixed way of behaving that people are told to follow.",
+      "example": "The rule says that people cannot cross this line.",
+      "audio": {
+        "start": 4108.931,
+        "end": 4119.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0199",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "thief",
+      "pos": "",
+      "definition": "A thief is a person who takes things without asking or paying.",
+      "example": "The thief stole a necklace from the shop.",
+      "audio": {
+        "start": 4119.931,
+        "end": 4129.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0200",
+      "unit": 10,
+      "theme": "Crime and Punishment",
+      "word": "trick",
+      "pos": "",
+      "definition": "A trick is a lie used to mislead or fool a person.",
+      "example": "The woman fell for the criminal's trick and gave him her money.",
+      "audio": {
+        "start": 4129.931,
+        "end": 4140.931
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0201",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "accuse",
+      "pos": "",
+      "definition": "To accuse someone is to say that the person did something bad.",
+      "example": "The group accuses Mark of stealing the cake.",
+      "audio": {
+        "start": 4275.16,
+        "end": 4286.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0202",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "armed",
+      "pos": "",
+      "definition": "means carrying a weapon.",
+      "example": "The robbers are armed with guns.",
+      "audio": {
+        "start": 4286.16,
+        "end": 4294.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0203",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "arrest",
+      "pos": "",
+      "definition": "To arrest someone is to capture them for a crime they might have committed.",
+      "example": "The police arrest a man for the crime.",
+      "audio": {
+        "start": 4294.16,
+        "end": 4305.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0204",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "bullet",
+      "pos": "",
+      "definition": "is a small piece of metal that is fired from a gun.",
+      "example": "The gun was loaded with five bullets.",
+      "audio": {
+        "start": 4305.16,
+        "end": 4315.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0205",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "commit",
+      "pos": "",
+      "definition": "To commit is to do something bad.",
+      "example": "Some people commit crimes using computers.",
+      "audio": {
+        "start": 4315.16,
+        "end": 4325.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0206",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "cruel",
+      "pos": "",
+      "definition": "means being mean or nasty to others.",
+      "example": "The group of kids were extremely cruel to Lisa.",
+      "audio": {
+        "start": 4325.16,
+        "end": 4335.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0207",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "deliberate",
+      "pos": "",
+      "definition": "means intended or planned. It is not an accident.",
+      "example": "The police said the damage to Bob's car was deliberate.",
+      "audio": {
+        "start": 4335.16,
+        "end": 4347.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0208",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "fear",
+      "pos": "",
+      "definition": "is the emotion we feel when we are scared.",
+      "example": "Dan felt a strong sense of fear when he saw the man had a gun.",
+      "audio": {
+        "start": 4347.16,
+        "end": 4358.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0209",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "frighten",
+      "pos": "",
+      "definition": "is to make someone feel scared.",
+      "example": "The messages were starting to frighten Sarah.",
+      "audio": {
+        "start": 4358.16,
+        "end": 4368.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0210",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "hold",
+      "pos": "",
+      "definition": "To hold is to stop someone or something from moving.",
+      "example": "The police hold the woman to stop her from running away.",
+      "audio": {
+        "start": 4368.16,
+        "end": 4379.16
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0211",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "innocent",
+      "pos": "",
+      "definition": "Innocent means having done nothing wrong.",
+      "example": "Mike says he is completely innocent.",
+      "audio": {
+        "start": 4414.849,
+        "end": 4423.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0212",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "penalty",
+      "pos": "",
+      "definition": "A penalty is the punishment you get for a certain crime.",
+      "example": "The penalty for parking in an illegal place is a $200 fine.",
+      "audio": {
+        "start": 4423.849,
+        "end": 4435.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0213",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "potential",
+      "pos": "",
+      "definition": "Potential describes something that could happen.",
+      "example": "Because of heavy snow, the police were worried about a potential accident.",
+      "audio": {
+        "start": 4435.849,
+        "end": 4447.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0214",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "pretend",
+      "pos": "",
+      "definition": "is to act like you are something or someone you are not.",
+      "example": "Katie likes to pretend she is a police officer.",
+      "audio": {
+        "start": 4447.849,
+        "end": 4458.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0215",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "risk",
+      "pos": "",
+      "definition": "A risk is the possibility that something dangerous may happen.",
+      "example": "The police were well aware of the risks involved.",
+      "audio": {
+        "start": 4458.849,
+        "end": 4469.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0216",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "shock",
+      "pos": "",
+      "definition": "is a strong emotion people feel when surprised by something bad.",
+      "example": "The car accident caused a terrible shock for the driver.",
+      "audio": {
+        "start": 4469.849,
+        "end": 4481.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0217",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "suspect",
+      "pos": "",
+      "definition": "is to think someone might have done something bad.",
+      "example": "She began to suspect him of lying.",
+      "audio": {
+        "start": 4481.849,
+        "end": 4491.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0218",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "suspicion",
+      "pos": "",
+      "definition": "is the feeling you have when you don't trust someone or something.",
+      "example": "Her suspicion was that the letter was a trick.",
+      "audio": {
+        "start": 4491.849,
+        "end": 4502.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0219",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "trial",
+      "pos": "",
+      "definition": "A trial is the process that decides whether someone is guilty or innocent.",
+      "example": "At the end of the trial, John was found to be innocent.",
+      "audio": {
+        "start": 4502.849,
+        "end": 4514.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0220",
+      "unit": 11,
+      "theme": "Crime and Punishment",
+      "word": "witness",
+      "pos": "",
+      "definition": "is a person who sees a crime take place.",
+      "example": "A witness told the police that the robber was a tall man with black hair.",
+      "audio": {
+        "start": 4514.849,
+        "end": 4526.849
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0221",
+      "unit": 12,
+      "theme": "Math",
+      "word": "arithmetic",
+      "pos": "",
+      "definition": "Arithmetic is the part of math that deals with numbers.",
+      "example": "My teacher is good at teaching arithmetic.",
+      "audio": {
+        "start": 4628.027,
+        "end": 4645.467
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0222",
+      "unit": 12,
+      "theme": "Math",
+      "word": "billion",
+      "pos": "",
+      "definition": "One billion is a very large number made up of a thousand million.",
+      "example": "The population of the world passed 7.5 billion in 2019.",
+      "audio": {
+        "start": 4645.467,
+        "end": 4652.267
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0223",
+      "unit": 12,
+      "theme": "Math",
+      "word": "calculate",
+      "pos": "",
+      "definition": "is to work out the amount or number of something using math.",
+      "example": "Emma is trying to calculate how much money she has.",
+      "audio": {
+        "start": 4652.267,
+        "end": 4664.267
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0224",
+      "unit": 12,
+      "theme": "Math",
+      "word": "compass",
+      "pos": "",
+      "definition": "is a tool used in math which allows you to draw a perfect circle.",
+      "example": "The student drew a circle with her compass.",
+      "audio": {
+        "start": 4664.267,
+        "end": 4675.427
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0225",
+      "unit": 12,
+      "theme": "Math",
+      "word": "divide",
+      "pos": "",
+      "definition": "To divide a number or thing means to split it into several smaller parts.",
+      "example": "Sue will divide the pie into eight pieces.",
+      "audio": {
+        "start": 4675.427,
+        "end": 4687.427
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0226",
+      "unit": 12,
+      "theme": "Math",
+      "word": "division",
+      "pos": "",
+      "definition": "is the act of dividing numbers.",
+      "example": "The math teacher is trying to explain how division works.",
+      "audio": {
+        "start": 4687.427,
+        "end": 4697.827
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0227",
+      "unit": 12,
+      "theme": "Math",
+      "word": "dozen",
+      "pos": "",
+      "definition": "A dozen is another way of saying twelve.",
+      "example": "The carton has a dozen eggs in it.",
+      "audio": {
+        "start": 4697.827,
+        "end": 4706.427
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0228",
+      "unit": 12,
+      "theme": "Math",
+      "word": "equation",
+      "pos": "",
+      "definition": "is a statement that the value of two mathematical expressions are equal.",
+      "example": "The man is trying to solve a difficult equation.",
+      "audio": {
+        "start": 4706.427,
+        "end": 4718.267
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0229",
+      "unit": 12,
+      "theme": "Math",
+      "word": "even",
+      "pos": "",
+      "definition": "An even number is one that can be divided into perfectly equal parts.",
+      "example": "Two, four, six, eight and ten are all even numbers.",
+      "audio": {
+        "start": 4718.267,
+        "end": 4730.747
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0230",
+      "unit": 12,
+      "theme": "Math",
+      "word": "formula",
+      "pos": "",
+      "definition": "is a mathematical relationship or rule expressed in symbols.",
+      "example": "William wrote the formula on the blackboard.",
+      "audio": {
+        "start": 4730.747,
+        "end": 4741.107
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0231",
+      "unit": 12,
+      "theme": "Math",
+      "word": "fraction",
+      "pos": "",
+      "definition": "is a part of a whole number or thing.",
+      "example": "One half is an example of a fraction.",
+      "audio": {
+        "start": 4777.613,
+        "end": 4787.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0232",
+      "unit": 12,
+      "theme": "Math",
+      "word": "graph",
+      "pos": "",
+      "definition": "A graph is a picture that shows us numbers or quantities.",
+      "example": "These graphs tell us everything about the company's sales.",
+      "audio": {
+        "start": 4787.613,
+        "end": 4798.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0233",
+      "unit": 12,
+      "theme": "Math",
+      "word": "less",
+      "pos": "",
+      "definition": "If there is less of something, it is smaller in size or value than another.",
+      "example": "She has less water than he does.",
+      "audio": {
+        "start": 4798.613,
+        "end": 4809.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0234",
+      "unit": 12,
+      "theme": "Math",
+      "word": "minus",
+      "pos": "",
+      "definition": "is the part of a sum that tells us to take something away.",
+      "example": "Seven minus one equals six.",
+      "audio": {
+        "start": 4809.613,
+        "end": 4819.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0235",
+      "unit": 12,
+      "theme": "Math",
+      "word": "multiply",
+      "pos": "",
+      "definition": "is to increase a number by adding that number to itself a certain number of times.",
+      "example": "If you multiply two by two, you get four.",
+      "audio": {
+        "start": 4819.613,
+        "end": 4833.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0236",
+      "unit": 12,
+      "theme": "Math",
+      "word": "ordinal",
+      "pos": "",
+      "definition": "is a type of number which tells you where something comes in a list.",
+      "example": "First, second, third are all ordinal numbers.",
+      "audio": {
+        "start": 4833.613,
+        "end": 4845.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0237",
+      "unit": 12,
+      "theme": "Math",
+      "word": "percent",
+      "pos": "",
+      "definition": "is a number or value compared to a total value of 100.",
+      "example": "Nuclear power provides 14% of the world's energy.",
+      "audio": {
+        "start": 4845.613,
+        "end": 4858.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0238",
+      "unit": 12,
+      "theme": "Math",
+      "word": "plus",
+      "pos": "",
+      "definition": "is the part of a sum which says a number will be added.",
+      "example": "One plus one equals two.",
+      "audio": {
+        "start": 4858.613,
+        "end": 4868.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0239",
+      "unit": 12,
+      "theme": "Math",
+      "word": "quarter",
+      "pos": "",
+      "definition": "is one of four equal parts of a whole number or thing.",
+      "example": "Somebody ate one quarter of the burger.",
+      "audio": {
+        "start": 4868.613,
+        "end": 4878.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0240",
+      "unit": 12,
+      "theme": "Math",
+      "word": "subtract",
+      "pos": "",
+      "definition": "is to take one number away from another.",
+      "example": "If you subtract three from seven, you have four.",
+      "audio": {
+        "start": 4878.613,
+        "end": 4888.613
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0241",
+      "unit": 13,
+      "theme": "Education",
+      "word": "certificate",
+      "pos": "",
+      "definition": "is a piece of paper that proves you know or can do a certain thing.",
+      "example": "The doctor's wall has many certificates on it.",
+      "audio": {
+        "start": 5043.466,
+        "end": 5055.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0242",
+      "unit": 13,
+      "theme": "Education",
+      "word": "creativity",
+      "pos": "",
+      "definition": "is the skill which allows people to make or invent things.",
+      "example": "The student's creativity was clear to see in her paintings.",
+      "audio": {
+        "start": 5055.466,
+        "end": 5067.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0243",
+      "unit": 13,
+      "theme": "Education",
+      "word": "degree",
+      "pos": "",
+      "definition": "is an award given to a student when they finish at university.",
+      "example": "Sarah studied for her degree for three years.",
+      "audio": {
+        "start": 5067.466,
+        "end": 5078.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0244",
+      "unit": 13,
+      "theme": "Education",
+      "word": "demand",
+      "pos": "",
+      "definition": "To demand is to ask strongly for something.",
+      "example": "I demand that you give me back my pencil.",
+      "audio": {
+        "start": 5078.466,
+        "end": 5087.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0245",
+      "unit": 13,
+      "theme": "Education",
+      "word": "direction",
+      "pos": "",
+      "definition": "are instructions that tell you what to do or how to do something.",
+      "example": "The teacher gave general directions so the students were confused.",
+      "audio": {
+        "start": 5087.466,
+        "end": 5100.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0246",
+      "unit": 13,
+      "theme": "Education",
+      "word": "education",
+      "pos": "",
+      "definition": "is the process by which people learn.",
+      "example": "A child's formal education is very important.",
+      "audio": {
+        "start": 5100.466,
+        "end": 5110.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0247",
+      "unit": 13,
+      "theme": "Education",
+      "word": "elementary",
+      "pos": "",
+      "definition": "Elementary describes the first or simplest stage of something.",
+      "example": "A child's education begins in elementary school.",
+      "audio": {
+        "start": 5110.466,
+        "end": 5121.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0248",
+      "unit": 13,
+      "theme": "Education",
+      "word": "examination",
+      "pos": "",
+      "definition": "is an important test to check what students know.",
+      "example": "She was very worried about the examination.",
+      "audio": {
+        "start": 5121.466,
+        "end": 5132.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0249",
+      "unit": 13,
+      "theme": "Education",
+      "word": "focus",
+      "pos": "",
+      "definition": "To focus is to think about one thing clearly.",
+      "example": "Nina needs peace and quiet to focus on her project.",
+      "audio": {
+        "start": 5132.466,
+        "end": 5142.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0250",
+      "unit": 13,
+      "theme": "Education",
+      "word": "instruction",
+      "pos": "",
+      "definition": "is the process of telling people how to do something.",
+      "example": "The teacher's instruction helped Nick build the robot.",
+      "audio": {
+        "start": 5142.466,
+        "end": 5153.466
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0251",
+      "unit": 13,
+      "theme": "Education",
+      "word": "intelligence",
+      "pos": "",
+      "definition": "is how clever a person is.",
+      "example": "The young man was well known for his very high intelligence.",
+      "audio": {
+        "start": 5190.365,
+        "end": 5201.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0252",
+      "unit": 13,
+      "theme": "Education",
+      "word": "knowledge",
+      "pos": "",
+      "definition": "is what a person knows or has learned.",
+      "example": "Her knowledge of history was very impressive.",
+      "audio": {
+        "start": 5201.365,
+        "end": 5211.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0253",
+      "unit": 13,
+      "theme": "Education",
+      "word": "major",
+      "pos": "",
+      "definition": "A major is the main subject that a student studies at university.",
+      "example": "My major is computer programming.",
+      "audio": {
+        "start": 5211.365,
+        "end": 5220.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0254",
+      "unit": 13,
+      "theme": "Education",
+      "word": "mark",
+      "pos": "",
+      "definition": "A mark is the score you get for a piece of work.",
+      "example": "Mike got a great mark on the test he took.",
+      "audio": {
+        "start": 5220.365,
+        "end": 5230.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0255",
+      "unit": 13,
+      "theme": "Education",
+      "word": "master",
+      "pos": "",
+      "definition": "To master something is to become very good at it.",
+      "example": "Karen is trying to master the piano.",
+      "audio": {
+        "start": 5230.365,
+        "end": 5239.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0256",
+      "unit": 13,
+      "theme": "Education",
+      "word": "mentor",
+      "pos": "",
+      "definition": "is someone who leads another closely through learning.",
+      "example": "Dr. Jones is Alice's mentor.",
+      "audio": {
+        "start": 5239.365,
+        "end": 5249.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0257",
+      "unit": 13,
+      "theme": "Education",
+      "word": "section",
+      "pos": "",
+      "definition": "is one part of a larger thing.",
+      "example": "This section of the book is about politics.",
+      "audio": {
+        "start": 5249.365,
+        "end": 5258.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0258",
+      "unit": 13,
+      "theme": "Education",
+      "word": "solve",
+      "pos": "",
+      "definition": "To solve something is to complete or answer it.",
+      "example": "Sarah is very clever and can solve problems quickly.",
+      "audio": {
+        "start": 5258.365,
+        "end": 5269.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0259",
+      "unit": 13,
+      "theme": "Education",
+      "word": "standard",
+      "pos": "",
+      "definition": "is the level at which you do something.",
+      "example": "She speaks French to a very high standard.",
+      "audio": {
+        "start": 5269.365,
+        "end": 5278.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0260",
+      "unit": 13,
+      "theme": "Education",
+      "word": "tuition",
+      "pos": "",
+      "definition": "is money students pay to be taught, especially at a college or university.",
+      "example": "This year the students tuition has increased by $1,000.",
+      "audio": {
+        "start": 5278.365,
+        "end": 5292.365
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0261",
+      "unit": 14,
+      "theme": "Education",
+      "word": "academic",
+      "pos": "",
+      "definition": "Academic describes something or someone related to learning.",
+      "example": "Luke is studying in a famous academic building.",
+      "audio": {
+        "start": 5437.443,
+        "end": 5448.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0262",
+      "unit": 14,
+      "theme": "Education",
+      "word": "curriculum",
+      "pos": "",
+      "definition": "is a set of subjects that will be taught.",
+      "example": "These books are part of the school's curriculum this year.",
+      "audio": {
+        "start": 5448.443,
+        "end": 5458.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0263",
+      "unit": 14,
+      "theme": "Education",
+      "word": "diploma",
+      "pos": "",
+      "definition": "is a certificate that a student receives when they complete a course of study.",
+      "example": "Professor Willis gave him his diploma.",
+      "audio": {
+        "start": 5458.443,
+        "end": 5469.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0264",
+      "unit": 14,
+      "theme": "Education",
+      "word": "draft",
+      "pos": "",
+      "definition": "A draft is an early version of a piece of writing.",
+      "example": "The professor started to work on the first draft of his new book.",
+      "audio": {
+        "start": 5469.443,
+        "end": 5480.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0265",
+      "unit": 14,
+      "theme": "Education",
+      "word": "educate",
+      "pos": "",
+      "definition": "is to teach people and improve their knowledge.",
+      "example": "Mr. Smith is trying to educate his class about politics.",
+      "audio": {
+        "start": 5480.443,
+        "end": 5491.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0266",
+      "unit": 14,
+      "theme": "Education",
+      "word": "educational",
+      "pos": "",
+      "definition": "means providing education or relating to education.",
+      "example": "This educational toy teaches children to read and write.",
+      "audio": {
+        "start": 5491.443,
+        "end": 5504.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0267",
+      "unit": 14,
+      "theme": "Education",
+      "word": "fail",
+      "pos": "",
+      "definition": "To fail is to not succeed at a given task or test.",
+      "example": "John said he knew he was going to fail the examination.",
+      "audio": {
+        "start": 5504.443,
+        "end": 5515.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0268",
+      "unit": 14,
+      "theme": "Education",
+      "word": "graduation",
+      "pos": "",
+      "definition": "is the process of finishing school, college or university, often involving a ceremony.",
+      "example": "Joe's mom and dad came to his graduation.",
+      "audio": {
+        "start": 5515.443,
+        "end": 5529.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0269",
+      "unit": 14,
+      "theme": "Education",
+      "word": "institution",
+      "pos": "",
+      "definition": "is a large and important organization.",
+      "example": "This academic institution is 300 years old.",
+      "audio": {
+        "start": 5529.443,
+        "end": 5540.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0270",
+      "unit": 14,
+      "theme": "Education",
+      "word": "lecturer",
+      "pos": "",
+      "definition": "is a teacher at a college or university.",
+      "example": "Professor Kahn is the most popular lecturer at the university.",
+      "audio": {
+        "start": 5540.443,
+        "end": 5551.443
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0271",
+      "unit": 14,
+      "theme": "Education",
+      "word": "literacy",
+      "pos": "",
+      "definition": "is the ability to read and write.",
+      "example": "The examination tested the children's literacy.",
+      "audio": {
+        "start": 5588.808,
+        "end": 5598.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0272",
+      "unit": 14,
+      "theme": "Education",
+      "word": "midterm",
+      "pos": "",
+      "definition": "is a test taken halfway through a semester.",
+      "example": "Susie is studying incredibly hard for the midterm.",
+      "audio": {
+        "start": 5598.808,
+        "end": 5608.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0273",
+      "unit": 14,
+      "theme": "Education",
+      "word": "minor",
+      "pos": "",
+      "definition": "Minor describes something that is small or less important than other things.",
+      "example": "Studying poetry is only a minor part of Jane's English degree.",
+      "audio": {
+        "start": 5608.808,
+        "end": 5621.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0274",
+      "unit": 14,
+      "theme": "Education",
+      "word": "philosophy",
+      "pos": "",
+      "definition": "is the study of knowledge, reality, and existence.",
+      "example": "Plato and Socrates are two important figures in philosophy.",
+      "audio": {
+        "start": 5621.808,
+        "end": 5633.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0275",
+      "unit": 14,
+      "theme": "Education",
+      "word": "progressive",
+      "pos": "",
+      "definition": "Progressive describes something new and ahead of others.",
+      "example": "He went to a progressive private school where the pupils could choose which classes to attend.",
+      "audio": {
+        "start": 5633.808,
+        "end": 5645.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0276",
+      "unit": 14,
+      "theme": "Education",
+      "word": "reference",
+      "pos": "",
+      "definition": "is a piece of text which mentions another writer, book, or idea.",
+      "example": "In the book, Amy found a reference to Plato.",
+      "audio": {
+        "start": 5645.808,
+        "end": 5657.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0277",
+      "unit": 14,
+      "theme": "Education",
+      "word": "term",
+      "pos": "",
+      "definition": "A term is a word or expression used within a particular subject or area.",
+      "example": "The term used for a first-year student in high school or college is freshman.",
+      "audio": {
+        "start": 5657.808,
+        "end": 5670.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0278",
+      "unit": 14,
+      "theme": "Education",
+      "word": "tutor",
+      "pos": "",
+      "definition": "A tutor is a teacher who works with small groups or individuals.",
+      "example": "Betty's tutor is helping her understand philosophy.",
+      "audio": {
+        "start": 5670.808,
+        "end": 5681.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0279",
+      "unit": 14,
+      "theme": "Education",
+      "word": "tutorial",
+      "pos": "",
+      "definition": "is a period of teaching and discussion with a tutor.",
+      "example": "Nick is having a tutorial with Professor Schmidt.",
+      "audio": {
+        "start": 5681.808,
+        "end": 5692.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0280",
+      "unit": 14,
+      "theme": "Education",
+      "word": "union",
+      "pos": "",
+      "definition": "A union is a group of people who share a common goal.",
+      "example": "The student's union meant to organize a charity event.",
+      "audio": {
+        "start": 5692.808,
+        "end": 5702.808
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0281",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "annoy",
+      "pos": "",
+      "definition": "To annoy someone is to make them slightly angry.",
+      "example": "The website was starting to annoy her.",
+      "audio": {
+        "start": 5865.285,
+        "end": 5874.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0282",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "belief",
+      "pos": "",
+      "definition": "is the feeling that something is true or real.",
+      "example": "Jane has a strong belief in God.",
+      "audio": {
+        "start": 5874.285,
+        "end": 5883.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0283",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "belong",
+      "pos": "",
+      "definition": "To belong to something is to be a part of it.",
+      "example": "The boys belong to a soccer team.",
+      "audio": {
+        "start": 5883.285,
+        "end": 5891.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0284",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "charm",
+      "pos": "",
+      "definition": "is the ability to make others like you.",
+      "example": "Molly thinks Tony has a great deal of charm.",
+      "audio": {
+        "start": 5891.285,
+        "end": 5901.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0285",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "cheat",
+      "pos": "",
+      "definition": "To cheat means to behave in a dishonest way in order to get what you want.",
+      "example": "Kate found out that Nick had begun to cheat on her.",
+      "audio": {
+        "start": 5901.285,
+        "end": 5912.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0286",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "depressed",
+      "pos": "",
+      "definition": "means being extremely sad.",
+      "example": "Paul is feeling depressed.",
+      "audio": {
+        "start": 5912.285,
+        "end": 5920.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0287",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "disappoint",
+      "pos": "",
+      "definition": "someone is to upset them by not doing what they expected.",
+      "example": "The soccer team disappoints their fans by losing 5-0.",
+      "audio": {
+        "start": 5920.285,
+        "end": 5932.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0288",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "embarrassed",
+      "pos": "",
+      "definition": "means feeling like a fool in front of others.",
+      "example": "Dan was so embarrassed when he fell off his chair.",
+      "audio": {
+        "start": 5932.285,
+        "end": 5942.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0289",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "intelligent",
+      "pos": "",
+      "definition": "Intelligent describes someone who is clever.",
+      "example": "This young chess player is extremely intelligent.",
+      "audio": {
+        "start": 5942.285,
+        "end": 5952.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0290",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "jealous",
+      "pos": "",
+      "definition": "People feel jealous when they wish they had what someone else has.",
+      "example": "Emma is so jealous of her younger brother now.",
+      "audio": {
+        "start": 5952.285,
+        "end": 5963.285
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0291",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "lively",
+      "pos": "",
+      "definition": "means full of energy and enthusiasm.",
+      "example": "The fitness class is very lively today.",
+      "audio": {
+        "start": 6000.231,
+        "end": 6010.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0292",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "lonely",
+      "pos": "",
+      "definition": "Lonely describes a person who is feeling sad because they are alone.",
+      "example": "Sarah loves to see the sunset but felt lonely.",
+      "audio": {
+        "start": 6010.231,
+        "end": 6021.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0293",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "miserable",
+      "pos": "",
+      "definition": "means feeling very sad or grumpy.",
+      "example": "Zoe is feeling miserable because her cat died.",
+      "audio": {
+        "start": 6021.231,
+        "end": 6031.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0294",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "negative",
+      "pos": "",
+      "definition": "Negative describes a bad feeling, reaction or response.",
+      "example": "Bob's response to the survey was negative.",
+      "audio": {
+        "start": 6031.231,
+        "end": 6042.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0295",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "nervous",
+      "pos": "",
+      "definition": "means feeling worried about something in the future.",
+      "example": "Roger was incredibly nervous about giving the speech.",
+      "audio": {
+        "start": 6042.231,
+        "end": 6052.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0296",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "positive",
+      "pos": "",
+      "definition": "Positive describes a good feeling, reaction or response.",
+      "example": "Karen is feeling really positive today.",
+      "audio": {
+        "start": 6052.231,
+        "end": 6062.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0297",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "pride",
+      "pos": "",
+      "definition": "is the emotion we feel when we are proud.",
+      "example": "Jesse's parents are feeling a huge amount of pride.",
+      "audio": {
+        "start": 6062.231,
+        "end": 6072.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0298",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "respect",
+      "pos": "",
+      "definition": "is an attitude of admiration or esteem.",
+      "example": "Amy feels so much respect for her grandmother.",
+      "audio": {
+        "start": 6072.231,
+        "end": 6082.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0299",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "satisfy",
+      "pos": "",
+      "definition": "is to please yourself or someone else.",
+      "example": "Emma finds work is the best way to satisfy herself.",
+      "audio": {
+        "start": 6082.231,
+        "end": 6093.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0300",
+      "unit": 15,
+      "theme": "Emotions",
+      "word": "severe",
+      "pos": "",
+      "definition": "means very bad or extreme.",
+      "example": "The storm has caused severe damage to the trees.",
+      "audio": {
+        "start": 6093.231,
+        "end": 6103.231
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0301",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "anger",
+      "pos": "",
+      "definition": "is the emotion we feel when we think something is unfair or wrong.",
+      "example": "Tim showed his anger by hitting his laptop.",
+      "audio": {
+        "start": 6231.333,
+        "end": 6242.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0302",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "anxiety",
+      "pos": "",
+      "definition": "is the emotion we feel when we are extremely worried or stressed.",
+      "example": "Kate's anxiety about her job was stopping her from sleeping.",
+      "audio": {
+        "start": 6242.333,
+        "end": 6254.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0303",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "anxious",
+      "pos": "",
+      "definition": "means suffering from anxiety.",
+      "example": "Crowded places make Laura feel very anxious.",
+      "audio": {
+        "start": 6254.333,
+        "end": 6264.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0304",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "appeal",
+      "pos": "",
+      "definition": "To appeal is to seem attractive or tempting.",
+      "example": "The doughnut appeals to her more than the apple does.",
+      "audio": {
+        "start": 6264.333,
+        "end": 6274.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0305",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "appreciate",
+      "pos": "",
+      "definition": "is to be grateful for something or understand the reason for it.",
+      "example": "John really appreciates Helen's gift.",
+      "audio": {
+        "start": 6274.333,
+        "end": 6284.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0306",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "aware",
+      "pos": "",
+      "definition": "means knowing something has happened or may happen.",
+      "example": "Jenny was aware of a tall dark figure watching her.",
+      "audio": {
+        "start": 6284.333,
+        "end": 6295.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0307",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "awkward",
+      "pos": "",
+      "definition": "Awkward describes an uncomfortable situation, movement or feeling.",
+      "example": "Jim and Paula felt very awkward on their first date.",
+      "audio": {
+        "start": 6295.333,
+        "end": 6306.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0308",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "comfort",
+      "pos": "",
+      "definition": "is the feeling of being relaxed and satisfied.",
+      "example": "Lying back, Ted felt total comfort.",
+      "audio": {
+        "start": 6306.333,
+        "end": 6316.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0309",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "command",
+      "pos": "",
+      "definition": "is to strongly tell someone to do something.",
+      "example": "The teacher commands his students to stop chatting.",
+      "audio": {
+        "start": 6316.333,
+        "end": 6326.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0310",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "concern",
+      "pos": "",
+      "definition": "is the feeling of worrying about another person or thing.",
+      "example": "Ella showed a great deal of concern for her friend.",
+      "audio": {
+        "start": 6326.333,
+        "end": 6337.333
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0311",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "confidence",
+      "pos": "",
+      "definition": "is the emotion we feel when we believe we can succeed.",
+      "example": "The sales team's confidence is obvious.",
+      "audio": {
+        "start": 6373.185,
+        "end": 6384.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0312",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "esteem",
+      "pos": "",
+      "definition": "is what we feel about a person we admire.",
+      "example": "The workers hold their boss in very high esteem.",
+      "audio": {
+        "start": 6384.185,
+        "end": 6394.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0313",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "extreme",
+      "pos": "",
+      "definition": "Extreme describes things that are far from normal.",
+      "example": "Pete likes swimming in extreme conditions.",
+      "audio": {
+        "start": 6394.185,
+        "end": 6403.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0314",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "fright",
+      "pos": "",
+      "definition": "is what we feel when we are suddenly scared.",
+      "example": "The horror movie gave Julie a real fright.",
+      "audio": {
+        "start": 6403.185,
+        "end": 6412.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0315",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "grief",
+      "pos": "",
+      "definition": "is a sad feeling or process we go through, usually when someone we love dies.",
+      "example": "Harriet helped her mom through her grief.",
+      "audio": {
+        "start": 6412.185,
+        "end": 6424.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0316",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "hopeless",
+      "pos": "",
+      "definition": "Hopeless describes a person or action that has no chance of succeeding.",
+      "example": "Dan tried to write a book, but it was hopeless.",
+      "audio": {
+        "start": 6424.185,
+        "end": 6436.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0317",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "sensible",
+      "pos": "",
+      "definition": "Sensible describes a person or action that is practical or makes a lot of sense.",
+      "example": "Harry is sensible and always wears a helmet when he rides his bike.",
+      "audio": {
+        "start": 6436.185,
+        "end": 6449.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0318",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "tense",
+      "pos": "",
+      "definition": "Tense describes a feeling of nervousness while waiting for something to happen.",
+      "example": "The fans are very tense because the score is one to one.",
+      "audio": {
+        "start": 6449.185,
+        "end": 6461.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0319",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "thoughtful",
+      "pos": "",
+      "definition": "means thinking of others' needs and wants.",
+      "example": "Because he is thoughtful, Gordon stops to help a lady.",
+      "audio": {
+        "start": 6461.185,
+        "end": 6471.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0320",
+      "unit": 16,
+      "theme": "Emotions",
+      "word": "wisdom",
+      "pos": "",
+      "definition": "is a large amount of knowledge gained over a long period.",
+      "example": "He shared his wisdom with a traveler.",
+      "audio": {
+        "start": 6471.185,
+        "end": 6481.185
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    }
+  ]
 }

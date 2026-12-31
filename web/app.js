@@ -1,14 +1,25 @@
+import { previous, remember } from "./resume.js";
+import { bindShiftStop } from "./audio-stop.js";
+import { study } from "./study-log.js";
+import {
+  applyPageQuery,
+  booksMap,
+  fillBookSelect,
+  fillSeriesSelect,
+  hrefWithSelection,
+  readSelection,
+  rememberSelection,
+} from "./catalog.js";
+
 const $ = (sel) => document.querySelector(sel);
-const BOOK_KEY = "core2000_selected_book";
-const BOOKS = {
-  1: { title: "2000 Core English Words 1", short: "Book 1" },
-  2: { title: "2000 Core English Words 2", short: "Book 2" },
-  3: { title: "2000 Core English Words 3", short: "Book 3" },
-  4: { title: "2000 Core English Words 4", short: "Book 4" },
-};
 
 const state = {
+  series: "2000",
   bookId: 1,
+  storeId: "1",
+  apiQuery: "book=1",
+  pageQuery: "book=1",
+  brand: "2000 Core",
   assetsBase: "../books/book1/assets/",
   cues: [],
   words: [],
@@ -28,10 +39,41 @@ const state = {
   clipStopAt: null,
   switching: false,
   uiBound: false,
+  unitCount: 16,
+  tracksPerUnit: 5,
+  introTracks: null,
 };
 
-function nbKey(bookId = state.bookId) {
-  return `core2000_notebook_passages_v1_book${bookId}`;
+function currentSel() {
+  return {
+    series: state.series,
+    bookId: state.bookId,
+    storeId: state.storeId,
+    apiQuery: state.apiQuery,
+    pageQuery: state.pageQuery,
+    assetsBase: state.assetsBase,
+    brand: state.brand,
+    meta: booksMap(state.series)[state.bookId],
+    is4000: state.series === "4000",
+  };
+}
+
+function applySelection(sel) {
+  state.series = sel.series;
+  state.bookId = sel.bookId;
+  state.storeId = sel.storeId;
+  state.apiQuery = sel.apiQuery;
+  state.pageQuery = sel.pageQuery;
+  state.assetsBase = sel.assetsBase;
+  state.brand = sel.brand;
+  document.body.dataset.series = sel.series;
+  document.body.classList.toggle("series-4000", sel.series === "4000");
+  const railLabel = document.querySelector(".unit-rail-label");
+  if (railLabel) railLabel.textContent = sel.series === "4000" ? "Unit · 词读" : "Unit · 上下";
+}
+
+function nbKey(storeId = state.storeId) {
+  return `core2000_notebook_words_v1_book${storeId}`;
 }
 
 function isBookMode() {
@@ -39,11 +81,7 @@ function isBookMode() {
 }
 
 function readBookId() {
-  const q = new URLSearchParams(location.search).get("book");
-  if (q && BOOKS[q]) return Number(q);
-  const saved = localStorage.getItem(BOOK_KEY);
-  if (saved && BOOKS[saved]) return Number(saved);
-  return 1;
+  return readSelection().bookId;
 }
 
 const audio = $("#audio");
@@ -62,19 +100,24 @@ const wordCard = $("#wordCard");
 const nbCount = $("#nbCount");
 
 function notebookFromPayload(data) {
-  const rows = Array.isArray(data) ? data : data?.sentences || data?.passages || data?.words || [];
+  const rows = Array.isArray(data) ? data : data?.words || [];
   return rows
     .map((p) => {
       const audio = p.audio || {};
       const start = p.start ?? audio.start;
       const end = p.end ?? audio.end;
-      if (start == null || end == null) return null;
+      const word = (p.word || "").trim();
+      if (!word || start == null || end == null) return null;
       return {
-        id: p.id || `p_${Number(start).toFixed(3)}_${Number(end).toFixed(3)}`,
+        id: p.id || `w_${word}_${Number(start).toFixed(3)}`,
+        word,
+        description: p.description || "",
+        example: p.example || "",
+        zh: p.zh || "",
+        zhAudio: p.zhAudio || "",
         unit: p.unit || 0,
-        title: p.title || p.word || "片段",
-        text: p.text || (p.lines || []).join("\n"),
-        lines: p.lines || (p.text ? String(p.text).split("\n") : []),
+        part: p.part || 0,
+        theme: p.theme || "",
         start: Number(start),
         end: Number(end),
         track: p.track || null,
@@ -86,14 +129,19 @@ function notebookFromPayload(data) {
 function notebookPayload() {
   return {
     book: state.bookId,
-    type: "passages",
+    series: state.series,
+    type: "words",
     count: state.notebook.length,
-    sentences: state.notebook.map((p) => ({
+    words: state.notebook.map((p) => ({
       id: p.id,
-      title: p.title,
-      text: p.text,
-      lines: p.lines,
+      word: p.word,
+      description: p.description,
+      example: p.example,
+      zh: p.zh || "",
+      zhAudio: p.zhAudio || "",
       unit: p.unit,
+      part: p.part,
+      theme: p.theme,
       track: p.track,
       audio: { start: p.start, end: p.end },
     })),
@@ -111,7 +159,7 @@ function loadNotebookLocal() {
 async function loadNotebook() {
   const local = loadNotebookLocal();
   try {
-    const r = await fetch(`/api/notebook?book=${state.bookId}`, { cache: "no-store" });
+    const r = await fetch(`/api/notebook?${state.apiQuery}`, { cache: "no-store" });
     if (r.ok) {
       const remote = notebookFromPayload(await r.json());
       if (remote.length) return remote;
@@ -130,7 +178,7 @@ async function loadNotebook() {
 
 async function persistNotebook() {
   try {
-    await fetch(`/api/notebook?book=${state.bookId}`, {
+    await fetch(`/api/notebook?${state.apiQuery}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(notebookPayload()),
@@ -142,8 +190,7 @@ async function persistNotebook() {
 
 function saveNotebook() {
   localStorage.setItem(nbKey(), JSON.stringify(state.notebook));
-  nbCount.textContent = String(state.notebook.length);
-  renderNotebook();
+  if (nbCount) nbCount.textContent = String(state.notebook.length);
   persistNotebook();
 }
 
@@ -442,26 +489,27 @@ function updateChrome() {
  * Book3/4: Track00+Track01 intro, units at Track02+ (index 2).
  */
 function unitTrackBase() {
+  if (state.introTracks != null) return state.introTracks;
   const name = String(state.tracks[0]?.track || "").toLowerCase();
   return name.includes("track00") ? 2 : 1;
 }
 
 function unitTrackIndex(unit) {
-  return unitTrackBase() + (unit - 1) * 5;
+  return unitTrackBase() + (unit - 1) * state.tracksPerUnit;
 }
 
-/** Track intro before units; Track+5 = unit1, ... */
+/** Track intro before units; 2000 uses 5 tracks/unit, 4000 uses 2. */
 function unitAtTime(absSec) {
   const base = unitTrackBase();
   if (!state.tracks.length || absSec < (state.tracks[base]?.start ?? 0)) return 0;
-  for (let u = 1; u <= 16; u++) {
+  for (let u = 1; u <= state.unitCount; u++) {
     const i = unitTrackIndex(u);
     const first = state.tracks[i];
-    const last = state.tracks[i + 4];
+    const last = state.tracks[i + state.tracksPerUnit - 1];
     if (!first || !last) break;
     if (absSec >= first.start && absSec < last.end - 0.001) return u;
   }
-  return 16;
+  return state.unitCount;
 }
 
 function unitStartTime(unit) {
@@ -473,7 +521,10 @@ function unitStartTime(unit) {
 function unitPartStartTime(unit, part) {
   if (unit <= 0) return 0;
   const i = unitTrackIndex(unit);
-  if (part >= 2) return state.tracks[i + 2]?.start ?? unitStartTime(unit);
+  if (part >= 2) {
+    const offset = state.tracksPerUnit === 2 ? 1 : 2;
+    return state.tracks[i + offset]?.start ?? unitStartTime(unit);
+  }
   return unitStartTime(unit);
 }
 
@@ -589,12 +640,13 @@ function collectUnitThemes() {
 function buildUnits() {
   const themes = collectUnitThemes();
   const units = [];
-  for (let u = 1; u <= 16; u++) {
+  for (let u = 1; u <= state.unitCount; u++) {
     const startTrack = state.tracks[unitTrackIndex(u)];
     if (!startTrack && !themes.has(u)) continue;
+    const rawTheme = String(themes.get(u) || "");
     units.push({
       unit: u,
-      theme: String(themes.get(u) || "").toLowerCase(),
+      theme: state.series === "4000" ? rawTheme : rawTheme.toLowerCase(),
       start: startTrack?.start ?? 0,
     });
   }
@@ -607,7 +659,7 @@ function firstCueIndexForUnit(unit, part = 1) {
   const nextStart =
     part < 2
       ? unitPartStartTime(unit, 2)
-      : unit < 16 && state.tracks[unitTrackIndex(unit + 1)]
+      : unit < state.unitCount && state.tracks[unitTrackIndex(unit + 1)]
         ? unitStartTime(unit + 1)
         : state.totalDuration || Number.POSITIVE_INFINITY;
   let best = -1;
@@ -664,14 +716,14 @@ function renderUnitRail() {
       btn.className = "unit-rail-item";
       btn.dataset.unit = String(u.unit);
       btn.dataset.part = String(part);
-      const partLabel = part === 1 ? "上" : "下";
+      const partLabel = state.series === "4000" ? (part === 1 ? "词" : "读") : part === 1 ? "上" : "下";
       btn.title = `Unit ${u.unit} ${partLabel}${u.theme ? ` · ${u.theme}` : ""}`;
-      btn.innerHTML = `<span class="num">${u.unit}${part === 1 ? "上" : "下"}</span><span class="theme">${u.theme || `Unit ${u.unit}`} · ${partLabel}</span>`;
+      btn.innerHTML = `<span class="num">${u.unit}${partLabel}</span><span class="theme">${u.theme || `Unit ${u.unit}`} · ${partLabel}</span>`;
       btn.addEventListener("click", () => jumpToUnit(u.unit, part));
       btn.addEventListener(
         "pointerenter",
         () => {
-          const t = state.tracks[unitTrackIndex(u.unit) + (part === 2 ? 2 : 0)];
+          const t = state.tracks[unitTrackIndex(u.unit) + (part === 2 ? (state.tracksPerUnit === 2 ? 1 : 2) : 0)];
           if (!t || isBookMode()) return;
           const a = new Audio();
           a.preload = "auto";
@@ -792,13 +844,17 @@ function renderTokens(text, mount, cue = null) {
   mount.textContent = "";
   const unitHint = cue ? unitAtTime(cue.start + 0.01) : unitAtTime(absoluteTime());
   const unitWords = state.wordsByUnit.get(unitHint);
-  for (const tok of tokenize(text)) {
+  const tokens = tokenize(text);
+  for (let i = 0; i < tokens.length; i++) {
+    const tok = tokens[i];
     if (/^[A-Za-z][A-Za-z'-]*$/.test(tok)) {
       const span = document.createElement("span");
       span.className = "tok";
       span.textContent = tok;
       const key = normalizeToken(tok);
-      if (unitWords?.has(key)) span.classList.add("vocab");
+      const next = tokens[i + 2];
+      const pair = next && /^[A-Za-z]/.test(next) ? `${key} ${normalizeToken(next)}` : "";
+      if (unitWords?.has(key) || (pair && unitWords?.has(pair))) span.classList.add("vocab");
       mount.appendChild(span);
     } else {
       mount.appendChild(document.createTextNode(tok));
@@ -816,10 +872,17 @@ function showPassage(passage, { syncList = true } = {}) {
   $("#cardPos").textContent = "整段原声";
   $("#cardDef").textContent = passage.lines[0] || passage.text;
   $("#cardEx").textContent = passage.lines.slice(1).join("\n");
-  const inNb = state.notebook.some((x) => x.id === passage.id);
-  $("#cardHint").textContent = inNb
-    ? "已在生词本中"
-    : "将把这段话（含时间戳）加入生词本，导出后按整段裁切";
+  $("#cardHint").textContent = "生词请到单词表加入生词本，这里只听读。";
+  study.setContext({
+    page: "listen",
+    series: state.series,
+    bookId: state.bookId,
+    unit: passage.unit,
+    word: passage.title,
+    id: passage.id,
+    index: (passage.cueIndex ?? 0) + 1,
+    total: state.cues.length,
+  });
 
   if (syncList) {
     document.querySelectorAll(".cue-row.picked").forEach((n) => n.classList.remove("picked"));
@@ -882,15 +945,44 @@ function currentCueIndex(t) {
   return -1;
 }
 
+function trackPlayingCue(idx) {
+  if (audio.paused || audio.ended) return;
+  const cue = state.cues[idx];
+  if (!cue) return;
+  const { unit } = unitPartAtTime((cue.start ?? 0) + 0.01);
+  const bucket = state.wordsByUnit.get(unit);
+  if (!bucket) return;
+  const tokens = tokenize(cue.text);
+  const seen = new Set();
+  for (let i = 0; i < tokens.length; i++) {
+    const raw = tokens[i];
+    if (!/^[A-Za-z][A-Za-z'-]*$/.test(raw)) continue;
+    const key = normalizeToken(raw);
+    const next = tokens[i + 2];
+    const pair = next && /^[A-Za-z]/.test(next) ? `${key} ${normalizeToken(next)}` : "";
+    const hit = bucket.get(key) || (pair && bucket.get(pair));
+    if (!hit || seen.has(hit.id)) continue;
+    seen.add(hit.id);
+    study.seeWord(hit, {
+      page: "listen",
+      series: state.series,
+      bookId: state.bookId,
+      unit: hit.unit,
+    });
+  }
+}
+
 function syncCue(force = false) {
   const idx = currentCueIndex(absoluteTime());
   const cueChanged = idx !== state.activeCue;
   if (!cueChanged && !force) {
+    trackPlayingCue(idx);
     syncUnitRail();
     syncPassageFromPlayback();
     return;
   }
   state.activeCue = idx;
+  trackPlayingCue(idx);
   const prev = state.cues[idx - 1];
   const cur = state.cues[idx];
   const next = state.cues[idx + 1];
@@ -915,7 +1007,8 @@ function syncCue(force = false) {
 function cuePartKey(cue) {
   const { unit, part } = unitPartAtTime((cue?.start ?? 0) + 0.01);
   if (unit <= 0) return "intro";
-  const readStart = state.tracks[unitTrackIndex(unit) + 4]?.start;
+  const readOffset = state.tracksPerUnit === 2 ? 1 : 4;
+  const readStart = state.tracks[unitTrackIndex(unit) + readOffset]?.start;
   if (readStart != null && cue.start + 0.01 >= readStart) return `u${unit}-read`;
   return `u${unit}-p${part}`;
 }
@@ -925,8 +1018,11 @@ function cuePartLabel(key) {
   const m = key.match(/^u(\d+)-(p[12]|read)$/);
   if (!m) return key;
   const unit = m[1];
-  if (m[2] === "read") return `Unit ${unit} · 阅读`;
-  return `Unit ${unit} · ${m[2] === "p1" ? "上" : "下"}`;
+  const theme = state.units.find((u) => String(u.unit) === String(unit))?.theme || "";
+  const named = theme ? `Unit ${unit} · ${theme}` : `Unit ${unit}`;
+  if (m[2] === "read") return `${named} · 阅读`;
+  if (state.series === "4000") return `${named} · 词表`;
+  return `${named} · ${m[2] === "p1" ? "上" : "下"}`;
 }
 
 function renderCueList() {
@@ -964,20 +1060,20 @@ function renderNotebook() {
   const list = $("#nbList");
   list.innerHTML = "";
   if (!state.notebook.length) {
-    list.innerHTML = `<li class="nb-item"><p>还没有内容。点击字幕中的一句，把整段加入生词本。</p></li>`;
+    list.innerHTML = `<li class="nb-item"><p>还没有单词。打开单词表，把需要的词加入生词本。</p></li>`;
     return;
   }
   for (const p of state.notebook) {
     const li = document.createElement("li");
     li.className = "nb-item";
-    const preview = (p.lines || [p.text]).join(" / ");
     li.innerHTML = `
       <div class="row">
-        <strong>${p.title || "片段"}</strong>
+        <strong>${p.word || "单词"}</strong>
         <button type="button" data-id="${p.id}">移除</button>
       </div>
-      <p>${fmt(p.start)}–${fmt(p.end)}</p>
-      <p>${preview}</p>
+      ${p.zh ? `<p class="vocab-zh">${p.zh}</p>` : ""}
+      <p>Unit ${p.unit || "-"} · ${fmt(p.start)}–${fmt(p.end)}</p>
+      <p>${p.description || ""}</p>
     `;
     li.querySelector("button").addEventListener("click", () => {
       state.notebook = state.notebook.filter((x) => x.id !== p.id);
@@ -1064,15 +1160,6 @@ function bindUiOnce() {
     audio.playbackRate = Number(rate.value);
   });
 
-  $("#addWord").addEventListener("click", () => {
-    if (!state.selected) return;
-    if (!state.notebook.some((x) => x.id === state.selected.id)) {
-      state.notebook.push({ ...state.selected });
-      saveNotebook();
-    }
-    $("#cardHint").textContent = "已加入生词本（整段）";
-  });
-
   $("#replayWord").addEventListener("click", () => {
     replaySelectedPassage();
   });
@@ -1081,33 +1168,43 @@ function bindUiOnce() {
     if (state.activeCue >= 0) selectPassage(state.activeCue, { play: true });
   });
 
-  $("#openNotebook").addEventListener("click", () => openNotebook(true));
-  $("#closeNotebook").addEventListener("click", () => openNotebook(false));
-  $("#drawerBackdrop").addEventListener("click", () => openNotebook(false));
-  $("#clearNb").addEventListener("click", () => {
-    if (confirm("清空生词本？")) {
-      state.notebook = [];
-      saveNotebook();
-    }
-  });
-  $("#exportNb").addEventListener("click", exportNotebook);
-
-  $("#bookSelect").addEventListener("change", async (e) => {
-    const id = Number(e.target.value);
-    if (!BOOKS[id] || id === state.bookId) return;
+  bindShiftStop(() => {
     audio.pause();
     clearClipStop();
-    const url = new URL(location.href);
-    url.searchParams.set("book", String(id));
-    history.replaceState(null, "", url);
-    localStorage.setItem(BOOK_KEY, String(id));
-    await loadBook(id);
+  });
+  const seriesSelect = $("#seriesSelect");
+  if (seriesSelect) {
+    seriesSelect.addEventListener("change", async (e) => {
+      const series = e.target.value === "4000" ? "4000" : "2000";
+      if (series === state.series) return;
+      audio.pause();
+      clearClipStop();
+      const next = readSelection();
+      next.series = series;
+      const books = booksMap(series);
+      const savedKey = series === "4000" ? "eew4000_selected_book" : "core2000_selected_book";
+      const saved = localStorage.getItem(savedKey);
+      const bookId = saved && books[saved] ? Number(saved) : 1;
+      applyPageQuery(series, bookId);
+      await loadBook(readSelection());
+    });
+  }
+  $("#bookSelect").addEventListener("change", async (e) => {
+    const id = Number(e.target.value);
+    const books = booksMap(state.series);
+    if (!books[id] || id === state.bookId) return;
+    audio.pause();
+    clearClipStop();
+    applyPageQuery(state.series, id);
+    await loadBook(readSelection());
   });
 }
 
-async function loadBook(bookId) {
-  state.bookId = bookId;
-  state.assetsBase = `../books/book${bookId}/assets/`;
+async function loadBook(sel = readSelection()) {
+  applySelection(sel);
+  study.setContext({ page: "listen", series: sel.series, bookId: sel.bookId });
+  rememberSelection(sel);
+  applyPageQuery(sel.series, sel.bookId);
   state.activeCue = -1;
   state.selected = null;
   state.trackIndex = 0;
@@ -1116,11 +1213,22 @@ async function loadBook(bookId) {
   audio.removeAttribute("src");
   audio.load();
 
-  const meta = BOOKS[bookId];
+  const meta = sel.meta;
+  const brandMark = document.querySelector(".brand-mark");
+  if (brandMark) brandMark.textContent = sel.brand;
   $("#brandSub").textContent = `English Words · ${meta.short}`;
-  $("#bookSelect").value = String(bookId);
-  document.title = `2000 Core — ${meta.short}`;
-  localStorage.setItem(BOOK_KEY, String(bookId));
+  fillSeriesSelect($("#seriesSelect"), sel.series);
+  fillBookSelect($("#bookSelect"), sel.series, sel.bookId);
+  $("#wordsLink").href = hrefWithSelection("./words.html", sel);
+  const cardsLink = $("#cardsLink");
+  if (cardsLink) cardsLink.href = hrefWithSelection("./cards.html", sel);
+  const reviewLink = $("#reviewLink");
+  if (reviewLink) reviewLink.href = hrefWithSelection("./review.html", sel);
+  const notebookLink = $("#notebookLink");
+  if (notebookLink) notebookLink.href = hrefWithSelection("./notebook.html", sel);
+  const openWords = $("#openWords");
+  if (openWords) openWords.href = hrefWithSelection("./words.html", sel);
+  document.title = `${sel.brand} — ${meta.short}`;
 
   const base = state.assetsBase;
   const [srtText, wordsData, tracks, config, transcript] = await Promise.all([
@@ -1139,6 +1247,15 @@ async function loadBook(bookId) {
     tracks[tracks.length - 1]?.end ||
     0;
   state.mediaDuration = Number(config.mediaDuration) > 1 ? Number(config.mediaDuration) : 0;
+  if (sel.series === "4000" || Number(config.unitCount) === 30) {
+    state.unitCount = Number(config.unitCount) || 30;
+    state.tracksPerUnit = Number(config.tracksPerUnit) || 2;
+    state.introTracks = Number(config.introTracks) || 0;
+  } else {
+    state.unitCount = 16;
+    state.tracksPerUnit = 5;
+    state.introTracks = null;
+  }
 
   // Prefer per-track playlist when tracks are available (accurate click-seek).
   // Mac pack ships only book.seekable.mp3 → bookAudio mode.
@@ -1173,9 +1290,13 @@ async function loadBook(bookId) {
   state.words = wordsData.words || [];
   state.wordsByUnit = new Map();
   for (const w of state.words) {
-    const key = w.word.toLowerCase();
     if (!state.wordsByUnit.has(w.unit)) state.wordsByUnit.set(w.unit, new Map());
-    state.wordsByUnit.get(w.unit).set(key, w);
+    const bucket = state.wordsByUnit.get(w.unit);
+    const keys = [w.word, ...(w.aliases || [])];
+    for (const raw of keys) {
+      const key = String(raw || "").toLowerCase().trim();
+      if (key) bucket.set(key, w);
+    }
   }
 
   if (Array.isArray(transcript) && transcript.length) {
@@ -1215,14 +1336,22 @@ async function loadBook(bookId) {
   renderUnitRail();
   renderCueList();
   saveNotebook();
-  await loadTrack(0, 0, { play: false });
+  const savedTime = previous?.book === state.storeId ? Number(previous.seconds) : 0;
+  if (savedTime > 0 && savedTime < state.totalDuration) {
+    await seekAbsolute(savedTime, { play: false });
+  } else {
+    await loadTrack(0, 0, { play: false });
+  }
+  const saveTime = () => remember({ book: state.storeId, seconds: absoluteTime() });
+  audio.ontimeupdate = saveTime;
+  saveTime();
   updateChrome();
   syncCue(true);
 }
 
 async function boot() {
   bindUiOnce();
-  await loadBook(readBookId());
+  await loadBook(readSelection());
 }
 
 boot().catch((err) => {

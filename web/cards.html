@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="icon" href="./paw-hd.ico">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2000 Core — 翻卡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="cards-page cards-desk" data-page="cards">
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <p class="brand-mark">2000 Core</p>
+      <p class="brand-sub" id="brandSub">翻卡</p>
+    </div>
+    <div class="topbar-actions">
+      <a class="nav-link" id="listenLink" href="./index.html">听读</a>
+      <a class="nav-link" id="wordsLink" href="./words.html">单词表</a>
+      <a class="nav-link current" id="cardsLink" href="./cards.html" aria-current="page">翻卡</a>
+      <a class="nav-link" id="reviewLink" href="./review.html">复习</a>
+      <a class="nav-link" id="rootsLink" href="./roots.html">词根</a>
+      <a class="nav-link" id="statsLink" href="./stats.html">记录</a>
+      <label class="book-pick">
+        系列
+        <select id="seriesSelect" aria-label="选择系列">
+          <option value="2000">2000 Core</option>
+          <option value="4000">4000 Essential</option>
+        </select>
+      </label>
+      <label class="book-pick">
+        册
+        <select id="bookSelect" aria-label="选择册">
+          <option value="1">Book 1</option>
+          <option value="2">Book 2</option>
+          <option value="3">Book 3</option>
+          <option value="4">Book 4</option>
+        </select>
+      </label>
+      <a class="notebook-launch" id="notebookLink" href="./notebook.html">
+        生词本 <span id="nbCount">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="cards-stage">
+    <audio id="audio" preload="auto"></audio>
+    <audio id="zhAudio" preload="auto"></audio>
+
+    <div class="cards-toolbar">
+      <div>
+        <h1 id="pageTitle">翻卡复习</h1>
+        <p id="pageLead">正面看图和单词，翻面看意思。同一张图的单词排在一起。空格滚到配图顶部，左右键换词。Shift 停止播放。</p>
+      </div>
+      <div class="cards-filters">
+        <label>
+          范围
+          <select id="modeSelect" aria-label="复习范围">
+            <option value="notebook" selected>只背生词本</option>
+            <option value="all">全部单元词</option>
+            <option value="hints">带提示或星标</option>
+          </select>
+        </label>
+        <label>
+          看卡
+          <select id="faceSelect" aria-label="看卡方式">
+            <option value="flip" selected>翻面看意思</option>
+            <option value="open">正面显示翻译</option>
+          </select>
+        </label>
+        <label>
+          星标
+          <select id="starSelect" aria-label="星标筛选">
+            <option value="all" selected>全部</option>
+            <option value="one">只看一星</option>
+            <option value="two">只看二星</option>
+          </select>
+        </label>
+        <label>
+          单元
+          <select id="unitSelect" aria-label="选择单元">
+            <option value="0">全部单元</option>
+          </select>
+        </label>
+        <label>
+          排序
+          <select id="sortSelect" aria-label="卡片排序">
+            <option value="scene" selected>原序</option>
+            <option value="random">随机</option>
+          </select>
+        </label>
+        <label>
+          配图（4000 第 1–4 册）
+          <select id="imageVersionSelect" aria-label="4000 Essential 第 1–4 册配图版本">
+            <option value="new" selected>新图</option>
+            <option value="old">旧图</option>
+          </select>
+        </label>
+        <button type="button" class="btn ghost" id="shuffleBtn" hidden>重新打乱</button>
+        <label class="cards-check">
+          <input type="checkbox" id="autoPlay" checked />
+          自动播放发音
+        </label>
+      </div>
+    </div>
+
+    <p class="cards-status" id="cardsStatus">正在加载卡片…</p>
+
+    <div class="card-layout">
+      <section class="card-media" aria-label="配图与记忆提示">
+        <div class="card-media-scene" id="cardMedia"></div>
+        <div class="cards-controls">
+          <button type="button" class="btn ghost" id="prevBtn">上一个 ←</button>
+          <button type="button" class="btn primary" id="flipBtn">翻卡</button>
+          <button type="button" class="btn ghost" id="nextBtn">下一个 →</button>
+          <button type="button" class="btn ghost" id="playEnBtn">听原声</button>
+          <button type="button" class="btn ghost" id="playZhBtn">听中文</button>
+        </div>
+      </section>
+
+      <div class="card-main">
+        <div class="card-container" id="cardContainer">
+          <div class="card-flipper" id="cardFlipper" role="button" tabindex="0" aria-label="翻卡">
+            <div class="card-face card-front" id="cardFront"></div>
+            <div class="card-face card-back" id="cardBack"></div>
+          </div>
+        </div>
+        <p class="cards-progress" id="cardsProgress"></p>
+      </div>
+
+      <aside class="sentence-panel" id="sentencePanel" aria-label="更多例句">
+        <div class="sentence-panel-head">
+          <p class="sentence-panel-title">更多例句</p>
+        </div>
+        <div class="sentence-panel-body">
+          <p class="sentence-empty">当前没有卡片。</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="hint-tip" id="hintTip" aria-label="记忆提示">
+      <button type="button" class="hint-tip-toggle" id="hintTipToggle" aria-label="展开记忆提示" aria-expanded="false" aria-controls="hintTipPanel" title="记忆提示">提示</button>
+      <aside class="hint-tip-panel" id="hintTipPanel" role="region" aria-labelledby="hintTipTitle" inert>
+        <div class="hint-tip-head">
+          <div>
+            <p class="hint-tip-title" id="hintTipTitle">记忆提示</p>
+            <p class="hint-tip-word" id="hintTipWord"></p>
+          </div>
+          <button type="button" class="hint-tip-close" id="hintTipClose" aria-label="收起记忆提示">×</button>
+        </div>
+        <div class="hint-tip-body" id="hintTipBody"></div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="./cards.js" type="module"></script>
+  <script src="./word-search.js" type="module"></script>
+  <script src="./suffix-tip.js" defer></script>
+</body>
+</html>

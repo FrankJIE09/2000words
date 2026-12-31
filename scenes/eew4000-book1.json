@@ -1,0 +1,7487 @@
+{
+  "series": "4000",
+  "book": 1,
+  "title": "4000 Essential English Words 1",
+  "width": 1280,
+  "height": 720,
+  "count": 69,
+  "scenes": [
+    {
+      "id": "u01_lake",
+      "title": "湖边周末",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book1/u01_lake.jpg",
+      "words": [
+        "boat",
+        "duck",
+        "catch",
+        "camera",
+        "weather",
+        "enjoy",
+        "visit"
+      ],
+      "boxes": {
+        "weather": [
+          0,
+          0,
+          560,
+          250
+        ],
+        "boat": [
+          300,
+          300,
+          500,
+          400
+        ],
+        "duck": [
+          268,
+          348,
+          392,
+          430
+        ],
+        "catch": [
+          20,
+          430,
+          250,
+          700
+        ],
+        "camera": [
+          250,
+          430,
+          540,
+          710
+        ],
+        "enjoy": [
+          500,
+          250,
+          820,
+          700
+        ],
+        "visit": [
+          900,
+          240,
+          1240,
+          680
+        ]
+      },
+      "notes": {
+        "catch": "男孩伸手接住篮球的动作 → 接住、捕捉。",
+        "weather": "太阳和云朵是天气的直观体现 → 天气。",
+        "enjoy": "孩子们在海滩上玩球，玩得很开心 → 享受。",
+        "visit": "女人拿着地图看路，去某个地方游览 → 拜访、参观。"
+      }
+    },
+    {
+      "id": "u01_travel",
+      "title": "出门与早餐",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book1/u01_travel.jpg",
+      "words": [
+        "arrive",
+        "travel",
+        "capital",
+        "invite",
+        "breakfast",
+        "typical"
+      ],
+      "boxes": {
+        "arrive": [
+          20,
+          360,
+          340,
+          690
+        ],
+        "capital": [
+          430,
+          70,
+          830,
+          380
+        ],
+        "travel": [
+          500,
+          290,
+          900,
+          620
+        ],
+        "invite": [
+          980,
+          290,
+          1240,
+          630
+        ],
+        "breakfast": [
+          170,
+          500,
+          530,
+          710
+        ],
+        "typical": [
+          610,
+          500,
+          970,
+          710
+        ]
+      },
+      "notes": {
+        "arrive": "黄框里是一只行李箱，刚到某地时的行李 → 到达。",
+        "travel": "两人握手、身后是海边和异地建筑，像旅途中相遇 → 旅行。",
+        "capital": "图里带圆顶大教堂的城市，是国家的中心城市 → 首都。",
+        "invite": "门口的女人挥手招呼 → 邀请（请人过来）。"
+      }
+    },
+    {
+      "id": "u01_party",
+      "title": "家里聚会",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book1/u01_party.jpg",
+      "words": [
+        "agree",
+        "alcohol",
+        "wine",
+        "august",
+        "month",
+        "week",
+        "love"
+      ],
+      "boxes": {
+        "agree": [
+          30,
+          280,
+          430,
+          700
+        ],
+        "alcohol": [
+          130,
+          70,
+          290,
+          250
+        ],
+        "month": [
+          340,
+          30,
+          790,
+          210
+        ],
+        "august": [
+          340,
+          30,
+          790,
+          210
+        ],
+        "week": [
+          340,
+          220,
+          790,
+          370
+        ],
+        "wine": [
+          500,
+          300,
+          760,
+          560
+        ],
+        "love": [
+          780,
+          230,
+          1220,
+          700
+        ]
+      },
+      "notes": {
+        "agree": "两人握手，表示意见达成一致 → 同意。",
+        "alcohol": "酒瓶里的酒液就是 alcohol（酒精/酒）。",
+        "august": "黄框里是带月份标记的记事本/日历页 → 八月 August。",
+        "month": "黄框里的表格分成多个小格，像日历上的一整月 → 月。",
+        "week": "记事本上连续的格子代表一周七天 → 星期。",
+        "love": "情侣紧紧相拥 → 爱。"
+      }
+    },
+    {
+      "id": "u02_lab",
+      "title": "实验室与创造",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book1/u02_lab.jpg",
+      "words": [
+        "laboratory",
+        "chemical",
+        "experiment",
+        "carefully",
+        "create"
+      ],
+      "boxes": {
+        "laboratory": [
+          0,
+          0,
+          620,
+          360
+        ],
+        "chemical": [
+          0,
+          380,
+          520,
+          710
+        ],
+        "experiment": [
+          300,
+          310,
+          620,
+          710
+        ],
+        "carefully": [
+          560,
+          130,
+          770,
+          530
+        ],
+        "create": [
+          820,
+          310,
+          1240,
+          710
+        ]
+      },
+      "notes": {
+        "carefully": "女孩在实验室里小心翼翼地做实验 → 小心地。"
+      }
+    },
+    {
+      "id": "u02_story",
+      "title": "冒险与惊吓",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book1/u02_story.jpg",
+      "words": [
+        "adventure",
+        "evil",
+        "scare",
+        "kill",
+        "terrible",
+        "worse",
+        "project"
+      ],
+      "boxes": {
+        "adventure": [
+          0,
+          250,
+          560,
+          710
+        ],
+        "evil": [
+          430,
+          70,
+          830,
+          430
+        ],
+        "scare": [
+          500,
+          90,
+          760,
+          360
+        ],
+        "kill": [
+          680,
+          400,
+          980,
+          620
+        ],
+        "terrible": [
+          560,
+          430,
+          1270,
+          710
+        ],
+        "worse": [
+          1040,
+          70,
+          1260,
+          330
+        ],
+        "project": [
+          820,
+          170,
+          1120,
+          430
+        ]
+      },
+      "notes": {
+        "adventure": "图里星球、植物等未知奇景，带着探险色彩 → 冒险。",
+        "scare": "孩子吓得捂住耳朵 → 吓唬、使害怕。",
+        "kill": "黄框里那盆枯萎的植物，用来表示养死/杀死 → 杀死、毁掉。",
+        "worse": "实验台上的植物状态更糟 → 更糟的。"
+      }
+    },
+    {
+      "id": "u02_feel",
+      "title": "声音与情绪",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book1/u02_feel.jpg",
+      "words": [
+        "laugh",
+        "loud",
+        "shout",
+        "noise",
+        "nervous",
+        "secret",
+        "smell"
+      ],
+      "boxes": {
+        "laugh": [
+          20,
+          330,
+          400,
+          680
+        ],
+        "loud": [
+          400,
+          40,
+          700,
+          680
+        ],
+        "shout": [
+          400,
+          40,
+          700,
+          680
+        ],
+        "noise": [
+          560,
+          250,
+          760,
+          560
+        ],
+        "nervous": [
+          740,
+          180,
+          960,
+          520
+        ],
+        "secret": [
+          960,
+          180,
+          1240,
+          500
+        ],
+        "smell": [
+          620,
+          430,
+          1100,
+          710
+        ]
+      },
+      "notes": {
+        "loud": "女孩张大嘴巴大声笑/喊 → 大声的。",
+        "shout": "人物张大嘴巴大声叫喊 → 喊叫。",
+        "noise": "实验装置冒着火花噼啪作响 → 噪音、声响。",
+        "nervous": "男孩紧张的表情和姿势 → 紧张的。",
+        "secret": "半开的抽屉里藏着东西 → 秘密。"
+      }
+    },
+    {
+      "id": "u02_approach",
+      "title": "走近学校",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book1/u02_approach.jpg",
+      "words": [
+        "approach"
+      ],
+      "boxes": {
+        "approach": [
+          430,
+          280,
+          820,
+          710
+        ]
+      },
+      "notes": {
+        "approach": "人物一步步靠近桌子 → 走近、靠近。"
+      }
+    },
+    {
+      "id": "u03_class",
+      "title": "课堂成绩",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book1/u03_class.jpg",
+      "words": [
+        "chart",
+        "grade",
+        "fail",
+        "describe",
+        "suddenly",
+        "several"
+      ],
+      "boxes": {
+        "chart": [
+          20,
+          40,
+          360,
+          340
+        ],
+        "grade": [
+          300,
+          480,
+          620,
+          680
+        ],
+        "fail": [
+          390,
+          250,
+          700,
+          680
+        ],
+        "describe": [
+          330,
+          70,
+          620,
+          280
+        ],
+        "suddenly": [
+          700,
+          80,
+          1240,
+          420
+        ],
+        "several": [
+          40,
+          400,
+          280,
+          620
+        ]
+      },
+      "notes": {
+        "suddenly": "灯泡突然亮起 → suddenly（突然）。",
+        "several": "几块积木堆在一起，数量多于两个但不多 → several（几个）。"
+      }
+    },
+    {
+      "id": "u03_space",
+      "title": "图书馆与太空",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book1/u03_space.jpg",
+      "words": [
+        "library",
+        "alien",
+        "planet",
+        "cloud",
+        "among",
+        "view"
+      ],
+      "boxes": {
+        "library": [
+          0,
+          0,
+          430,
+          710
+        ],
+        "view": [
+          140,
+          180,
+          430,
+          700
+        ],
+        "planet": [
+          680,
+          40,
+          1040,
+          280
+        ],
+        "cloud": [
+          700,
+          180,
+          1200,
+          360
+        ],
+        "alien": [
+          560,
+          250,
+          980,
+          710
+        ],
+        "among": [
+          980,
+          430,
+          1240,
+          680
+        ]
+      },
+      "notes": {
+        "library": "绿色外星人在桌前写字，所在场所是 library（图书馆）。",
+        "among": "多个孩子围坐在拼图桌周围 → 在……之间、之中。",
+        "view": "灯泡闪烁象征想法和看法 → view（观点、看法）。"
+      }
+    },
+    {
+      "id": "u03_think",
+      "title": "思考与解题",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book1/u03_think.jpg",
+      "words": [
+        "photograph",
+        "ever",
+        "instead",
+        "shape",
+        "solve",
+        "report",
+        "suppose",
+        "understand"
+      ],
+      "boxes": {
+        "photograph": [
+          40,
+          40,
+          360,
+          340
+        ],
+        "ever": [
+          40,
+          40,
+          360,
+          340
+        ],
+        "instead": [
+          20,
+          430,
+          340,
+          700
+        ],
+        "shape": [
+          430,
+          500,
+          760,
+          700
+        ],
+        "solve": [
+          400,
+          180,
+          700,
+          620
+        ],
+        "report": [
+          760,
+          140,
+          1080,
+          420
+        ],
+        "suppose": [
+          860,
+          80,
+          1180,
+          400
+        ],
+        "understand": [
+          860,
+          400,
+          1240,
+          710
+        ]
+      },
+      "notes": {
+        "photograph": "图里那幅山、湖、树林的画面就是一张照片 → photograph（照片）。",
+        "ever": "夜空中出现的月亮，借‘某一时刻’提示时间副词 ever（曾经、究竟）。",
+        "instead": "黄框里的灯泡代表另一个替代的选择 → instead（作为替代）。",
+        "shape": "图里积木的轮廓和外形 → shape（形状）。",
+        "report": "孩子伏案写东西，是在写报告 → report（报告）。",
+        "suppose": "女孩在思考、猜测 → suppose（猜想、认为）。",
+        "understand": "灯泡亮起象征想通了 → understand（理解）。"
+      }
+    },
+    {
+      "id": "u04_school",
+      "title": "学校与村庄",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book1/u04_school.jpg",
+      "words": [
+        "village",
+        "instruct",
+        "behave",
+        "appropriate",
+        "represent"
+      ],
+      "boxes": {
+        "village": [
+          430,
+          170,
+          900,
+          430
+        ],
+        "instruct": [
+          560,
+          210,
+          800,
+          560
+        ],
+        "behave": [
+          620,
+          320,
+          920,
+          600
+        ],
+        "appropriate": [
+          860,
+          240,
+          1100,
+          560
+        ],
+        "represent": [
+          1100,
+          230,
+          1270,
+          540
+        ]
+      },
+      "notes": {
+        "village": "两人身后的乡村房屋和景色 → village（村庄）。",
+        "instruct": "妈妈指着方向给孩子们讲解 → instruct（指导、吩咐）。",
+        "behave": "图里小狗在水坑边的表现、举动 → behave（表现、举止）。",
+        "appropriate": "图里孩子乖乖吃饭，举止合乎场合 → appropriate（适当的）。",
+        "represent": "妈妈指着某物讲解，用它代表那个意思 → represent（代表、象征）。"
+      }
+    },
+    {
+      "id": "u04_mood",
+      "title": "心情与等待",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book1/u04_mood.jpg",
+      "words": [
+        "calm",
+        "concern",
+        "content",
+        "patient",
+        "expect",
+        "positive"
+      ],
+      "boxes": {
+        "calm": [
+          0,
+          270,
+          290,
+          710
+        ],
+        "concern": [
+          240,
+          130,
+          620,
+          710
+        ],
+        "content": [
+          500,
+          300,
+          790,
+          690
+        ],
+        "patient": [
+          750,
+          270,
+          1050,
+          530
+        ],
+        "expect": [
+          740,
+          250,
+          1060,
+          540
+        ],
+        "positive": [
+          1000,
+          30,
+          1260,
+          430
+        ]
+      },
+      "notes": {
+        "calm": "人物安静坐着，表情平静 → calm（平静的）。",
+        "concern": "老人和女人的神情透着担忧 → concern（担忧）。",
+        "content": "孩子们有东西吃、坐在一起很满足 → content（满意的）。",
+        "patient": "小男孩安静坐着等待 → patient（有耐心的）。",
+        "expect": "孩子们坐在台阶上等待 → expect（期待、预料）。",
+        "positive": "人物主动与人交谈，态度积极 → positive（积极的）。"
+      }
+    },
+    {
+      "id": "u04_daily",
+      "title": "日常习惯",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book1/u04_daily.jpg",
+      "words": [
+        "stroll",
+        "habit",
+        "frequently",
+        "shake",
+        "spread",
+        "none"
+      ],
+      "boxes": {
+        "stroll": [
+          70,
+          180,
+          300,
+          430
+        ],
+        "habit": [
+          70,
+          420,
+          300,
+          710
+        ],
+        "frequently": [
+          200,
+          40,
+          1180,
+          400
+        ],
+        "shake": [
+          500,
+          210,
+          780,
+          430
+        ],
+        "spread": [
+          400,
+          560,
+          700,
+          710
+        ],
+        "none": [
+          270,
+          500,
+          500,
+          690
+        ]
+      },
+      "notes": {
+        "stroll": "女人在户外悠闲地慢慢走 → stroll（漫步、闲逛）。",
+        "habit": "孩子顺手把面包递给同伴，像是习惯动作 → habit（习惯）。",
+        "frequently": "铃铛反复摇响 → frequently（频繁地）。",
+        "shake": "小狗摇尾巴 → shake（摇动、晃动）。",
+        "spread": "手把果酱抹开涂匀 → spread（涂抹、展开）。",
+        "none": "碗里空空的，什么食物也没有 → none（一个也没有）。"
+      }
+    },
+    {
+      "id": "u04_rules",
+      "title": "规则与处罚",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book1/u04_rules.jpg",
+      "words": [
+        "avoid",
+        "punish",
+        "issue",
+        "none"
+      ],
+      "boxes": {
+        "avoid": [
+          0,
+          160,
+          400,
+          710
+        ],
+        "punish": [
+          420,
+          10,
+          760,
+          530
+        ],
+        "issue": [
+          760,
+          70,
+          1270,
+          470
+        ],
+        "none": [
+          790,
+          470,
+          1250,
+          710
+        ]
+      },
+      "notes": {
+        "avoid": "小男孩绕开水坑走 → avoid（避开）。",
+        "punish": "图里长辈严肃地管教孩子 → punish（惩罚）。",
+        "none": "碗里空空的，什么食物也没有 → none（一个也没有）。"
+      }
+    },
+    {
+      "id": "u05_body",
+      "title": "身体与运动",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book1/u05_body.jpg",
+      "words": [
+        "adult",
+        "age",
+        "life",
+        "active",
+        "bike",
+        "doctor",
+        "heart",
+        "weight"
+      ],
+      "boxes": {
+        "age": [
+          40,
+          90,
+          200,
+          530
+        ],
+        "adult": [
+          40,
+          90,
+          530,
+          540
+        ],
+        "life": [
+          0,
+          0,
+          900,
+          720
+        ],
+        "active": [
+          380,
+          170,
+          850,
+          500
+        ],
+        "bike": [
+          430,
+          180,
+          720,
+          700
+        ],
+        "doctor": [
+          820,
+          130,
+          1100,
+          700
+        ],
+        "heart": [
+          980,
+          280,
+          1160,
+          430
+        ],
+        "weight": [
+          680,
+          530,
+          890,
+          715
+        ]
+      },
+      "notes": {
+        "adult": "打高尔夫的男人是成年人 → adult（成年人）。",
+        "age": "老人的形象体现年龄 → age（年龄）。",
+        "life": "老人散步的日常画面 → life（生活、生命）。",
+        "active": "女孩跑动不停，很活跃 → active（活跃的、积极的）。",
+        "weight": "人物用秤称重量 → weight（重量、体重）。"
+      }
+    },
+    {
+      "id": "u05_play",
+      "title": "比赛与娱乐",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book1/u05_play.jpg",
+      "words": [
+        "fun",
+        "game",
+        "football",
+        "golf",
+        "choose",
+        "during",
+        "kilometer"
+      ],
+      "boxes": {
+        "fun": [
+          0,
+          20,
+          360,
+          360
+        ],
+        "game": [
+          280,
+          150,
+          620,
+          400
+        ],
+        "football": [
+          520,
+          80,
+          980,
+          400
+        ],
+        "golf": [
+          1000,
+          160,
+          1280,
+          500
+        ],
+        "kilometer": [
+          700,
+          80,
+          1280,
+          220
+        ],
+        "during": [
+          0,
+          360,
+          500,
+          720
+        ],
+        "choose": [
+          800,
+          380,
+          1260,
+          715
+        ]
+      },
+      "notes": {
+        "fun": "两个男孩踢球玩得很开心 → fun（乐趣）。",
+        "game": "两个男孩拉绳比赛 → game（比赛、游戏）。",
+        "choose": "两个孩子站在衣架前挑衣服 → choose（选择）。",
+        "during": "两个孩子拔河比赛进行的过程 → during（在……期间）。",
+        "kilometer": "男孩跑步的路程，用千米来计量 → kilometer（千米）。"
+      }
+    },
+    {
+      "id": "u05_habit",
+      "title": "作息与增减",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book1/u05_habit.jpg",
+      "words": [
+        "often",
+        "increase",
+        "balance",
+        "plenty",
+        "bad",
+        "weight"
+      ],
+      "boxes": {
+        "often": [
+          0,
+          380,
+          230,
+          700
+        ],
+        "increase": [
+          200,
+          380,
+          500,
+          710
+        ],
+        "balance": [
+          430,
+          20,
+          900,
+          410
+        ],
+        "plenty": [
+          470,
+          400,
+          900,
+          710
+        ],
+        "bad": [
+          900,
+          20,
+          1260,
+          500
+        ],
+        "weight": [
+          980,
+          430,
+          1270,
+          715
+        ]
+      },
+      "notes": {
+        "often": "图中人物经常跑步锻炼 → often（经常）。",
+        "balance": "女孩在平衡木上保持平衡 → balance（平衡）。",
+        "plenty": "两个男孩玩得尽兴，东西充足 → plenty（大量、充足）。",
+        "bad": "图里破旧的鞋子 → bad（坏的、差的）。",
+        "weight": "人物用秤称重量 → weight（重量、体重）。"
+      }
+    },
+    {
+      "id": "u06_talk",
+      "title": "交谈与心情",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book1/u06_talk.jpg",
+      "words": [
+        "bilingual",
+        "spoken",
+        "mirror",
+        "apart",
+        "surprised",
+        "tense",
+        "vague"
+      ],
+      "boxes": {
+        "bilingual": [
+          0,
+          160,
+          350,
+          715
+        ],
+        "spoken": [
+          20,
+          40,
+          280,
+          280
+        ],
+        "mirror": [
+          290,
+          90,
+          480,
+          380
+        ],
+        "apart": [
+          450,
+          170,
+          740,
+          560
+        ],
+        "surprised": [
+          700,
+          150,
+          920,
+          640
+        ],
+        "tense": [
+          900,
+          170,
+          1140,
+          690
+        ],
+        "vague": [
+          1110,
+          140,
+          1275,
+          620
+        ]
+      },
+      "notes": {
+        "bilingual": "两个孩子互相交流，像在用两种语言 → bilingual（双语的）。",
+        "spoken": "女孩正在开口说话 → spoken（口头的、说出的）。",
+        "apart": "两个人分开站着，中间留有空隙 → apart（分开地）。",
+        "surprised": "中间站着的女孩露出惊讶表情 → surprised（惊讶的）。",
+        "tense": "男孩等待结果时神情紧张 → tense（紧张的）。",
+        "vague": "地图细节模糊不清 → vague（含糊的、模糊的）。"
+      }
+    },
+    {
+      "id": "u06_move",
+      "title": "城市与比赛",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book1/u06_move.jpg",
+      "words": [
+        "fashionable",
+        "foreign",
+        "dash",
+        "participant",
+        "sport",
+        "nowadays"
+      ],
+      "boxes": {
+        "fashionable": [
+          0,
+          200,
+          380,
+          715
+        ],
+        "foreign": [
+          430,
+          200,
+          700,
+          715
+        ],
+        "dash": [
+          680,
+          300,
+          990,
+          715
+        ],
+        "participant": [
+          500,
+          220,
+          980,
+          500
+        ],
+        "sport": [
+          1080,
+          140,
+          1270,
+          360
+        ],
+        "nowadays": [
+          360,
+          0,
+          780,
+          280
+        ]
+      },
+      "notes": {
+        "fashionable": "那件夹克的设计和颜色很时髦 → fashionable（时尚的）。",
+        "foreign": "图里的世界地图指向异国他乡 → foreign（外国的）。",
+        "dash": "小女孩飞快地往前冲 → dash（猛冲）。",
+        "sport": "图里的球是运动用品 → sport（运动）。",
+        "nowadays": "图里的两个手提包是如今流行的款式 → nowadays（现在、如今）。"
+      }
+    },
+    {
+      "id": "u06_nature",
+      "title": "自然与习俗",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book1/u06_nature.jpg",
+      "words": [
+        "natural",
+        "gulf",
+        "ritual",
+        "disgust",
+        "completely",
+        "spoken"
+      ],
+      "boxes": {
+        "natural": [
+          0,
+          0,
+          700,
+          360
+        ],
+        "gulf": [
+          250,
+          220,
+          900,
+          680
+        ],
+        "ritual": [
+          0,
+          300,
+          380,
+          715
+        ],
+        "disgust": [
+          360,
+          380,
+          760,
+          715
+        ],
+        "completely": [
+          720,
+          40,
+          1270,
+          430
+        ],
+        "spoken": [
+          980,
+          300,
+          1270,
+          560
+        ]
+      },
+      "notes": {
+        "natural": "双脚自然迈步，不加刻意修饰 → natural（自然的、天然的）。",
+        "gulf": "两个孩子隔着桌子相对，像隔着一道鸿沟 → gulf（隔阂）。",
+        "ritual": "图里人物按固定方式讲述、行礼 → ritual（仪式、惯例）。",
+        "disgust": "女孩面对打翻的碗，露出厌恶的表情 → disgust（厌恶）。",
+        "completely": "手把东西全部倒出，一点不剩 → completely（完全地）。",
+        "spoken": "女孩正在开口说话 → spoken（口头的、说出的）。"
+      }
+    },
+    {
+      "id": "u06_attr",
+      "title": "属性与程度",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book1/u06_attr.jpg",
+      "words": [
+        "attribute",
+        "totally"
+      ],
+      "boxes": {
+        "attribute": [
+          40,
+          80,
+          760,
+          680
+        ],
+        "totally": [
+          780,
+          180,
+          1240,
+          680
+        ]
+      },
+      "notes": {
+        "attribute": "夹克的毛领和装饰扣是它的特征 → attribute（属性、特征）。",
+        "totally": "桶里的液体全部倒出来 → totally（完全地）。"
+      }
+    },
+    {
+      "id": "u07_show",
+      "title": "广场上的演出",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book1/u07_show.jpg",
+      "words": [
+        "allow",
+        "announce",
+        "famous"
+      ],
+      "boxes": {
+        "allow": [
+          40,
+          180,
+          360,
+          680
+        ],
+        "famous": [
+          800,
+          20,
+          1000,
+          400
+        ],
+        "announce": [
+          960,
+          160,
+          1200,
+          560
+        ]
+      },
+      "notes": {
+        "famous": "图里那尊庄严的雕像很引人注目 → famous（著名的）。"
+      }
+    },
+    {
+      "id": "u07_royal",
+      "title": "城堡与挑战",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book1/u07_royal.jpg",
+      "words": [
+        "peace",
+        "prince",
+        "beside",
+        "protect",
+        "challenge"
+      ],
+      "boxes": {
+        "peace": [
+          500,
+          10,
+          740,
+          210
+        ],
+        "prince": [
+          430,
+          300,
+          600,
+          715
+        ],
+        "beside": [
+          430,
+          300,
+          730,
+          715
+        ],
+        "protect": [
+          660,
+          280,
+          920,
+          715
+        ],
+        "challenge": [
+          860,
+          180,
+          1140,
+          450
+        ]
+      },
+      "notes": {
+        "peace": "白鸽飞翔象征和平 → peace（和平）。",
+        "prince": "穿蓝色长袍、戴王冠的人物是王子 → prince（王子）。",
+        "beside": "黄框里的人物站在另一个角色旁边 → beside（在……旁边）。",
+        "protect": "小男孩紧紧护住另一个孩子 → protect（保护）。",
+        "challenge": "男人背着大石头艰难前行，代表挑战 → challenge（挑战）。"
+      }
+    },
+    {
+      "id": "u07_class",
+      "title": "分披萨与捐款",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book1/u07_class.jpg",
+      "words": [
+        "divide",
+        "contribute"
+      ],
+      "boxes": {
+        "divide": [
+          160,
+          380,
+          700,
+          700
+        ],
+        "contribute": [
+          860,
+          200,
+          1160,
+          660
+        ]
+      },
+      "notes": {
+        "divide": "一只手把面包切成几块 → divide（分开、划分）。",
+        "contribute": "一个人砌砖，为建成石塔出力 → contribute（贡献、有助于）。"
+      }
+    },
+    {
+      "id": "u07_home",
+      "title": "家里的突发状况",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book1/u07_home.jpg",
+      "words": [
+        "condition",
+        "claim",
+        "expert",
+        "force",
+        "sense",
+        "difference",
+        "sudden",
+        "harm",
+        "lay",
+        "therefore"
+      ],
+      "boxes": {
+        "condition": [
+          20,
+          180,
+          360,
+          680
+        ],
+        "claim": [
+          300,
+          60,
+          640,
+          680
+        ],
+        "expert": [
+          300,
+          60,
+          640,
+          680
+        ],
+        "force": [
+          540,
+          70,
+          760,
+          560
+        ],
+        "sense": [
+          620,
+          90,
+          760,
+          280
+        ],
+        "difference": [
+          740,
+          400,
+          900,
+          560
+        ],
+        "sudden": [
+          860,
+          70,
+          1120,
+          620
+        ],
+        "harm": [
+          1000,
+          50,
+          1140,
+          180
+        ],
+        "lay": [
+          760,
+          360,
+          880,
+          460
+        ],
+        "therefore": [
+          320,
+          500,
+          520,
+          640
+        ]
+      },
+      "notes": {
+        "condition": "图里正在建造的石塔，展示它的状况 → condition（状况、条件）。",
+        "claim": "戴王冠的男子伸手向众人宣布、主张某事 → claim（声称、主张）。",
+        "force": "男人用力搬运大石头 → force（力量、力气）。",
+        "sense": "小孩吹口哨，靠感觉/听觉察觉 → sense（感觉、意识到）。",
+        "difference": "小男孩的装束和盾牌图案显得与众不同 → difference（不同、差别）。",
+        "sudden": "闪电突然划过 → sudden（突然的）。",
+        "harm": "地上的陶罐似乎受到撞击、损坏 → harm（伤害、损坏）。",
+        "lay": "男孩把布平铺开 → lay（放置、铺开）。",
+        "therefore": "前后相连的动作构成原因和结果 → therefore（因此）。"
+      }
+    },
+    {
+      "id": "u08_school",
+      "title": "课堂上的练习",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book1/u08_school.jpg",
+      "words": [
+        "attend",
+        "theory",
+        "encourage",
+        "pattern",
+        "arrange",
+        "satisfied"
+      ],
+      "boxes": {
+        "attend": [
+          0,
+          240,
+          1280,
+          710
+        ],
+        "encourage": [
+          0,
+          70,
+          280,
+          520
+        ],
+        "theory": [
+          620,
+          180,
+          840,
+          400
+        ],
+        "pattern": [
+          680,
+          360,
+          1000,
+          580
+        ],
+        "arrange": [
+          680,
+          360,
+          1020,
+          580
+        ],
+        "satisfied": [
+          1080,
+          70,
+          1270,
+          360
+        ]
+      },
+      "notes": {
+        "attend": "人物抬手指向某处，像在召集大家前往 → attend（参加、出席）。",
+        "theory": "两个圆圈加箭头，像解释原理的示意图 → theory（理论）。",
+        "encourage": "老奶奶微笑着用手势鼓励孩子们 → encourage（鼓励）。",
+        "arrange": "孩子们在石头上摆弄、排列石头 → arrange（安排、排列）。",
+        "satisfied": "小孩拿着灯，神情满足 → satisfied（感到满意的）。"
+      }
+    },
+    {
+      "id": "u08_home",
+      "title": "家里的礼物与小鸟",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book1/u08_home.jpg",
+      "words": [
+        "hang",
+        "grab",
+        "accept",
+        "release",
+        "tear",
+        "single"
+      ],
+      "boxes": {
+        "hang": [
+          160,
+          40,
+          460,
+          440
+        ],
+        "grab": [
+          660,
+          140,
+          880,
+          400
+        ],
+        "accept": [
+          460,
+          360,
+          740,
+          710
+        ],
+        "release": [
+          740,
+          220,
+          1000,
+          560
+        ],
+        "tear": [
+          900,
+          240,
+          1160,
+          640
+        ],
+        "single": [
+          470,
+          400,
+          580,
+          500
+        ]
+      },
+      "notes": {
+        "hang": "人把衣物挂在绳子上晾晒 → hang（悬挂）。",
+        "release": "孩子把手伸向发光的鸟，把它放飞 → release（释放、放开）。",
+        "tear": "用力拉扯布，把布撕开 → tear（撕裂）。",
+        "single": "天上只有一个月亮 → single（单一的、单个的）。"
+      }
+    },
+    {
+      "id": "u08_street",
+      "title": "街上的大卡车",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book1/u08_street.jpg",
+      "words": [
+        "huge",
+        "chase",
+        "propose",
+        "contrast",
+        "necessary",
+        "purpose"
+      ],
+      "boxes": {
+        "huge": [
+          0,
+          180,
+          400,
+          640
+        ],
+        "chase": [
+          240,
+          480,
+          560,
+          710
+        ],
+        "propose": [
+          340,
+          300,
+          640,
+          560
+        ],
+        "contrast": [
+          340,
+          300,
+          560,
+          620
+        ],
+        "purpose": [
+          740,
+          460,
+          1000,
+          710
+        ],
+        "necessary": [
+          1080,
+          300,
+          1270,
+          710
+        ]
+      },
+      "notes": {
+        "huge": "黄框里的太阳显得特别大 → huge（巨大的）。",
+        "chase": "两个孩子追着发光的球跑 → chase（追逐）。",
+        "propose": "人物指着月亮提出想法 → propose（提议、计划）。",
+        "contrast": "太阳和月亮并排出现，形成鲜明对比 → contrast（对比、差别）。",
+        "necessary": "老人和孩子分工做事，像必须完成的任务 → necessary（必要的）。",
+        "purpose": "人物指向月亮，说明做事的目标 → purpose（目的）。"
+      }
+    },
+    {
+      "id": "u08_office",
+      "title": "需要证书",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book1/u08_office.jpg",
+      "words": [
+        "require"
+      ],
+      "boxes": {
+        "require": [
+          940,
+          30,
+          1160,
+          240
+        ]
+      },
+      "notes": {
+        "require": "老人指天、孩子爬梯取物，需要帮忙 → require（需要、要求）。"
+      }
+    },
+    {
+      "id": "u08_friends",
+      "title": "熟悉的朋友",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book1/u08_friends.jpg",
+      "words": [
+        "familiar"
+      ],
+      "boxes": {
+        "familiar": [
+          0,
+          220,
+          360,
+          680
+        ]
+      },
+      "notes": {
+        "familiar": "老妇人和孩子们熟络地讲故事，大家很熟悉 → familiar（熟悉的）。"
+      }
+    },
+    {
+      "id": "u09_animals",
+      "title": "农场里的动物",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book1/u09_animals.jpg",
+      "words": [
+        "animal",
+        "cat",
+        "depend",
+        "dog",
+        "help",
+        "horse",
+        "pull",
+        "rabbit"
+      ],
+      "boxes": {
+        "depend": [
+          40,
+          120,
+          300,
+          640
+        ],
+        "help": [
+          240,
+          260,
+          500,
+          640
+        ],
+        "animal": [
+          480,
+          250,
+          720,
+          480
+        ],
+        "pull": [
+          680,
+          250,
+          1040,
+          500
+        ],
+        "cat": [
+          640,
+          430,
+          840,
+          560
+        ],
+        "rabbit": [
+          760,
+          520,
+          960,
+          700
+        ],
+        "dog": [
+          880,
+          360,
+          1200,
+          620
+        ],
+        "horse": [
+          1040,
+          180,
+          1270,
+          420
+        ]
+      },
+      "notes": {
+        "depend": "戴墨镜的男子靠拐杖和导盲犬行走 → depend（依靠）。",
+        "help": "人伸手帮助小狗 → help（帮助）。",
+        "pull": "男人和马拉着装满货物的车 → pull（拉）。"
+      }
+    },
+    {
+      "id": "u09_town",
+      "title": "学校医院与公交",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book1/u09_town.jpg",
+      "words": [
+        "bus",
+        "command",
+        "hospital",
+        "medical",
+        "school",
+        "service"
+      ],
+      "boxes": {
+        "school": [
+          0,
+          160,
+          340,
+          520
+        ],
+        "bus": [
+          0,
+          360,
+          280,
+          620
+        ],
+        "command": [
+          160,
+          310,
+          380,
+          560
+        ],
+        "hospital": [
+          360,
+          200,
+          640,
+          520
+        ],
+        "medical": [
+          340,
+          310,
+          540,
+          580
+        ],
+        "service": [
+          1080,
+          340,
+          1260,
+          680
+        ]
+      },
+      "notes": {
+        "command": "女士对狗下指令 → command（命令）。",
+        "hospital": "红十字建筑是医院，门口有人挥手 → hospital（医院）。",
+        "service": "穿蓝色背心的金毛犬是服务犬 → service（服务）。"
+      }
+    },
+    {
+      "id": "u09_house",
+      "title": "开门与看见",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book1/u09_house.jpg",
+      "words": [
+        "door",
+        "open",
+        "hear",
+        "leg",
+        "see",
+        "friend"
+      ],
+      "boxes": {
+        "door": [
+          0,
+          40,
+          220,
+          700
+        ],
+        "open": [
+          180,
+          200,
+          420,
+          540
+        ],
+        "hear": [
+          400,
+          220,
+          600,
+          560
+        ],
+        "leg": [
+          540,
+          500,
+          800,
+          710
+        ],
+        "friend": [
+          900,
+          320,
+          1160,
+          680
+        ],
+        "see": [
+          1080,
+          150,
+          1270,
+          540
+        ]
+      },
+      "notes": {
+        "open": "男孩用手推开门 → open（打开）。",
+        "hear": "男孩捂住耳朵，表示听不见 → hear（听见）。",
+        "leg": "绷带缠着的手臂和腿，重点是受伤的腿 → leg（腿）。",
+        "see": "女士看着导盲犬 → see（看见）。"
+      }
+    },
+    {
+      "id": "u10_yard",
+      "title": "院子里的守护",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book1/u10_yard.jpg",
+      "words": [
+        "grass",
+        "guard",
+        "proud",
+        "remain",
+        "rest",
+        "far",
+        "tail",
+        "focus",
+        "function",
+        "certain",
+        "site"
+      ],
+      "boxes": {
+        "guard": [
+          0,
+          120,
+          220,
+          640
+        ],
+        "tail": [
+          140,
+          420,
+          320,
+          640
+        ],
+        "far": [
+          220,
+          180,
+          900,
+          400
+        ],
+        "grass": [
+          0,
+          400,
+          1280,
+          720
+        ],
+        "focus": [
+          420,
+          400,
+          680,
+          700
+        ],
+        "function": [
+          400,
+          600,
+          520,
+          700
+        ],
+        "certain": [
+          620,
+          400,
+          860,
+          680
+        ],
+        "site": [
+          400,
+          480,
+          860,
+          710
+        ],
+        "proud": [
+          880,
+          240,
+          1080,
+          560
+        ],
+        "remain": [
+          1040,
+          380,
+          1240,
+          680
+        ],
+        "rest": [
+          980,
+          300,
+          1160,
+          560
+        ]
+      },
+      "notes": {
+        "guard": "穿红色制服的人守在门口 → guard（守卫、保卫）。",
+        "proud": "孔雀展开尾羽，一副骄傲的样子 → proud（骄傲的）。",
+        "remain": "孔雀和男孩留在原地观察 → remain（停留、保持）。",
+        "rest": "两个男孩坐在草地上歇息 → rest（休息）。",
+        "tail": "孔雀展开的尾羽就是它的尾巴 → tail（尾巴）。",
+        "focus": "男孩捂脸思考，把注意力集中在一件事上 → focus（专注）。",
+        "function": "女孩用水壶浇花，这是水壶的功能 → function（功能、作用）。",
+        "certain": "孩子举着坚果，确信自己拿着它 → certain（确定的）。"
+      }
+    },
+    {
+      "id": "u10_park",
+      "title": "公园里的机会",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book1/u10_park.jpg",
+      "words": [
+        "benefit",
+        "chance",
+        "effect",
+        "essential",
+        "image",
+        "immediate",
+        "primary",
+        "trouble",
+        "separate"
+      ],
+      "boxes": {
+        "chance": [
+          40,
+          80,
+          280,
+          280
+        ],
+        "benefit": [
+          280,
+          20,
+          560,
+          240
+        ],
+        "effect": [
+          40,
+          360,
+          400,
+          700
+        ],
+        "essential": [
+          500,
+          220,
+          680,
+          520
+        ],
+        "image": [
+          560,
+          400,
+          720,
+          520
+        ],
+        "separate": [
+          0,
+          520,
+          420,
+          710
+        ],
+        "immediate": [
+          760,
+          220,
+          1000,
+          640
+        ],
+        "primary": [
+          1040,
+          80,
+          1260,
+          280
+        ],
+        "trouble": [
+          1040,
+          400,
+          1270,
+          710
+        ]
+      },
+      "notes": {
+        "chance": "两个孩子一起玩耍，像抓住了一次机会 → chance（机会）。",
+        "effect": "孔雀喝水让水面泛起波纹，是一种结果 → effect（结果、效果）。",
+        "essential": "女孩给花浇水，水是生长必需的 → essential（必不可少的、要素）。",
+        "image": "孔雀的羽毛图案像一幅图像 → image（图像）。",
+        "immediate": "水从壶口直接流到地上，动作立刻发生 → immediate（立即的）。",
+        "primary": "孔雀艳丽的羽毛是它最显眼的特征 → primary（首要的、主要的）。",
+        "separate": "孔雀和小朋友各自分开 → separate（分开的、单独的）。"
+      }
+    },
+    {
+      "id": "u11_street",
+      "title": "城市街道",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book1/u11_street.jpg",
+      "words": [
+        "advertise",
+        "aware",
+        "battery",
+        "black",
+        "city",
+        "clean",
+        "electric",
+        "glass",
+        "people",
+        "plastic",
+        "street"
+      ],
+      "boxes": {
+        "black": [
+          0,
+          0,
+          280,
+          720
+        ],
+        "battery": [
+          40,
+          240,
+          200,
+          520
+        ],
+        "advertise": [
+          160,
+          160,
+          360,
+          480
+        ],
+        "aware": [
+          280,
+          200,
+          560,
+          700
+        ],
+        "city": [
+          400,
+          20,
+          1000,
+          320
+        ],
+        "people": [
+          480,
+          240,
+          760,
+          520
+        ],
+        "street": [
+          400,
+          480,
+          1080,
+          720
+        ],
+        "electric": [
+          600,
+          300,
+          1000,
+          640
+        ],
+        "glass": [
+          1040,
+          80,
+          1270,
+          400
+        ],
+        "plastic": [
+          1080,
+          500,
+          1270,
+          710
+        ],
+        "clean": [
+          1080,
+          500,
+          1270,
+          710
+        ]
+      },
+      "notes": {
+        "advertise": "人举着绿色旗帜招引注意，像在做广告 → advertise（做广告、宣传）。",
+        "aware": "孩子们捡垃圾，意识到环保问题 → aware（意识到的）。",
+        "city": "工厂和烟囱林立的城区 → city（城市）。",
+        "clean": "两人弯腰捡垃圾，把地面清理干净 → clean（清理、干净的）。",
+        "electric": "绿色有轨电车靠电力驱动 → electric（电动的、电的）。",
+        "glass": "透明瓶子看起来是玻璃做的 → glass（玻璃）。",
+        "people": "黄框里举旗的人代表人们 → people（人、人们）。",
+        "plastic": "人手里拿着塑料瓶 → plastic（塑料）。",
+        "street": "孩子们在街上捡垃圾 → street（街道）。"
+      }
+    },
+    {
+      "id": "u11_museum",
+      "title": "历史与自然",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book1/u11_museum.jpg",
+      "words": [
+        "country",
+        "develop",
+        "eventually",
+        "fact",
+        "history",
+        "nature",
+        "never",
+        "problem",
+        "think"
+      ],
+      "boxes": {
+        "history": [
+          0,
+          20,
+          360,
+          400
+        ],
+        "develop": [
+          80,
+          360,
+          360,
+          700
+        ],
+        "eventually": [
+          340,
+          180,
+          500,
+          500
+        ],
+        "think": [
+          500,
+          160,
+          760,
+          480
+        ],
+        "never": [
+          720,
+          180,
+          1040,
+          560
+        ],
+        "problem": [
+          480,
+          500,
+          680,
+          700
+        ],
+        "fact": [
+          1040,
+          280,
+          1270,
+          560
+        ],
+        "country": [
+          1040,
+          280,
+          1270,
+          560
+        ],
+        "nature": [
+          720,
+          0,
+          1280,
+          400
+        ]
+      },
+      "notes": {
+        "country": "人举着绿色旗帜，代表国家 → country（国家）。",
+        "develop": "工厂烟囱冒烟，是工业发展的景象 → develop（发展）。",
+        "eventually": "人往河里扔垃圾，最终会污染河流 → eventually（最终）。",
+        "fact": "图里呈现的是真实发生的情况 → fact（事实）。",
+        "history": "古老沧桑的建筑见证历史 → history（历史）。",
+        "nature": "人举绿色旗帜，绿色代表自然 → nature（自然）。",
+        "never": "垃圾桶总是堆满，一副永远清不完的样子 → never（从不）。",
+        "problem": "垃圾桶旁垃圾成堆，成了问题 → problem（问题）。",
+        "think": "男孩坐在地上托着下巴思考 → think（思考）。"
+      }
+    },
+    {
+      "id": "u12_home",
+      "title": "公寓里的一餐",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book1/u12_home.jpg",
+      "words": [
+        "alone",
+        "apartment",
+        "article",
+        "artist",
+        "magazine",
+        "material",
+        "meal",
+        "method",
+        "neighbor",
+        "stair",
+        "space",
+        "judge"
+      ],
+      "boxes": {
+        "alone": [
+          40,
+          240,
+          280,
+          680
+        ],
+        "apartment": [
+          0,
+          80,
+          400,
+          400
+        ],
+        "artist": [
+          280,
+          80,
+          500,
+          640
+        ],
+        "article": [
+          480,
+          500,
+          700,
+          680
+        ],
+        "magazine": [
+          480,
+          500,
+          720,
+          690
+        ],
+        "meal": [
+          640,
+          380,
+          980,
+          680
+        ],
+        "judge": [
+          620,
+          80,
+          920,
+          520
+        ],
+        "method": [
+          700,
+          360,
+          920,
+          560
+        ],
+        "material": [
+          780,
+          360,
+          960,
+          560
+        ],
+        "stair": [
+          780,
+          40,
+          960,
+          400
+        ],
+        "neighbor": [
+          960,
+          80,
+          1140,
+          620
+        ],
+        "space": [
+          1120,
+          40,
+          1270,
+          400
+        ]
+      },
+      "notes": {
+        "alone": "女人独自站在门口，没人陪伴 → alone（独自的、孤独的）。",
+        "apartment": "一个人站在门口，另一个人在室内，是住处 → apartment（公寓、房间）。",
+        "article": "图里像报刊文章配的几幅插图 → article（文章）。",
+        "artist": "女人站在画架前专注作画 → artist（艺术家）。",
+        "neighbor": "女人站在门口，像是住在隔壁的邻居 → neighbor（邻居）。",
+        "judge": "人物若有所思，在判断好坏 → judge（判断）。"
+      }
+    },
+    {
+      "id": "u12_studio",
+      "title": "工作室里的判断",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book1/u12_studio.jpg",
+      "words": [
+        "attitude",
+        "beauty",
+        "compare",
+        "professional",
+        "profit",
+        "quality",
+        "symbol",
+        "thin"
+      ],
+      "boxes": {
+        "attitude": [
+          0,
+          80,
+          240,
+          700
+        ],
+        "beauty": [
+          140,
+          80,
+          400,
+          700
+        ],
+        "thin": [
+          280,
+          160,
+          440,
+          680
+        ],
+        "compare": [
+          360,
+          400,
+          720,
+          710
+        ],
+        "professional": [
+          760,
+          140,
+          1000,
+          620
+        ],
+        "profit": [
+          740,
+          520,
+          940,
+          700
+        ],
+        "quality": [
+          900,
+          360,
+          1120,
+          700
+        ],
+        "symbol": [
+          1080,
+          140,
+          1240,
+          280
+        ]
+      },
+      "notes": {
+        "attitude": "人物思考时的神情姿态 → attitude（态度）。",
+        "compare": "两块画板，一块画星星，一块画爱心 → compare（比较）。",
+        "professional": "人物穿着绘画工作服，在画架前工作 → professional（专业的、专业人士）。",
+        "thin": "画面中女人的身形、衣服显得单薄 → thin（薄的、瘦的）。"
+      }
+    },
+    {
+      "id": "unit_u01",
+      "title": "Unit 1 · The Amalfi Coast 总图",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u01.jpg",
+      "words": [
+        "agree",
+        "alcohol",
+        "arrive",
+        "august",
+        "boat",
+        "breakfast",
+        "camera",
+        "capital",
+        "catch",
+        "duck",
+        "enjoy",
+        "invite",
+        "love",
+        "month",
+        "travel",
+        "typical",
+        "visit",
+        "weather",
+        "week",
+        "wine"
+      ],
+      "boxes": {
+        "agree": [
+          108,
+          328,
+          218,
+          388
+        ],
+        "alcohol": [
+          616,
+          528,
+          680,
+          638
+        ],
+        "arrive": [
+          278,
+          418,
+          400,
+          548
+        ],
+        "august": [
+          1044,
+          4,
+          1274,
+          228
+        ],
+        "boat": [
+          486,
+          348,
+          620,
+          428
+        ],
+        "breakfast": [
+          308,
+          508,
+          528,
+          652
+        ],
+        "camera": [
+          896,
+          401,
+          1045,
+          718
+        ],
+        "capital": [
+          340,
+          148,
+          598,
+          248
+        ],
+        "catch": [
+          688,
+          452,
+          880,
+          720
+        ],
+        "duck": [
+          48,
+          576,
+          172,
+          662
+        ],
+        "enjoy": [
+          640,
+          368,
+          888,
+          508
+        ],
+        "invite": [
+          928,
+          228,
+          1028,
+          388
+        ],
+        "love": [
+          1092,
+          248,
+          1240,
+          430
+        ],
+        "month": [
+          1060,
+          24,
+          1264,
+          168
+        ],
+        "travel": [
+          188,
+          178,
+          328,
+          530
+        ],
+        "typical": [
+          940,
+          215,
+          1045,
+          385
+        ],
+        "visit": [
+          1080,
+          400,
+          1280,
+          720
+        ],
+        "weather": [
+          448,
+          4,
+          560,
+          100
+        ],
+        "week": [
+          1044,
+          0,
+          1280,
+          240
+        ],
+        "wine": [
+          498,
+          448,
+          600,
+          632
+        ]
+      },
+      "notes": {
+        "agree": "两人握手，表示意见达成一致 → 同意。",
+        "alcohol": "酒瓶里的酒液就是 alcohol（酒精/酒）。",
+        "arrive": "黄框里是一只行李箱，刚到某地时的行李 → 到达。",
+        "august": "黄框里是带月份标记的记事本/日历页 → 八月 August。",
+        "capital": "图里带圆顶大教堂的城市，是国家的中心城市 → 首都。",
+        "catch": "男孩伸手接住篮球的动作 → 接住、捕捉。",
+        "enjoy": "孩子们在海滩上玩球，玩得很开心 → 享受。",
+        "invite": "门口的女人挥手招呼 → 邀请（请人过来）。",
+        "love": "情侣紧紧相拥 → 爱。",
+        "month": "黄框里的表格分成多个小格，像日历上的一整月 → 月。",
+        "travel": "两人握手、身后是海边和异地建筑，像旅途中相遇 → 旅行。",
+        "visit": "女人拿着地图看路，去某个地方游览 → 拜访、参观。",
+        "weather": "太阳和云朵是天气的直观体现 → 天气。",
+        "week": "记事本上连续的格子代表一周七天 → 星期。"
+      }
+    },
+    {
+      "id": "unit_u02",
+      "title": "Unit 2 · The Laboratory 总图",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u02.jpg",
+      "words": [
+        "adventure",
+        "approach",
+        "carefully",
+        "chemical",
+        "create",
+        "evil",
+        "experiment",
+        "kill",
+        "laboratory",
+        "laugh",
+        "loud",
+        "nervous",
+        "noise",
+        "project",
+        "scare",
+        "secret",
+        "shout",
+        "smell",
+        "terrible",
+        "worse"
+      ],
+      "boxes": {
+        "adventure": [
+          318,
+          8,
+          548,
+          148
+        ],
+        "approach": [
+          328,
+          248,
+          520,
+          520
+        ],
+        "carefully": [
+          20,
+          40,
+          280,
+          430
+        ],
+        "chemical": [
+          56,
+          132,
+          408,
+          496
+        ],
+        "create": [
+          500,
+          8,
+          768,
+          348
+        ],
+        "evil": [
+          778,
+          0,
+          1228,
+          268
+        ],
+        "experiment": [
+          528,
+          20,
+          720,
+          348
+        ],
+        "kill": [
+          908,
+          218,
+          1020,
+          398
+        ],
+        "laboratory": [
+          330,
+          120,
+          830,
+          670
+        ],
+        "laugh": [
+          998,
+          128,
+          1272,
+          348
+        ],
+        "loud": [
+          1148,
+          128,
+          1272,
+          338
+        ],
+        "nervous": [
+          348,
+          248,
+          520,
+          400
+        ],
+        "noise": [
+          600,
+          448,
+          748,
+          678
+        ],
+        "project": [
+          298,
+          4,
+          564,
+          280
+        ],
+        "scare": [
+          488,
+          338,
+          728,
+          648
+        ],
+        "secret": [
+          748,
+          418,
+          1020,
+          548
+        ],
+        "shout": [
+          538,
+          418,
+          648,
+          498
+        ],
+        "smell": [
+          1078,
+          318,
+          1272,
+          688
+        ],
+        "terrible": [
+          0,
+          448,
+          400,
+          718
+        ],
+        "worse": [
+          818,
+          218,
+          1020,
+          398
+        ]
+      },
+      "notes": {
+        "adventure": "图里星球、植物等未知奇景，带着探险色彩 → 冒险。",
+        "approach": "人物一步步靠近桌子 → 走近、靠近。",
+        "carefully": "女孩在实验室里小心翼翼地做实验 → 小心地。",
+        "kill": "黄框里那盆枯萎的植物，用来表示养死/杀死 → 杀死、毁掉。",
+        "loud": "女孩张大嘴巴大声笑/喊 → 大声的。",
+        "nervous": "男孩紧张的表情和姿势 → 紧张的。",
+        "noise": "实验装置冒着火花噼啪作响 → 噪音、声响。",
+        "scare": "孩子吓得捂住耳朵 → 吓唬、使害怕。",
+        "secret": "半开的抽屉里藏着东西 → 秘密。",
+        "shout": "人物张大嘴巴大声叫喊 → 喊叫。",
+        "worse": "实验台上的植物状态更糟 → 更糟的。"
+      }
+    },
+    {
+      "id": "unit_u03",
+      "title": "Unit 3 · The Report 总图",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u03.jpg",
+      "words": [
+        "alien",
+        "among",
+        "chart",
+        "cloud",
+        "describe",
+        "ever",
+        "fail",
+        "grade",
+        "instead",
+        "library",
+        "photograph",
+        "planet",
+        "report",
+        "several",
+        "shape",
+        "solve",
+        "suddenly",
+        "suppose",
+        "understand",
+        "view"
+      ],
+      "boxes": {
+        "alien": [
+          4,
+          228,
+          188,
+          548
+        ],
+        "among": [
+          148,
+          228,
+          900,
+          528
+        ],
+        "chart": [
+          188,
+          12,
+          438,
+          218
+        ],
+        "cloud": [
+          808,
+          48,
+          1108,
+          168
+        ],
+        "describe": [
+          438,
+          178,
+          682,
+          448
+        ],
+        "ever": [
+          1088,
+          8,
+          1248,
+          88
+        ],
+        "fail": [
+          598,
+          228,
+          782,
+          448
+        ],
+        "grade": [
+          228,
+          58,
+          398,
+          188
+        ],
+        "instead": [
+          978,
+          278,
+          1142,
+          508
+        ],
+        "library": [
+          0,
+          0,
+          168,
+          360
+        ],
+        "photograph": [
+          488,
+          328,
+          628,
+          438
+        ],
+        "planet": [
+          848,
+          518,
+          1068,
+          708
+        ],
+        "report": [
+          8,
+          368,
+          248,
+          568
+        ],
+        "several": [
+          718,
+          388,
+          880,
+          548
+        ],
+        "shape": [
+          228,
+          548,
+          400,
+          688
+        ],
+        "solve": [
+          448,
+          398,
+          678,
+          558
+        ],
+        "suddenly": [
+          1038,
+          188,
+          1128,
+          298
+        ],
+        "suppose": [
+          978,
+          278,
+          1142,
+          428
+        ],
+        "understand": [
+          1038,
+          188,
+          1128,
+          298
+        ],
+        "view": [
+          1040,
+          228,
+          1272,
+          428
+        ]
+      },
+      "notes": {
+        "among": "多个孩子围坐在拼图桌周围 → 在……之间、之中。",
+        "ever": "夜空中出现的月亮，借‘某一时刻’提示时间副词 ever（曾经、究竟）。",
+        "instead": "黄框里的灯泡代表另一个替代的选择 → instead（作为替代）。",
+        "library": "绿色外星人在桌前写字，所在场所是 library（图书馆）。",
+        "photograph": "图里那幅山、湖、树林的画面就是一张照片 → photograph（照片）。",
+        "report": "孩子伏案写东西，是在写报告 → report（报告）。",
+        "several": "几块积木堆在一起，数量多于两个但不多 → several（几个）。",
+        "shape": "图里积木的轮廓和外形 → shape（形状）。",
+        "suddenly": "灯泡突然亮起 → suddenly（突然）。",
+        "suppose": "女孩在思考、猜测 → suppose（猜想、认为）。",
+        "understand": "灯泡亮起象征想通了 → understand（理解）。",
+        "view": "灯泡闪烁象征想法和看法 → view（观点、看法）。"
+      }
+    },
+    {
+      "id": "unit_u04",
+      "title": "Unit 4 · The Dog's Bell 总图",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u04.jpg",
+      "words": [
+        "appropriate",
+        "avoid",
+        "behave",
+        "calm",
+        "concern",
+        "content",
+        "expect",
+        "frequently",
+        "habit",
+        "instruct",
+        "issue",
+        "none",
+        "patient",
+        "positive",
+        "punish",
+        "represent",
+        "shake",
+        "spread",
+        "stroll",
+        "village"
+      ],
+      "boxes": {
+        "appropriate": [
+          918,
+          168,
+          1068,
+          398
+        ],
+        "avoid": [
+          68,
+          338,
+          268,
+          608
+        ],
+        "behave": [
+          318,
+          228,
+          748,
+          530
+        ],
+        "calm": [
+          728,
+          188,
+          888,
+          398
+        ],
+        "concern": [
+          8,
+          128,
+          168,
+          368
+        ],
+        "content": [
+          768,
+          178,
+          968,
+          398
+        ],
+        "expect": [
+          318,
+          228,
+          748,
+          398
+        ],
+        "frequently": [
+          445,
+          425,
+          525,
+          525
+        ],
+        "habit": [
+          968,
+          328,
+          1168,
+          468
+        ],
+        "instruct": [
+          378,
+          148,
+          618,
+          398
+        ],
+        "issue": [
+          8,
+          128,
+          248,
+          368
+        ],
+        "none": [
+          788,
+          378,
+          888,
+          438
+        ],
+        "patient": [
+          748,
+          448,
+          948,
+          708
+        ],
+        "positive": [
+          318,
+          228,
+          548,
+          398
+        ],
+        "punish": [
+          78,
+          88,
+          248,
+          348
+        ],
+        "represent": [
+          378,
+          148,
+          618,
+          398
+        ],
+        "shake": [
+          318,
+          380,
+          548,
+          570
+        ],
+        "spread": [
+          1048,
+          448,
+          1228,
+          538
+        ],
+        "stroll": [
+          478,
+          38,
+          718,
+          248
+        ],
+        "village": [
+          0,
+          80,
+          288,
+          278
+        ]
+      },
+      "notes": {
+        "appropriate": "图里孩子乖乖吃饭，举止合乎场合 → appropriate（适当的）。",
+        "avoid": "小男孩绕开水坑走 → avoid（避开）。",
+        "behave": "图里小狗在水坑边的表现、举动 → behave（表现、举止）。",
+        "calm": "人物安静坐着，表情平静 → calm（平静的）。",
+        "concern": "老人和女人的神情透着担忧 → concern（担忧）。",
+        "content": "孩子们有东西吃、坐在一起很满足 → content（满意的）。",
+        "expect": "孩子们坐在台阶上等待 → expect（期待、预料）。",
+        "frequently": "铃铛反复摇响 → frequently（频繁地）。",
+        "habit": "孩子顺手把面包递给同伴，像是习惯动作 → habit（习惯）。",
+        "instruct": "妈妈指着方向给孩子们讲解 → instruct（指导、吩咐）。",
+        "none": "碗里空空的，什么食物也没有 → none（一个也没有）。",
+        "patient": "小男孩安静坐着等待 → patient（有耐心的）。",
+        "positive": "人物主动与人交谈，态度积极 → positive（积极的）。",
+        "punish": "图里长辈严肃地管教孩子 → punish（惩罚）。",
+        "represent": "妈妈指着某物讲解，用它代表那个意思 → represent（代表、象征）。",
+        "shake": "小狗摇尾巴 → shake（摇动、晃动）。",
+        "spread": "手把果酱抹开涂匀 → spread（涂抹、展开）。",
+        "stroll": "女人在户外悠闲地慢慢走 → stroll（漫步、闲逛）。",
+        "village": "两人身后的乡村房屋和景色 → village（村庄）。"
+      }
+    },
+    {
+      "id": "unit_u05",
+      "title": "Unit 5 · Ironman Races 总图",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u05.jpg",
+      "words": [
+        "active",
+        "adult",
+        "age",
+        "bad",
+        "balance",
+        "bike",
+        "choose",
+        "doctor",
+        "during",
+        "football",
+        "fun",
+        "game",
+        "heart",
+        "golf",
+        "increase",
+        "life",
+        "kilometer",
+        "often",
+        "plenty",
+        "weight"
+      ],
+      "boxes": {
+        "active": [
+          868,
+          8,
+          1008,
+          188
+        ],
+        "adult": [
+          1088,
+          0,
+          1272,
+          228
+        ],
+        "age": [
+          498,
+          68,
+          628,
+          248
+        ],
+        "bad": [
+          348,
+          548,
+          548,
+          708
+        ],
+        "balance": [
+          78,
+          108,
+          222,
+          278
+        ],
+        "bike": [
+          0,
+          498,
+          280,
+          718
+        ],
+        "choose": [
+          738,
+          448,
+          1008,
+          708
+        ],
+        "doctor": [
+          338,
+          238,
+          538,
+          428
+        ],
+        "during": [
+          898,
+          248,
+          1272,
+          418
+        ],
+        "football": [
+          168,
+          448,
+          368,
+          588
+        ],
+        "fun": [
+          168,
+          328,
+          498,
+          578
+        ],
+        "game": [
+          898,
+          248,
+          1272,
+          418
+        ],
+        "heart": [
+          808,
+          318,
+          868,
+          368
+        ],
+        "golf": [
+          1038,
+          0,
+          1272,
+          228
+        ],
+        "increase": [
+          538,
+          68,
+          868,
+          148
+        ],
+        "life": [
+          498,
+          68,
+          748,
+          248
+        ],
+        "kilometer": [
+          548,
+          248,
+          720,
+          530
+        ],
+        "often": [
+          492,
+          68,
+          920,
+          296
+        ],
+        "plenty": [
+          0,
+          318,
+          308,
+          448
+        ],
+        "weight": [
+          188,
+          118,
+          288,
+          268
+        ]
+      },
+      "notes": {
+        "active": "女孩跑动不停，很活跃 → active（活跃的、积极的）。",
+        "adult": "打高尔夫的男人是成年人 → adult（成年人）。",
+        "age": "老人的形象体现年龄 → age（年龄）。",
+        "bad": "图里破旧的鞋子 → bad（坏的、差的）。",
+        "balance": "女孩在平衡木上保持平衡 → balance（平衡）。",
+        "choose": "两个孩子站在衣架前挑衣服 → choose（选择）。",
+        "during": "两个孩子拔河比赛进行的过程 → during（在……期间）。",
+        "fun": "两个男孩踢球玩得很开心 → fun（乐趣）。",
+        "game": "两个男孩拉绳比赛 → game（比赛、游戏）。",
+        "life": "老人散步的日常画面 → life（生活、生命）。",
+        "kilometer": "男孩跑步的路程，用千米来计量 → kilometer（千米）。",
+        "often": "图中人物经常跑步锻炼 → often（经常）。",
+        "plenty": "两个男孩玩得尽兴，东西充足 → plenty（大量、充足）。",
+        "weight": "人物用秤称重量 → weight（重量、体重）。"
+      }
+    },
+    {
+      "id": "unit_u06",
+      "title": "Unit 6 · The Twins 总图",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u06.jpg",
+      "words": [
+        "apart",
+        "attribute",
+        "bilingual",
+        "completely",
+        "dash",
+        "disgust",
+        "fashionable",
+        "foreign",
+        "gulf",
+        "mirror",
+        "natural",
+        "nowadays",
+        "participant",
+        "ritual",
+        "spoken",
+        "sport",
+        "surprised",
+        "tense",
+        "totally",
+        "vague"
+      ],
+      "boxes": {
+        "apart": [
+          168,
+          248,
+          268,
+          520
+        ],
+        "attribute": [
+          1100,
+          48,
+          1272,
+          328
+        ],
+        "bilingual": [
+          478,
+          258,
+          878,
+          488
+        ],
+        "completely": [
+          218,
+          568,
+          400,
+          698
+        ],
+        "dash": [
+          8,
+          78,
+          248,
+          420
+        ],
+        "disgust": [
+          198,
+          318,
+          448,
+          708
+        ],
+        "fashionable": [
+          1100,
+          48,
+          1272,
+          328
+        ],
+        "foreign": [
+          938,
+          8,
+          1152,
+          228
+        ],
+        "gulf": [
+          488,
+          249,
+          917,
+          479
+        ],
+        "mirror": [
+          488,
+          16,
+          642,
+          348
+        ],
+        "natural": [
+          0,
+          478,
+          148,
+          708
+        ],
+        "nowadays": [
+          1008,
+          500,
+          1272,
+          708
+        ],
+        "participant": [
+          478,
+          258,
+          878,
+          528
+        ],
+        "ritual": [
+          478,
+          318,
+          878,
+          548
+        ],
+        "spoken": [
+          678,
+          278,
+          878,
+          488
+        ],
+        "sport": [
+          1048,
+          328,
+          1178,
+          478
+        ],
+        "surprised": [
+          248,
+          8,
+          448,
+          380
+        ],
+        "tense": [
+          878,
+          168,
+          1062,
+          528
+        ],
+        "totally": [
+          218,
+          568,
+          400,
+          698
+        ],
+        "vague": [
+          948,
+          8,
+          1148,
+          218
+        ]
+      },
+      "notes": {
+        "apart": "两个人分开站着，中间留有空隙 → apart（分开地）。",
+        "attribute": "夹克的毛领和装饰扣是它的特征 → attribute（属性、特征）。",
+        "bilingual": "两个孩子互相交流，像在用两种语言 → bilingual（双语的）。",
+        "completely": "手把东西全部倒出，一点不剩 → completely（完全地）。",
+        "dash": "小女孩飞快地往前冲 → dash（猛冲）。",
+        "disgust": "女孩面对打翻的碗，露出厌恶的表情 → disgust（厌恶）。",
+        "fashionable": "那件夹克的设计和颜色很时髦 → fashionable（时尚的）。",
+        "foreign": "图里的世界地图指向异国他乡 → foreign（外国的）。",
+        "gulf": "两个孩子隔着桌子相对，像隔着一道鸿沟 → gulf（隔阂）。",
+        "natural": "双脚自然迈步，不加刻意修饰 → natural（自然的、天然的）。",
+        "nowadays": "图里的两个手提包是如今流行的款式 → nowadays（现在、如今）。",
+        "ritual": "图里人物按固定方式讲述、行礼 → ritual（仪式、惯例）。",
+        "spoken": "女孩正在开口说话 → spoken（口头的、说出的）。",
+        "sport": "图里的球是运动用品 → sport（运动）。",
+        "surprised": "中间站着的女孩露出惊讶表情 → surprised（惊讶的）。",
+        "tense": "男孩等待结果时神情紧张 → tense（紧张的）。",
+        "totally": "桶里的液体全部倒出来 → totally（完全地）。",
+        "vague": "地图细节模糊不清 → vague（含糊的、模糊的）。"
+      }
+    },
+    {
+      "id": "unit_u07",
+      "title": "Unit 7 · The Best Prince 总图",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u07.jpg",
+      "words": [
+        "allow",
+        "announce",
+        "beside",
+        "challenge",
+        "claim",
+        "condition",
+        "contribute",
+        "difference",
+        "divide",
+        "expert",
+        "famous",
+        "force",
+        "harm",
+        "lay",
+        "peace",
+        "prince",
+        "protect",
+        "sense",
+        "sudden",
+        "therefore"
+      ],
+      "boxes": {
+        "allow": [
+          388,
+          88,
+          520,
+          248
+        ],
+        "announce": [
+          98,
+          8,
+          272,
+          268
+        ],
+        "beside": [
+          0,
+          8,
+          118,
+          268
+        ],
+        "challenge": [
+          738,
+          178,
+          908,
+          388
+        ],
+        "claim": [
+          98,
+          8,
+          272,
+          200
+        ],
+        "condition": [
+          718,
+          0,
+          1020,
+          220
+        ],
+        "contribute": [
+          18,
+          448,
+          248,
+          708
+        ],
+        "difference": [
+          1058,
+          388,
+          1272,
+          688
+        ],
+        "divide": [
+          418,
+          358,
+          548,
+          418
+        ],
+        "expert": [
+          1058,
+          178,
+          1272,
+          388
+        ],
+        "famous": [
+          558,
+          78,
+          718,
+          368
+        ],
+        "force": [
+          738,
+          178,
+          908,
+          388
+        ],
+        "harm": [
+          708,
+          528,
+          778,
+          608
+        ],
+        "lay": [
+          298,
+          458,
+          578,
+          688
+        ],
+        "peace": [
+          578,
+          428,
+          688,
+          528
+        ],
+        "prince": [
+          98,
+          8,
+          272,
+          188
+        ],
+        "protect": [
+          1058,
+          498,
+          1272,
+          708
+        ],
+        "sense": [
+          748,
+          588,
+          848,
+          708
+        ],
+        "sudden": [
+          748,
+          428,
+          828,
+          548
+        ],
+        "therefore": [
+          698,
+          418,
+          848,
+          708
+        ]
+      },
+      "notes": {
+        "beside": "黄框里的人物站在另一个角色旁边 → beside（在……旁边）。",
+        "challenge": "男人背着大石头艰难前行，代表挑战 → challenge（挑战）。",
+        "claim": "戴王冠的男子伸手向众人宣布、主张某事 → claim（声称、主张）。",
+        "condition": "图里正在建造的石塔，展示它的状况 → condition（状况、条件）。",
+        "contribute": "一个人砌砖，为建成石塔出力 → contribute（贡献、有助于）。",
+        "difference": "小男孩的装束和盾牌图案显得与众不同 → difference（不同、差别）。",
+        "divide": "一只手把面包切成几块 → divide（分开、划分）。",
+        "famous": "图里那尊庄严的雕像很引人注目 → famous（著名的）。",
+        "force": "男人用力搬运大石头 → force（力量、力气）。",
+        "harm": "地上的陶罐似乎受到撞击、损坏 → harm（伤害、损坏）。",
+        "lay": "男孩把布平铺开 → lay（放置、铺开）。",
+        "peace": "白鸽飞翔象征和平 → peace（和平）。",
+        "prince": "穿蓝色长袍、戴王冠的人物是王子 → prince（王子）。",
+        "protect": "小男孩紧紧护住另一个孩子 → protect（保护）。",
+        "sense": "小孩吹口哨，靠感觉/听觉察觉 → sense（感觉、意识到）。",
+        "sudden": "闪电突然划过 → sudden（突然的）。",
+        "therefore": "前后相连的动作构成原因和结果 → therefore（因此）。"
+      }
+    },
+    {
+      "id": "unit_u08",
+      "title": "Unit 8 · How the Sun and the Moon Were Made 总图",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u08.jpg",
+      "words": [
+        "accept",
+        "arrange",
+        "attend",
+        "chase",
+        "contrast",
+        "encourage",
+        "familiar",
+        "grab",
+        "hang",
+        "huge",
+        "necessary",
+        "pattern",
+        "propose",
+        "purpose",
+        "release",
+        "require",
+        "satisfied",
+        "single",
+        "tear",
+        "theory"
+      ],
+      "boxes": {
+        "accept": [
+          948,
+          548,
+          1068,
+          708
+        ],
+        "arrange": [
+          238,
+          538,
+          548,
+          708
+        ],
+        "attend": [
+          538,
+          358,
+          768,
+          528
+        ],
+        "chase": [
+          318,
+          358,
+          508,
+          508
+        ],
+        "contrast": [
+          78,
+          8,
+          1048,
+          288
+        ],
+        "encourage": [
+          958,
+          398,
+          1112,
+          588
+        ],
+        "familiar": [
+          958,
+          398,
+          1112,
+          548
+        ],
+        "grab": [
+          918,
+          238,
+          1028,
+          408
+        ],
+        "hang": [
+          1040,
+          328,
+          1188,
+          428
+        ],
+        "huge": [
+          78,
+          48,
+          388,
+          288
+        ],
+        "necessary": [
+          918,
+          238,
+          1188,
+          408
+        ],
+        "pattern": [
+          428,
+          8,
+          868,
+          188
+        ],
+        "propose": [
+          998,
+          138,
+          1182,
+          328
+        ],
+        "purpose": [
+          998,
+          138,
+          1182,
+          328
+        ],
+        "release": [
+          1048,
+          548,
+          1188,
+          708
+        ],
+        "require": [
+          918,
+          238,
+          1188,
+          408
+        ],
+        "satisfied": [
+          1118,
+          398,
+          1252,
+          528
+        ],
+        "single": [
+          858,
+          18,
+          1048,
+          188
+        ],
+        "tear": [
+          1048,
+          328,
+          1188,
+          428
+        ],
+        "theory": [
+          1128,
+          198,
+          1268,
+          328
+        ]
+      },
+      "notes": {
+        "arrange": "孩子们在石头上摆弄、排列石头 → arrange（安排、排列）。",
+        "attend": "人物抬手指向某处，像在召集大家前往 → attend（参加、出席）。",
+        "chase": "两个孩子追着发光的球跑 → chase（追逐）。",
+        "contrast": "太阳和月亮并排出现，形成鲜明对比 → contrast（对比、差别）。",
+        "encourage": "老奶奶微笑着用手势鼓励孩子们 → encourage（鼓励）。",
+        "familiar": "老妇人和孩子们熟络地讲故事，大家很熟悉 → familiar（熟悉的）。",
+        "hang": "人把衣物挂在绳子上晾晒 → hang（悬挂）。",
+        "huge": "黄框里的太阳显得特别大 → huge（巨大的）。",
+        "necessary": "老人和孩子分工做事，像必须完成的任务 → necessary（必要的）。",
+        "propose": "人物指着月亮提出想法 → propose（提议、计划）。",
+        "purpose": "人物指向月亮，说明做事的目标 → purpose（目的）。",
+        "release": "孩子把手伸向发光的鸟，把它放飞 → release（释放、放开）。",
+        "require": "老人指天、孩子爬梯取物，需要帮忙 → require（需要、要求）。",
+        "satisfied": "小孩拿着灯，神情满足 → satisfied（感到满意的）。",
+        "single": "天上只有一个月亮 → single（单一的、单个的）。",
+        "tear": "用力拉扯布，把布撕开 → tear（撕裂）。",
+        "theory": "两个圆圈加箭头，像解释原理的示意图 → theory（理论）。"
+      }
+    },
+    {
+      "id": "unit_u09",
+      "title": "Unit 9 · Service Animals 总图",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u09.jpg",
+      "words": [
+        "animal",
+        "bus",
+        "cat",
+        "command",
+        "depend",
+        "dog",
+        "door",
+        "friend",
+        "hear",
+        "help",
+        "horse",
+        "hospital",
+        "leg",
+        "medical",
+        "open",
+        "pull",
+        "rabbit",
+        "school",
+        "see",
+        "service"
+      ],
+      "boxes": {
+        "animal": [
+          8,
+          178,
+          248,
+          688
+        ],
+        "bus": [
+          178,
+          188,
+          488,
+          388
+        ],
+        "cat": [
+          98,
+          148,
+          188,
+          278
+        ],
+        "command": [
+          348,
+          358,
+          528,
+          588
+        ],
+        "depend": [
+          588,
+          198,
+          738,
+          508
+        ],
+        "dog": [
+          228,
+          358,
+          428,
+          588
+        ],
+        "door": [
+          1138,
+          78,
+          1268,
+          468
+        ],
+        "friend": [
+          718,
+          218,
+          968,
+          508
+        ],
+        "hear": [
+          1038,
+          248,
+          1148,
+          380
+        ],
+        "help": [
+          718,
+          300,
+          888,
+          520
+        ],
+        "horse": [
+          248,
+          238,
+          368,
+          448
+        ],
+        "hospital": [
+          760,
+          3,
+          1278,
+          485
+        ],
+        "leg": [
+          968,
+          488,
+          1108,
+          640
+        ],
+        "medical": [
+          764,
+          476,
+          1168,
+          720
+        ],
+        "open": [
+          1052,
+          0,
+          1280,
+          476
+        ],
+        "pull": [
+          88,
+          238,
+          368,
+          448
+        ],
+        "rabbit": [
+          132,
+          555,
+          217,
+          679
+        ],
+        "school": [
+          418,
+          58,
+          728,
+          348
+        ],
+        "see": [
+          348,
+          358,
+          528,
+          468
+        ],
+        "service": [
+          228,
+          358,
+          428,
+          588
+        ]
+      },
+      "notes": {
+        "command": "女士对狗下指令 → command（命令）。",
+        "depend": "戴墨镜的男子靠拐杖和导盲犬行走 → depend（依靠）。",
+        "hear": "男孩捂住耳朵，表示听不见 → hear（听见）。",
+        "help": "人伸手帮助小狗 → help（帮助）。",
+        "hospital": "红十字建筑是医院，门口有人挥手 → hospital（医院）。",
+        "leg": "绷带缠着的手臂和腿，重点是受伤的腿 → leg（腿）。",
+        "open": "男孩用手推开门 → open（打开）。",
+        "pull": "男人和马拉着装满货物的车 → pull（拉）。",
+        "see": "女士看着导盲犬 → see（看见）。",
+        "service": "穿蓝色背心的金毛犬是服务犬 → service（服务）。"
+      }
+    },
+    {
+      "id": "unit_u10",
+      "title": "Unit 10 · The First Peacock 总图",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u10.jpg",
+      "words": [
+        "benefit",
+        "certain",
+        "chance",
+        "effect",
+        "essential",
+        "far",
+        "focus",
+        "function",
+        "grass",
+        "guard",
+        "image",
+        "immediate",
+        "primary",
+        "proud",
+        "remain",
+        "rest",
+        "separate",
+        "site",
+        "tail",
+        "trouble"
+      ],
+      "boxes": {
+        "benefit": [
+          448,
+          318,
+          580,
+          488
+        ],
+        "certain": [
+          1048,
+          428,
+          1272,
+          708
+        ],
+        "chance": [
+          848,
+          388,
+          1188,
+          708
+        ],
+        "effect": [
+          248,
+          388,
+          388,
+          528
+        ],
+        "essential": [
+          400,
+          408,
+          548,
+          508
+        ],
+        "far": [
+          168,
+          48,
+          488,
+          228
+        ],
+        "focus": [
+          8,
+          268,
+          228,
+          528
+        ],
+        "function": [
+          448,
+          408,
+          548,
+          500
+        ],
+        "grass": [
+          180,
+          260,
+          348,
+          400
+        ],
+        "guard": [
+          28,
+          108,
+          128,
+          308
+        ],
+        "image": [
+          0,
+          548,
+          148,
+          708
+        ],
+        "immediate": [
+          400,
+          448,
+          500,
+          520
+        ],
+        "primary": [
+          400,
+          20,
+          560,
+          280
+        ],
+        "proud": [
+          360,
+          20,
+          888,
+          388
+        ],
+        "remain": [
+          848,
+          178,
+          1088,
+          328
+        ],
+        "rest": [
+          1068,
+          128,
+          1272,
+          288
+        ],
+        "separate": [
+          848,
+          178,
+          1088,
+          328
+        ],
+        "site": [
+          248,
+          400,
+          728,
+          620
+        ],
+        "tail": [
+          388,
+          80,
+          888,
+          340
+        ],
+        "trouble": [
+          448,
+          608,
+          720,
+          718
+        ]
+      },
+      "notes": {
+        "certain": "孩子举着坚果，确信自己拿着它 → certain（确定的）。",
+        "chance": "两个孩子一起玩耍，像抓住了一次机会 → chance（机会）。",
+        "effect": "孔雀喝水让水面泛起波纹，是一种结果 → effect（结果、效果）。",
+        "essential": "女孩给花浇水，水是生长必需的 → essential（必不可少的、要素）。",
+        "focus": "男孩捂脸思考，把注意力集中在一件事上 → focus（专注）。",
+        "function": "女孩用水壶浇花，这是水壶的功能 → function（功能、作用）。",
+        "guard": "穿红色制服的人守在门口 → guard（守卫、保卫）。",
+        "image": "孔雀的羽毛图案像一幅图像 → image（图像）。",
+        "immediate": "水从壶口直接流到地上，动作立刻发生 → immediate（立即的）。",
+        "primary": "孔雀艳丽的羽毛是它最显眼的特征 → primary（首要的、主要的）。",
+        "proud": "孔雀展开尾羽，一副骄傲的样子 → proud（骄傲的）。",
+        "remain": "孔雀和男孩留在原地观察 → remain（停留、保持）。",
+        "rest": "两个男孩坐在草地上歇息 → rest（休息）。",
+        "separate": "孔雀和小朋友各自分开 → separate（分开的、单独的）。",
+        "tail": "孔雀展开的尾羽就是它的尾巴 → tail（尾巴）。"
+      }
+    },
+    {
+      "id": "unit_u11",
+      "title": "Unit 11 · Keeping Our Earth Clean 总图",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u11.jpg",
+      "words": [
+        "advertise",
+        "aware",
+        "battery",
+        "black",
+        "city",
+        "clean",
+        "country",
+        "develop",
+        "electric",
+        "eventually",
+        "fact",
+        "glass",
+        "history",
+        "nature",
+        "never",
+        "people",
+        "plastic",
+        "problem",
+        "street",
+        "think"
+      ],
+      "boxes": {
+        "advertise": [
+          828,
+          128,
+          948,
+          230
+        ],
+        "aware": [
+          338,
+          388,
+          548,
+          708
+        ],
+        "battery": [
+          200,
+          555,
+          270,
+          665
+        ],
+        "black": [
+          48,
+          0,
+          388,
+          128
+        ],
+        "city": [
+          0,
+          58,
+          388,
+          328
+        ],
+        "clean": [
+          478,
+          258,
+          728,
+          428
+        ],
+        "country": [
+          728,
+          128,
+          1100,
+          248
+        ],
+        "develop": [
+          0,
+          58,
+          388,
+          328
+        ],
+        "electric": [
+          488,
+          188,
+          728,
+          368
+        ],
+        "eventually": [
+          868,
+          318,
+          1188,
+          688
+        ],
+        "fact": [
+          398,
+          518,
+          458,
+          618
+        ],
+        "glass": [
+          398,
+          518,
+          458,
+          618
+        ],
+        "history": [
+          0,
+          78,
+          268,
+          328
+        ],
+        "nature": [
+          785,
+          152,
+          945,
+          427
+        ],
+        "never": [
+          0,
+          268,
+          328,
+          548
+        ],
+        "people": [
+          478,
+          258,
+          868,
+          528
+        ],
+        "plastic": [
+          486,
+          465,
+          558,
+          582
+        ],
+        "problem": [
+          0,
+          268,
+          328,
+          548
+        ],
+        "street": [
+          128,
+          278,
+          488,
+          708
+        ],
+        "think": [
+          478,
+          538,
+          688,
+          708
+        ]
+      },
+      "notes": {
+        "advertise": "人举着绿色旗帜招引注意，像在做广告 → advertise（做广告、宣传）。",
+        "aware": "孩子们捡垃圾，意识到环保问题 → aware（意识到的）。",
+        "city": "工厂和烟囱林立的城区 → city（城市）。",
+        "clean": "两人弯腰捡垃圾，把地面清理干净 → clean（清理、干净的）。",
+        "country": "人举着绿色旗帜，代表国家 → country（国家）。",
+        "develop": "工厂烟囱冒烟，是工业发展的景象 → develop（发展）。",
+        "electric": "绿色有轨电车靠电力驱动 → electric（电动的、电的）。",
+        "eventually": "人往河里扔垃圾，最终会污染河流 → eventually（最终）。",
+        "fact": "图里呈现的是真实发生的情况 → fact（事实）。",
+        "glass": "透明瓶子看起来是玻璃做的 → glass（玻璃）。",
+        "history": "古老沧桑的建筑见证历史 → history（历史）。",
+        "nature": "人举绿色旗帜，绿色代表自然 → nature（自然）。",
+        "never": "垃圾桶总是堆满，一副永远清不完的样子 → never（从不）。",
+        "people": "黄框里举旗的人代表人们 → people（人、人们）。",
+        "plastic": "人手里拿着塑料瓶 → plastic（塑料）。",
+        "problem": "垃圾桶旁垃圾成堆，成了问题 → problem（问题）。",
+        "street": "孩子们在街上捡垃圾 → street（街道）。",
+        "think": "男孩坐在地上托着下巴思考 → think（思考）。"
+      }
+    },
+    {
+      "id": "unit_u12",
+      "title": "Unit 12 · The Crazy Artist 总图",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u12.jpg",
+      "words": [
+        "alone",
+        "apartment",
+        "article",
+        "artist",
+        "attitude",
+        "beauty",
+        "compare",
+        "judge",
+        "magazine",
+        "material",
+        "meal",
+        "method",
+        "neighbor",
+        "professional",
+        "profit",
+        "quality",
+        "space",
+        "stair",
+        "symbol",
+        "thin"
+      ],
+      "boxes": {
+        "alone": [
+          0,
+          172,
+          180,
+          632
+        ],
+        "apartment": [
+          0,
+          0,
+          248,
+          528
+        ],
+        "article": [
+          948,
+          8,
+          1248,
+          248
+        ],
+        "artist": [
+          228,
+          128,
+          428,
+          708
+        ],
+        "attitude": [
+          228,
+          128,
+          428,
+          328
+        ],
+        "beauty": [
+          808,
+          148,
+          1048,
+          448
+        ],
+        "compare": [
+          368,
+          148,
+          628,
+          528
+        ],
+        "judge": [
+          228,
+          128,
+          428,
+          328
+        ],
+        "magazine": [
+          1088,
+          538,
+          1272,
+          708
+        ],
+        "material": [
+          988,
+          368,
+          1188,
+          568
+        ],
+        "meal": [
+          708,
+          368,
+          920,
+          548
+        ],
+        "method": [
+          1090,
+          228,
+          1272,
+          444
+        ],
+        "neighbor": [
+          48,
+          258,
+          128,
+          548
+        ],
+        "professional": [
+          228,
+          278,
+          428,
+          708
+        ],
+        "profit": [
+          868,
+          548,
+          1048,
+          698
+        ],
+        "quality": [
+          368,
+          168,
+          528,
+          448
+        ],
+        "space": [
+          628,
+          18,
+          948,
+          528
+        ],
+        "stair": [
+          112,
+          0,
+          356,
+          488
+        ],
+        "symbol": [
+          368,
+          188,
+          528,
+          428
+        ],
+        "thin": [
+          248,
+          148,
+          408,
+          708
+        ]
+      },
+      "notes": {
+        "alone": "女人独自站在门口，没人陪伴 → alone（独自的、孤独的）。",
+        "apartment": "一个人站在门口，另一个人在室内，是住处 → apartment（公寓、房间）。",
+        "article": "图里像报刊文章配的几幅插图 → article（文章）。",
+        "artist": "女人站在画架前专注作画 → artist（艺术家）。",
+        "attitude": "人物思考时的神情姿态 → attitude（态度）。",
+        "compare": "两块画板，一块画星星，一块画爱心 → compare（比较）。",
+        "judge": "人物若有所思，在判断好坏 → judge（判断）。",
+        "neighbor": "女人站在门口，像是住在隔壁的邻居 → neighbor（邻居）。",
+        "professional": "人物穿着绘画工作服，在画架前工作 → professional（专业的、专业人士）。",
+        "thin": "画面中女人的身形、衣服显得单薄 → thin（薄的、瘦的）。"
+      }
+    },
+    {
+      "id": "unit_u13",
+      "title": "Unit 13 · The Taxi Driver 总图",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u13.jpg",
+      "words": [
+        "accounting",
+        "appeal",
+        "assume",
+        "borrow",
+        "client",
+        "downtown",
+        "dull",
+        "embarrass",
+        "fare",
+        "former",
+        "found",
+        "invest",
+        "loan",
+        "practical",
+        "quarter",
+        "salary",
+        "scholarship",
+        "temporary",
+        "treasure",
+        "urge"
+      ],
+      "boxes": {
+        "accounting": [
+          40,
+          268,
+          168,
+          368
+        ],
+        "appeal": [
+          0,
+          168,
+          388,
+          708
+        ],
+        "assume": [
+          358,
+          268,
+          548,
+          688
+        ],
+        "borrow": [
+          808,
+          448,
+          928,
+          548
+        ],
+        "client": [
+          228,
+          248,
+          368,
+          548
+        ],
+        "downtown": [
+          358,
+          0,
+          768,
+          228
+        ],
+        "dull": [
+          808,
+          48,
+          1128,
+          288
+        ],
+        "embarrass": [
+          608,
+          508,
+          748,
+          708
+        ],
+        "fare": [
+          40,
+          268,
+          168,
+          368
+        ],
+        "former": [
+          808,
+          48,
+          1128,
+          288
+        ],
+        "found": [
+          628,
+          18,
+          828,
+          228
+        ],
+        "invest": [
+          628,
+          18,
+          828,
+          228
+        ],
+        "loan": [
+          1088,
+          18,
+          1272,
+          188
+        ],
+        "practical": [
+          388,
+          368,
+          548,
+          488
+        ],
+        "quarter": [
+          788,
+          568,
+          958,
+          658
+        ],
+        "salary": [
+          638,
+          248,
+          828,
+          388
+        ],
+        "scholarship": [
+          1038,
+          358,
+          1188,
+          548
+        ],
+        "temporary": [
+          1078,
+          178,
+          1272,
+          368
+        ],
+        "treasure": [
+          1148,
+          588,
+          1268,
+          668
+        ],
+        "urge": [
+          808,
+          428,
+          928,
+          568
+        ]
+      },
+      "notes": {
+        "appeal": "出租车司机收钱，说明他的车吸引来了乘客 → appeal（吸引）。",
+        "assume": "人拿着地图，还没核实就先假定方向 → assume（假定、认为）。",
+        "borrow": "男孩手里拿着信封，是向别人借来的 → borrow（借入）。",
+        "client": "坐在出租车里的乘客是付费的客户 → client（客户）。",
+        "downtown": "砌砖的男子在城区工地干活 → downtown（市中心）。",
+        "dull": "人物打电话时神情无聊 → dull（枯燥的、沉闷的）。",
+        "embarrass": "女孩坐在地上双手捂脸，很尴尬 → embarrass（使困窘）。",
+        "fare": "车内的人拿着钱付车费 → fare（车费）。",
+        "former": "穿西装的人拿着信封，像是过去寄来的 → former（从前的）。",
+        "found": "两人砌砖，开始建设一座建筑 → found（建立、创立）。",
+        "loan": "一个人把信封递给另一个人，像借钱借物 → loan（贷款、借出）。",
+        "practical": "手拿标着城市街道的地图，很实用 → practical（实用的）。",
+        "quarter": "派被切成四份，其中一份是四分之一 → quarter（四分之一）。",
+        "scholarship": "人手里拿着书，靠奖学金才能上学 → scholarship（奖学金）。",
+        "temporary": "图里男孩匆匆跑过，旧车只是暂时停着 → temporary（暂时的）。",
+        "urge": "男孩拿着纸，努力劝别人做某事 → urge（催促、力劝）。"
+      }
+    },
+    {
+      "id": "unit_u14",
+      "title": "Unit 14 · A Magical Book 总图",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u14.jpg",
+      "words": [
+        "coach",
+        "control",
+        "description",
+        "direct",
+        "exam",
+        "example",
+        "limit",
+        "local",
+        "magical",
+        "mail",
+        "novel",
+        "outline",
+        "poet",
+        "print",
+        "scene",
+        "sheet",
+        "silly",
+        "store",
+        "suffer",
+        "technology"
+      ],
+      "boxes": {
+        "coach": [
+          8,
+          198,
+          228,
+          708
+        ],
+        "control": [
+          248,
+          458,
+          488,
+          688
+        ],
+        "description": [
+          58,
+          18,
+          228,
+          168
+        ],
+        "direct": [
+          648,
+          8,
+          868,
+          328
+        ],
+        "exam": [
+          258,
+          138,
+          608,
+          328
+        ],
+        "example": [
+          578,
+          518,
+          748,
+          708
+        ],
+        "limit": [
+          0,
+          528,
+          268,
+          708
+        ],
+        "local": [
+          648,
+          8,
+          868,
+          328
+        ],
+        "magical": [
+          148,
+          268,
+          388,
+          428
+        ],
+        "mail": [
+          538,
+          348,
+          708,
+          548
+        ],
+        "novel": [
+          148,
+          268,
+          388,
+          428
+        ],
+        "outline": [
+          578,
+          518,
+          748,
+          708
+        ],
+        "poet": [
+          818,
+          58,
+          1048,
+          428
+        ],
+        "print": [
+          908,
+          348,
+          1048,
+          478
+        ],
+        "scene": [
+          978,
+          18,
+          1188,
+          188
+        ],
+        "sheet": [
+          998,
+          158,
+          1188,
+          328
+        ],
+        "silly": [
+          808,
+          288,
+          928,
+          468
+        ],
+        "store": [
+          668,
+          78,
+          808,
+          228
+        ],
+        "suffer": [
+          748,
+          478,
+          948,
+          708
+        ],
+        "technology": [
+          1038,
+          438,
+          1272,
+          688
+        ]
+      },
+      "notes": {
+        "coach": "老人边打电话边翻书，像在安排训练 → coach（教练）。",
+        "control": "小男孩推着木制玩具车，掌控它的方向 → control（控制）。",
+        "description": "人物指着画讲解它的样子 → description（描述）。",
+        "direct": "人物之间的动作没有绕弯 → direct（直接的）。",
+        "exam": "三个孩子伏案做题，像在考试 → exam（考试）。",
+        "example": "图里手绘的房子和人物，是一个例子 → example（例子）。",
+        "limit": "绿色衣服的人站在木栏杆旁，栏杆就是界限 → limit（界限、限制）。",
+        "local": "紫衣女人站在带遮阳篷的小店门口，这是本地小店 → local（本地的、当地的）。",
+        "magical": "一本打开的书发着奇光，像有魔法 → magical（神奇的、魔术的）。",
+        "mail": "蓝色邮箱里塞满信件 → mail（邮件）。",
+        "novel": "一本打开的书，书页上满是文字，是本小说 → novel（小说）。",
+        "poet": "穿紫裙、手拿竖琴的女人，像在吟诗 → poet（诗人）。",
+        "print": "打印机正在把纸印出来 → print（打印、印刷）。",
+        "scene": "国王和小男孩站在舞台上，是一个场景 → scene（场景）。",
+        "sheet": "白色薄薄的一片，像床单也像一张纸 → sheet（床单；一张纸）。",
+        "silly": "小孩把锅当帽子戴，很可笑 → silly（可笑的、傻的）。",
+        "store": "条纹遮阳篷的小店，可以买东西 → store（商店）。",
+        "suffer": "小女孩抱着受伤的手臂，很疼 → suffer（遭受痛苦）。",
+        "technology": "男孩指着发光的灯，是科技产品 → technology（技术）。"
+      }
+    },
+    {
+      "id": "unit_u15",
+      "title": "Unit 15 · The Big Race 总图",
+      "units": [
+        15
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u15.jpg",
+      "words": [
+        "across",
+        "breathe",
+        "characteristic",
+        "consume",
+        "excite",
+        "extremely",
+        "fear",
+        "fortunate",
+        "happen",
+        "length",
+        "mistake",
+        "observe",
+        "opportunity",
+        "prize",
+        "race",
+        "realize",
+        "respond",
+        "risk",
+        "wonder",
+        "yet"
+      ],
+      "boxes": {
+        "across": [
+          408,
+          0,
+          608,
+          158
+        ],
+        "breathe": [
+          238,
+          238,
+          428,
+          428
+        ],
+        "characteristic": [
+          78,
+          78,
+          288,
+          248
+        ],
+        "consume": [
+          8,
+          218,
+          128,
+          388
+        ],
+        "excite": [
+          838,
+          218,
+          1088,
+          468
+        ],
+        "extremely": [
+          428,
+          0,
+          588,
+          118
+        ],
+        "fear": [
+          488,
+          458,
+          668,
+          688
+        ],
+        "fortunate": [
+          1048,
+          528,
+          1178,
+          688
+        ],
+        "happen": [
+          718,
+          88,
+          868,
+          178
+        ],
+        "length": [
+          620,
+          600,
+          1048,
+          708
+        ],
+        "mistake": [
+          188,
+          568,
+          348,
+          678
+        ],
+        "observe": [
+          1118,
+          358,
+          1272,
+          708
+        ],
+        "opportunity": [
+          1068,
+          128,
+          1248,
+          328
+        ],
+        "prize": [
+          1048,
+          528,
+          1178,
+          688
+        ],
+        "race": [
+          78,
+          158,
+          708,
+          368
+        ],
+        "realize": [
+          88,
+          438,
+          348,
+          708
+        ],
+        "respond": [
+          838,
+          218,
+          1088,
+          468
+        ],
+        "risk": [
+          640,
+          360,
+          888,
+          708
+        ],
+        "wonder": [
+          998,
+          18,
+          1148,
+          128
+        ],
+        "yet": [
+          488,
+          458,
+          668,
+          688
+        ]
+      },
+      "notes": {
+        "breathe": "男孩在跑步，大口呼吸 → breathe（呼吸）。",
+        "consume": "男孩正在喝水，吃喝就是 consume → consume（消耗、吃/喝）。",
+        "extremely": "男孩有力又迅速地跳过栏杆，程度极高 → extremely（极端地、非常）。",
+        "fortunate": "金色奖杯代表好运与成就 → fortunate（幸运的）。",
+        "happen": "一只鸟在天空飞过，事情偶然发生 → happen（发生）。",
+        "length": "人拿着木棍，从一端到另一端就是长度 → length（长度）。",
+        "mistake": "人物握着红棍子，动作出了错 → mistake（错误）。",
+        "observe": "老人拿望远镜观察远处 → observe（观察、觉察到）。",
+        "opportunity": "图里的马蹄形幸运物象征好运和机会 → opportunity（机会）。",
+        "prize": "金色奖杯是给获胜者的奖品 → prize（奖品）。",
+        "race": "孩子们在桥上赛跑 → race（赛跑）。",
+        "realize": "男孩拿着红管子，突然明白过来 → realize（意识到）。",
+        "risk": "男孩站在悬崖边抓着栏杆，很危险 → risk（风险）。",
+        "wonder": "男孩站在岩石上仰望天空，充满好奇 → wonder（想知道、好奇）。",
+        "yet": "男孩站在木桥上，事情显然还没结束 → yet（还、尚未）。"
+      }
+    },
+    {
+      "id": "unit_u16",
+      "title": "Unit 16 · Kwanzaa 总图",
+      "units": [
+        16
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u16.jpg",
+      "words": [
+        "art",
+        "book",
+        "clothes",
+        "community",
+        "december",
+        "dinner",
+        "end",
+        "exchange",
+        "family",
+        "from",
+        "green",
+        "home",
+        "january",
+        "red",
+        "seven",
+        "start",
+        "together",
+        "university",
+        "wear",
+        "year"
+      ],
+      "boxes": {
+        "art": [
+          1096,
+          8,
+          1272,
+          292
+        ],
+        "book": [
+          928,
+          508,
+          1272,
+          712
+        ],
+        "clothes": [
+          368,
+          268,
+          568,
+          528
+        ],
+        "community": [
+          360,
+          168,
+          1180,
+          530
+        ],
+        "december": [
+          0,
+          0,
+          328,
+          368
+        ],
+        "dinner": [
+          428,
+          400,
+          980,
+          700
+        ],
+        "end": [
+          760,
+          400,
+          868,
+          528
+        ],
+        "exchange": [
+          848,
+          168,
+          1168,
+          448
+        ],
+        "family": [
+          360,
+          188,
+          900,
+          530
+        ],
+        "from": [
+          88,
+          248,
+          268,
+          528
+        ],
+        "green": [
+          268,
+          148,
+          428,
+          348
+        ],
+        "home": [
+          240,
+          80,
+          488,
+          368
+        ],
+        "january": [
+          0,
+          188,
+          280,
+          528
+        ],
+        "red": [
+          428,
+          428,
+          980,
+          708
+        ],
+        "seven": [
+          616,
+          388,
+          868,
+          528
+        ],
+        "start": [
+          616,
+          400,
+          688,
+          528
+        ],
+        "together": [
+          360,
+          200,
+          900,
+          530
+        ],
+        "university": [
+          1040,
+          128,
+          1260,
+          508
+        ],
+        "wear": [
+          80,
+          248,
+          268,
+          528
+        ],
+        "year": [
+          728,
+          40,
+          980,
+          248
+        ]
+      },
+      "notes": {
+        "community": "家庭成员围坐餐桌吃饭，像一个社区 → community（社区）。",
+        "december": "人物穿冬装，背景是雪景和星空 → december（十二月）。",
+        "end": "图里燃着的蜡烛暗示活动即将结束 → end（结束、终点）。",
+        "exchange": "男人把礼物递给女人，互相交换 → exchange（交换）。",
+        "from": "小孩从雪地一端走向另一端 → from（从……）。",
+        "start": "图里刚点燃的蜡烛表示开始 → start（开始）。",
+        "together": "一家人围坐餐桌一起吃饭 → together（一起）。",
+        "university": "图里没有明显的大学元素，可以把场景想成通往大学的课堂 → university（大学）。",
+        "year": "结满红苹果的树让人想到一年四季轮回 → year（年）。"
+      }
+    },
+    {
+      "id": "unit_u17",
+      "title": "Unit 17 · The Race for Water 总图",
+      "units": [
+        17
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u17.jpg",
+      "words": [
+        "appreciate",
+        "available",
+        "beat",
+        "bright",
+        "celebrate",
+        "decide",
+        "disappear",
+        "else",
+        "fair",
+        "flow",
+        "forward",
+        "hill",
+        "level",
+        "lone",
+        "puddle",
+        "response",
+        "season",
+        "solution",
+        "waste",
+        "whether"
+      ],
+      "boxes": {
+        "appreciate": [
+          440,
+          200,
+          548,
+          420
+        ],
+        "available": [
+          1108,
+          188,
+          1268,
+          408
+        ],
+        "beat": [
+          8,
+          0,
+          168,
+          120
+        ],
+        "bright": [
+          0,
+          0,
+          188,
+          140
+        ],
+        "celebrate": [
+          908,
+          176,
+          1088,
+          368
+        ],
+        "decide": [
+          456,
+          200,
+          552,
+          360
+        ],
+        "disappear": [
+          828,
+          628,
+          980,
+          716
+        ],
+        "else": [
+          468,
+          360,
+          620,
+          548
+        ],
+        "fair": [
+          848,
+          508,
+          1088,
+          620
+        ],
+        "flow": [
+          188,
+          280,
+          420,
+          716
+        ],
+        "forward": [
+          688,
+          400,
+          868,
+          640
+        ],
+        "hill": [
+          520,
+          20,
+          880,
+          280
+        ],
+        "level": [
+          1120,
+          228,
+          1248,
+          368
+        ],
+        "lone": [
+          88,
+          388,
+          176,
+          548
+        ],
+        "puddle": [
+          528,
+          568,
+          688,
+          672
+        ],
+        "response": [
+          688,
+          400,
+          900,
+          700
+        ],
+        "season": [
+          0,
+          80,
+          500,
+          400
+        ],
+        "solution": [
+          748,
+          140,
+          920,
+          360
+        ],
+        "waste": [
+          500,
+          500,
+          720,
+          680
+        ],
+        "whether": [
+          456,
+          200,
+          552,
+          360
+        ]
+      },
+      "notes": {
+        "appreciate": "男孩站在小路上托腮看风景，很欣赏 → appreciate（欣赏、感激）。",
+        "available": "男孩拿着装满水的杯子，水随时能喝到 → available（可获得的、可用的）。",
+        "beat": "太阳高高照耀，象征胜过对手 → beat（打败、胜过）。",
+        "decide": "男孩站在岔路口思考 → decide（决定）。",
+        "disappear": "地面上的洞让东西掉下去不见 → disappear（消失）。",
+        "else": "两个孩子交谈，像在说别的事情 → else（别的、其他）。",
+        "fair": "一个人给其他人倒水，分得公平 → fair（公平的）。",
+        "flow": "两条小溪里的水自上而下流动 → flow（流动）。",
+        "hill": "图里孩子在井边打水，周围是起伏的小山坡 → hill（小山）。",
+        "level": "水桶里的水位线表示水平面 → level（水平、高度）。",
+        "lone": "孩子独自走在小路上，很孤单 → lone（孤单的、唯一的）。",
+        "puddle": "人把水倒在地上，积成小水坑 → puddle（水坑）。",
+        "response": "女孩拿着水桶接水，是对水管出水的回应 → response（反应、回答）。",
+        "season": "男孩站在小路上望向远方，画面是一季的景色 → season（季节）。",
+        "solution": "人在井边提水，解决了用水问题 → solution（解决办法）。",
+        "waste": "人把水随手泼掉，很浪费 → waste（浪费）。",
+        "whether": "男孩站在岔路口思考走左还是右 → whether（是否）。"
+      }
+    },
+    {
+      "id": "unit_u18",
+      "title": "Unit 18 · Eat Healthy! 总图",
+      "units": [
+        18
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u18.jpg",
+      "words": [
+        "always",
+        "ask",
+        "banana",
+        "bread",
+        "cake",
+        "carrot",
+        "chicken",
+        "chocolate",
+        "contain",
+        "delicious",
+        "diet",
+        "eat",
+        "food",
+        "fruit",
+        "great",
+        "health",
+        "recipe",
+        "restaurant",
+        "special",
+        "water"
+      ],
+      "boxes": {
+        "always": [
+          0,
+          160,
+          360,
+          520
+        ],
+        "ask": [
+          48,
+          80,
+          348,
+          500
+        ],
+        "banana": [
+          0,
+          428,
+          200,
+          640
+        ],
+        "bread": [
+          0,
+          548,
+          288,
+          716
+        ],
+        "cake": [
+          188,
+          400,
+          400,
+          548
+        ],
+        "carrot": [
+          1088,
+          148,
+          1272,
+          328
+        ],
+        "chicken": [
+          1008,
+          200,
+          1188,
+          388
+        ],
+        "chocolate": [
+          188,
+          408,
+          368,
+          528
+        ],
+        "contain": [
+          428,
+          388,
+          768,
+          560
+        ],
+        "delicious": [
+          580,
+          188,
+          848,
+          500
+        ],
+        "diet": [
+          868,
+          488,
+          1208,
+          680
+        ],
+        "eat": [
+          348,
+          188,
+          848,
+          500
+        ],
+        "food": [
+          400,
+          380,
+          1240,
+          700
+        ],
+        "fruit": [
+          768,
+          408,
+          980,
+          560
+        ],
+        "great": [
+          428,
+          388,
+          768,
+          560
+        ],
+        "health": [
+          868,
+          488,
+          1208,
+          680
+        ],
+        "recipe": [
+          368,
+          548,
+          792,
+          716
+        ],
+        "restaurant": [
+          780,
+          0,
+          1180,
+          300
+        ],
+        "special": [
+          428,
+          388,
+          768,
+          560
+        ],
+        "water": [
+          348,
+          348,
+          468,
+          500
+        ]
+      },
+      "notes": {
+        "always": "家人总是一起吃饭 → always（总是）。",
+        "ask": "人物伸手向蛋糕，像在请求、询问 → ask（问、请求）。",
+        "delicious": "小女孩吃意大利面，表情开心 → delicious（美味的）。",
+        "restaurant": "厨师在厨房做饭，这是餐馆 → restaurant（餐馆）。"
+      }
+    },
+    {
+      "id": "unit_u19",
+      "title": "Unit 19 · Shipwrecked 总图",
+      "units": [
+        19
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u19.jpg",
+      "words": [
+        "alive",
+        "bone",
+        "bother",
+        "captain",
+        "conclusion",
+        "doubt",
+        "explore",
+        "glad",
+        "however",
+        "injustice",
+        "international",
+        "lawyer",
+        "mention",
+        "old",
+        "policy",
+        "social",
+        "speech",
+        "staff",
+        "toward",
+        "wood"
+      ],
+      "boxes": {
+        "alive": [
+          700,
+          180,
+          1120,
+          520
+        ],
+        "bone": [
+          0,
+          500,
+          280,
+          716
+        ],
+        "bother": [
+          348,
+          448,
+          528,
+          708
+        ],
+        "captain": [
+          168,
+          168,
+          348,
+          508
+        ],
+        "conclusion": [
+          888,
+          448,
+          1272,
+          712
+        ],
+        "doubt": [
+          348,
+          448,
+          528,
+          620
+        ],
+        "explore": [
+          468,
+          388,
+          700,
+          628
+        ],
+        "glad": [
+          600,
+          268,
+          760,
+          448
+        ],
+        "however": [
+          348,
+          448,
+          700,
+          708
+        ],
+        "injustice": [
+          0,
+          20,
+          300,
+          280
+        ],
+        "international": [
+          720,
+          180,
+          1140,
+          480
+        ],
+        "lawyer": [
+          168,
+          168,
+          348,
+          400
+        ],
+        "mention": [
+          420,
+          188,
+          620,
+          380
+        ],
+        "old": [
+          0,
+          248,
+          180,
+          460
+        ],
+        "policy": [
+          888,
+          448,
+          1272,
+          712
+        ],
+        "social": [
+          760,
+          268,
+          1120,
+          500
+        ],
+        "speech": [
+          280,
+          168,
+          460,
+          400
+        ],
+        "staff": [
+          468,
+          400,
+          580,
+          620
+        ],
+        "toward": [
+          820,
+          180,
+          1120,
+          400
+        ],
+        "wood": [
+          0,
+          400,
+          280,
+          700
+        ]
+      },
+      "notes": {
+        "bone": "图中骨头状的硬物 → bone（骨头）。",
+        "captain": "人物穿船长服、拿地图站在船上 → captain（船长、机长）。",
+        "doubt": "男孩坐在岩石上双手交叉，神情疑惑 → doubt（怀疑）。",
+        "explore": "男孩认真打量四周，准备探索新地方 → explore（探险、探索）。",
+        "injustice": "人物指着对方，像在指责不公 → injustice（不公平）。",
+        "international": "图里没有明显的多国元素，可把人物往来想成跨国交流 → international（国际的）。",
+        "lawyer": "人物拿着卷轴读法律文件 → lawyer（律师）。",
+        "mention": "人物讲话时提到某个话题 → mention（提到）。",
+        "social": "人物之间在交流互动 → social（社会的、社交的）。",
+        "speech": "人物对着一群人讲话 → speech（演讲）。",
+        "staff": "把公司里一起工作的一群人记成 staff（全体员工）。",
+        "toward": "人物朝某个方向走去 → toward（朝向）。"
+      }
+    },
+    {
+      "id": "unit_u20",
+      "title": "Unit 20 · The Seven Cities of Gold 总图",
+      "units": [
+        20
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u20.jpg",
+      "words": [
+        "achieve",
+        "advise",
+        "already",
+        "basic",
+        "bit",
+        "consider",
+        "destroy",
+        "entertain",
+        "extra",
+        "goal",
+        "lie",
+        "meat",
+        "opinion",
+        "real",
+        "reflect",
+        "regard",
+        "serve",
+        "vegetable",
+        "war",
+        "worth"
+      ],
+      "boxes": {
+        "achieve": [
+          0,
+          0,
+          240,
+          268
+        ],
+        "advise": [
+          0,
+          0,
+          248,
+          268
+        ],
+        "already": [
+          168,
+          288,
+          388,
+          528
+        ],
+        "basic": [
+          400,
+          80,
+          628,
+          248
+        ],
+        "bit": [
+          1008,
+          248,
+          1148,
+          348
+        ],
+        "consider": [
+          0,
+          508,
+          248,
+          716
+        ],
+        "destroy": [
+          88,
+          280,
+          280,
+          528
+        ],
+        "entertain": [
+          368,
+          288,
+          560,
+          520
+        ],
+        "extra": [
+          760,
+          480,
+          980,
+          700
+        ],
+        "goal": [
+          600,
+          8,
+          980,
+          240
+        ],
+        "lie": [
+          1088,
+          508,
+          1272,
+          700
+        ],
+        "meat": [
+          640,
+          448,
+          800,
+          560
+        ],
+        "opinion": [
+          168,
+          100,
+          500,
+          300
+        ],
+        "real": [
+          760,
+          480,
+          1100,
+          700
+        ],
+        "reflect": [
+          1000,
+          520,
+          1208,
+          708
+        ],
+        "regard": [
+          1000,
+          248,
+          1272,
+          508
+        ],
+        "serve": [
+          628,
+          348,
+          868,
+          588
+        ],
+        "vegetable": [
+          528,
+          500,
+          768,
+          688
+        ],
+        "war": [
+          248,
+          264,
+          844,
+          424
+        ],
+        "worth": [
+          760,
+          480,
+          1100,
+          700
+        ]
+      },
+      "notes": {
+        "achieve": "老人指着远方，像终于达成目标 → achieve（完成、实现）。",
+        "advise": "右边的人给左边的人指方向、出主意 → advise（劝告、建议）。",
+        "already": "人已经举锤敲打石头，动作完成 → already（已经）。",
+        "basic": "两人并肩站着，是最简单的相处状态 → basic（基本的）。",
+        "bit": "人物拿着秤称量，只取一小点 → bit（少量）。",
+        "consider": "男人手托下巴在思考 → consider（考虑）。",
+        "destroy": "人物用力砸碎石头 → destroy（破坏、摧毁）。",
+        "entertain": "人弹吉他逗人开心 → entertain（娱乐、使快乐）。",
+        "goal": "人物指向远处城堡，那是他的目标 → goal（目标、得分）。",
+        "lie": "人物躺在床上——图对应‘躺’；注意 lie 也指‘说谎’ → lie（躺；说谎）。",
+        "meat": "图里人物在吃蔬菜，肉没有直接画出 → meat（肉）。",
+        "opinion": "人物指着远方表达自己的看法 → opinion（意见）。",
+        "reflect": "金色盘子表面映出图案 → reflect（反射）。",
+        "regard": "称量黄金，用分量衡量它的价值 → regard（看待、视为）。",
+        "serve": "人往碗里装食物，给大家端菜 → serve（端上、服务）。",
+        "war": "男子吹笛像集结号，暗示战争动员 → war（战争）。",
+        "worth": "金子堆在盘子里，一眼看出它的价值 → worth（价值）。"
+      }
+    },
+    {
+      "id": "unit_u21",
+      "title": "Unit 21 · Katy 总图",
+      "units": [
+        21
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u21.jpg",
+      "words": [
+        "appear",
+        "base",
+        "brain",
+        "career",
+        "clerk",
+        "effort",
+        "enter",
+        "excellent",
+        "hero",
+        "hurry",
+        "inform",
+        "later",
+        "leave",
+        "locate",
+        "nurse",
+        "operation",
+        "pain",
+        "refuse",
+        "though",
+        "various"
+      ],
+      "boxes": {
+        "appear": [
+          348,
+          88,
+          460,
+          288
+        ],
+        "base": [
+          0,
+          0,
+          280,
+          280
+        ],
+        "brain": [
+          500,
+          20,
+          820,
+          280
+        ],
+        "career": [
+          160,
+          80,
+          340,
+          400
+        ],
+        "clerk": [
+          700,
+          168,
+          980,
+          380
+        ],
+        "effort": [
+          228,
+          280,
+          400,
+          500
+        ],
+        "enter": [
+          1088,
+          48,
+          1272,
+          280
+        ],
+        "excellent": [
+          828,
+          20,
+          1020,
+          220
+        ],
+        "hero": [
+          828,
+          20,
+          1020,
+          220
+        ],
+        "hurry": [
+          628,
+          288,
+          828,
+          500
+        ],
+        "inform": [
+          700,
+          148,
+          1100,
+          388
+        ],
+        "later": [
+          1048,
+          288,
+          1168,
+          420
+        ],
+        "leave": [
+          1088,
+          48,
+          1272,
+          280
+        ],
+        "locate": [
+          0,
+          20,
+          248,
+          280
+        ],
+        "nurse": [
+          0,
+          400,
+          228,
+          700
+        ],
+        "operation": [
+          160,
+          80,
+          340,
+          400
+        ],
+        "pain": [
+          380,
+          500,
+          560,
+          716
+        ],
+        "refuse": [
+          628,
+          408,
+          828,
+          700
+        ],
+        "though": [
+          1020,
+          500,
+          1272,
+          716
+        ],
+        "various": [
+          580,
+          628,
+          820,
+          708
+        ]
+      },
+      "notes": {
+        "appear": "女孩站在门口出现 → appear（出现；似乎）。",
+        "base": "医护查看病历，病历是诊断的基础 → base（基础、底部）。",
+        "excellent": "人物在柜台前交流，服务表现优秀 → excellent（优良的、优秀的）。",
+        "hero": "人物在柜台前帮人、寻求帮助 → hero（英雄）。",
+        "hurry": "男孩举手急着示意 → hurry（赶快、匆忙）。",
+        "inform": "办公室两人交谈，传达消息 → inform（通知）。",
+        "locate": "医护翻看病历，找到了病人信息 → locate（找到、位于）。",
+        "refuse": "男孩对着碗摆手拒绝吃东西 → refuse（拒绝）。",
+        "though": "小女孩和床边大人形成对比，表转折 → though（虽然、然而）。"
+      }
+    },
+    {
+      "id": "unit_u22",
+      "title": "Unit 22 · A Better Reward 总图",
+      "units": [
+        22
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u22.jpg",
+      "words": [
+        "actual",
+        "amaze",
+        "charge",
+        "comfort",
+        "contact",
+        "customer",
+        "deliver",
+        "earn",
+        "gate",
+        "include",
+        "manage",
+        "mystery",
+        "occur",
+        "opposite",
+        "plate",
+        "receive",
+        "reward",
+        "set",
+        "steal",
+        "thief"
+      ],
+      "boxes": {
+        "actual": [
+          680,
+          528,
+          880,
+          700
+        ],
+        "amaze": [
+          840,
+          200,
+          1008,
+          460
+        ],
+        "charge": [
+          380,
+          200,
+          560,
+          400
+        ],
+        "comfort": [
+          0,
+          188,
+          240,
+          520
+        ],
+        "contact": [
+          300,
+          180,
+          500,
+          400
+        ],
+        "customer": [
+          280,
+          168,
+          480,
+          440
+        ],
+        "deliver": [
+          668,
+          188,
+          860,
+          460
+        ],
+        "earn": [
+          500,
+          188,
+          720,
+          420
+        ],
+        "gate": [
+          60,
+          40,
+          280,
+          440
+        ],
+        "include": [
+          240,
+          400,
+          500,
+          580
+        ],
+        "manage": [
+          500,
+          188,
+          740,
+          460
+        ],
+        "mystery": [
+          920,
+          300,
+          1120,
+          500
+        ],
+        "occur": [
+          620,
+          88,
+          768,
+          248
+        ],
+        "opposite": [
+          920,
+          0,
+          1272,
+          300
+        ],
+        "plate": [
+          1088,
+          300,
+          1272,
+          460
+        ],
+        "receive": [
+          380,
+          220,
+          560,
+          380
+        ],
+        "reward": [
+          1000,
+          508,
+          1188,
+          708
+        ],
+        "set": [
+          680,
+          508,
+          880,
+          688
+        ],
+        "steal": [
+          980,
+          20,
+          1272,
+          300
+        ],
+        "thief": [
+          997,
+          28,
+          1210,
+          330
+        ]
+      },
+      "notes": {
+        "actual": "男人数金币，这是真实的钱 → actual（真实的、实际的）。",
+        "amaze": "孩子瞪大眼睛看发光的盒子 → amaze（使吃惊）。",
+        "charge": "人物给拿面包的人付钱 → charge（收费、要价）。",
+        "comfort": "母亲轻拍哭泣孩子的背安慰他 → comfort（安慰）。",
+        "contact": "戴帽男人和围裙女人面对面交谈 → contact（联系、接触）。",
+        "customer": "人物为篮子里的东西付款 → customer（顾客）。",
+        "deliver": "男孩抱着纸箱送货 → deliver（递送）。",
+        "earn": "人在桌前拿着面包，是工作换来的 → earn（赚得）。",
+        "gate": "母亲和孩子站在木门前 → gate（大门）。",
+        "include": "篮子里装着苹果和面包 → include（包括）。",
+        "manage": "人物搬弄箱子，管理着它 → manage（管理、处理）。",
+        "mystery": "带问号的紫色盒子 → mystery（谜、神秘事物）。",
+        "opposite": "男孩和发光箱子形成强烈反差 → opposite（相反的、对面的）。",
+        "receive": "人伸手接过面包 → receive（收到）。",
+        "reward": "大人和孩子交换奖牌，作为奖励 → reward（奖励、报酬）。",
+        "steal": "人把不属于自己的包悄悄拿走 → steal（偷）。",
+        "thief": "人拿着袋子、背景有箱子，像小偷 → thief（小偷）。"
+      }
+    },
+    {
+      "id": "unit_u23",
+      "title": "Unit 23 · The Camp 总图",
+      "units": [
+        23
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u23.jpg",
+      "words": [
+        "advance",
+        "athlete",
+        "average",
+        "behavior",
+        "behind",
+        "course",
+        "lower",
+        "match",
+        "member",
+        "mental",
+        "passenger",
+        "personality",
+        "poem",
+        "pole",
+        "remove",
+        "safety",
+        "shoot",
+        "sound",
+        "swim",
+        "web"
+      ],
+      "boxes": {
+        "advance": [
+          0,
+          80,
+          280,
+          360
+        ],
+        "athlete": [
+          188,
+          80,
+          400,
+          340
+        ],
+        "average": [
+          368,
+          80,
+          460,
+          368
+        ],
+        "behavior": [
+          480,
+          240,
+          760,
+          420
+        ],
+        "behind": [
+          680,
+          488,
+          828,
+          688
+        ],
+        "course": [
+          280,
+          40,
+          528,
+          280
+        ],
+        "lower": [
+          368,
+          248,
+          460,
+          368
+        ],
+        "match": [
+          400,
+          300,
+          628,
+          508
+        ],
+        "member": [
+          480,
+          240,
+          760,
+          420
+        ],
+        "mental": [
+          760,
+          228,
+          900,
+          360
+        ],
+        "passenger": [
+          720,
+          80,
+          1100,
+          288
+        ],
+        "personality": [
+          500,
+          548,
+          688,
+          716
+        ],
+        "poem": [
+          540,
+          500,
+          728,
+          680
+        ],
+        "pole": [
+          568,
+          20,
+          640,
+          280
+        ],
+        "remove": [
+          0,
+          500,
+          200,
+          700
+        ],
+        "safety": [
+          848,
+          400,
+          1000,
+          688
+        ],
+        "shoot": [
+          960,
+          400,
+          1168,
+          688
+        ],
+        "sound": [
+          1080,
+          548,
+          1248,
+          708
+        ],
+        "swim": [
+          1088,
+          248,
+          1272,
+          428
+        ],
+        "web": [
+          1120,
+          0,
+          1272,
+          188
+        ]
+      },
+      "notes": {
+        "advance": "孩子们向前走 → advance（前进）。",
+        "athlete": "男孩在跑步，像运动员 → athlete（运动员）。",
+        "average": "两个孩子在平衡木上玩，处于普通水平 → average（平均的、普通的）。",
+        "behavior": "两个男孩拔河，表现出竞争的行为 → behavior（行为）。",
+        "behind": "男孩把背包放到树干后面 → behind（在……后面）。",
+        "lower": "人用手把柱子往下调 → lower（降低）。",
+        "match": "两个孩子玩拔河，势均力敌相配 → match（相配、匹配）。",
+        "member": "两个孩子拉扯同一根绳，是队伍成员 → member（成员）。",
+        "mental": "男孩思考，旁边有大脑符号 → mental（心智的、精神的）。",
+        "passenger": "人站在车上，是乘客 → passenger（乘客）。",
+        "personality": "女孩安静看书，显出个性 → personality（个性、性格）。",
+        "poem": "女孩坐在草地上读一本打开的书，像在读诗 → poem（诗）。",
+        "pole": "高旗杆上挂着绿旗 → pole（杆、柱）。",
+        "remove": "孩子从帐篷里探出头，像把东西移开 → remove（移开、去除）。",
+        "safety": "小女孩攀爬木杆，要注意安全 → safety（安全）。"
+      }
+    },
+    {
+      "id": "unit_u24",
+      "title": "Unit 24 · A Strong Friendship 总图",
+      "units": [
+        24
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u24.jpg",
+      "words": [
+        "block",
+        "bury",
+        "cheer",
+        "complex",
+        "critic",
+        "direction",
+        "event",
+        "exercise",
+        "friendship",
+        "guide",
+        "lack",
+        "perform",
+        "pressure",
+        "probably",
+        "public",
+        "smart",
+        "strike",
+        "support",
+        "term",
+        "unite"
+      ],
+      "boxes": {
+        "block": [
+          40,
+          200,
+          248,
+          400
+        ],
+        "bury": [
+          288,
+          288,
+          508,
+          508
+        ],
+        "cheer": [
+          180,
+          80,
+          560,
+          280
+        ],
+        "complex": [
+          508,
+          388,
+          768,
+          548
+        ],
+        "critic": [
+          1080,
+          200,
+          1272,
+          500
+        ],
+        "direction": [
+          1080,
+          220,
+          1272,
+          420
+        ],
+        "event": [
+          220,
+          90,
+          1160,
+          410
+        ],
+        "exercise": [
+          288,
+          500,
+          628,
+          708
+        ],
+        "friendship": [
+          0,
+          420,
+          288,
+          708
+        ],
+        "guide": [
+          1080,
+          200,
+          1272,
+          500
+        ],
+        "lack": [
+          680,
+          528,
+          960,
+          708
+        ],
+        "perform": [
+          508,
+          140,
+          788,
+          388
+        ],
+        "pressure": [
+          40,
+          140,
+          280,
+          428
+        ],
+        "probably": [
+          820,
+          500,
+          960,
+          640
+        ],
+        "public": [
+          180,
+          80,
+          560,
+          280
+        ],
+        "smart": [
+          780,
+          400,
+          980,
+          568
+        ],
+        "strike": [
+          1000,
+          560,
+          1188,
+          716
+        ],
+        "support": [
+          820,
+          488,
+          1020,
+          708
+        ],
+        "term": [
+          1160,
+          448,
+          1272,
+          648
+        ],
+        "unite": [
+          780,
+          400,
+          980,
+          568
+        ]
+      },
+      "notes": {
+        "block": "一块长方形木块 → block（块、街区）。",
+        "cheer": "孩子们为跳箱子的伙伴加油欢呼 → cheer（欢呼、鼓励）。",
+        "critic": "男孩和成年男子互动，成年人在点评 → critic（批评家）。",
+        "direction": "男孩给成年男子指路 → direction（方向、说明）。",
+        "event": "孩子们在公园参加热闹的活动 → event（事件、活动）。",
+        "friendship": "两个小女孩微笑互动 → friendship（友谊）。",
+        "guide": "两个男孩手牵手带路 → guide（引导、向导）。",
+        "lack": "男孩坐在草地上显得疲惫，缺乏精力 → lack（缺乏）。",
+        "perform": "绿衣男孩站在舞台中央面对观众表演 → perform（表演、执行）。",
+        "pressure": "两个孩子推木箱，互相施加压力 → pressure（压力）。",
+        "probably": "女孩手搭在男孩肩上安慰他，他大概遇到难事 → probably（大概、可能）。",
+        "public": "孩子们在公园玩，周围有观众 → public（公共的、公众）。",
+        "smart": "女孩帮助男孩，显得聪明 → smart（聪明的）。",
+        "support": "女孩扶着男孩的手臂支持他 → support（支持）。",
+        "unite": "两个孩子手拉手联合在一起 → unite（联合）。"
+      }
+    },
+    {
+      "id": "unit_u25",
+      "title": "Unit 25 · Joe's Pond 总图",
+      "units": [
+        25
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u25.jpg",
+      "words": [
+        "associate",
+        "environment",
+        "factory",
+        "feature",
+        "instance",
+        "involve",
+        "medicine",
+        "mix",
+        "organize",
+        "period",
+        "populate",
+        "produce",
+        "range",
+        "recognize",
+        "regular",
+        "sign",
+        "tip",
+        "tradition",
+        "trash",
+        "wide"
+      ],
+      "boxes": {
+        "associate": [
+          788,
+          188,
+          988,
+          400
+        ],
+        "environment": [
+          500,
+          260,
+          1260,
+          650
+        ],
+        "factory": [
+          280,
+          80,
+          568,
+          248
+        ],
+        "feature": [
+          540,
+          188,
+          780,
+          360
+        ],
+        "instance": [
+          200,
+          400,
+          480,
+          640
+        ],
+        "involve": [
+          0,
+          400,
+          480,
+          716
+        ],
+        "medicine": [
+          1040,
+          188,
+          1220,
+          368
+        ],
+        "mix": [
+          980,
+          508,
+          1228,
+          708
+        ],
+        "organize": [
+          180,
+          408,
+          480,
+          688
+        ],
+        "period": [
+          0,
+          0,
+          1272,
+          180
+        ],
+        "populate": [
+          800,
+          388,
+          1048,
+          508
+        ],
+        "produce": [
+          1008,
+          228,
+          1208,
+          420
+        ],
+        "range": [
+          1040,
+          228,
+          1272,
+          500
+        ],
+        "recognize": [
+          1020,
+          248,
+          1180,
+          420
+        ],
+        "regular": [
+          440,
+          328,
+          628,
+          716
+        ],
+        "sign": [
+          80,
+          148,
+          208,
+          288
+        ],
+        "tip": [
+          540,
+          200,
+          700,
+          340
+        ],
+        "tradition": [
+          788,
+          188,
+          988,
+          400
+        ],
+        "trash": [
+          0,
+          448,
+          248,
+          716
+        ],
+        "wide": [
+          50,
+          310,
+          1230,
+          560
+        ]
+      },
+      "notes": {
+        "environment": "孩子们在河边玩耍，周围是生活的地方 → environment（环境）。",
+        "feature": "树和孩子互动的画面，突出自然景物的特点 → feature（特征）。",
+        "medicine": "人在田里挖土采药，用来治病 → medicine（药）。",
+        "organize": "两个孩子把塑料瓶分类整理 → organize（组织、整理）。",
+        "period": "工厂烟囱在一天某个时段排烟 → period（时期、时段）。",
+        "populate": "鸭子在水中生活游动 → populate（居住于、使聚居）。",
+        "range": "田里排成一排的蔬菜，表示一系列 → range（范围、一系列）。",
+        "recognize": "农民在田里挖坑，一眼认出该干什么 → recognize（认出）。",
+        "regular": "女孩在草地上按时弯腰劳作，动作有规律 → regular（规则的、定期的）。",
+        "sign": "右指的指示牌 → sign（标志、符号）。",
+        "tip": "树梢的尖端 → tip（顶端、小费）。",
+        "wide": "孩子们在水边玩，水面和石板路很宽 → wide（宽的）。"
+      }
+    },
+    {
+      "id": "unit_u26",
+      "title": "Unit 26 · Archie and His Donkey 总图",
+      "units": [
+        26
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u26.jpg",
+      "words": [
+        "advice",
+        "along",
+        "attention",
+        "attract",
+        "climb",
+        "drop",
+        "final",
+        "further",
+        "imply",
+        "maintain",
+        "neither",
+        "otherwise",
+        "physical",
+        "prove",
+        "react",
+        "ride",
+        "situated",
+        "society",
+        "standard",
+        "suggest"
+      ],
+      "boxes": {
+        "advice": [
+          228,
+          168,
+          408,
+          580
+        ],
+        "along": [
+          488,
+          248,
+          780,
+          508
+        ],
+        "attention": [
+          168,
+          348,
+          300,
+          608
+        ],
+        "attract": [
+          0,
+          400,
+          160,
+          716
+        ],
+        "climb": [
+          40,
+          40,
+          248,
+          288
+        ],
+        "drop": [
+          328,
+          168,
+          400,
+          260
+        ],
+        "final": [
+          508,
+          40,
+          808,
+          228
+        ],
+        "further": [
+          500,
+          200,
+          780,
+          420
+        ],
+        "imply": [
+          228,
+          180,
+          408,
+          340
+        ],
+        "maintain": [
+          728,
+          180,
+          928,
+          368
+        ],
+        "neither": [
+          1008,
+          160,
+          1220,
+          340
+        ],
+        "otherwise": [
+          1080,
+          280,
+          1272,
+          508
+        ],
+        "physical": [
+          808,
+          288,
+          1180,
+          648
+        ],
+        "prove": [
+          808,
+          288,
+          1180,
+          648
+        ],
+        "react": [
+          1080,
+          280,
+          1272,
+          508
+        ],
+        "ride": [
+          400,
+          228,
+          608,
+          468
+        ],
+        "situated": [
+          508,
+          40,
+          828,
+          240
+        ],
+        "society": [
+          508,
+          40,
+          828,
+          240
+        ],
+        "standard": [
+          720,
+          200,
+          980,
+          380
+        ],
+        "suggest": [
+          228,
+          168,
+          408,
+          420
+        ]
+      },
+      "notes": {
+        "advice": "人物指着苹果给出建议 → advice（忠告、建议）。",
+        "along": "孩子骑驴沿着小路走 → along（沿着）。",
+        "attention": "小男孩专注盯着蜜蜂 → attention（注意力）。",
+        "attract": "蜜蜂飞向花丛，被花吸引 → attract（吸引）。",
+        "drop": "人物指着远方，像提醒有东西掉落 → drop（落下、放下）。",
+        "further": "驴子在小路上走远 → further（更远的）。",
+        "imply": "人指着苹果，暗示想要它 → imply（暗示）。",
+        "maintain": "人在修理木栅栏，保持完好 → maintain（维持、维护）。",
+        "neither": "两个孩子在草地上玩球，没有偏向任何一个 → neither（两者都不）。",
+        "otherwise": "驴子被套上绳子拉车，不然东西就得人扛 → otherwise（否则）。",
+        "physical": "人推着装满东西的木制手推车，靠体力 → physical（身体的、物理的）。",
+        "prove": "人推车把东西运到，证明能做到 → prove（证明）。",
+        "react": "驴子拉车时作出反应 → react（起反应）。",
+        "standard": "人修理栅栏，按标准做好 → standard（标准）。",
+        "suggest": "老人指着苹果提出建议 → suggest（提议、建议）。"
+      }
+    },
+    {
+      "id": "unit_u27",
+      "title": "Unit 27 · The Spider and the Bird 总图",
+      "units": [
+        27
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u27.jpg",
+      "words": [
+        "actually",
+        "bite",
+        "coast",
+        "deal",
+        "desert",
+        "effective",
+        "examine",
+        "false",
+        "figure out",
+        "gift",
+        "hunger",
+        "imagine",
+        "journey",
+        "puzzle",
+        "quite",
+        "rather",
+        "specific",
+        "spider",
+        "tour",
+        "trip"
+      ],
+      "boxes": {
+        "actually": [
+          288,
+          228,
+          508,
+          508
+        ],
+        "bite": [
+          48,
+          448,
+          200,
+          600
+        ],
+        "coast": [
+          0,
+          180,
+          360,
+          480
+        ],
+        "deal": [
+          760,
+          340,
+          1040,
+          500
+        ],
+        "desert": [
+          332,
+          108,
+          624,
+          288
+        ],
+        "effective": [
+          48,
+          448,
+          200,
+          600
+        ],
+        "examine": [
+          288,
+          228,
+          508,
+          508
+        ],
+        "false": [
+          1088,
+          500,
+          1220,
+          620
+        ],
+        "figure out": [
+          560,
+          548,
+          800,
+          716
+        ],
+        "gift": [
+          540,
+          388,
+          640,
+          500
+        ],
+        "hunger": [
+          628,
+          288,
+          860,
+          528
+        ],
+        "imagine": [
+          520,
+          8,
+          828,
+          248
+        ],
+        "journey": [
+          780,
+          40,
+          1108,
+          288
+        ],
+        "puzzle": [
+          560,
+          548,
+          800,
+          716
+        ],
+        "quite": [
+          1088,
+          20,
+          1272,
+          240
+        ],
+        "rather": [
+          1040,
+          400,
+          1248,
+          680
+        ],
+        "specific": [
+          860,
+          508,
+          1000,
+          640
+        ],
+        "spider": [
+          40,
+          20,
+          228,
+          208
+        ],
+        "tour": [
+          780,
+          40,
+          1108,
+          288
+        ],
+        "trip": [
+          780,
+          40,
+          1108,
+          288
+        ]
+      },
+      "notes": {
+        "actually": "小男孩观察叶子，发现实际情况 → actually（事实上）。",
+        "bite": "女孩正在咬东西 → bite（咬）。",
+        "coast": "孩子们在草地上观察叶子，图里没有明显海岸 → coast（海岸）。",
+        "deal": "人端着一盘食物，像在做交易 → deal（交易）。",
+        "desert": "图里是沙滩和海洋，缺少植被——用来记 desert（沙漠）。",
+        "effective": "女孩弯腰修鞋，方法有效 → effective（有效的）。",
+        "examine": "男孩弯腰仔细查看树叶 → examine（检查）。",
+        "false": "人拿着苹果检查真假，发现是假的 → false（虚假的、错误的）。",
+        "imagine": "城堡浮在云朵上，是想象中的画面 → imagine（想像）。",
+        "journey": "四个人背着行囊行走，是长途旅程 → journey（旅程）。",
+        "puzzle": "图里的拼图块 → puzzle（拼图；难解之谜）。",
+        "quite": "向日葵占据画面大部分，非常显眼 → quite（相当、很）。",
+        "rather": "小女孩专注拿着绿苹果，宁可要它 → rather（宁可、相当）。",
+        "tour": "四个人背着背包户外行走看风景 → tour（旅游、观光）。",
+        "trip": "四人徒步旅行，背景有城堡和向日葵 → trip（旅行）。"
+      }
+    },
+    {
+      "id": "unit_u28",
+      "title": "Unit 28 · The Party 总图",
+      "units": [
+        28
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u28.jpg",
+      "words": [
+        "band",
+        "barely",
+        "boring",
+        "cancel",
+        "driveway",
+        "garbage",
+        "instrument",
+        "list",
+        "magic",
+        "message",
+        "notice",
+        "own",
+        "predict",
+        "professor",
+        "rush",
+        "schedule",
+        "share",
+        "stage",
+        "storm",
+        "within"
+      ],
+      "boxes": {
+        "band": [
+          400,
+          180,
+          688,
+          348
+        ],
+        "barely": [
+          0,
+          288,
+          200,
+          508
+        ],
+        "boring": [
+          0,
+          288,
+          200,
+          508
+        ],
+        "cancel": [
+          0,
+          0,
+          400,
+          280
+        ],
+        "driveway": [
+          160,
+          288,
+          468,
+          528
+        ],
+        "garbage": [
+          680,
+          208,
+          868,
+          400
+        ],
+        "instrument": [
+          400,
+          180,
+          688,
+          348
+        ],
+        "list": [
+          760,
+          20,
+          1108,
+          328
+        ],
+        "magic": [
+          980,
+          80,
+          1272,
+          400
+        ],
+        "message": [
+          280,
+          548,
+          468,
+          708
+        ],
+        "notice": [
+          280,
+          500,
+          700,
+          708
+        ],
+        "own": [
+          900,
+          480,
+          1108,
+          688
+        ],
+        "predict": [
+          1108,
+          80,
+          1272,
+          360
+        ],
+        "professor": [
+          1108,
+          80,
+          1272,
+          360
+        ],
+        "rush": [
+          620,
+          228,
+          868,
+          428
+        ],
+        "schedule": [
+          760,
+          20,
+          1108,
+          328
+        ],
+        "share": [
+          428,
+          500,
+          748,
+          708
+        ],
+        "stage": [
+          400,
+          160,
+          700,
+          360
+        ],
+        "storm": [
+          0,
+          0,
+          400,
+          280
+        ],
+        "within": [
+          280,
+          80,
+          628,
+          348
+        ]
+      },
+      "notes": {
+        "band": "一群人在雨中演奏音乐 → band（乐队）。",
+        "barely": "人打哈欠，几乎没精神 → barely（几乎不）。",
+        "boring": "人打哈欠，显得无聊 → boring（无聊的）。",
+        "driveway": "图里没有明显车道，人物坐着像在自家门前 → driveway（私人车道）。",
+        "garbage": "人拿着黑色塑料袋装垃圾 → garbage（垃圾）。",
+        "instrument": "人弹吉他，这是乐器 → instrument（乐器）。",
+        "magic": "人用魔法帽和闪电 → magic（魔术、魔法）。",
+        "notice": "三个孩子在雨中注意到什么 → notice（注意到）。",
+        "own": "小孩拿着打开的礼物盒，是他的东西 → own（拥有）。",
+        "predict": "一个人指天空、另一个拿书，像在预测天气 → predict（预知、预测）。",
+        "professor": "两个穿学位服的人站在讲台前讲课 → professor（教授）。",
+        "rush": "人物快速奔跑赶路 → rush（冲、匆忙）。",
+        "stage": "舞台上有乐队表演 → stage（舞台）。",
+        "within": "人在室内弹吉他，在屋子里面 → within（在……内部）。"
+      }
+    },
+    {
+      "id": "unit_u29",
+      "title": "Unit 29 · The Demon's Bridge 总图",
+      "units": [
+        29
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u29.jpg",
+      "words": [
+        "burden",
+        "compromise",
+        "craft",
+        "dive",
+        "fragile",
+        "half",
+        "innocence",
+        "lead",
+        "meeting",
+        "merge",
+        "moderate",
+        "overwhelm",
+        "payment",
+        "perception",
+        "settle",
+        "shiver",
+        "sociable",
+        "speed",
+        "talkative",
+        "usual"
+      ],
+      "boxes": {
+        "burden": [
+          80,
+          40,
+          348,
+          288
+        ],
+        "compromise": [
+          800,
+          228,
+          1048,
+          428
+        ],
+        "craft": [
+          600,
+          508,
+          868,
+          716
+        ],
+        "dive": [
+          0,
+          400,
+          188,
+          688
+        ],
+        "fragile": [
+          548,
+          608,
+          700,
+          716
+        ],
+        "half": [
+          220,
+          580,
+          408,
+          708
+        ],
+        "innocence": [
+          440,
+          348,
+          580,
+          560
+        ],
+        "lead": [
+          520,
+          268,
+          700,
+          508
+        ],
+        "meeting": [
+          820,
+          360,
+          1188,
+          628
+        ],
+        "merge": [
+          200,
+          200,
+          528,
+          508
+        ],
+        "moderate": [
+          680,
+          288,
+          868,
+          448
+        ],
+        "overwhelm": [
+          980,
+          80,
+          1272,
+          368
+        ],
+        "payment": [
+          900,
+          428,
+          1128,
+          560
+        ],
+        "perception": [
+          1100,
+          188,
+          1272,
+          368
+        ],
+        "settle": [
+          800,
+          228,
+          1048,
+          428
+        ],
+        "shiver": [
+          880,
+          528,
+          1108,
+          716
+        ],
+        "sociable": [
+          820,
+          360,
+          1272,
+          640
+        ],
+        "speed": [
+          1100,
+          428,
+          1272,
+          708
+        ],
+        "talkative": [
+          820,
+          360,
+          1188,
+          560
+        ],
+        "usual": [
+          880,
+          80,
+          1272,
+          280
+        ]
+      },
+      "notes": {
+        "burden": "人背着树枝，像背负沉重负担 → burden（负担）。",
+        "compromise": "两个人握手达成妥协 → compromise（妥协、折中）。",
+        "craft": "人用工具制作木制玩具 → craft（手工艺、制作）。",
+        "dive": "男孩头朝下扎入水中 → dive（潜水、跳水）。",
+        "fragile": "玻璃瓶里的小鱼脆弱易伤 → fragile（易碎的、脆弱的）。",
+        "half": "派被切成大小相同的两半 → half（一半）。",
+        "innocence": "小男孩抱着洋娃娃，天真无邪 → innocence（天真、无罪）。",
+        "lead": "男人走在前面，后面跟着其他人 → lead（带领）。",
+        "meeting": "穿蓝衣的人坐着开会，双手放在膝上 → meeting（会议、会面）。",
+        "merge": "男孩从桥上跳入水中，人与水合为一体 → merge（合并）。",
+        "moderate": "烧火做饭，火势不大不小 → moderate（适度的）。",
+        "overwhelm": "图里人物像被太多事压住 → overwhelm（淹没、压垮）。",
+        "payment": "图里没有明显付款动作，把付钱买东西记成 payment（付款）。",
+        "perception": "两人交谈、一个挥手一个微笑，各有理解 → perception（知觉、看法）。",
+        "settle": "两人握手，达成一致和解 → settle（解决、达成协议）。",
+        "shiver": "穿厚衣服的小孩双手抱胸，冷得发抖 → shiver（颤抖）。",
+        "sociable": "人在做木制玩具，画面偏安静——把愿意和人一起做手工记成 sociable（好交际的）。",
+        "talkative": "人在桌旁拿着杯子聊个不停 → talkative（喜欢说话的）。",
+        "usual": "两人自然握手，是平常的互动 → usual（平常的）。"
+      }
+    },
+    {
+      "id": "unit_u30",
+      "title": "Unit 30 · Cats and Secrets 总图",
+      "units": [
+        30
+      ],
+      "image": "scenes/eew4000-book1/unit/unit_u30.jpg",
+      "words": [
+        "above",
+        "ahead",
+        "amount",
+        "belief",
+        "center",
+        "common",
+        "cost",
+        "demonstrate",
+        "different",
+        "evidence",
+        "honesty",
+        "idiom",
+        "independent",
+        "inside",
+        "jail",
+        "master",
+        "memory",
+        "pocket",
+        "proper",
+        "sale"
+      ],
+      "boxes": {
+        "above": [
+          48,
+          20,
+          240,
+          208
+        ],
+        "ahead": [
+          420,
+          48,
+          628,
+          288
+        ],
+        "amount": [
+          420,
+          288,
+          868,
+          568
+        ],
+        "belief": [
+          220,
+          168,
+          428,
+          528
+        ],
+        "center": [
+          420,
+          288,
+          868,
+          568
+        ],
+        "common": [
+          0,
+          500,
+          280,
+          716
+        ],
+        "cost": [
+          460,
+          548,
+          548,
+          628
+        ],
+        "demonstrate": [
+          220,
+          168,
+          428,
+          528
+        ],
+        "different": [
+          1000,
+          360,
+          1248,
+          568
+        ],
+        "evidence": [
+          560,
+          548,
+          768,
+          716
+        ],
+        "honesty": [
+          380,
+          520,
+          520,
+          708
+        ],
+        "idiom": [
+          220,
+          168,
+          428,
+          528
+        ],
+        "independent": [
+          1100,
+          360,
+          1248,
+          568
+        ],
+        "inside": [
+          760,
+          168,
+          900,
+          300
+        ],
+        "jail": [
+          1088,
+          48,
+          1272,
+          248
+        ],
+        "master": [
+          800,
+          208,
+          1088,
+          528
+        ],
+        "memory": [
+          768,
+          468,
+          968,
+          688
+        ],
+        "pocket": [
+          460,
+          548,
+          548,
+          640
+        ],
+        "proper": [
+          980,
+          508,
+          1272,
+          716
+        ],
+        "sale": [
+          980,
+          508,
+          1272,
+          716
+        ]
+      },
+      "notes": {
+        "above": "猫坐在比它高的木架子上 → above（在上方）。",
+        "ahead": "猫走在前面 → ahead（在前面）。",
+        "amount": "人抱着一只猫，画面有数量/群体 → amount（总数、数量）。",
+        "center": "人和猫围在桌子周围，桌子在中心 → center（中心）。",
+        "cost": "男孩拿着一枚硬币，要付费 → cost（费用、花费）。",
+        "demonstrate": "老人演示如何变出蛋 → demonstrate（示范、证明）。",
+        "different": "猫和人的姿势、样子不同 → different（不同的）。",
+        "evidence": "猫和脚印，脚印是它走过的证据 → evidence（证据）。",
+        "honesty": "男孩攥着硬币，诚实不贪 → honesty（诚实）。",
+        "independent": "猫独自待着，独立生活 → independent（独立的）。",
+        "inside": "小猫在柜子里面 → inside（内部、在里面）。",
+        "jail": "猫在铁栏杆后面，像被关起来 → jail（监牢）。",
+        "master": "人和猫互动，很会掌控它 → master（掌握、大师）。",
+        "memory": "猫和女孩的思考泡泡，回忆 → memory（记忆）。",
+        "pocket": "男孩手里拿着圆形物品，放进衣袋 → pocket（口袋）。",
+        "proper": "桌上摆着整齐的桌布和餐具，很得体 → proper（适当的、正确的）。",
+        "sale": "桌上摆着杯盘，像在出售 → sale（出售、促销）。"
+      }
+    }
+  ]
+}

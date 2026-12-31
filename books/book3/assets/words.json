@@ -1,4 +1,5126 @@
 {
-  "book": 3,
-  "words": []
+  "book": "2000 Core English Words 3",
+  "wordCount": 320,
+  "words": [
+    {
+      "id": "w0001",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "battery",
+      "pos": "",
+      "definition": "is an object that provides a supply of electricity for something such as a toy.",
+      "example": "The toy is powered by three batteries.",
+      "audio": {
+        "start": 91.781,
+        "end": 104.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0002",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "cell phone",
+      "pos": "",
+      "definition": "A cell phone is a telephone that people can carry and use outside.",
+      "example": "She is talking on her cell phone.",
+      "audio": {
+        "start": 104.781,
+        "end": 114.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0003",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "click",
+      "pos": "",
+      "definition": "To click is to press a button on a mouse or other device.",
+      "example": "She clicked the OK button with the mouse.",
+      "audio": {
+        "start": 114.781,
+        "end": 124.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0004",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "computer",
+      "pos": "",
+      "definition": "is an electronic machine that is used to store and sort information.",
+      "example": "The students are learning how to use a computer.",
+      "audio": {
+        "start": 124.781,
+        "end": 136.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0005",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "current",
+      "pos": "",
+      "definition": "means happening or existing now.",
+      "example": "The current time is 7.02 a.m.",
+      "audio": {
+        "start": 136.781,
+        "end": 146.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0006",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "development",
+      "pos": "",
+      "definition": "is the gradual growth of something so that it becomes more advanced or stronger.",
+      "example": "The product development project is a year behind schedule.",
+      "audio": {
+        "start": 146.781,
+        "end": 159.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0007",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "file",
+      "pos": "",
+      "definition": "A file is a collection of computer data that forms a single unit.",
+      "example": "You should save the file once you finish your work.",
+      "audio": {
+        "start": 159.781,
+        "end": 170.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0008",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "improve",
+      "pos": "",
+      "definition": "something is to make it better.",
+      "example": "The class is for students who want to improve their creativity.",
+      "audio": {
+        "start": 170.781,
+        "end": 180.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0009",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "keyboard",
+      "pos": "",
+      "definition": "is the set of keys for operating a computer or typewriter.",
+      "example": "She is typing on the computer keyboard.",
+      "audio": {
+        "start": 180.781,
+        "end": 191.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0010",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "laptop",
+      "pos": "",
+      "definition": "is a portable computer that can work with a battery.",
+      "example": "He uses a laptop for work when he travels.",
+      "audio": {
+        "start": 191.781,
+        "end": 201.781
+      },
+      "tracks": [
+        "Track03.mp3"
+      ]
+    },
+    {
+      "id": "w0011",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "machine",
+      "pos": "",
+      "definition": "is a piece of equipment with moving parts that uses power to do work.",
+      "example": "He is fixing the broken coffee machine.",
+      "audio": {
+        "start": 240.218,
+        "end": 252.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0012",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "online",
+      "pos": "",
+      "definition": "means to be connected to a computer, a computer network, or the internet.",
+      "example": "Most people use online banking to pay their bills.",
+      "audio": {
+        "start": 252.218,
+        "end": 264.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0013",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "plug",
+      "pos": "",
+      "definition": "A plug is an object used for connecting a piece of equipment to an electricity supply.",
+      "example": "The plug goes into the electrical socket.",
+      "audio": {
+        "start": 264.218,
+        "end": 276.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0014",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "printer",
+      "pos": "",
+      "definition": "is a machine that is used for printing documents or photographs.",
+      "example": "I bought a new printer for my home office.",
+      "audio": {
+        "start": 276.218,
+        "end": 287.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0015",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "speaker",
+      "pos": "",
+      "definition": "is an electronic machine that produces sound.",
+      "example": "I bought a new speaker for my stereo system.",
+      "audio": {
+        "start": 287.218,
+        "end": 297.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0016",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "switch",
+      "pos": "",
+      "definition": "is a device that you press to turn something on and off.",
+      "example": "Use the switch to turn the light on or off.",
+      "audio": {
+        "start": 297.218,
+        "end": 308.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0017",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "technique",
+      "pos": "",
+      "definition": "is a way of doing something by using special knowledge or skills.",
+      "example": "I learned some new techniques from her.",
+      "audio": {
+        "start": 308.218,
+        "end": 319.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0018",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "telephone",
+      "pos": "",
+      "definition": "is the electrical system of communication that you use to talk to someone else in a different place.",
+      "example": "They are talking to customers on the telephone.",
+      "audio": {
+        "start": 319.218,
+        "end": 332.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0019",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "update",
+      "pos": "",
+      "definition": "To update something is to change it by including the most recent information.",
+      "example": "We updated the website with our new events and schedule.",
+      "audio": {
+        "start": 332.218,
+        "end": 344.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0020",
+      "unit": 1,
+      "theme": "Technology",
+      "word": "website",
+      "pos": "",
+      "definition": "is a collection of computer documents connected to the Internet, where a company or a person puts information.",
+      "example": "The company's website makes it easy to do online shopping.",
+      "audio": {
+        "start": 344.218,
+        "end": 358.218
+      },
+      "tracks": [
+        "Track05.mp3"
+      ]
+    },
+    {
+      "id": "w0021",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "access",
+      "pos": "",
+      "definition": "is a way of being able to use or get something.",
+      "example": "We have internet access in the school library.",
+      "audio": {
+        "start": 500.806,
+        "end": 512.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0022",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "chat",
+      "pos": "",
+      "definition": "To chat is to talk to someone in a casual way.",
+      "example": "They are chatting about their weekend plans on an online messenger.",
+      "audio": {
+        "start": 512.806,
+        "end": 523.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0023",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "device",
+      "pos": "",
+      "definition": "is a piece of equipment that has been made to do a particular job.",
+      "example": "A smartphone is a device that can access the internet.",
+      "audio": {
+        "start": 523.806,
+        "end": 535.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0024",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "digital",
+      "pos": "",
+      "definition": "means using or characterized by computer technology.",
+      "example": "In this digital world, the internet is part of our everyday lives.",
+      "audio": {
+        "start": 535.806,
+        "end": 547.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0025",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "display",
+      "pos": "",
+      "definition": "something is to put it where people can see it.",
+      "example": "The new laptops are displayed at the store.",
+      "audio": {
+        "start": 547.806,
+        "end": 557.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0026",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "dot",
+      "pos": "",
+      "definition": "A dot is a small round mark.",
+      "example": "Most website addresses start with and finish with www.com.",
+      "audio": {
+        "start": 557.806,
+        "end": 568.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0027",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "electric",
+      "pos": "",
+      "definition": "means of or relating to electricity.",
+      "example": "He is good at playing the electric guitar.",
+      "audio": {
+        "start": 568.806,
+        "end": 578.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0028",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "electricity",
+      "pos": "",
+      "definition": "is a form of power that is used to operate machines and lights.",
+      "example": "The lights are powered by electricity.",
+      "audio": {
+        "start": 578.806,
+        "end": 590.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0029",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "energy",
+      "pos": "",
+      "definition": "is the power that is used to operate machines and provide light and heat.",
+      "example": "To save energy, turn off the lights when leaving the house.",
+      "audio": {
+        "start": 590.806,
+        "end": 602.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0030",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "information",
+      "pos": "",
+      "definition": "is facts or details about someone or something.",
+      "example": "For more information, check out the company's website.",
+      "audio": {
+        "start": 602.806,
+        "end": 614.806
+      },
+      "tracks": [
+        "Track08.mp3"
+      ]
+    },
+    {
+      "id": "w0031",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "innovation",
+      "pos": "",
+      "definition": "is a new idea, device or way of doing something.",
+      "example": "She is coming up with innovations to save energy.",
+      "audio": {
+        "start": 652.527,
+        "end": 663.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0032",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "link",
+      "pos": "",
+      "definition": "To link is to join or connect two or more things together.",
+      "example": "Everyone in the company is linked through email.",
+      "audio": {
+        "start": 663.527,
+        "end": 674.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0033",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "load",
+      "pos": "",
+      "definition": "To load something is to cause a program or file to become available for use or display on a computer.",
+      "example": "Please wait for the program to load.",
+      "audio": {
+        "start": 674.527,
+        "end": 687.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0034",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "memory",
+      "pos": "",
+      "definition": "is the part of a computer that stores information.",
+      "example": "Use this device to get more memory on your computer.",
+      "audio": {
+        "start": 687.527,
+        "end": 698.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0035",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "off",
+      "pos": "",
+      "definition": "means not to be switched on or connected.",
+      "example": "Turn off the television if you are not watching it.",
+      "audio": {
+        "start": 698.527,
+        "end": 708.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0036",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "screen",
+      "pos": "",
+      "definition": "is a flat surface on which you see images, such as on a television or computer.",
+      "example": "The screen in the movie theater is very big.",
+      "audio": {
+        "start": 708.527,
+        "end": 721.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0037",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "search",
+      "pos": "",
+      "definition": "To search means to look carefully for someone or something.",
+      "example": "I search the website for more information.",
+      "audio": {
+        "start": 721.527,
+        "end": 731.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0038",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "software",
+      "pos": "",
+      "definition": "is a program that runs on a computer and performs certain functions.",
+      "example": "He is installing software on his computer.",
+      "audio": {
+        "start": 731.527,
+        "end": 743.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0039",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "technology",
+      "pos": "",
+      "definition": "is the use of science to invent useful things or to solve problems.",
+      "example": "Doctors need medical technology to save people's lives.",
+      "audio": {
+        "start": 743.527,
+        "end": 756.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0040",
+      "unit": 2,
+      "theme": "Technology",
+      "word": "user",
+      "pos": "",
+      "definition": "A user is a person that uses or operates something.",
+      "example": "The class has many computer users. Thank you for watching.",
+      "audio": {
+        "start": 756.527,
+        "end": 768.527
+      },
+      "tracks": [
+        "Track10.mp3"
+      ]
+    },
+    {
+      "id": "w0041",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "automatic",
+      "pos": "",
+      "definition": "means working or operating by itself.",
+      "example": "Most trains have automatic doors.",
+      "audio": {
+        "start": 903.462,
+        "end": 916.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0042",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "code",
+      "pos": "",
+      "definition": "A code is a set of instructions that tell a computer what to do.",
+      "example": "They are working on the code for a new software program.",
+      "audio": {
+        "start": 911.462,
+        "end": 925.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0043",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "connection",
+      "pos": "",
+      "definition": "is something that allows you to become connected, such as to a system or network.",
+      "example": "She lost her internet connection when she went outside.",
+      "audio": {
+        "start": 926.462,
+        "end": 939.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0044",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "data",
+      "pos": "",
+      "definition": "is information that is produced or stored by a computer.",
+      "example": "They are collecting data for research.",
+      "audio": {
+        "start": 939.462,
+        "end": 949.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0045",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "disk",
+      "pos": "",
+      "definition": "A disk is a flat, thin, round object that is used to store information.",
+      "example": "It's easy to insert the disk into the computer CD drive.",
+      "audio": {
+        "start": 949.462,
+        "end": 961.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0046",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "equipment",
+      "pos": "",
+      "definition": "is supplies or tools needed for a special purpose.",
+      "example": "Photographers need a lot of equipment.",
+      "audio": {
+        "start": 961.462,
+        "end": 971.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0047",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "error",
+      "pos": "",
+      "definition": "An error is a mistake, especially one that causes problems or affects the result of something.",
+      "example": "The website had many critical errors.",
+      "audio": {
+        "start": 971.462,
+        "end": 983.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0048",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "function",
+      "pos": "",
+      "definition": "is a special purpose or duty.",
+      "example": "There are functions on the watch, such as text messaging and answering calls.",
+      "audio": {
+        "start": 983.462,
+        "end": 994.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0049",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "gear",
+      "pos": "",
+      "definition": "A gear is a machinery in a vehicle that turns engine power into movement forwards or backwards.",
+      "example": "Changing gears allows the car to go faster or slower.",
+      "audio": {
+        "start": 994.462,
+        "end": 1008.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0050",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "generate",
+      "pos": "",
+      "definition": "something is to produce or create it.",
+      "example": "There are many ways to generate energy and make electricity.",
+      "audio": {
+        "start": 1008.462,
+        "end": 1019.462
+      },
+      "tracks": [
+        "Track13.mp3"
+      ]
+    },
+    {
+      "id": "w0051",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "hardware",
+      "pos": "",
+      "definition": "is the electronic parts of a computer system.",
+      "example": "Tom is fixing the computer's hardware.",
+      "audio": {
+        "start": 1058.164,
+        "end": 1068.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0052",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "network",
+      "pos": "",
+      "definition": "is a system of computers that are connected to one or more other computers.",
+      "example": "The office network allows users to share files and software.",
+      "audio": {
+        "start": 1068.164,
+        "end": 1081.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0053",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "nuclear",
+      "pos": "",
+      "definition": "means relating to energy produced by changing the structure of the central part of an atom.",
+      "example": "We live near a nuclear power station.",
+      "audio": {
+        "start": 1081.164,
+        "end": 1094.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0054",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "procedure",
+      "pos": "",
+      "definition": "is a series of steps for doing something.",
+      "example": "Installing a car battery is a simple procedure.",
+      "audio": {
+        "start": 1094.164,
+        "end": 1104.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0055",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "pump",
+      "pos": "",
+      "definition": "A pump is a device that forces liquid, air or gas into or out of something.",
+      "example": "He is using a pump to put air in the car tire.",
+      "audio": {
+        "start": 1104.164,
+        "end": 1116.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0056",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "storage",
+      "pos": "",
+      "definition": "is space for keeping information on a computer.",
+      "example": "You can add to the computer's storage by using an external hard drive.",
+      "audio": {
+        "start": 1116.164,
+        "end": 1128.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0057",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "technical",
+      "pos": "",
+      "definition": "means having to do with science or industrial work.",
+      "example": "If you're having problems with your internet connection, you can contact technical support.",
+      "audio": {
+        "start": 1128.164,
+        "end": 1141.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0058",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "unit",
+      "pos": "",
+      "definition": "A unit is a part of a machine or system that has a particular use.",
+      "example": "The building has several air conditioning units.",
+      "audio": {
+        "start": 1141.164,
+        "end": 1152.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0059",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "virtual",
+      "pos": "",
+      "definition": "means occurring on computers or on the internet.",
+      "example": "In recent years, virtual shopping has become popular.",
+      "audio": {
+        "start": 1152.164,
+        "end": 1163.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0060",
+      "unit": 3,
+      "theme": "Technology",
+      "word": "volume",
+      "pos": "",
+      "definition": "is the amount of sound that is produced by electronic devices.",
+      "example": "Turn the volume down or you will hurt your ears.",
+      "audio": {
+        "start": 1163.164,
+        "end": 1175.164
+      },
+      "tracks": [
+        "Track15.mp3"
+      ]
+    },
+    {
+      "id": "w0061",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "biography",
+      "pos": "",
+      "definition": "is the written story of a person's life.",
+      "example": "She is reading a biography about Walt Disney.",
+      "audio": {
+        "start": 1322.817,
+        "end": 1334.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0062",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "celebrity",
+      "pos": "",
+      "definition": "is someone who is famous.",
+      "example": "She is a celebrity who appears in many movies.",
+      "audio": {
+        "start": 1334.817,
+        "end": 1344.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0063",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "comedy",
+      "pos": "",
+      "definition": "is a play, movie, story or television show that is funny.",
+      "example": "They are watching a comedy in the movie theater.",
+      "audio": {
+        "start": 1344.817,
+        "end": 1356.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0064",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "download",
+      "pos": "",
+      "definition": "is to copy a file or program from one computer system to another.",
+      "example": "He is downloading new software onto his smartphone.",
+      "audio": {
+        "start": 1356.817,
+        "end": 1368.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0065",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "episode",
+      "pos": "",
+      "definition": "is a television or radio show that is one part of a series.",
+      "example": "They are watching an episode of their favorite TV show.",
+      "audio": {
+        "start": 1368.817,
+        "end": 1380.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0066",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "item",
+      "pos": "",
+      "definition": "An item is an individual thing.",
+      "example": "The museum has over 3,000 items of historical interest.",
+      "audio": {
+        "start": 1380.817,
+        "end": 1391.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0067",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "orchestra",
+      "pos": "",
+      "definition": "is a group of musicians who play instruments and perform together.",
+      "example": "The orchestra is playing classical music.",
+      "audio": {
+        "start": 1391.817,
+        "end": 1403.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0068",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "passage",
+      "pos": "",
+      "definition": "is a section of a book, poem or speech.",
+      "example": "She is highlighting an important passage in the book.",
+      "audio": {
+        "start": 1403.817,
+        "end": 1414.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0069",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "performance",
+      "pos": "",
+      "definition": "is an activity that a person or group does to entertain an audience.",
+      "example": "The boy's performance in the school play was excellent.",
+      "audio": {
+        "start": 1414.817,
+        "end": 1426.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0070",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "performer",
+      "pos": "",
+      "definition": "is a person who acts, sings or dances for an audience.",
+      "example": "All of the musicians in the band are great performers.",
+      "audio": {
+        "start": 1426.817,
+        "end": 1438.817
+      },
+      "tracks": [
+        "Track18.mp3"
+      ]
+    },
+    {
+      "id": "w0071",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "poem",
+      "pos": "",
+      "definition": "A poem is a piece of writing often with each line ending in rhyme.",
+      "example": "He is writing a poem about his parents.",
+      "audio": {
+        "start": 1476.076,
+        "end": 1486.546
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0072",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "poetry",
+      "pos": "",
+      "definition": "Poetry refers to poems as a form of writing.",
+      "example": "She is studying poetry for her English class.",
+      "audio": {
+        "start": 1486.546,
+        "end": 1496.262
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0073",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "publish",
+      "pos": "",
+      "definition": "To publish something is to prepare and produce written works for sale.",
+      "example": "The newspaper is published daily.",
+      "audio": {
+        "start": 1496.262,
+        "end": 1507.046
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0074",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "release",
+      "pos": "",
+      "definition": "To release something is to allow it to be shown, sold, or published.",
+      "example": "The singer will release her new song this week.",
+      "audio": {
+        "start": 1507.046,
+        "end": 1518.994
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0075",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "rhythm",
+      "pos": "",
+      "definition": "A rhythm is a regular repeated pattern of sounds or movements.",
+      "example": "They are dancing to the rhythm of the hip-hop music.",
+      "audio": {
+        "start": 1518.994,
+        "end": 1528.716
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0076",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "scene",
+      "pos": "",
+      "definition": "A scene is a part of an act in a movie or play.",
+      "example": "The cartoon's opening scene is very funny.",
+      "audio": {
+        "start": 1528.716,
+        "end": 1538.396
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0077",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "series",
+      "pos": "",
+      "definition": "A series is a set of books, articles, or stories that involve the same group of characters or the same subject.",
+      "example": "Harry Potter is a popular series of books by writer J.K. Rowling.",
+      "audio": {
+        "start": 1538.396,
+        "end": 1556.539
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0078",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "shot",
+      "pos": "",
+      "definition": "A shot is a part of a movie that is filmed by one camera without stopping.",
+      "example": "The TV show's opening shot is of the city.",
+      "audio": {
+        "start": 1556.539,
+        "end": 1565.976
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0079",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "statue",
+      "pos": "",
+      "definition": "A statue is an object that is made from stone or metal.",
+      "example": "The Statue of Liberty is in New York City.",
+      "audio": {
+        "start": 1565.976,
+        "end": 1576.51
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0080",
+      "unit": 4,
+      "theme": "Arts and Media",
+      "word": "whistle",
+      "pos": "",
+      "definition": "To whistle is to make a high sound by blowing air through your lips or teeth.",
+      "example": "She is whistling to the tune of her favorite song.",
+      "audio": {
+        "start": 1576.51,
+        "end": 1590.076
+      },
+      "tracks": [
+        "Track20.mp3"
+      ]
+    },
+    {
+      "id": "w0081",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "amuse",
+      "pos": "",
+      "definition": "To amuse is to entertain in a pleasant way.",
+      "example": "They are very amused by the funny video.",
+      "audio": {
+        "start": 1746.933,
+        "end": 1757.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0082",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "audience",
+      "pos": "",
+      "definition": "is a group of people who gather together to watch or listen to something.",
+      "example": "The audience is watching the rock concert.",
+      "audio": {
+        "start": 1757.933,
+        "end": 1768.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0083",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "author",
+      "pos": "",
+      "definition": "An author is the writer of a book, play, story or other written work.",
+      "example": "The young author has written two books of poetry.",
+      "audio": {
+        "start": 1768.933,
+        "end": 1780.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0084",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "ballet",
+      "pos": "",
+      "definition": "is a form of dance that uses exact graceful movements.",
+      "example": "The ballet dancers are very graceful.",
+      "audio": {
+        "start": 1780.933,
+        "end": 1791.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0085",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "broadcast",
+      "pos": "",
+      "definition": "is to send out programs over radio or television.",
+      "example": "The station broadcasts the sports news every night at 6 p.m.",
+      "audio": {
+        "start": 1791.933,
+        "end": 1804.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0086",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "capture",
+      "pos": "",
+      "definition": "is to get and hold someone's attention or interest.",
+      "example": "The soccer game captured the attention of the crowd.",
+      "audio": {
+        "start": 1804.933,
+        "end": 1815.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0087",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "commercial",
+      "pos": "",
+      "definition": "is an advertisement on radio or television.",
+      "example": "There are many commercials during an episode of the TV show.",
+      "audio": {
+        "start": 1815.933,
+        "end": 1827.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0088",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "conduct",
+      "pos": "",
+      "definition": "something is to direct the performance of musicians or singers.",
+      "example": "He is conducting the orchestra.",
+      "audio": {
+        "start": 1827.933,
+        "end": 1837.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0089",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "craft",
+      "pos": "",
+      "definition": "A craft is an activity making things that requires skill.",
+      "example": "The artisan is performing the craft of carpentry.",
+      "audio": {
+        "start": 1837.933,
+        "end": 1848.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0090",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "dramatic",
+      "pos": "",
+      "definition": "means exciting and impressive.",
+      "example": "She can't stop reading the dramatic story.",
+      "audio": {
+        "start": 1848.933,
+        "end": 1858.933
+      },
+      "tracks": [
+        "Track23.mp3"
+      ]
+    },
+    {
+      "id": "w0091",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "edition",
+      "pos": "",
+      "definition": "is a particular version of a book, magazine or newspaper that is printed at one time.",
+      "example": "These editions of the books are hundreds of years old.",
+      "audio": {
+        "start": 1898.08,
+        "end": 1913.92
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0092",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "expression",
+      "pos": "",
+      "definition": "Expression is the act of showing your thoughts or feelings.",
+      "example": "Dance is a form of creative expression.",
+      "audio": {
+        "start": 1913.92,
+        "end": 1923.44
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0093",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "fame",
+      "pos": "",
+      "definition": "Fame is the condition of being known or recognized by many people.",
+      "example": "She found fame as a singer.",
+      "audio": {
+        "start": 1923.44,
+        "end": 1933.82
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0094",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "horror",
+      "pos": "",
+      "definition": "Horror is a genre of movie, book, etc. that is designed to scare people.",
+      "example": "The girl hit her face during the horror movie.",
+      "audio": {
+        "start": 1933.82,
+        "end": 1945.62
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0095",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "humor",
+      "pos": "",
+      "definition": "Humor is a funny or amusing quality.",
+      "example": "Everyone likes the humor of Bill's stories.",
+      "audio": {
+        "start": 1945.62,
+        "end": 1955.02
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0096",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "media",
+      "pos": "",
+      "definition": "Media is the main way that large numbers of people receive information and entertainment.",
+      "example": "A lot of people access media on the internet.",
+      "audio": {
+        "start": 1955.02,
+        "end": 1967.42
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0097",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "plot",
+      "pos": "",
+      "definition": "The plot is a series of events that form the story in a novel or movie.",
+      "example": "The plot of the book was long and boring.",
+      "audio": {
+        "start": 1967.42,
+        "end": 1979.22
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0098",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "publication",
+      "pos": "",
+      "definition": "Publication is the act of printing a book or magazine and making it available to the public.",
+      "example": "He is excited about the publication of his first novel.",
+      "audio": {
+        "start": 1979.22,
+        "end": 1992.42
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0099",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "publicity",
+      "pos": "",
+      "definition": "Publicity is attention that is given to someone or something by newspapers, magazines or television.",
+      "example": "The new novel received a lot of publicity.",
+      "audio": {
+        "start": 1992.42,
+        "end": 2005.46
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0100",
+      "unit": 5,
+      "theme": "Arts and Media",
+      "word": "tone",
+      "pos": "",
+      "definition": "Tone is the attitude or mood that an author expresses in a piece of writing.",
+      "example": "The tone of the letter was very friendly.",
+      "audio": {
+        "start": 2005.46,
+        "end": 2015.14
+      },
+      "tracks": [
+        "Track25.mp3"
+      ]
+    },
+    {
+      "id": "w0101",
+      "unit": 6,
+      "theme": "money",
+      "word": "bill",
+      "pos": "",
+      "definition": "A bill is a request for payment of money owed.",
+      "example": "People often use online banking to pay their bills.",
+      "audio": {
+        "start": 2163.568,
+        "end": 2173.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0102",
+      "unit": 6,
+      "theme": "money",
+      "word": "borrow",
+      "pos": "",
+      "definition": "To borrow is to take something with the promise to return or replace it.",
+      "example": "Some people need to borrow money from the bank to pay for things.",
+      "audio": {
+        "start": 2173.568,
+        "end": 2185.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0103",
+      "unit": 6,
+      "theme": "money",
+      "word": "budget",
+      "pos": "",
+      "definition": "is the amount of money that you have available to spend.",
+      "example": "She is figuring out her budget for the year.",
+      "audio": {
+        "start": 2185.568,
+        "end": 2195.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0104",
+      "unit": 6,
+      "theme": "money",
+      "word": "buy",
+      "pos": "",
+      "definition": "To buy is to get something by paying money for it.",
+      "example": "They want to buy a new house.",
+      "audio": {
+        "start": 2195.568,
+        "end": 2204.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0105",
+      "unit": 6,
+      "theme": "money",
+      "word": "cash",
+      "pos": "",
+      "definition": "is money in the form of coins or bills.",
+      "example": "The machine only accepts cash.",
+      "audio": {
+        "start": 2204.568,
+        "end": 2213.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0106",
+      "unit": 6,
+      "theme": "money",
+      "word": "cent",
+      "pos": "",
+      "definition": "A cent is a unit of money that is equal to 1% of a dollar.",
+      "example": "A dime is worth 10 cents.",
+      "audio": {
+        "start": 2213.568,
+        "end": 2223.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0107",
+      "unit": 6,
+      "theme": "money",
+      "word": "currency",
+      "pos": "",
+      "definition": "is the money that a country uses.",
+      "example": "There are many currencies in the world.",
+      "audio": {
+        "start": 2223.568,
+        "end": 2232.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0108",
+      "unit": 6,
+      "theme": "money",
+      "word": "debt",
+      "pos": "",
+      "definition": "is an amount of money that you owe to a person or bank.",
+      "example": "She is having trouble paying off her debt.",
+      "audio": {
+        "start": 2232.568,
+        "end": 2242.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0109",
+      "unit": 6,
+      "theme": "money",
+      "word": "dollar",
+      "pos": "",
+      "definition": "is a basic unit of money that is equal to 100 cents.",
+      "example": "The dollar is used in countries such as Canada and the US.",
+      "audio": {
+        "start": 2242.568,
+        "end": 2254.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0110",
+      "unit": 6,
+      "theme": "money",
+      "word": "earn",
+      "pos": "",
+      "definition": "To earn is to get money for work you have done.",
+      "example": "She doesn't earn a lot of money, but she likes working here.",
+      "audio": {
+        "start": 2254.568,
+        "end": 2265.568
+      },
+      "tracks": [
+        "Track28.mp3"
+      ]
+    },
+    {
+      "id": "w0111",
+      "unit": 6,
+      "theme": "money",
+      "word": "economic",
+      "pos": "",
+      "definition": "Economic means, concerned with the organization of the money, industry and trade, of a country, region or society.",
+      "example": "The charts show the country's current economic growth.",
+      "audio": {
+        "start": 2303.3,
+        "end": 2320.74
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0112",
+      "unit": 6,
+      "theme": "money",
+      "word": "exchange",
+      "pos": "",
+      "definition": "To exchange is to give something and receive something in return.",
+      "example": "He exchanged his money for the currency of the country he was traveling to.",
+      "audio": {
+        "start": 2320.74,
+        "end": 2332.98
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0113",
+      "unit": 6,
+      "theme": "money",
+      "word": "income",
+      "pos": "",
+      "definition": "Income is money someone gets for work or from a business.",
+      "example": "Farming is my dad's main source of income.",
+      "audio": {
+        "start": 2332.98,
+        "end": 2343.66
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0114",
+      "unit": 6,
+      "theme": "money",
+      "word": "insurance",
+      "pos": "",
+      "definition": "Insurance is protection against certain accidents that is provided by a company in return for a fee.",
+      "example": "The damage may be covered by your house insurance.",
+      "audio": {
+        "start": 2343.66,
+        "end": 2357.02
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0115",
+      "unit": 6,
+      "theme": "money",
+      "word": "loss",
+      "pos": "",
+      "definition": "A loss is a situation in which more money is spent than earned or received.",
+      "example": "The company's losses for the year were very high.",
+      "audio": {
+        "start": 2357.02,
+        "end": 2369.3
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0116",
+      "unit": 6,
+      "theme": "money",
+      "word": "pay",
+      "pos": "",
+      "definition": "To pay is to give money in order to buy something.",
+      "example": "Most people pay for things by credit card.",
+      "audio": {
+        "start": 2369.3,
+        "end": 2378.66
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0117",
+      "unit": 6,
+      "theme": "money",
+      "word": "pound",
+      "pos": "",
+      "definition": "A pound is a basic unit of money in the UK and some other countries.",
+      "example": "The Queen of England is on the £1 coin.",
+      "audio": {
+        "start": 2378.66,
+        "end": 2386.1
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0118",
+      "unit": 6,
+      "theme": "money",
+      "word": "save",
+      "pos": "",
+      "definition": "To save is to keep money instead of spending it.",
+      "example": "She is saving for a new car.",
+      "audio": {
+        "start": 2386.1,
+        "end": 2396.02
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0119",
+      "unit": 6,
+      "theme": "money",
+      "word": "spend",
+      "pos": "",
+      "definition": "To spend is to use money to pay for something.",
+      "example": "She spends a lot on clothes and other items.",
+      "audio": {
+        "start": 2396.02,
+        "end": 2409.3
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0120",
+      "unit": 6,
+      "theme": "money",
+      "word": "wallet",
+      "pos": "",
+      "definition": "A wallet is a small folding case that holds money.",
+      "example": "The wallet has several credit cards in it.",
+      "audio": {
+        "start": 2409.3,
+        "end": 2417.42
+      },
+      "tracks": [
+        "Track30.mp3"
+      ]
+    },
+    {
+      "id": "w0121",
+      "unit": 7,
+      "theme": "money",
+      "word": "account",
+      "pos": "",
+      "definition": "is an arrangement in which a bank looks after your money.",
+      "example": "He is checking how much money is in his bank account.",
+      "audio": {
+        "start": 2572.392,
+        "end": 2583.112
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0122",
+      "unit": 7,
+      "theme": "money",
+      "word": "award",
+      "pos": "",
+      "definition": "To award something is to give a reward or prize to someone.",
+      "example": "The college awards certificates to students with high grades.",
+      "audio": {
+        "start": 2583.112,
+        "end": 2594.632
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0123",
+      "unit": 7,
+      "theme": "money",
+      "word": "balance",
+      "pos": "",
+      "definition": "is the amount of money in a bank account.",
+      "example": "She is surprised to see that her bank balance is so low.",
+      "audio": {
+        "start": 2594.632,
+        "end": 2605.112
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0124",
+      "unit": 7,
+      "theme": "money",
+      "word": "charge",
+      "pos": "",
+      "definition": "To charge is to ask for money in return for a service or activity.",
+      "example": "The cafe charges $4 for a coffee.",
+      "audio": {
+        "start": 2605.112,
+        "end": 2616.312
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0125",
+      "unit": 7,
+      "theme": "money",
+      "word": "cost",
+      "pos": "",
+      "definition": "The cost is the price of something.",
+      "example": "The cost of a taxi ride depends on the distance traveled.",
+      "audio": {
+        "start": 2616.312,
+        "end": 2625.672
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0126",
+      "unit": 7,
+      "theme": "money",
+      "word": "deposit",
+      "pos": "",
+      "definition": "is to put money in a bank account.",
+      "example": "She is depositing cash into her bank account.",
+      "audio": {
+        "start": 2625.672,
+        "end": 2635.272
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0127",
+      "unit": 7,
+      "theme": "money",
+      "word": "economy",
+      "pos": "",
+      "definition": "is the system by which a country's trade, industry and money are organized.",
+      "example": "An increase in tourism will help the town's economy.",
+      "audio": {
+        "start": 2635.272,
+        "end": 2648.632
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0128",
+      "unit": 7,
+      "theme": "money",
+      "word": "fare",
+      "pos": "",
+      "definition": "A fare is the money paid to travel on public transportation, bus, subway, train.",
+      "example": "You can use your bus card to pay the fare.",
+      "audio": {
+        "start": 2648.632,
+        "end": 2661.592
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0129",
+      "unit": 7,
+      "theme": "money",
+      "word": "fee",
+      "pos": "",
+      "definition": "A fee is an amount of money that you pay to do something.",
+      "example": "You will be charged a 2% fee for using your credit card.",
+      "audio": {
+        "start": 2661.592,
+        "end": 2672.392
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0130",
+      "unit": 7,
+      "theme": "money",
+      "word": "financial",
+      "pos": "",
+      "definition": "means relating to or involving money.",
+      "example": "They are having financial problems.",
+      "audio": {
+        "start": 2672.392,
+        "end": 2682.552
+      },
+      "tracks": [
+        "Track33.mp3"
+      ]
+    },
+    {
+      "id": "w0131",
+      "unit": 7,
+      "theme": "money",
+      "word": "loan",
+      "pos": "",
+      "definition": "A loan is an amount of money that a person or business borrows, especially from a bank.",
+      "example": "I got a loan from the bank to help buy a new car. O",
+      "audio": {
+        "start": 2718.658,
+        "end": 2732.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0132",
+      "unit": 7,
+      "theme": "money",
+      "word": "owe",
+      "pos": "",
+      "definition": "To O is to need to give someone back money that they have lent you.",
+      "example": "My brother owes me $20.",
+      "audio": {
+        "start": 2730.658,
+        "end": 2741.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0133",
+      "unit": 7,
+      "theme": "money",
+      "word": "rate",
+      "pos": "",
+      "definition": "A rate is an amount of money that is paid or charged.",
+      "example": "The hotel's rates start at $75 per night.",
+      "audio": {
+        "start": 2741.658,
+        "end": 2752.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0134",
+      "unit": 7,
+      "theme": "money",
+      "word": "sum",
+      "pos": "",
+      "definition": "A sum is an amount of money.",
+      "example": "He is putting a small sum of money into his wallet.",
+      "audio": {
+        "start": 2752.658,
+        "end": 2761.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0135",
+      "unit": 7,
+      "theme": "money",
+      "word": "tax",
+      "pos": "",
+      "definition": "A tax is an amount of money that you have to pay to the government.",
+      "example": "They have to pay taxes according to their income.",
+      "audio": {
+        "start": 2761.658,
+        "end": 2772.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0136",
+      "unit": 7,
+      "theme": "money",
+      "word": "valuable",
+      "pos": "",
+      "definition": "means having worth or merit.",
+      "example": "This is a very valuable ring.",
+      "audio": {
+        "start": 2772.658,
+        "end": 2781.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0137",
+      "unit": 7,
+      "theme": "money",
+      "word": "value",
+      "pos": "",
+      "definition": "means the amount of money that something is worth.",
+      "example": "She is wondering about the value of the painting.",
+      "audio": {
+        "start": 2781.658,
+        "end": 2791.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0138",
+      "unit": 7,
+      "theme": "money",
+      "word": "wage",
+      "pos": "",
+      "definition": "A wage is the amount of money you earn for working.",
+      "example": "She gets an hourly wage of $18 per hour.",
+      "audio": {
+        "start": 2791.658,
+        "end": 2802.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0139",
+      "unit": 7,
+      "theme": "money",
+      "word": "wealth",
+      "pos": "",
+      "definition": "means a large amount of money and possessions.",
+      "example": "People with a lot of wealth can afford expensive things.",
+      "audio": {
+        "start": 2802.658,
+        "end": 2813.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0140",
+      "unit": 7,
+      "theme": "money",
+      "word": "worth",
+      "pos": "",
+      "definition": "is used to indicate the value of something.",
+      "example": "His new car is worth a lot of money.",
+      "audio": {
+        "start": 2813.658,
+        "end": 2823.658
+      },
+      "tracks": [
+        "Track35.mp3"
+      ]
+    },
+    {
+      "id": "w0141",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "cabin",
+      "pos": "",
+      "definition": "A cabin is a small, simple house made of wood in a remote area.",
+      "example": "The cabin is in the woods.",
+      "audio": {
+        "start": 2976.206,
+        "end": 2989.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0142",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "cottage",
+      "pos": "",
+      "definition": "is a small house, especially one in the country.",
+      "example": "The cottage is by the lake.",
+      "audio": {
+        "start": 2987.806,
+        "end": 2999.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0143",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "dust",
+      "pos": "",
+      "definition": "is very small pieces of dirt that cover surfaces inside buildings.",
+      "example": "She is cleaning the dust off the table.",
+      "audio": {
+        "start": 2997.806,
+        "end": 3011.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0144",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "facility",
+      "pos": "",
+      "definition": "is a building made or used for a particular activity.",
+      "example": "The sports facility has a soccer field and a football field.",
+      "audio": {
+        "start": 3009.606,
+        "end": 3023.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0145",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "faucet",
+      "pos": "",
+      "definition": "is a device that is used to control the flow of water from a pipe.",
+      "example": "Turn off the faucet when you are done using it.",
+      "audio": {
+        "start": 3021.606,
+        "end": 3033.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0146",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "fountain",
+      "pos": "",
+      "definition": "is a device that sends a stream of water into the air.",
+      "example": "The fountain is in the middle of the park.",
+      "audio": {
+        "start": 3033.206,
+        "end": 3044.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0147",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "frame",
+      "pos": "",
+      "definition": "A frame is the part that supports and forms the basic shape of something.",
+      "example": "The frame of the house is finished.",
+      "audio": {
+        "start": 3044.206,
+        "end": 3054.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0148",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "heat",
+      "pos": "",
+      "definition": "is the system that is used to provide warmth to a room.",
+      "example": "The heat is broken, so the house is very cold.",
+      "audio": {
+        "start": 3054.206,
+        "end": 3065.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0149",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "heater",
+      "pos": "",
+      "definition": "is a machine for making air or water hotter.",
+      "example": "She is keeping warm by the heater.",
+      "audio": {
+        "start": 3065.206,
+        "end": 3075.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0150",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "hut",
+      "pos": "",
+      "definition": "A hut is a small and simple house or shelter.",
+      "example": "There are many colorful huts on the beach.",
+      "audio": {
+        "start": 3075.206,
+        "end": 3085.206
+      },
+      "tracks": [
+        "Track38.mp3"
+      ]
+    },
+    {
+      "id": "w0151",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "lab",
+      "pos": "",
+      "definition": "A lab is a special room or building where scientists do tests.",
+      "example": "He is doing experiments in the lab.",
+      "audio": {
+        "start": 3123.356,
+        "end": 3134.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0152",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "ladder",
+      "pos": "",
+      "definition": "is a piece of equipment that is used for climbing to reach high places.",
+      "example": "She is climbing up the ladder.",
+      "audio": {
+        "start": 3134.356,
+        "end": 3144.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0153",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "palace",
+      "pos": "",
+      "definition": "is the official home of a king, queen or president.",
+      "example": "The Queen of England lives in Buckingham Palace.",
+      "audio": {
+        "start": 3144.356,
+        "end": 3155.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0154",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "property",
+      "pos": "",
+      "definition": "is something that is owned by a person or business.",
+      "example": "The new rule states that we cannot smoke on school property.",
+      "audio": {
+        "start": 3155.356,
+        "end": 3167.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0155",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "rug",
+      "pos": "",
+      "definition": "A rug is a piece of thick material used to cover part of a floor.",
+      "example": "There is a large rug on the floor of the room.",
+      "audio": {
+        "start": 3167.356,
+        "end": 3178.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0156",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "ruin",
+      "pos": "",
+      "definition": "To ruin means to destroy something completely.",
+      "example": "The house was ruined in the fire.",
+      "audio": {
+        "start": 3178.356,
+        "end": 3188.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0157",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "shelter",
+      "pos": "",
+      "definition": "is a structure that covers or protects people or things.",
+      "example": "There are many bus shelters located around the city.",
+      "audio": {
+        "start": 3188.356,
+        "end": 3200.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0158",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "string",
+      "pos": "",
+      "definition": "is a long thin piece of twisted thread.",
+      "example": "That string is long.",
+      "audio": {
+        "start": 3200.356,
+        "end": 3209.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0159",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "structure",
+      "pos": "",
+      "definition": "is a thing made up of a number of parts joined together in a certain way.",
+      "example": "The bridge is a huge structure made of steel.",
+      "audio": {
+        "start": 3209.356,
+        "end": 3221.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0160",
+      "unit": 8,
+      "theme": "buildings",
+      "word": "yard",
+      "pos": "",
+      "definition": "A yard is an open area next to a house or other building.",
+      "example": "There are many trees and flowers in the yard.",
+      "audio": {
+        "start": 3221.356,
+        "end": 3233.356
+      },
+      "tracks": [
+        "Track40.mp3"
+      ]
+    },
+    {
+      "id": "w0161",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "altogether",
+      "pos": "",
+      "definition": "means completely or in every way.",
+      "example": "Eventually, they chose an altogether different house design.",
+      "audio": {
+        "start": 3393.955,
+        "end": 3403.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0162",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "brick",
+      "pos": "",
+      "definition": "A brick is a hard block of baked clay used as a building material.",
+      "example": "He is building a wall made of bricks.",
+      "audio": {
+        "start": 3403.955,
+        "end": 3414.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0163",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "candle",
+      "pos": "",
+      "definition": "is a stick of wax with a string that you burn to give light.",
+      "example": "There are a few candles burning in the room.",
+      "audio": {
+        "start": 3414.955,
+        "end": 3426.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0164",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "closet",
+      "pos": "",
+      "definition": "is a cabinet in a room that holds clothes or other things.",
+      "example": "His closet is very neat and tidy.",
+      "audio": {
+        "start": 3426.955,
+        "end": 3437.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0165",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "column",
+      "pos": "",
+      "definition": "is a long post made of steel or stone that is used as a support in a building.",
+      "example": "The old building is supported by stone columns.",
+      "audio": {
+        "start": 3437.955,
+        "end": 3451.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0166",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "concrete",
+      "pos": "",
+      "definition": "is a hard building material made by cement.",
+      "example": "The worker is using concrete to build the structure.",
+      "audio": {
+        "start": 3451.955,
+        "end": 3462.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0167",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "condo",
+      "pos": "",
+      "definition": "A condo, condominium, is an apartment building in which each apartment is owned by the person living in it.",
+      "example": "Most of the condos in the building have a balcony.",
+      "audio": {
+        "start": 3462.955,
+        "end": 3476.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0168",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "construction",
+      "pos": "",
+      "definition": "is the act or process of building something.",
+      "example": "Construction of the new bridge has started.",
+      "audio": {
+        "start": 3476.955,
+        "end": 3486.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0169",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "counter",
+      "pos": "",
+      "definition": "is a long flat table where customers are served.",
+      "example": "The woman behind the counter works in the coffee shop.",
+      "audio": {
+        "start": 3486.955,
+        "end": 3498.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0170",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "decoration",
+      "pos": "",
+      "definition": "is something used to make an object or place more attractive.",
+      "example": "The room is filled with many Christmas decorations.",
+      "audio": {
+        "start": 3498.955,
+        "end": 3511.955
+      },
+      "tracks": [
+        "Track43.mp3"
+      ]
+    },
+    {
+      "id": "w0171",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "feature",
+      "pos": "",
+      "definition": "is a part of something that you notice because it seems important, interesting or typical.",
+      "example": "An interesting feature of the city is its colorful buildings.",
+      "audio": {
+        "start": 3550.468,
+        "end": 3565.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0172",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "fence",
+      "pos": "",
+      "definition": "A fence is a structure like a wall built outdoors, usually of wood or metal.",
+      "example": "We have a wooden fence around our yard.",
+      "audio": {
+        "start": 3565.468,
+        "end": 3577.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0173",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "hammer",
+      "pos": "",
+      "definition": "is a tool with a heavy metal part on a long handle.",
+      "example": "A hammer is used for hitting nails into wood.",
+      "audio": {
+        "start": 3577.468,
+        "end": 3588.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0174",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "household",
+      "pos": "",
+      "definition": "is a home and the people who live in it.",
+      "example": "My household chores are cleaning my room and walking the dog.",
+      "audio": {
+        "start": 3588.468,
+        "end": 3600.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0175",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "interior",
+      "pos": "",
+      "definition": "The interior is the inner part or inside of something.",
+      "example": "The old hotel still has its classic interior.",
+      "audio": {
+        "start": 3600.468,
+        "end": 3611.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0176",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "lamp",
+      "pos": "",
+      "definition": "A lamp is a device that produces light.",
+      "example": "She is studying by the lamp.",
+      "audio": {
+        "start": 3611.468,
+        "end": 3620.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0177",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "locate",
+      "pos": "",
+      "definition": "To locate is to put or build something in a particular place.",
+      "example": "The restaurant is located in the central part of the city.",
+      "audio": {
+        "start": 3620.468,
+        "end": 3632.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0178",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "monument",
+      "pos": "",
+      "definition": "is a building or statue that honors a person or event.",
+      "example": "Most researchers now agree that the pyramids were monuments for the dead.",
+      "audio": {
+        "start": 3632.468,
+        "end": 3645.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0179",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "resident",
+      "pos": "",
+      "definition": "is someone who lives in a particular place.",
+      "example": "The new residents are moving into their apartment.",
+      "audio": {
+        "start": 3645.468,
+        "end": 3656.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0180",
+      "unit": 9,
+      "theme": "Buildings",
+      "word": "studio",
+      "pos": "",
+      "definition": "is a small apartment that has a main room, a small kitchen, and a bathroom.",
+      "example": "Studios are big enough for one person to live in.",
+      "audio": {
+        "start": 3656.468,
+        "end": 3668.468
+      },
+      "tracks": [
+        "Track45.mp3"
+      ]
+    },
+    {
+      "id": "w0181",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "ankle",
+      "pos": "",
+      "definition": "An ankle is the joint between your foot and your leg.",
+      "example": "She hurt her ankle when she was running.",
+      "audio": {
+        "start": 3829.664,
+        "end": 3839.664
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0182",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "breathe",
+      "pos": "",
+      "definition": "To breathe is to move air into and out of your lungs.",
+      "example": "Yoga is a good way to relax and breathe deeply.",
+      "audio": {
+        "start": 3839.664,
+        "end": 3846.384
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0183",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "cancer",
+      "pos": "",
+      "definition": "is a serious disease caused by cells that are not normal.",
+      "example": "She is at the hospital getting treatment for cancer.",
+      "audio": {
+        "start": 3851.024,
+        "end": 3862.664
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0184",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "cell",
+      "pos": "",
+      "definition": "A cell is a very small living thing that makes up every part of your body.",
+      "example": "The major types of blood cells are red blood cells and white blood cells.",
+      "audio": {
+        "start": 3862.664,
+        "end": 3875.904
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0185",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "chest",
+      "pos": "",
+      "definition": "The chest is the front part of your body between your neck and your stomach.",
+      "example": "The man has a pain in his chest.",
+      "audio": {
+        "start": 3875.904,
+        "end": 3886.744
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0186",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "flu",
+      "pos": "",
+      "definition": "The flu is a common illness that makes you feel tired and weak.",
+      "example": "The whole family has the flu.",
+      "audio": {
+        "start": 3886.744,
+        "end": 3896.384
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0187",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "funeral",
+      "pos": "",
+      "definition": "is a ceremony held for a dead person.",
+      "example": "Many family members attended the funeral.",
+      "audio": {
+        "start": 3896.384,
+        "end": 3906.504
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0188",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "gene",
+      "pos": "",
+      "definition": "A gene is a part of a cell that controls or influences the appearance or growth of a living thing.",
+      "example": "A gene causes eye color to be passed down from parent to child.",
+      "audio": {
+        "start": 3906.504,
+        "end": 3921.824
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0189",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "heel",
+      "pos": "",
+      "definition": "A heel is the curved back part of your foot.",
+      "example": "The woman's shoe gave her a sore heel.",
+      "audio": {
+        "start": 3921.824,
+        "end": 3930.864
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0190",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "lung",
+      "pos": "",
+      "definition": "A lung is one of the two organs in your body that you breathe with.",
+      "example": "The doctor is checking an x-ray of the person's lungs.",
+      "audio": {
+        "start": 3930.864,
+        "end": 3941.504
+      },
+      "tracks": [
+        "Track48.mp3"
+      ]
+    },
+    {
+      "id": "w0191",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "obesity",
+      "pos": "",
+      "definition": "is a condition in which someone is too fat in an unhealthy way.",
+      "example": "Eating too much junk food can lead to obesity.",
+      "audio": {
+        "start": 3980.213,
+        "end": 3992.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0192",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "pregnant",
+      "pos": "",
+      "definition": "means having one or more babies growing within a mother's body.",
+      "example": "The mother is pregnant with her second child, skull.",
+      "audio": {
+        "start": 3992.213,
+        "end": 4005.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0193",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "skull",
+      "pos": "",
+      "definition": "A skull is the framework of bones forming the head.",
+      "example": "Scientists found a human skull during their research.",
+      "audio": {
+        "start": 4003.613,
+        "end": 4015.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0194",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "surgery",
+      "pos": "",
+      "definition": "is medical treatment in which a doctor cuts open someone's body.",
+      "example": "He is in surgery to repair a torn muscle in his leg.",
+      "audio": {
+        "start": 4015.213,
+        "end": 4028.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0195",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "tension",
+      "pos": "",
+      "definition": "is a feeling of anxiety and stress that makes it impossible to relax.",
+      "example": "Swimming is a great way to relieve tension.",
+      "audio": {
+        "start": 4028.213,
+        "end": 4040.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0196",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "thigh",
+      "pos": "",
+      "definition": "The thigh is the part of your leg above the knee.",
+      "example": "He pulled a muscle in his thigh while he was exercising.",
+      "audio": {
+        "start": 4040.213,
+        "end": 4051.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0197",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "throat",
+      "pos": "",
+      "definition": "The throat is at the back of your mouth, inside your neck.",
+      "example": "His sore throat makes swallowing very painful.",
+      "audio": {
+        "start": 4051.213,
+        "end": 4061.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0198",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "waist",
+      "pos": "",
+      "definition": "A waste is the area of the body just above the belly button, going all the way around the body.",
+      "example": "He is wearing a belt around his waist.",
+      "audio": {
+        "start": 4061.213,
+        "end": 4074.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0199",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "wound",
+      "pos": "",
+      "definition": "A wound is an injury in which your skin or flesh is damaged.",
+      "example": "The doctor is putting a bandage on the boy's wound.",
+      "audio": {
+        "start": 4074.213,
+        "end": 4085.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0200",
+      "unit": 10,
+      "theme": "body and health",
+      "word": "wrist",
+      "pos": "",
+      "definition": "A wrist is the part of your body where your hand joins your arm.",
+      "example": "She is wearing a new watch on her wrist.",
+      "audio": {
+        "start": 4085.213,
+        "end": 4096.213
+      },
+      "tracks": [
+        "Track50.mp3"
+      ]
+    },
+    {
+      "id": "w0201",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "badly",
+      "pos": "",
+      "definition": "means not well in a bad way.",
+      "example": "The girl hurt her ankle badly.",
+      "audio": {
+        "start": 4258.95,
+        "end": 4268.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0202",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "buttock",
+      "pos": "",
+      "definition": "The buttock is the part of your body that you sit on.",
+      "example": "The mother is cleaning the baby's buttock.",
+      "audio": {
+        "start": 4268.95,
+        "end": 4277.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0203",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "carsick",
+      "pos": "",
+      "definition": "means feeling sick because you are traveling in a car.",
+      "example": "The child is feeling carsick.",
+      "audio": {
+        "start": 4277.95,
+        "end": 4287.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0204",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "depression",
+      "pos": "",
+      "definition": "is the mood of unhappiness that can last a long time.",
+      "example": "The man suffered from depression after losing his job.",
+      "audio": {
+        "start": 4287.95,
+        "end": 4299.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0205",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "disorder",
+      "pos": "",
+      "definition": "is a physical or mental condition that is not normal or healthy.",
+      "example": "Acne is a common skin disorder.",
+      "audio": {
+        "start": 4299.95,
+        "end": 4310.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0206",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "entire",
+      "pos": "",
+      "definition": "means including everything, every one or every part.",
+      "example": "His entire body is under water.",
+      "audio": {
+        "start": 4310.95,
+        "end": 4321.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0207",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "faint",
+      "pos": "",
+      "definition": "To faint is to become unconscious for a short time.",
+      "example": "The woman almost fainted after her exercise class.",
+      "audio": {
+        "start": 4321.95,
+        "end": 4332.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0208",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "grave",
+      "pos": "",
+      "definition": "A grave is a place in the ground where a dead body is buried.",
+      "example": "During the funeral, she put flowers on the grave.",
+      "audio": {
+        "start": 4332.95,
+        "end": 4343.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0209",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "growth",
+      "pos": "",
+      "definition": "is the process of growing physically.",
+      "example": "She is measuring her friend's growth.",
+      "audio": {
+        "start": 4343.95,
+        "end": 4352.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0210",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "infection",
+      "pos": "",
+      "definition": "is a disease caused by germs that enter the body.",
+      "example": "The doctor is checking the girl's throat infection.",
+      "audio": {
+        "start": 4352.95,
+        "end": 4364.95
+      },
+      "tracks": [
+        "Track53.mp3"
+      ]
+    },
+    {
+      "id": "w0211",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "injury",
+      "pos": "",
+      "definition": "An injury is physical damage done to a part of a person's body.",
+      "example": "He has a knee injury from playing soccer.",
+      "audio": {
+        "start": 4403.702,
+        "end": 4416.302
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0212",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "internal",
+      "pos": "",
+      "definition": "Internal means located on the inside of your body.",
+      "example": "Your internal organs are things like your heart, lungs and brain.",
+      "audio": {
+        "start": 4416.302,
+        "end": 4428.302
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0213",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "joint",
+      "pos": "",
+      "definition": "A joint is a point where two bones meet in the body.",
+      "example": "He has pain in his elbow joint.",
+      "audio": {
+        "start": 4428.302,
+        "end": 4437.542
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0214",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "medical",
+      "pos": "",
+      "definition": "Medical means relating to medicine and the treatment of disease or injury.",
+      "example": "The medical students are learning to become doctors.",
+      "audio": {
+        "start": 4437.542,
+        "end": 4449.462
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0215",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "naked",
+      "pos": "",
+      "definition": "Naked means not wearing any clothes.",
+      "example": "The naked child is going to take a bath.",
+      "audio": {
+        "start": 4449.462,
+        "end": 4458.902
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0216",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "physician",
+      "pos": "",
+      "definition": "A physician is a doctor, especially one who practices general medicine.",
+      "example": "The physician is speaking to an older patient.",
+      "audio": {
+        "start": 4459.702,
+        "end": 4469.702
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0217",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "sneeze",
+      "pos": "",
+      "definition": "To sneeze is to suddenly force air out through your nose and mouth.",
+      "example": "The sick couple can't stop sneezing.",
+      "audio": {
+        "start": 4469.702,
+        "end": 4476.702
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0218",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "starve",
+      "pos": "",
+      "definition": "To starve is to suffer or die from lack of food.",
+      "example": "There are many starving children in the world.",
+      "audio": {
+        "start": 4476.702,
+        "end": 4486.702
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0219",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "survive",
+      "pos": "",
+      "definition": "To survive is to continue to live or exist.",
+      "example": "Luckily, she survived the car accident.",
+      "audio": {
+        "start": 4486.702,
+        "end": 4500.702
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0220",
+      "unit": 11,
+      "theme": "body and health",
+      "word": "sweat",
+      "pos": "",
+      "definition": "To sweat is to produce a clear liquid from your skin when you are hot or nervous.",
+      "example": "He sweats a lot when it's hot outside.",
+      "audio": {
+        "start": 4500.702,
+        "end": 4511.702
+      },
+      "tracks": [
+        "Track55.mp3"
+      ]
+    },
+    {
+      "id": "w0221",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "confuse",
+      "pos": "",
+      "definition": "is to cause somebody to be unable to think clearly or understand something.",
+      "example": "She is confused by the complicated map.",
+      "audio": {
+        "start": 4664.948,
+        "end": 4679.108
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0222",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "content",
+      "pos": "",
+      "definition": "means pleased and satisfied.",
+      "example": "She feels the most content when she's reading a book.",
+      "audio": {
+        "start": 4677.508,
+        "end": 4688.588
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0223",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "delight",
+      "pos": "",
+      "definition": "is a strong feeling of happiness.",
+      "example": "She felt delight when she played with the puppies.",
+      "audio": {
+        "start": 4687.67,
+        "end": 4698.508
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0224",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "eager",
+      "pos": "",
+      "definition": "means very excited and interested about something.",
+      "example": "The eager fans waited for the game to start.",
+      "audio": {
+        "start": 4696.908,
+        "end": 4709.588
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0225",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "generous",
+      "pos": "",
+      "definition": "means willing to give or share.",
+      "example": "The generous man often shares his wealth with the homeless.",
+      "audio": {
+        "start": 4707.988,
+        "end": 4718.668
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0226",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "grateful",
+      "pos": "",
+      "definition": "means feeling or showing thanks.",
+      "example": "The older woman was very grateful for receiving help with her groceries.",
+      "audio": {
+        "start": 4718.668,
+        "end": 4730.388
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0227",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "hero",
+      "pos": "",
+      "definition": "A hero is a person who is brave and often looked up to by others.",
+      "example": "Firefighters are heroes for risking their lives to save others.",
+      "audio": {
+        "start": 4730.388,
+        "end": 4742.988
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0228",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "imagination",
+      "pos": "",
+      "definition": "is the ability to form pictures or ideas in your mind.",
+      "example": "The boy is using his imagination to pretend that he can fly to the moon.",
+      "audio": {
+        "start": 4743.068,
+        "end": 4757.148
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0229",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "judge",
+      "pos": "",
+      "definition": "To judge is to form an opinion about something or someone.",
+      "example": "You should never judge people by how they look.",
+      "audio": {
+        "start": 4757.148,
+        "end": 4767.828
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0230",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "mood",
+      "pos": "",
+      "definition": "A mood is the way you feel at a particular time.",
+      "example": "Listening to music always puts her in a good mood.",
+      "audio": {
+        "start": 4767.828,
+        "end": 4778.308
+      },
+      "tracks": [
+        "Track58.mp3"
+      ]
+    },
+    {
+      "id": "w0231",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "patient",
+      "pos": "",
+      "definition": "means being able to remain calm and not become easily annoyed.",
+      "example": "The teacher is known for being patient with his students.",
+      "audio": {
+        "start": 4816.741,
+        "end": 4828.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0232",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "pleasure",
+      "pos": "",
+      "definition": "is a feeling of happiness, delight or joy.",
+      "example": "She gets a lot of pleasure from painting.",
+      "audio": {
+        "start": 4828.741,
+        "end": 4838.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0233",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "proud",
+      "pos": "",
+      "definition": "means pleased and satisfied about someone or something that you own or have done.",
+      "example": "He is proud of himself for graduating from a top university.",
+      "audio": {
+        "start": 4838.741,
+        "end": 4852.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0234",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "regret",
+      "pos": "",
+      "definition": "To regret is to feel sad or sorry about something that you did or did not do.",
+      "example": "If you don't travel now, you might regret it one day.",
+      "audio": {
+        "start": 4852.741,
+        "end": 4864.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0235",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "reliable",
+      "pos": "",
+      "definition": "means being able to be trusted to do or provide what is needed.",
+      "example": "The family only hires reliable babysitters.",
+      "audio": {
+        "start": 4864.741,
+        "end": 4876.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0236",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "selfish",
+      "pos": "",
+      "definition": "means caring only about yourself and not about other people.",
+      "example": "The girl is getting in trouble for her selfish behavior.",
+      "audio": {
+        "start": 4876.741,
+        "end": 4888.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0237",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "shocking",
+      "pos": "",
+      "definition": "means very surprising, upsetting and difficult to believe.",
+      "example": "The couple just received shocking news about their friend.",
+      "audio": {
+        "start": 4888.741,
+        "end": 4902.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0238",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "steady",
+      "pos": "",
+      "definition": "means not nervous or excited.",
+      "example": "Her voice was calm and steady during her speech.",
+      "audio": {
+        "start": 4902.741,
+        "end": 4912.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0239",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "suffer",
+      "pos": "",
+      "definition": "To suffer is to experience physical or mental pain.",
+      "example": "The athletes were suffering after the 4 hour practice session.",
+      "audio": {
+        "start": 4912.741,
+        "end": 4924.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0240",
+      "unit": 12,
+      "theme": "Emotions",
+      "word": "violent",
+      "pos": "",
+      "definition": "means very forceful or intense.",
+      "example": "She felt sad when her parents got into a violent argument.",
+      "audio": {
+        "start": 4924.741,
+        "end": 4936.741
+      },
+      "tracks": [
+        "Track60.mp3"
+      ]
+    },
+    {
+      "id": "w0241",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "caring",
+      "pos": "",
+      "definition": "means thinking about what other people need or want and trying to help them.",
+      "example": "She has a very kind and caring grandmother.",
+      "audio": {
+        "start": 5092.784,
+        "end": 5105.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0242",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "courage",
+      "pos": "",
+      "definition": "is the ability to do something that you know is difficult or dangerous.",
+      "example": "She showed a lot of courage throughout her illness.",
+      "audio": {
+        "start": 5105.784,
+        "end": 5117.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0243",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "desire",
+      "pos": "",
+      "definition": "is a strong hope or wish.",
+      "example": "He has always had a desire to travel around the world.",
+      "audio": {
+        "start": 5117.784,
+        "end": 5128.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0244",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "doubt",
+      "pos": "",
+      "definition": "is a feeling of being uncertain or unsure about something.",
+      "example": "There is no doubt that smoking is bad for your health.",
+      "audio": {
+        "start": 5128.784,
+        "end": 5139.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0245",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "emotion",
+      "pos": "",
+      "definition": "is a strong feeling such as joy, hatred or fear.",
+      "example": "They felt many emotions when the baby was born.",
+      "audio": {
+        "start": 5139.784,
+        "end": 5151.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0246",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "envy",
+      "pos": "",
+      "definition": "is the feeling of wanting to have what someone else has.",
+      "example": "They looked at the fashionable girl with envy.",
+      "audio": {
+        "start": 5151.784,
+        "end": 5162.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0247",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "faith",
+      "pos": "",
+      "definition": "is a strong belief or trust in someone or something.",
+      "example": "The teacher has faith that her students will pass their exams.",
+      "audio": {
+        "start": 5162.784,
+        "end": 5173.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0248",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "force",
+      "pos": "",
+      "definition": "To force is to make someone do something that he or she does not want to do.",
+      "example": "Some people have to force themselves to exercise.",
+      "audio": {
+        "start": 5173.784,
+        "end": 5185.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0249",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "frank",
+      "pos": "",
+      "definition": "means honest and truthful.",
+      "example": "The author is writing a Frank story about his childhood.",
+      "audio": {
+        "start": 5185.784,
+        "end": 5195.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0250",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "freedom",
+      "pos": "",
+      "definition": "is the right to do or say what you want.",
+      "example": "In most countries, people have the freedom to vote.",
+      "audio": {
+        "start": 5195.784,
+        "end": 5206.784
+      },
+      "tracks": [
+        "Track63.mp3"
+      ]
+    },
+    {
+      "id": "w0251",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "honor",
+      "pos": "",
+      "definition": "is a type of respect or promise.",
+      "example": "It was an honour to be invited to the ceremony.",
+      "audio": {
+        "start": 5247.652,
+        "end": 5255.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0252",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "mental",
+      "pos": "",
+      "definition": "means connected with or happening in the mind.",
+      "example": "They have a mental image of what they want their new home to look like.",
+      "audio": {
+        "start": 5255.652,
+        "end": 5267.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0253",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "misery",
+      "pos": "",
+      "definition": "is extreme suffering or unhappiness.",
+      "example": "His misery is caused by being very poor.",
+      "audio": {
+        "start": 5267.652,
+        "end": 5277.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0254",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "offence",
+      "pos": "",
+      "definition": "An offence is something that causes a person to be hurt, angry or upset.",
+      "example": "Their bad language was an offence to the girl.",
+      "audio": {
+        "start": 5277.652,
+        "end": 5289.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0255",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "reputation",
+      "pos": "",
+      "definition": "is the common opinion that people have about someone or something.",
+      "example": "The teacher has a reputation for being kind and fair.",
+      "audio": {
+        "start": 5289.652,
+        "end": 5302.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0256",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "shocked",
+      "pos": "",
+      "definition": "means feeling surprised and upset by something.",
+      "example": "They were shocked to hear the surprising news.",
+      "audio": {
+        "start": 5302.652,
+        "end": 5312.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0257",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "stress",
+      "pos": "",
+      "definition": "is pressure or worry caused by the problems in somebody's life.",
+      "example": "Most students feel stress during exams.",
+      "audio": {
+        "start": 5312.652,
+        "end": 5324.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0258",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "stressful",
+      "pos": "",
+      "definition": "means causing worry or anxiety.",
+      "example": "He had a very stressful day at work.",
+      "audio": {
+        "start": 5324.652,
+        "end": 5334.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0259",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "strict",
+      "pos": "",
+      "definition": "means demanding that people follow rules or behave in a certain way.",
+      "example": "Some children grow up with very strict parents.",
+      "audio": {
+        "start": 5334.652,
+        "end": 5346.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0260",
+      "unit": 13,
+      "theme": "Emotions",
+      "word": "truly",
+      "pos": "",
+      "definition": "means in an honest manner.",
+      "example": "His paintings are truly original.",
+      "audio": {
+        "start": 5346.652,
+        "end": 5356.652
+      },
+      "tracks": [
+        "Track65.mp3"
+      ]
+    },
+    {
+      "id": "w0261",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "coffin",
+      "pos": "",
+      "definition": "A coffin is a long box in which a person who has died is buried.",
+      "example": "They are carrying the coffin at the funeral.",
+      "audio": {
+        "start": 5512.142,
+        "end": 5527.805
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0262",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "costume",
+      "pos": "",
+      "definition": "A costume is clothing worn by someone to make them look like something else.",
+      "example": "They are wearing costumes for Halloween.",
+      "audio": {
+        "start": 5527.805,
+        "end": 5538.339
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0263",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "creed",
+      "pos": "",
+      "definition": "A creed is a set of beliefs held by a person or group.",
+      "example": "Belief in life after death is part of the creed of many religions.",
+      "audio": {
+        "start": 5538.339,
+        "end": 5549.881
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0264",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "creepy",
+      "pos": "",
+      "definition": "Creepy means causing people to feel nervous and afraid.",
+      "example": "She is telling her sister a creepy ghost story.",
+      "audio": {
+        "start": 5549.881,
+        "end": 5562.373
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0265",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "dead",
+      "pos": "",
+      "definition": "Dead means no longer alive.",
+      "example": "She is paying her respects to her dead grandmother.",
+      "audio": {
+        "start": 5562.373,
+        "end": 5571.662
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0266",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "gloomy",
+      "pos": "",
+      "definition": "Gloomy means causing a sad or dreary feeling.",
+      "example": "It is a wet and gloomy day.",
+      "audio": {
+        "start": 5571.662,
+        "end": 5580.843
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0267",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "graveyard",
+      "pos": "",
+      "definition": "A graveyard is an area of ground where people are buried.",
+      "example": "The graveyard has been in our town for hundreds of years.",
+      "audio": {
+        "start": 5580.843,
+        "end": 5591.891
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0268",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "haunted",
+      "pos": "",
+      "definition": "Haunted means lived in or visited by ghosts.",
+      "example": "People stay away from the old haunted house.",
+      "audio": {
+        "start": 5591.891,
+        "end": 5602.538
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0269",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "myth",
+      "pos": "",
+      "definition": "A myth is a story that many people believe but which is not true.",
+      "example": "There are many Greek myths about ancient gods and heroes.",
+      "audio": {
+        "start": 5602.538,
+        "end": 5613.985
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0270",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "pray",
+      "pos": "",
+      "definition": "To pray is to speak to a god in order to ask for help or to give thanks.",
+      "example": "Let us pray for peace.",
+      "audio": {
+        "start": 5613.985,
+        "end": 5625.337
+      },
+      "tracks": [
+        "Track68.mp3"
+      ]
+    },
+    {
+      "id": "w0271",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "religion",
+      "pos": "",
+      "definition": "Religion is the belief in a god or a group of gods.",
+      "example": "The Muslim woman is studying her religion of Islam.",
+      "audio": {
+        "start": 5663.355,
+        "end": 5674.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0272",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "ritual",
+      "pos": "",
+      "definition": "A ritual is a series of actions that are always performed in the same way, especially as part of a religious ceremony.",
+      "example": "The priest will perform the ritual.",
+      "audio": {
+        "start": 5674.355,
+        "end": 5688.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0273",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "sorrow",
+      "pos": "",
+      "definition": "Sorrow is a feeling of great sadness.",
+      "example": "The boy felt a lot of sorrow when his dog died.",
+      "audio": {
+        "start": 5688.355,
+        "end": 5698.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0274",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "spooky",
+      "pos": "",
+      "definition": "means strange and frightening.",
+      "example": "The girls had trouble watching the spooky movie.",
+      "audio": {
+        "start": 5698.355,
+        "end": 5708.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0275",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "tomb",
+      "pos": "",
+      "definition": "A tomb is a structure above or below the ground where a dead person is buried.",
+      "example": "Some ancient tombs are where kings and queens are buried.",
+      "audio": {
+        "start": 5708.355,
+        "end": 5720.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0276",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "voodoo",
+      "pos": "",
+      "definition": "is magical beliefs and practices that are a form of religion.",
+      "example": "Some Voodoo rituals involve dolls and other objects.",
+      "audio": {
+        "start": 5720.355,
+        "end": 5733.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0277",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "unlucky",
+      "pos": "",
+      "definition": "means causing bad luck.",
+      "example": "Some people think the number 13 is unlucky.",
+      "audio": {
+        "start": 5733.355,
+        "end": 5743.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0278",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "werewolf",
+      "pos": "",
+      "definition": "is a person who changes into a wolf every month when there's a full moon.",
+      "example": "He dressed up as a werewolf for Halloween.",
+      "audio": {
+        "start": 5743.355,
+        "end": 5755.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0279",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "witch",
+      "pos": "",
+      "definition": "A witch is a woman who is thought to have magic powers.",
+      "example": "The witch is casting a powerful spell.",
+      "audio": {
+        "start": 5755.355,
+        "end": 5765.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0280",
+      "unit": 14,
+      "theme": "superstitions",
+      "word": "worship",
+      "pos": "",
+      "definition": "is to show love and respect for a god.",
+      "example": "They are worshiping their god by praying.",
+      "audio": {
+        "start": 5765.355,
+        "end": 5776.355
+      },
+      "tracks": [
+        "Track70.mp3"
+      ]
+    },
+    {
+      "id": "w0281",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "angel",
+      "pos": "",
+      "definition": "An angel is a spiritual creature who is God's servant in heaven.",
+      "example": "Angels are often shown as people with wings.",
+      "audio": {
+        "start": 5918.861,
+        "end": 5929.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0282",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "appearance",
+      "pos": "",
+      "definition": "is the way someone or something looks.",
+      "example": "They changed their appearance by putting on costumes.",
+      "audio": {
+        "start": 5929.861,
+        "end": 5940.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0283",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "beast",
+      "pos": "",
+      "definition": "A beast is a wild animal that is large, dangerous or unusual.",
+      "example": "The wild beast lives in the forest.",
+      "audio": {
+        "start": 5940.861,
+        "end": 5952.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0284",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "crawl",
+      "pos": "",
+      "definition": "To crawl is to move along with one's body close to the ground.",
+      "example": "The creepy spider is crawling across the wall.",
+      "audio": {
+        "start": 5952.861,
+        "end": 5963.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0285",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "crescent",
+      "pos": "",
+      "definition": "is a curved shape that is wider in the middle and pointed at each end.",
+      "example": "The moon is shaped like a crescent in the night sky.",
+      "audio": {
+        "start": 5963.861,
+        "end": 5976.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0286",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "elf",
+      "pos": "",
+      "definition": "An elf is an imaginary creature in stories that has pointed ears and magical powers.",
+      "example": "The elf is carrying a book of magical spells.",
+      "audio": {
+        "start": 5976.861,
+        "end": 5989.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0287",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "evil",
+      "pos": "",
+      "definition": "means enjoying harming others.",
+      "example": "People say that the haunted house is full of evil spirits.",
+      "audio": {
+        "start": 5989.861,
+        "end": 6000.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0288",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "fairy",
+      "pos": "",
+      "definition": "A fairy is an imaginary creature that looks like a small person with wings.",
+      "example": "The little girl is dressed as a fairy.",
+      "audio": {
+        "start": 6000.861,
+        "end": 6012.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0289",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "false",
+      "pos": "",
+      "definition": "Something false means completely untrue.",
+      "example": "It is a false statement to say the world is flat.",
+      "audio": {
+        "start": 6012.861,
+        "end": 6022.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0290",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "ghost",
+      "pos": "",
+      "definition": "A ghost is a spirit of a person who has died.",
+      "example": "He is dressed as a ghost for Halloween.",
+      "audio": {
+        "start": 6022.861,
+        "end": 6032.861
+      },
+      "tracks": [
+        "Track73.mp3"
+      ]
+    },
+    {
+      "id": "w0291",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "horn",
+      "pos": "",
+      "definition": "A horn is the hard pointed thing on the head of some animals.",
+      "example": "I've never heard of a horse with a horn.",
+      "audio": {
+        "start": 6071.729,
+        "end": 6083.489
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0292",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "hunt",
+      "pos": "",
+      "definition": "To hunt means to chase animals in order to catch or kill them.",
+      "example": "I was hunted by a ghost in my dreams.",
+      "audio": {
+        "start": 6083.489,
+        "end": 6094.409
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0293",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "image",
+      "pos": "",
+      "definition": "An image is a picture of a person or an idea of how someone or something is.",
+      "example": "She has an image in her mind of traveling in space.",
+      "audio": {
+        "start": 6094.409,
+        "end": 6106.649
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0294",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "invisible",
+      "pos": "",
+      "definition": "Invisible means cannot be seen.",
+      "example": "The boy has special powers that make him invisible.",
+      "audio": {
+        "start": 6106.649,
+        "end": 6116.929
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0295",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "legend",
+      "pos": "",
+      "definition": "A legend is an old story about people and events that may not be true.",
+      "example": "In the legend, only the king can pull the sword out of the rock.",
+      "audio": {
+        "start": 6116.929,
+        "end": 6130.049
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0296",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "luck",
+      "pos": "",
+      "definition": "Luck is a thing that happens to a person because of chance.",
+      "example": "She had some bad luck when she stepped in some gum.",
+      "audio": {
+        "start": 6130.049,
+        "end": 6140.969
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0297",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "mermaid",
+      "pos": "",
+      "definition": "A mermaid is a mythical sea creature that has a woman's head and body and a fish's tail instead of legs.",
+      "example": "The girl is dressed as a mermaid.",
+      "audio": {
+        "start": 6140.969,
+        "end": 6154.329
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0298",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "mysterious",
+      "pos": "",
+      "definition": "Mysterious means strange, unknown or difficult to understand.",
+      "example": "We discovered a mysterious tomb built of stone.",
+      "audio": {
+        "start": 6154.329,
+        "end": 6167.569
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0299",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "mythical",
+      "pos": "",
+      "definition": "Mythical means from a story that most people think is not true.",
+      "example": "The mythical story is about a king elf who lives in the forest.",
+      "audio": {
+        "start": 6167.569,
+        "end": 6181.089
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0300",
+      "unit": 15,
+      "theme": "Superstitions",
+      "word": "unicorn",
+      "pos": "",
+      "definition": "A unicorn is an animal that looks like a white horse with a long straight horn on its head.",
+      "example": "Unicorns appear in some imaginary stories.",
+      "audio": {
+        "start": 6181.089,
+        "end": 6192.649
+      },
+      "tracks": [
+        "Track75.mp3"
+      ]
+    },
+    {
+      "id": "w0301",
+      "unit": 16,
+      "theme": "animals",
+      "word": "beak",
+      "pos": "",
+      "definition": "A beak is the hard pointed mouth of a bird.",
+      "example": "A toucan is a tropical bird with a large beak.",
+      "audio": {
+        "start": 6336.799,
+        "end": 6348.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0302",
+      "unit": 16,
+      "theme": "animals",
+      "word": "breed",
+      "pos": "",
+      "definition": "To breed is to mate in order to have babies.",
+      "example": "Many bird species like the blackbird breed in the spring.",
+      "audio": {
+        "start": 6348.799,
+        "end": 6359.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0303",
+      "unit": 16,
+      "theme": "animals",
+      "word": "cattle",
+      "pos": "",
+      "definition": "are large mammals raised on farms for their milk or meat.",
+      "example": "The cattle are grazing in the field.",
+      "audio": {
+        "start": 6359.799,
+        "end": 6369.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0304",
+      "unit": 16,
+      "theme": "animals",
+      "word": "claw",
+      "pos": "",
+      "definition": "A claw is a sharp curved part on the toe of an animal or bird.",
+      "example": "Bears have very sharp claws.",
+      "audio": {
+        "start": 6369.799,
+        "end": 6380.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0305",
+      "unit": 16,
+      "theme": "animals",
+      "word": "crab",
+      "pos": "",
+      "definition": "A crab is a sea animal that has a hard shell, eight legs and two large claws.",
+      "example": "The crab is walking along the beach.",
+      "audio": {
+        "start": 6380.799,
+        "end": 6392.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0306",
+      "unit": 16,
+      "theme": "animals",
+      "word": "creature",
+      "pos": "",
+      "definition": "is anything that is living such as an animal, fish or insect.",
+      "example": "There are many wild creatures such as gorillas in the jungle.",
+      "audio": {
+        "start": 6392.799,
+        "end": 6406.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0307",
+      "unit": 16,
+      "theme": "animals",
+      "word": "extinct",
+      "pos": "",
+      "definition": "means that a type of animal or plant does not exist anymore.",
+      "example": "Dinosaurs have been extinct for about 65 million years.",
+      "audio": {
+        "start": 6406.799,
+        "end": 6420.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0308",
+      "unit": 16,
+      "theme": "animals",
+      "word": "feather",
+      "pos": "",
+      "definition": "is one of the light soft parts that cover a bird's body.",
+      "example": "The peacock has very long bright blue and green feathers.",
+      "audio": {
+        "start": 6420.799,
+        "end": 6432.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0309",
+      "unit": 16,
+      "theme": "animals",
+      "word": "hatch",
+      "pos": "",
+      "definition": "Two hatches to be born by coming out of an egg.",
+      "example": "The chick hatched out of its egg this morning.",
+      "audio": {
+        "start": 6432.799,
+        "end": 6442.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0310",
+      "unit": 16,
+      "theme": "animals",
+      "word": "jellyfish",
+      "pos": "",
+      "definition": "is a sea animal that has a round, transparent body and can sting you.",
+      "example": "Most kinds of jellyfish live in the ocean.",
+      "audio": {
+        "start": 6442.799,
+        "end": 6455.799
+      },
+      "tracks": [
+        "Track78.mp3"
+      ]
+    },
+    {
+      "id": "w0311",
+      "unit": 16,
+      "theme": "animals",
+      "word": "leopard",
+      "pos": "",
+      "definition": "is a large animal with yellow fur and black spots.",
+      "example": "Leopards live in Asia and Africa.",
+      "audio": {
+        "start": 6494.514,
+        "end": 6505.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0312",
+      "unit": 16,
+      "theme": "animals",
+      "word": "paw",
+      "pos": "",
+      "definition": "A paw is an animal's foot that has nails or claws.",
+      "example": "The cat is licking its paw.",
+      "audio": {
+        "start": 6505.514,
+        "end": 6515.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0313",
+      "unit": 16,
+      "theme": "animals",
+      "word": "reindeer",
+      "pos": "",
+      "definition": "is a large deer with long, wide antlers.",
+      "example": "Reindeer live in cold northern regions of the world.",
+      "audio": {
+        "start": 6515.514,
+        "end": 6527.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0314",
+      "unit": 16,
+      "theme": "animals",
+      "word": "roar",
+      "pos": "",
+      "definition": "To roar is to make a deep, very loud noise.",
+      "example": "The lion's roar was very loud.",
+      "audio": {
+        "start": 6527.514,
+        "end": 6537.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0315",
+      "unit": 16,
+      "theme": "animals",
+      "word": "tail",
+      "pos": "",
+      "definition": "A tail is a part at the back of an animal's body that can move.",
+      "example": "Our dog wags his tail when he's happy.",
+      "audio": {
+        "start": 6537.514,
+        "end": 6548.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0316",
+      "unit": 16,
+      "theme": "animals",
+      "word": "turtle",
+      "pos": "",
+      "definition": "is a reptile with a soft body covered by a hard shell.",
+      "example": "Turtles live in water or on land.",
+      "audio": {
+        "start": 6548.514,
+        "end": 6559.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0317",
+      "unit": 16,
+      "theme": "animals",
+      "word": "wildlife",
+      "pos": "",
+      "definition": "Wildlife refers to animals and insects that live in a natural environment.",
+      "example": "There's a lot of wildlife in Africa such as elephants, lions and leopards.",
+      "audio": {
+        "start": 6559.514,
+        "end": 6574.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0318",
+      "unit": 16,
+      "theme": "animals",
+      "word": "wolf",
+      "pos": "",
+      "definition": "A wolf is a wild animal that is similar to a dog and that often hunts in groups.",
+      "example": "A wolf often hunts for food with other wolves.",
+      "audio": {
+        "start": 6574.514,
+        "end": 6588.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0319",
+      "unit": 16,
+      "theme": "animals",
+      "word": "worm",
+      "pos": "",
+      "definition": "A worm is a long, thin creature with no bones and no legs.",
+      "example": "Worms live in soil and are often found in gardens.",
+      "audio": {
+        "start": 6588.514,
+        "end": 6600.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    },
+    {
+      "id": "w0320",
+      "unit": 16,
+      "theme": "animals",
+      "word": "zookeeper",
+      "pos": "",
+      "definition": "is a person who takes care of the animals in a zoo.",
+      "example": "The zookeeper is feeding the penguins at the zoo.",
+      "audio": {
+        "start": 6600.514,
+        "end": 6612.514
+      },
+      "tracks": [
+        "Track80.mp3"
+      ]
+    }
+  ]
 }

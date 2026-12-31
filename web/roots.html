@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="icon" href="./paw-hd.ico">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>词根 — fuse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="roots-page" data-page="roots">
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <p class="brand-mark">词根</p>
+      <p class="brand-sub" id="brandSub">词根联想</p>
+    </div>
+    <div class="topbar-actions">
+      <a class="nav-link" href="./index.html">听读</a>
+      <a class="nav-link" href="./words.html">单词表</a>
+      <a class="nav-link" href="./cards.html">翻卡</a>
+      <a class="nav-link" href="./review.html">复习</a>
+      <a class="nav-link current" href="./roots.html" aria-current="page">词根</a>
+      <a class="nav-link" href="./stats.html">记录</a>
+      <label class="book-pick">
+        词根
+        <select id="rootSelect" aria-label="选择词根"></select>
+      </label>
+      <a class="notebook-launch" href="./notebook.html">
+        生词本
+      </a>
+    </div>
+  </header>
+
+  <main class="roots-stage">
+    <div class="roots-toolbar">
+      <div>
+        <h1 id="pageTitle">词根图</h1>
+        <p id="pageLead">同一词根的单词排在一张图上。点下面的词，看词根到这个词的联想。</p>
+      </div>
+    </div>
+    <p class="words-status" id="rootsStatus">正在加载词根图…</p>
+    <figure class="roots-poster-wrap">
+      <img id="rootsPoster" alt="词根总图" />
+    </figure>
+    <div class="roots-words" id="rootsWords"></div>
+    <article class="roots-detail" id="rootsDetail" hidden></article>
+  </main>
+
+  <script src="./roots.js" type="module"></script>
+  <script src="./word-search.js" type="module"></script>
+  <script src="./suffix-tip.js" defer></script>
+</body>
+</html>

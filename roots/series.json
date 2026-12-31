@@ -1,0 +1,692 @@
+{
+  "series": "roots",
+  "title": "词根",
+  "boards": [
+    {
+      "id": "fuse",
+      "title": "fuse 词根",
+      "subtitle": "拉丁语 fundere = pour，倾倒、流出",
+      "origin": "词根源头：拉丁语 fundere = pour，倾倒、流出。过去分词是 fusus，英语里变成词根形式 fus-，也就是 fuse 这一条主线。",
+      "poster": "roots/fuse/poster.jpg",
+      "rhyme": [
+        "fus = 流、倾倒",
+        "con 一起倒 → 混　　re 往回倒 → 拒　　dif 分开倒 → 散",
+        "in 向内倒 → 灌　　pro 向前涌 → 多　　suf 铺开浸 → 弥漫",
+        "trans 跨着倒 → 输送　　fuse：流到一块 → 融合"
+      ],
+      "words": [
+        {
+          "word": "fuse",
+          "ipa": "/fjuːz/",
+          "prefix": "本义",
+          "gloss": "熔合，合并；保险丝",
+          "image": "roots/fuse/fuse.jpg",
+          "scene": "两股金属熔液倒在一起，融合成一块。电流太大时金属熔化断开，就是保险丝。",
+          "note": "v. 熔合，合并；熔断。n. 保险丝。fusion n. 融合。"
+        },
+        {
+          "word": "confuse",
+          "ipa": "/kənˈfjuːz/",
+          "prefix": "con 一起",
+          "gloss": "混淆，搞糊涂",
+          "image": "roots/fuse/confuse.jpg",
+          "scene": "很多东西一股脑全部倒在一起，搅成一团，边界消失，分不清谁是谁。",
+          "note": "con（together 一起）+ fus + e → 混淆、搞糊涂。confusion 混乱。"
+        },
+        {
+          "word": "refuse",
+          "ipa": "/rɪˈfjuːz/",
+          "prefix": "re 往回",
+          "gloss": "拒绝；垃圾",
+          "image": "roots/fuse/refuse.jpg",
+          "scene": "东西递过来，把它倒回去、推回去，不收。被退回去不要的东西就是废料、垃圾。",
+          "note": "动词 /rɪˈfjuːz/ 拒绝。名词 /ˈrefjuːs/ 废料、垃圾。"
+        },
+        {
+          "word": "diffuse",
+          "ipa": "/dɪˈfjuːz/",
+          "prefix": "dif 散开",
+          "gloss": "扩散，漫射",
+          "image": "roots/fuse/diffuse.jpg",
+          "scene": "液体或光慢慢向四周泼出去、向各个方向流开。",
+          "note": "dif（apart 散开）+ fus + e → 扩散，漫射。diffuse light 漫射光。"
+        },
+        {
+          "word": "infuse",
+          "ipa": "/ɪnˈfjuːz/",
+          "prefix": "in 向内",
+          "gloss": "注入，灌输",
+          "image": "roots/fuse/infuse.jpg",
+          "scene": "往里面灌注、倒进某种东西。泡茶也是把味道泡进水里。",
+          "note": "in（into 向内）+ fus + e → 注入、灌输。infuse hope 注入希望。"
+        },
+        {
+          "word": "profuse",
+          "ipa": "/prəˈfjuːs/",
+          "prefix": "pro 向前",
+          "gloss": "大量充沛的",
+          "image": "roots/fuse/profuse.jpg",
+          "scene": "向前大量泼洒、喷涌而出，量非常多。",
+          "note": "pro（forward 向前、大量涌出）+ fus + e → 大量充沛的。profuse sweating 大汗淋漓。"
+        },
+        {
+          "word": "suffuse",
+          "ipa": "/səˈfjuːz/",
+          "prefix": "suf 铺开",
+          "gloss": "布满，弥漫",
+          "image": "roots/fuse/suffuse.jpg",
+          "scene": "液体从底下慢慢铺展开，浸满整个表面。脸红就是血液 suffuse 脸颊。",
+          "note": "suf（under 铺开、浸透）+ fus + e → 布满、弥漫。"
+        },
+        {
+          "word": "transfuse",
+          "ipa": "/trænsˈfjuːz/",
+          "prefix": "trans 跨过",
+          "gloss": "输血，输送",
+          "image": "roots/fuse/transfuse.jpg",
+          "scene": "液体从一方倾倒输送到另一方。",
+          "note": "trans（across 转移）+ fus + e → 输血 transfusion，血液转移灌注。"
+        },
+        {
+          "word": "found",
+          "ipa": "/faʊnd/",
+          "prefix": "同源",
+          "gloss": "浇铸；建立",
+          "image": "roots/fuse/found.jpg",
+          "scene": "把熔融金属倒进模具浇铸成型；引申为打下根基、建立。",
+          "note": "也是 fundere 同源。foundation 基础。"
+        }
+      ]
+    },
+    {
+      "id": "genus",
+      "title": "genus 词根",
+      "subtitle": "拉丁语 genus = birth, kind，出生、种类、出身",
+      "origin": "词根源头：拉丁语 genus = birth, race, kind，出生、种族、种类、出身。印欧语根 gene- = give birth，生。英语里 gen- / gener- / gn- 都是这一条主线。",
+      "poster": "roots/genus/poster.jpg",
+      "rhyme": [
+        "gen = 生、种类、出身",
+        "gene 生来带着　　generate 使生出来　　generation 同一代生人",
+        "general 整个种类　　generous 出身有气度　　genuine 出身是真的",
+        "genius 天生的灵气　　pregnant 出生之前"
+      ],
+      "words": [
+        {
+          "word": "genus",
+          "ipa": "/ˈdʒiːnəs/",
+          "prefix": "本义",
+          "gloss": "属，种类",
+          "image": "roots/genus/genus.jpg",
+          "scene": "同一类生灵聚在一起：猫是一类，鸟是一类，花是一类。",
+          "note": "n. 属；种类。生物分类里的“属”就是 genus。"
+        },
+        {
+          "word": "gene",
+          "ipa": "/dʒiːn/",
+          "prefix": "生来带着",
+          "gloss": "基因",
+          "image": "roots/genus/gene.jpg",
+          "scene": "父母把卷发、眼睛这些特征，顺着出生这条线传给孩子。",
+          "note": "n. 基因。生来就带在身上、能传下去的单位。"
+        },
+        {
+          "word": "generate",
+          "ipa": "/ˈdʒenəreɪt/",
+          "prefix": "使生出",
+          "gloss": "产生，生成",
+          "image": "roots/genus/generate.jpg",
+          "scene": "种子发芽长出新苗，水轮也生出光和能量。",
+          "note": "v. 产生，生成。generate energy 发电、产生能量。"
+        },
+        {
+          "word": "generation",
+          "ipa": "/ˌdʒenəˈreɪʃn/",
+          "prefix": "同一代",
+          "gloss": "一代人；产生",
+          "image": "roots/genus/generation.jpg",
+          "scene": "祖父母、父母、孩子站在一起，是同一家族里先后出生的几代人。",
+          "note": "n. 一代人；产生。the next generation 下一代。"
+        },
+        {
+          "word": "general",
+          "ipa": "/ˈdʒenrəl/",
+          "prefix": "整个种类",
+          "gloss": "全体的，普遍的",
+          "image": "roots/genus/general.jpg",
+          "scene": "不是单独某一个人，而是整村人一起站在同一把大伞下。",
+          "note": "adj. 全体的，普遍的。general rule 一般规律。也可指将军。"
+        },
+        {
+          "word": "generous",
+          "ipa": "/ˈdʒenərəs/",
+          "prefix": "出身有气度",
+          "gloss": "慷慨的",
+          "image": "roots/genus/generous.jpg",
+          "scene": "愿意把面包、水果分给别人，气度开阔，乐于给予。",
+          "note": "adj. 慷慨的。原指出身高贵、有气度，后来指大方。"
+        },
+        {
+          "word": "genuine",
+          "ipa": "/ˈdʒenjuɪn/",
+          "prefix": "出身是真",
+          "gloss": "真正的",
+          "image": "roots/genus/genuine.jpg",
+          "scene": "拿出真珍珠和假珠子对比，手里举起那颗真正的。",
+          "note": "adj. 真正的，非伪造的。出身真、来路真。"
+        },
+        {
+          "word": "genius",
+          "ipa": "/ˈdʒiːniəs/",
+          "prefix": "天生灵气",
+          "gloss": "天才",
+          "image": "roots/genus/genius.jpg",
+          "scene": "孩子天生带着一点光，做出会飞的小木飞机。",
+          "note": "n. 天才；天赋。原指天生的守护灵，后来指极高的天赋。"
+        },
+        {
+          "word": "pregnant",
+          "ipa": "/ˈpreɡnənt/",
+          "prefix": "出生之前",
+          "gloss": "怀孕的",
+          "image": "roots/genus/pregnant.jpg",
+          "scene": "母亲腹中正孕育着新生命，旁边放着小小的婴儿鞋。",
+          "note": "adj. 怀孕的。pre（在前）+ gn（生）→ 宝宝出生之前。"
+        }
+      ]
+    },
+    {
+      "id": "ius",
+      "title": "ius 词根",
+      "subtitle": "拉丁语 ius = law, right，法、权利、正当",
+      "origin": "词根源头：拉丁语 ius = law, right，法、权利、正当。属格是 iuris。英语里 just- / jur- / jud- 都是这一条主线。",
+      "poster": "roots/ius/poster.jpg",
+      "rhyme": [
+        "ius = 法、权利、正当",
+        "justice 公正　　justify 证明正当　　injustice 不公正",
+        "jury 依法听审　　judge 说出对错　　jurisdiction 管到哪",
+        "injury 伤了身子　　injure 使人受伤"
+      ],
+      "words": [
+        {
+          "word": "ius",
+          "ipa": "/juːs/",
+          "prefix": "本义",
+          "gloss": "法，权利",
+          "image": "roots/ius/ius.jpg",
+          "scene": "村里的长者举起天平，两边一样平，大家按同一条规矩来。",
+          "note": "n. 法；权利。拉丁语词根，英语里常写成 just- / jur-。"
+        },
+        {
+          "word": "justice",
+          "ipa": "/ˈdʒʌstɪs/",
+          "prefix": "公正",
+          "gloss": "正义，司法",
+          "image": "roots/ius/justice.jpg",
+          "scene": "商人把苹果公平分给两个孩子，每人一篮，分量相当。",
+          "note": "n. 正义，司法。They felt that justice had been done. 他们觉得公道得到了伸张。"
+        },
+        {
+          "word": "justify",
+          "ipa": "/ˈdʒʌstɪfaɪ/",
+          "prefix": "证明正当",
+          "gloss": "证明…正当",
+          "image": "roots/ius/justify.jpg",
+          "scene": "孩子指向窗边那盆缺水的植物，说明自己拿走最后一杯水是有道理的。",
+          "note": "v. 证明…正当，为…辩护。justify a decision 说明一项决定是对的。"
+        },
+        {
+          "word": "injustice",
+          "ipa": "/ɪnˈdʒʌstɪs/",
+          "prefix": "in 不",
+          "gloss": "不公正",
+          "image": "roots/ius/injustice.jpg",
+          "scene": "一边堆满面包，另一边空手站着，天平明显歪向一边。",
+          "note": "n. 不公正。in（不）+ justice → 没有公正。Putting an innocent person in jail is an act of injustice."
+        },
+        {
+          "word": "jury",
+          "ipa": "/ˈdʒʊəri/",
+          "prefix": "依法听审",
+          "gloss": "陪审团",
+          "image": "roots/ius/jury.jpg",
+          "scene": "十二位普通人坐在木栏后面，认真听、一起判断。",
+          "note": "n. 陪审团。The jury listened closely before they made their decision."
+        },
+        {
+          "word": "judge",
+          "ipa": "/dʒʌdʒ/",
+          "prefix": "说出对错",
+          "gloss": "法官；判断",
+          "image": "roots/ius/judge.jpg",
+          "scene": "法官坐在高台后举手，两边的人等着他给出判断。",
+          "note": "n. 法官。v. 判断。You should never judge people by how they look."
+        },
+        {
+          "word": "injury",
+          "ipa": "/ˈɪndʒəri/",
+          "prefix": "伤了正当",
+          "gloss": "伤害，损伤",
+          "image": "roots/ius/injury.jpg",
+          "scene": "孩子膝盖擦伤，包着白绷带，大人在旁边轻轻护理。",
+          "note": "n. 伤害，损伤。in（不）+ ius（正当）→ 不该发生的损害。a knee injury 膝伤。"
+        },
+        {
+          "word": "injure",
+          "ipa": "/ˈɪndʒə/",
+          "prefix": "使人受伤",
+          "gloss": "伤害",
+          "image": "roots/ius/injure.jpg",
+          "scene": "球场上一个孩子摔倒，捂着膝盖，同伴伸手来扶。",
+          "note": "v. 伤害。The car crash injured two people. 车祸使两人受伤。"
+        },
+        {
+          "word": "jurisdiction",
+          "ipa": "/ˌdʒʊərɪsˈdɪkʃn/",
+          "prefix": "法管到哪",
+          "gloss": "司法权，管辖权",
+          "image": "roots/ius/jurisdiction.jpg",
+          "scene": "城门里的长官审理城里的事；门外的旅人等在门边，权柄到城门为止。",
+          "note": "n. 司法权，管辖权。We did not have jurisdiction to bring the criminal to trial."
+        }
+      ]
+    },
+    {
+      "id": "fendere",
+      "title": "fendere 词根",
+      "subtitle": "拉丁语 fendere = strike, ward off，击、挡开",
+      "origin": "词根源头：拉丁语 fendere = strike, ward off，击、挡开。英语里缩成 fend。前缀决定方向：de- 挡开、回击；of- / ob- 向前出击。",
+      "poster": "roots/fendere/poster.jpg",
+      "rhyme": [
+        "fendere = 击、挡开",
+        "de- 挡开、回击 → defend / defence / defensive",
+        "of- / ob- 向前出击 → offend / offence / offensive",
+        "fend 挡住　　fence 挡开外人的栅栏"
+      ],
+      "words": [
+        {
+          "word": "fendere",
+          "ipa": "/ˈfendere/",
+          "prefix": "本义",
+          "gloss": "击，挡开",
+          "image": "roots/fendere/fendere.jpg",
+          "scene": "fendere = 击、挡开",
+          "note": "fendere → 击、挡开。后面的词都从这两个动作分出去：挡开，或向前出击。"
+        },
+        {
+          "word": "fend",
+          "ipa": "/fend/",
+          "prefix": "fendere 缩短",
+          "gloss": "抵挡，挡开",
+          "image": "roots/fendere/fend.jpg",
+          "scene": "fendere 缩短 → fend",
+          "note": "fendere 缩短 → fend：挡住、挡开。fend off 挡开。"
+        },
+        {
+          "word": "fence",
+          "ipa": "/fens/",
+          "prefix": "fend 做成物件",
+          "gloss": "栅栏，篱笆",
+          "image": "roots/fendere/fence.jpg",
+          "scene": "fend 挡开 → fence",
+          "note": "fend（挡开）→ fence：用来挡开外人、野兽的栅栏。"
+        },
+        {
+          "word": "defend",
+          "ipa": "/dɪˈfend/",
+          "prefix": "de- 挡开、回击",
+          "gloss": "防御，保卫",
+          "image": "roots/fendere/defend.jpg",
+          "scene": "de- 挡开、回击 → defend",
+          "note": "de- 挡开、回击 → defend：挡开攻击、保卫。"
+        },
+        {
+          "word": "defence",
+          "ipa": "/dɪˈfens/",
+          "prefix": "de- 挡开、回击",
+          "gloss": "防御，防卫",
+          "image": "roots/fendere/defence.jpg",
+          "scene": "de- 挡开、回击 → defence",
+          "note": "de- 挡开、回击 → defence：挡开攻击、防守。美式拼作 defense。"
+        },
+        {
+          "word": "offend",
+          "ipa": "/əˈfend/",
+          "prefix": "of- / ob- 向前出击",
+          "gloss": "冒犯，得罪",
+          "image": "roots/fendere/offend.jpg",
+          "scene": "of- / ob- 向前出击 → offend",
+          "note": "of- / ob- 向前出击 → offend：出击、冲撞、冒犯。"
+        },
+        {
+          "word": "offence",
+          "ipa": "/əˈfens/",
+          "prefix": "of- / ob- 向前出击",
+          "gloss": "冒犯，过错",
+          "image": "roots/fendere/offence.jpg",
+          "scene": "of- / ob- 向前出击 → offence",
+          "note": "of- / ob- 向前出击 → offence：出击、冒犯、违规。美式拼作 offense。"
+        },
+        {
+          "word": "defensive",
+          "ipa": "/dɪˈfensɪv/",
+          "prefix": "de- 挡开、回击",
+          "gloss": "防御的，防守的",
+          "image": "roots/fendere/defensive.jpg",
+          "scene": "de- 挡开、回击 → defensive",
+          "note": "de- 挡开、回击 → defensive：防守的、防御的。"
+        },
+        {
+          "word": "offensive",
+          "ipa": "/əˈfensɪv/",
+          "prefix": "of- / ob- 向前出击",
+          "gloss": "冒犯的；进攻的",
+          "image": "roots/fendere/offensive.jpg",
+          "scene": "of- / ob- 向前出击 → offensive",
+          "note": "of- / ob- 向前出击 → offensive：进攻的、冒犯的。"
+        }
+      ]
+    },
+    {
+      "id": "stringere",
+      "title": "stringere 词根",
+      "subtitle": "拉丁语 stringere = draw tight，拉紧、绑紧",
+      "origin": "词根源头：拉丁语 stringere = draw tight，拉紧、绑紧。过去分词是 strictus，英语里变成 strict- / strain- / stress。前缀决定怎么拉：re- 往回拉紧，dis- 拉开划分，con- 一起收紧。",
+      "poster": "roots/stringere/poster.jpg",
+      "rhyme": [
+        "stringere = 拉紧、绑紧",
+        "strict 拉得紧 → 严格　　stringent 拉得极紧 → 严厉",
+        "re- 往回拉紧 → restrict / restrain　　dis- 拉开划分 → district",
+        "con- 一起收紧 → constrain / constrict　　strain / stress 拉紧 → 尽力、压力",
+        "dis- 撑不住 → distress　　prae- 在前面勒住 → prestige"
+      ],
+      "words": [
+        {
+          "word": "stringere",
+          "ipa": "/ˈstrɪŋɡere/",
+          "prefix": "本义",
+          "gloss": "拉紧，绑紧",
+          "image": "roots/stringere/stringere.jpg",
+          "scene": "stringere = 拉紧、绑紧",
+          "note": "stringere → 拉紧、绑紧。后面的词都从“拉紧”分出去：拉成线、拉得不放松、往回拉住、一起收紧。"
+        },
+        {
+          "word": "string",
+          "ipa": "/strɪŋ/",
+          "prefix": "stringere 拉成线",
+          "gloss": "线，弦",
+          "image": "roots/stringere/string.jpg",
+          "scene": "stringere 拉紧 → string",
+          "note": "stringere（拉紧）→ string：被拉紧的线、弦。"
+        },
+        {
+          "word": "strict",
+          "ipa": "/strɪkt/",
+          "prefix": "strict- 拉得紧",
+          "gloss": "严格的",
+          "image": "roots/stringere/strict.jpg",
+          "scene": "strict- 拉得紧 → strict",
+          "note": "strict-（拉得紧、不放松）→ strict：严格的、严厉的。"
+        },
+        {
+          "word": "stringent",
+          "ipa": "/ˈstrɪndʒənt/",
+          "prefix": "stringent- 拉得极紧",
+          "gloss": "严厉的，必须遵守的",
+          "image": "roots/stringere/stringent.jpg",
+          "scene": "stringent- 拉得极紧 → stringent",
+          "note": "stringent-（正在拉紧、拉得极紧）→ stringent：非常严格、必须遵守的。"
+        },
+        {
+          "word": "restrict",
+          "ipa": "/rɪˈstrɪkt/",
+          "prefix": "re- 往回拉紧",
+          "gloss": "限制",
+          "image": "roots/stringere/restrict.jpg",
+          "scene": "re- 往回拉紧 → restrict",
+          "note": "re- 往回拉紧 → restrict：往回拉住、限制、约束。"
+        },
+        {
+          "word": "restriction",
+          "ipa": "/rɪˈstrɪkʃn/",
+          "prefix": "re- 往回拉紧",
+          "gloss": "限制，约束",
+          "image": "roots/stringere/restriction.jpg",
+          "scene": "re- 往回拉紧 → restriction",
+          "note": "re- 往回拉紧 → restriction：restrict 的名词，限制、约束。"
+        },
+        {
+          "word": "district",
+          "ipa": "/ˈdɪstrɪkt/",
+          "prefix": "dis- 拉开划分",
+          "gloss": "区域，行政区",
+          "image": "roots/stringere/district.jpg",
+          "scene": "dis- 拉开划分 → district",
+          "note": "dis- 拉开、分开 → district：被拉开并划出来的一块区域、行政区。"
+        },
+        {
+          "word": "strain",
+          "ipa": "/streɪn/",
+          "prefix": "strain- 拉到绷住",
+          "gloss": "拉紧，尽力，劳累",
+          "image": "roots/stringere/strain.jpg",
+          "scene": "strain- 拉到绷住 → strain",
+          "note": "strain-（拉紧到绷住）→ strain：拉紧、尽力、劳累。"
+        },
+        {
+          "word": "constrain",
+          "ipa": "/kənˈstreɪn/",
+          "prefix": "con- 一起绑紧",
+          "gloss": "约束，强迫",
+          "image": "roots/stringere/constrain.jpg",
+          "scene": "con- 一起绑紧 → constrain",
+          "note": "con- 一起绑紧 → constrain：一起拉住、约束、强迫。"
+        },
+        {
+          "word": "constraint",
+          "ipa": "/kənˈstreɪnt/",
+          "prefix": "con- 一起绑紧",
+          "gloss": "约束，限制",
+          "image": "roots/stringere/constraint.jpg",
+          "scene": "con- 一起绑紧 → constraint",
+          "note": "con- 一起绑紧 → constraint：constrain 的名词，约束、限制。"
+        },
+        {
+          "word": "restrain",
+          "ipa": "/rɪˈstreɪn/",
+          "prefix": "re- 往回拉住",
+          "gloss": "抑制，制止",
+          "image": "roots/stringere/restrain.jpg",
+          "scene": "re- 往回拉住 → restrain",
+          "note": "re- 往回拉住 → restrain：往回拉住、抑制、制止。"
+        },
+        {
+          "word": "restraint",
+          "ipa": "/rɪˈstreɪnt/",
+          "prefix": "re- 往回拉住",
+          "gloss": "克制，约束",
+          "image": "roots/stringere/restraint.jpg",
+          "scene": "re- 往回拉住 → restraint",
+          "note": "re- 往回拉住 → restraint：restrain 的名词，克制、约束。"
+        },
+        {
+          "word": "constrict",
+          "ipa": "/kənˈstrɪkt/",
+          "prefix": "con- 一起收紧",
+          "gloss": "收缩，紧缩",
+          "image": "roots/stringere/constrict.jpg",
+          "scene": "con- 一起收紧 → constrict",
+          "note": "con- 一起收紧 → constrict：一起勒紧、收缩、紧缩。"
+        },
+        {
+          "word": "constriction",
+          "ipa": "/kənˈstrɪkʃn/",
+          "prefix": "con- 一起收紧",
+          "gloss": "紧缩，收窄",
+          "image": "roots/stringere/constriction.jpg",
+          "scene": "con- 一起收紧 → constriction",
+          "note": "con- 一起收紧 → constriction：constrict 的名词，紧缩、收窄。"
+        },
+        {
+          "word": "stress",
+          "ipa": "/stres/",
+          "prefix": "stress 拉紧的压力",
+          "gloss": "压力",
+          "image": "roots/stringere/stress.jpg",
+          "scene": "拉紧形成压力 → stress",
+          "note": "stringere 拉紧 → stress：被拉紧后压在身上的压力。"
+        },
+        {
+          "word": "distress",
+          "ipa": "/dɪˈstres/",
+          "prefix": "dis- 撑不住",
+          "gloss": "苦恼，危难",
+          "image": "roots/stringere/distress.jpg",
+          "scene": "dis- 撑不住 → distress",
+          "note": "dis- 拉开、撑开 → distress：被压力拉开、撑不住，苦恼、危难。"
+        },
+        {
+          "word": "prestige",
+          "ipa": "/preˈstiːʒ/",
+          "prefix": "prae- 在前面勒住",
+          "gloss": "声望，威望",
+          "image": "roots/stringere/prestige.jpg",
+          "scene": "prae- 在前面勒住 → prestige",
+          "note": "prae- 在前面勒住、蒙住 → prestige：先使人目眩，再变成令人敬重的声望。"
+        }
+      ]
+    },
+    {
+      "id": "credere",
+      "title": "credere 词根",
+      "subtitle": "拉丁语 credere = believe, trust，相信、托付",
+      "origin": "词根源头：拉丁语 credere = believe, trust，相信、托付。英语里变成 cred- / credit-。相信本身是 creed / credit；加上 in- 就是不信；dis- 是去掉信任；ac- 是正式给予信任。",
+      "poster": "roots/credere/poster.jpg",
+      "rhyme": [
+        "credere = 相信、托付",
+        "creed 所信的信条　　credit 信任、信用　　creditor 债权人",
+        "credible 可信的　　credibility 可信度　　incredible 难以置信的",
+        "credulous 轻信的　　incredulous 怀疑的　　credentials 资质证明",
+        "dis- 去掉信任 → discredit　　ac- 给予信任 → accredit　　grant 因认可而授予"
+      ],
+      "words": [
+        {
+          "word": "credere",
+          "ipa": "/ˈkredere/",
+          "prefix": "本义",
+          "gloss": "相信，托付",
+          "image": "roots/credere/credere.jpg",
+          "scene": "credere = 相信、托付",
+          "note": "credere → 相信、托付。后面的词都从“信”分出去：所信的信条、给人的信任、能否被相信。"
+        },
+        {
+          "word": "creed",
+          "ipa": "/kriːd/",
+          "prefix": "credere 相信",
+          "gloss": "信条，教义",
+          "image": "roots/credere/creed.jpg",
+          "scene": "credere 相信 → creed",
+          "note": "credere（相信）→ creed：心里认定、用来立身的信条。"
+        },
+        {
+          "word": "credit",
+          "ipa": "/ˈkredɪt/",
+          "prefix": "credere 相信、托付",
+          "gloss": "信用，信任，信贷",
+          "image": "roots/credere/credit.jpg",
+          "scene": "credere 相信、托付 → credit",
+          "note": "credere（相信、托付）→ credit：相信对方，所以给信任、信用、信贷。"
+        },
+        {
+          "word": "creditor",
+          "ipa": "/ˈkredɪtə(r)/",
+          "prefix": "credit 托付",
+          "gloss": "债权人",
+          "image": "roots/credere/creditor.jpg",
+          "scene": "credit 托付 → creditor",
+          "note": "credit（托付、信贷）+ -or → creditor：把钱托付给别人、有权收回的人，债权人。"
+        },
+        {
+          "word": "credible",
+          "ipa": "/ˈkredəbl/",
+          "prefix": "cred- 相信 + -ible 能被",
+          "gloss": "可信的",
+          "image": "roots/credere/credible.jpg",
+          "scene": "cred- 相信 + -ible → credible",
+          "note": "cred-（相信）+ -ible（能被）→ credible：能被相信的、可信的。"
+        },
+        {
+          "word": "credibility",
+          "ipa": "/ˌkredəˈbɪləti/",
+          "prefix": "credible 可信",
+          "gloss": "可信度",
+          "image": "roots/credere/credibility.jpg",
+          "scene": "credible 可信 → credibility",
+          "note": "credible（可信的）→ credibility：可信的程度，可信度。"
+        },
+        {
+          "word": "incredible",
+          "ipa": "/ɪnˈkredəbl/",
+          "prefix": "in- 不 + credible 可信",
+          "gloss": "难以置信的",
+          "image": "roots/credere/incredible.jpg",
+          "scene": "in- 不 + credible → incredible",
+          "note": "in-（不）+ credible（可信的）→ incredible：不可信的、难以置信的。"
+        },
+        {
+          "word": "credulous",
+          "ipa": "/ˈkredʒələs/",
+          "prefix": "cred- 相信 + -ulous 容易",
+          "gloss": "轻信的",
+          "image": "roots/credere/credulous.jpg",
+          "scene": "cred- 相信 + -ulous → credulous",
+          "note": "cred-（相信）+ -ulous（容易）→ credulous：太容易相信、轻信的。"
+        },
+        {
+          "word": "incredulous",
+          "ipa": "/ɪnˈkredʒələs/",
+          "prefix": "in- 不 + credulous",
+          "gloss": "怀疑的，不相信的",
+          "image": "roots/credere/incredulous.jpg",
+          "scene": "in- 不 + credulous → incredulous",
+          "note": "in-（不）+ credulous（轻信的）→ incredulous：不肯相信的、怀疑的。"
+        },
+        {
+          "word": "credentials",
+          "ipa": "/krəˈdenʃlz/",
+          "prefix": "cred- 相信",
+          "gloss": "资质，证书",
+          "image": "roots/credere/credentials.jpg",
+          "scene": "cred- 相信 → credentials",
+          "note": "cred-（相信）→ credentials：证明一个人可信、够资格的材料。"
+        },
+        {
+          "word": "discredit",
+          "ipa": "/dɪsˈkredɪt/",
+          "prefix": "dis- 去掉 + credit 信任",
+          "gloss": "使失去信任",
+          "image": "roots/credere/discredit.jpg",
+          "scene": "dis- 去掉信任 → discredit",
+          "note": "dis-（去掉）+ credit（信任）→ discredit：使别人不再相信、不再尊重。"
+        },
+        {
+          "word": "accredit",
+          "ipa": "/əˈkredɪt/",
+          "prefix": "ac- / ad- 给予 + credit 信任",
+          "gloss": "正式承认，委任",
+          "image": "roots/credere/accredit.jpg",
+          "scene": "ac- 给予信任 → accredit",
+          "note": "ac- / ad-（给予）+ credit（信任）→ accredit：正式给予信任，承认合格、委任。"
+        },
+        {
+          "word": "grant",
+          "ipa": "/ɡrɑːnt/",
+          "prefix": "credere 托付、认可",
+          "gloss": "授予，准许",
+          "image": "roots/credere/grant.jpg",
+          "scene": "credere 托付、认可 → grant",
+          "note": "credere（相信、托付）→ grant：因认可而准许、授予。take…for granted 把某事当作理所当然、不再追问是否可信。"
+        }
+      ]
+    }
+  ]
+}

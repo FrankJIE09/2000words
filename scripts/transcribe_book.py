@@ -5,6 +5,8 @@ Usage:
   python scripts/transcribe_book.py 2
   python scripts/transcribe_book.py 2 --device cuda
   python scripts/transcribe_book.py 2 --device cpu
+  python scripts/transcribe_book.py --series 4000 --all
+  python scripts/transcribe_book.py 1 --series 4000
 """
 from __future__ import annotations
 
@@ -49,6 +51,9 @@ from faster_whisper import WhisperModel  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = ROOT / "subtitles_test" / "whisper-small-flat"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from book_paths import book_dir as resolve_book_dir  # noqa: E402
+from book_paths import normalize_series  # noqa: E402
 
 
 def usable_text(text: str) -> bool:
@@ -70,46 +75,23 @@ def ts(seconds: float) -> str:
     return f"{h:02d}:{m:02d}:{s:06.3f}".replace(".", ",")
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("book", type=int, choices=[1, 2, 3, 4])
-    ap.add_argument("--device", default="cuda", choices=["cuda", "cpu"])
-    ap.add_argument(
-        "--compute-type",
-        default=None,
-        help="default: float16 on cuda, int8 on cpu",
-    )
-    args = ap.parse_args()
-    compute_type = args.compute_type or ("float16" if args.device == "cuda" else "int8")
-
-    book_dir = ROOT / "books" / f"book{args.book}"
-    tracks_dir = book_dir / "tracks"
-    data = book_dir / "data"
-    assets = book_dir / "assets"
+def transcribe_one(model, series: str, book: int) -> None:
+    dest = resolve_book_dir(series, book)
+    tracks_dir = dest / "tracks"
+    data = dest / "data"
+    assets = dest / "assets"
     offsets_path = data / "track_offsets.json"
     partial_dir = data / "track_srt"
     out_srt = assets / "book.srt"
     out_json = assets / "transcript_segments.json"
 
     if not offsets_path.exists():
-        raise SystemExit(f"missing {offsets_path}; run prepare_book.py first")
-    if not MODEL.exists():
-        raise SystemExit(f"missing whisper model at {MODEL}")
+        raise SystemExit(f"missing {offsets_path}; run prepare first")
 
     offsets = json.loads(offsets_path.read_text(encoding="utf-8"))
     by_name = {o["track"]: o for o in offsets}
     partial_dir.mkdir(parents=True, exist_ok=True)
     assets.mkdir(parents=True, exist_ok=True)
-
-    print(f"Loading model on {args.device}/{compute_type}...", flush=True)
-    try:
-        model = WhisperModel(str(MODEL), device=args.device, compute_type=compute_type)
-    except Exception as e:
-        if args.device == "cuda":
-            print(f"CUDA load failed ({e}); falling back to cpu/int8", flush=True)
-            model = WhisperModel(str(MODEL), device="cpu", compute_type="int8")
-        else:
-            raise
 
     all_cues: list[dict] = []
     cue_i = 1
@@ -117,6 +99,7 @@ def main() -> None:
     if not tracks:
         raise SystemExit(f"no tracks in {tracks_dir}")
 
+    label = f"{'4000-' if series == '4000' else ''}book{book}"
     for track in tracks:
         meta = by_name.get(track.name)
         if not meta:
@@ -125,9 +108,9 @@ def main() -> None:
         partial = partial_dir / f"{track.stem}.json"
         if partial.exists():
             segs = json.loads(partial.read_text(encoding="utf-8"))
-            print(f"skip cached {track.name} ({len(segs)} segs)", flush=True)
+            print(f"skip cached {label} {track.name} ({len(segs)} segs)", flush=True)
         else:
-            print(f"transcribing book{args.book} {track.name} ...", flush=True)
+            print(f"transcribing {label} {track.name} ...", flush=True)
             segments, info = model.transcribe(str(track), language="en", vad_filter=False)
             segs = []
             for seg in segments:
@@ -171,6 +154,50 @@ def main() -> None:
         json.dumps(all_cues, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(f"Wrote {len(all_cues)} cues -> {out_srt}", flush=True)
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("book", nargs="?", type=int)
+    ap.add_argument("--series", default="2000", choices=["2000", "4000"])
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--device", default="cuda", choices=["cuda", "cpu"])
+    ap.add_argument(
+        "--compute-type",
+        default=None,
+        help="default: float16 on cuda, int8 on cpu",
+    )
+    args = ap.parse_args()
+    series = normalize_series(args.series)
+    if series == "2000":
+        books = [args.book] if args.book else None
+        if not books or books[0] not in {1, 2, 3, 4}:
+            raise SystemExit("2000 Core book must be 1-4")
+    else:
+        if args.all or not args.book:
+            books = [1, 2, 3, 4, 5, 6]
+        elif args.book in {1, 2, 3, 4, 5, 6}:
+            books = [args.book]
+        else:
+            raise SystemExit("4000 Essential book must be 1-6")
+
+    if not MODEL.exists():
+        raise SystemExit(f"missing whisper model at {MODEL}")
+
+    compute_type = args.compute_type or ("float16" if args.device == "cuda" else "int8")
+    print(f"Loading model on {args.device}/{compute_type}...", flush=True)
+    try:
+        model = WhisperModel(str(MODEL), device=args.device, compute_type=compute_type)
+    except Exception as e:
+        if args.device == "cuda":
+            print(f"CUDA load failed ({e}); falling back to cpu/int8", flush=True)
+            model = WhisperModel(str(MODEL), device="cpu", compute_type="int8")
+        else:
+            raise
+
+    for book in books:
+        transcribe_one(model, series, book)
+
     # Avoid CUDA teardown crash (0xC0000409) after successful write on Windows.
     sys.stdout.flush()
     sys.stderr.flush()

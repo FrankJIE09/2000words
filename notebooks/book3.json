@@ -1,7 +1,3384 @@
 {
   "book": 3,
-  "type": "passages",
-  "updatedAt": null,
-  "count": 0,
-  "sentences": []
+  "type": "words",
+  "updatedAt": "2026-12-28T16:52:09.328000+00:00",
+  "count": 211,
+  "words": [
+    {
+      "id": "b3_u1p1_cellphone",
+      "word": "cell phone",
+      "description": "A cell phone is a telephone that people can carry and use outside.",
+      "example": "She is talking on her cell phone.",
+      "zh": "手机",
+      "zhAudio": "./zh/b3_u1p1_cellphone.mp3",
+      "unit": 1,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track03.mp3",
+      "audio": {
+        "start": 104.781,
+        "end": 114.781
+      }
+    },
+    {
+      "id": "b3_u1p1_laptop",
+      "word": "laptop",
+      "description": "is a portable computer that can work with a battery.",
+      "example": "He uses a laptop for work when he travels.",
+      "zh": "笔记本电脑",
+      "zhAudio": "./zh/b3_u1p1_laptop.mp3",
+      "unit": 1,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track03.mp3",
+      "audio": {
+        "start": 191.781,
+        "end": 201.781
+      }
+    },
+    {
+      "id": "b3_u1p2_plug",
+      "word": "plug",
+      "description": "A plug is an object used for connecting a piece of equipment to an electricity supply.",
+      "example": "The plug goes into the electrical socket.",
+      "zh": "插头",
+      "zhAudio": "./zh/b3_u1p2_plug.mp3",
+      "unit": 1,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 264.218,
+        "end": 276.218
+      }
+    },
+    {
+      "id": "b3_u1p2_telephone",
+      "word": "telephone",
+      "description": "is the electrical system of communication that you use to talk to someone else in a different place.",
+      "example": "They are talking to customers on the telephone.",
+      "zh": "电话",
+      "zhAudio": "./zh/b3_u1p2_telephone.mp3",
+      "unit": 1,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 319.218,
+        "end": 332.218
+      }
+    },
+    {
+      "id": "b3_u2p1_digital",
+      "word": "digital",
+      "description": "means using or characterized by computer technology.",
+      "example": "In this digital world, the internet is part of our everyday lives.",
+      "zh": "数字的",
+      "zhAudio": "./zh/b3_u2p1_digital.mp3",
+      "unit": 2,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track08.mp3",
+      "audio": {
+        "start": 535.806,
+        "end": 547.806
+      }
+    },
+    {
+      "id": "b3_u2p1_dot",
+      "word": "dot",
+      "description": "A dot is a small round mark.",
+      "example": "Most website addresses start with and finish with www.com.",
+      "zh": "点",
+      "zhAudio": "./zh/b3_u2p1_dot.mp3",
+      "unit": 2,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track08.mp3",
+      "audio": {
+        "start": 557.806,
+        "end": 568.806
+      }
+    },
+    {
+      "id": "b3_u2p2_innovation",
+      "word": "innovation",
+      "description": "is a new idea, device or way of doing something.",
+      "example": "She is coming up with innovations to save energy.",
+      "zh": "创新",
+      "zhAudio": "./zh/b3_u2p2_innovation.mp3",
+      "unit": 2,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track10.mp3",
+      "audio": {
+        "start": 652.527,
+        "end": 663.527
+      }
+    },
+    {
+      "id": "b3_u3p1_automatic",
+      "word": "automatic",
+      "description": "means working or operating by itself.",
+      "example": "Most trains have automatic doors.",
+      "zh": "自动的",
+      "zhAudio": "./zh/b3_u3p1_automatic.mp3",
+      "unit": 3,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track13.mp3",
+      "audio": {
+        "start": 903.462,
+        "end": 916.462
+      }
+    },
+    {
+      "id": "b3_u3p1_disk",
+      "word": "disk",
+      "description": "A disk is a flat, thin, round object that is used to store information.",
+      "example": "It's easy to insert the disk into the computer CD drive.",
+      "zh": "磁盘",
+      "zhAudio": "./zh/b3_u3p1_disk.mp3",
+      "unit": 3,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track13.mp3",
+      "audio": {
+        "start": 949.462,
+        "end": 961.462
+      }
+    },
+    {
+      "id": "b3_u3p1_gear",
+      "word": "gear",
+      "description": "A gear is a machinery in a vehicle that turns engine power into movement forwards or backwards.",
+      "example": "Changing gears allows the car to go faster or slower.",
+      "zh": "齿轮",
+      "zhAudio": "./zh/b3_u3p1_gear.mp3",
+      "unit": 3,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track13.mp3",
+      "audio": {
+        "start": 994.462,
+        "end": 1008.462
+      }
+    },
+    {
+      "id": "b3_u3p2_procedure",
+      "word": "procedure",
+      "description": "is a series of steps for doing something.",
+      "example": "Installing a car battery is a simple procedure.",
+      "zh": "步骤",
+      "zhAudio": "./zh/b3_u3p2_procedure.mp3",
+      "unit": 3,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 1094.164,
+        "end": 1104.164
+      }
+    },
+    {
+      "id": "b3_u3p2_pump",
+      "word": "pump",
+      "description": "A pump is a device that forces liquid, air or gas into or out of something.",
+      "example": "He is using a pump to put air in the car tire.",
+      "zh": "抽水机",
+      "zhAudio": "./zh/b3_u3p2_pump.mp3",
+      "unit": 3,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 1104.164,
+        "end": 1116.164
+      }
+    },
+    {
+      "id": "b3_u3p2_virtual",
+      "word": "virtual",
+      "description": "means occurring on computers or on the internet.",
+      "example": "In recent years, virtual shopping has become popular.",
+      "zh": "虚拟的",
+      "zhAudio": "./zh/b3_u3p2_virtual.mp3",
+      "unit": 3,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 1152.164,
+        "end": 1163.164
+      }
+    },
+    {
+      "id": "b3_u4p1_biography",
+      "word": "biography",
+      "description": "is the written story of a person's life.",
+      "example": "She is reading a biography about Walt Disney.",
+      "zh": "传记",
+      "zhAudio": "./zh/b3_u4p1_biography.mp3",
+      "unit": 4,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1322.817,
+        "end": 1334.817
+      }
+    },
+    {
+      "id": "b3_u4p1_celebrity",
+      "word": "celebrity",
+      "description": "is someone who is famous.",
+      "example": "She is a celebrity who appears in many movies.",
+      "zh": "名人",
+      "zhAudio": "./zh/b3_u4p1_celebrity.mp3",
+      "unit": 4,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1334.817,
+        "end": 1344.817
+      }
+    },
+    {
+      "id": "b3_u4p1_episode",
+      "word": "episode",
+      "description": "is a television or radio show that is one part of a series.",
+      "example": "They are watching an episode of their favorite TV show.",
+      "zh": "一集",
+      "zhAudio": "./zh/b3_u4p1_episode.mp3",
+      "unit": 4,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1368.817,
+        "end": 1380.817
+      }
+    },
+    {
+      "id": "b3_u4p1_orchestra",
+      "word": "orchestra",
+      "description": "is a group of musicians who play instruments and perform together.",
+      "example": "The orchestra is playing classical music.",
+      "zh": "管弦乐队",
+      "zhAudio": "./zh/b3_u4p1_orchestra.mp3",
+      "unit": 4,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1391.817,
+        "end": 1403.817
+      }
+    },
+    {
+      "id": "b3_u4p1_passage",
+      "word": "passage",
+      "description": "is a section of a book, poem or speech.",
+      "example": "She is highlighting an important passage in the book.",
+      "zh": "段落",
+      "zhAudio": "./zh/b3_u4p1_passage.mp3",
+      "unit": 4,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1403.817,
+        "end": 1414.817
+      }
+    },
+    {
+      "id": "b3_u4p1_performance",
+      "word": "performance",
+      "description": "is an activity that a person or group does to entertain an audience.",
+      "example": "The boy's performance in the school play was excellent.",
+      "zh": "表演",
+      "zhAudio": "./zh/b3_u4p1_performance.mp3",
+      "unit": 4,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track18.mp3",
+      "audio": {
+        "start": 1414.817,
+        "end": 1426.817
+      }
+    },
+    {
+      "id": "b3_u4p2_poem",
+      "word": "poem",
+      "description": "A poem is a piece of writing often with each line ending in rhyme.",
+      "example": "He is writing a poem about his parents.",
+      "zh": "诗",
+      "zhAudio": "./zh/b3_u4p2_poem.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1476.076,
+        "end": 1486.546
+      }
+    },
+    {
+      "id": "b3_u4p2_poetry",
+      "word": "poetry",
+      "description": "Poetry refers to poems as a form of writing.",
+      "example": "She is studying poetry for her English class.",
+      "zh": "诗歌",
+      "zhAudio": "./zh/b3_u4p2_poetry.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1486.546,
+        "end": 1496.262
+      }
+    },
+    {
+      "id": "b3_u4p2_rhythm",
+      "word": "rhythm",
+      "description": "A rhythm is a regular repeated pattern of sounds or movements.",
+      "example": "They are dancing to the rhythm of the hip-hop music.",
+      "zh": "节奏",
+      "zhAudio": "./zh/b3_u4p2_rhythm.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1518.994,
+        "end": 1528.716
+      }
+    },
+    {
+      "id": "b3_u4p2_scene",
+      "word": "scene",
+      "description": "A scene is a part of an act in a movie or play.",
+      "example": "The cartoon's opening scene is very funny.",
+      "zh": "场景",
+      "zhAudio": "./zh/b3_u4p2_scene.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1528.716,
+        "end": 1538.396
+      }
+    },
+    {
+      "id": "b3_u4p2_statue",
+      "word": "statue",
+      "description": "A statue is an object that is made from stone or metal.",
+      "example": "The Statue of Liberty is in New York City.",
+      "zh": "雕像",
+      "zhAudio": "./zh/b3_u4p2_statue.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1565.976,
+        "end": 1576.51
+      }
+    },
+    {
+      "id": "b3_u4p2_whistle",
+      "word": "whistle",
+      "description": "To whistle is to make a high sound by blowing air through your lips or teeth.",
+      "example": "She is whistling to the tune of her favorite song.",
+      "zh": "口哨",
+      "zhAudio": "./zh/b3_u4p2_whistle.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1576.51,
+        "end": 1590.076
+      }
+    },
+    {
+      "id": "b3_u5p1_amuse",
+      "word": "amuse",
+      "description": "To amuse is to entertain in a pleasant way.",
+      "example": "They are very amused by the funny video.",
+      "zh": "逗乐",
+      "zhAudio": "./zh/b3_u5p1_amuse.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1746.933,
+        "end": 1757.933
+      }
+    },
+    {
+      "id": "b3_u5p1_ballet",
+      "word": "ballet",
+      "description": "is a form of dance that uses exact graceful movements.",
+      "example": "The ballet dancers are very graceful.",
+      "zh": "芭蕾舞",
+      "zhAudio": "./zh/b3_u5p1_ballet.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1780.933,
+        "end": 1791.933
+      }
+    },
+    {
+      "id": "b3_u5p1_broadcast",
+      "word": "broadcast",
+      "description": "is to send out programs over radio or television.",
+      "example": "The station broadcasts the sports news every night at 6 p.m.",
+      "zh": "广播",
+      "zhAudio": "./zh/b3_u5p1_broadcast.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1791.933,
+        "end": 1804.933
+      }
+    },
+    {
+      "id": "b3_u5p1_capture",
+      "word": "capture",
+      "description": "is to get and hold someone's attention or interest.",
+      "example": "The soccer game captured the attention of the crowd.",
+      "zh": "吸引",
+      "zhAudio": "./zh/b3_u5p1_capture.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1804.933,
+        "end": 1815.933
+      }
+    },
+    {
+      "id": "b3_u5p1_commercial",
+      "word": "commercial",
+      "description": "is an advertisement on radio or television.",
+      "example": "There are many commercials during an episode of the TV show.",
+      "zh": "广告",
+      "zhAudio": "./zh/b3_u5p1_commercial.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1815.933,
+        "end": 1827.933
+      }
+    },
+    {
+      "id": "b3_u5p1_conduct",
+      "word": "conduct",
+      "description": "something is to direct the performance of musicians or singers.",
+      "example": "He is conducting the orchestra.",
+      "zh": "指挥",
+      "zhAudio": "./zh/b3_u5p1_conduct.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1827.933,
+        "end": 1837.933
+      }
+    },
+    {
+      "id": "b3_u5p1_craft",
+      "word": "craft",
+      "description": "A craft is an activity making things that requires skill.",
+      "example": "The artisan is performing the craft of carpentry.",
+      "zh": "手工艺",
+      "zhAudio": "./zh/b3_u5p1_craft.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1837.933,
+        "end": 1848.933
+      }
+    },
+    {
+      "id": "b3_u5p2_fame",
+      "word": "fame",
+      "description": "Fame is the condition of being known or recognized by many people.",
+      "example": "She found fame as a singer.",
+      "zh": "名望",
+      "zhAudio": "./zh/b3_u5p2_fame.mp3",
+      "unit": 5,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1923.44,
+        "end": 1933.82
+      }
+    },
+    {
+      "id": "b3_u5p2_horror",
+      "word": "horror",
+      "description": "Horror is a genre of movie, book, etc. that is designed to scare people.",
+      "example": "The girl hit her face during the horror movie.",
+      "zh": "恐怖片",
+      "zhAudio": "./zh/b3_u5p2_horror.mp3",
+      "unit": 5,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1933.82,
+        "end": 1945.62
+      }
+    },
+    {
+      "id": "b3_u5p2_plot",
+      "word": "plot",
+      "description": "The plot is a series of events that form the story in a novel or movie.",
+      "example": "The plot of the book was long and boring.",
+      "zh": "情节",
+      "zhAudio": "./zh/b3_u5p2_plot.mp3",
+      "unit": 5,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1967.42,
+        "end": 1979.22
+      }
+    },
+    {
+      "id": "b3_u5p2_publication",
+      "word": "publication",
+      "description": "Publication is the act of printing a book or magazine and making it available to the public.",
+      "example": "He is excited about the publication of his first novel.",
+      "zh": "出版物",
+      "zhAudio": "./zh/b3_u5p2_publication.mp3",
+      "unit": 5,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1979.22,
+        "end": 1992.42
+      }
+    },
+    {
+      "id": "b3_u5p2_publicity",
+      "word": "publicity",
+      "description": "Publicity is attention that is given to someone or something by newspapers, magazines or television.",
+      "example": "The new novel received a lot of publicity.",
+      "zh": "宣传",
+      "zhAudio": "./zh/b3_u5p2_publicity.mp3",
+      "unit": 5,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1992.42,
+        "end": 2005.46
+      }
+    },
+    {
+      "id": "b3_u5p2_tone",
+      "word": "tone",
+      "description": "Tone is the attitude or mood that an author expresses in a piece of writing.",
+      "example": "The tone of the letter was very friendly.",
+      "zh": "语气",
+      "zhAudio": "./zh/b3_u5p2_tone.mp3",
+      "unit": 5,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 2005.46,
+        "end": 2015.14
+      }
+    },
+    {
+      "id": "b3_u6p1_bill",
+      "word": "bill",
+      "description": "A bill is a request for payment of money owed.",
+      "example": "People often use online banking to pay their bills.",
+      "zh": "账单",
+      "zhAudio": "./zh/b3_u6p1_bill.mp3",
+      "unit": 6,
+      "part": 1,
+      "theme": "money",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2163.568,
+        "end": 2173.568
+      }
+    },
+    {
+      "id": "b3_u6p1_borrow",
+      "word": "borrow",
+      "description": "To borrow is to take something with the promise to return or replace it.",
+      "example": "Some people need to borrow money from the bank to pay for things.",
+      "zh": "借",
+      "zhAudio": "./zh/b3_u6p1_borrow.mp3",
+      "unit": 6,
+      "part": 1,
+      "theme": "money",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2173.568,
+        "end": 2185.568
+      }
+    },
+    {
+      "id": "b3_u6p1_budget",
+      "word": "budget",
+      "description": "is the amount of money that you have available to spend.",
+      "example": "She is figuring out her budget for the year.",
+      "zh": "预算",
+      "zhAudio": "./zh/b3_u6p1_budget.mp3",
+      "unit": 6,
+      "part": 1,
+      "theme": "money",
+      "track": "Track28.mp3",
+      "audio": {
+        "start": 2185.568,
+        "end": 2195.568
+      }
+    },
+    {
+      "id": "b3_u6p2_insurance",
+      "word": "insurance",
+      "description": "Insurance is protection against certain accidents that is provided by a company in return for a fee.",
+      "example": "The damage may be covered by your house insurance.",
+      "zh": "保险",
+      "zhAudio": "./zh/b3_u6p2_insurance.mp3",
+      "unit": 6,
+      "part": 2,
+      "theme": "money",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2343.66,
+        "end": 2357.02
+      }
+    },
+    {
+      "id": "b3_u6p2_loss",
+      "word": "loss",
+      "description": "A loss is a situation in which more money is spent than earned or received.",
+      "example": "The company's losses for the year were very high.",
+      "zh": "损失",
+      "zhAudio": "./zh/b3_u6p2_loss.mp3",
+      "unit": 6,
+      "part": 2,
+      "theme": "money",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2357.02,
+        "end": 2369.3
+      }
+    },
+    {
+      "id": "b3_u6p2_pound",
+      "word": "pound",
+      "description": "A pound is a basic unit of money in the UK and some other countries.",
+      "example": "The Queen of England is on the £1 coin.",
+      "zh": "英镑",
+      "zhAudio": "./zh/b3_u6p2_pound.mp3",
+      "unit": 6,
+      "part": 2,
+      "theme": "money",
+      "track": "Track30.mp3",
+      "audio": {
+        "start": 2378.66,
+        "end": 2386.1
+      }
+    },
+    {
+      "id": "b3_u7p1_deposit",
+      "word": "deposit",
+      "description": "is to put money in a bank account.",
+      "example": "She is depositing cash into her bank account.",
+      "zh": "存入",
+      "zhAudio": "./zh/b3_u7p1_deposit.mp3",
+      "unit": 7,
+      "part": 1,
+      "theme": "money",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2625.672,
+        "end": 2635.272
+      }
+    },
+    {
+      "id": "b3_u7p1_fair",
+      "word": "fare",
+      "description": "A fare is the money paid to travel on public transportation, bus, subway, train.",
+      "example": "You can use your bus card to pay the fare.",
+      "zh": "车费",
+      "zhAudio": "./zh/b3_u7p1_fair.mp3",
+      "unit": 7,
+      "part": 1,
+      "theme": "money",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2648.632,
+        "end": 2661.592
+      }
+    },
+    {
+      "id": "b3_u7p1_fee",
+      "word": "fee",
+      "description": "A fee is an amount of money that you pay to do something.",
+      "example": "You will be charged a 2% fee for using your credit card.",
+      "zh": "费用",
+      "zhAudio": "./zh/b3_u7p1_fee.mp3",
+      "unit": 7,
+      "part": 1,
+      "theme": "money",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2661.592,
+        "end": 2672.392
+      }
+    },
+    {
+      "id": "b3_u7p2_owe",
+      "word": "owe",
+      "description": "To O is to need to give someone back money that they have lent you.",
+      "example": "My brother owes me $20.",
+      "zh": "亏欠",
+      "zhAudio": "./zh/b3_u7p2_owe.mp3",
+      "unit": 7,
+      "part": 2,
+      "theme": "money",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2730.658,
+        "end": 2741.658
+      }
+    },
+    {
+      "id": "b3_u7p2_sum",
+      "word": "sum",
+      "description": "A sum is an amount of money.",
+      "example": "He is putting a small sum of money into his wallet.",
+      "zh": "总数",
+      "zhAudio": "./zh/b3_u7p2_sum.mp3",
+      "unit": 7,
+      "part": 2,
+      "theme": "money",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2752.658,
+        "end": 2761.658
+      }
+    },
+    {
+      "id": "b3_u7p2_valuable",
+      "word": "valuable",
+      "description": "means having worth or merit.",
+      "example": "This is a very valuable ring.",
+      "zh": "有价值的",
+      "zhAudio": "./zh/b3_u7p2_valuable.mp3",
+      "unit": 7,
+      "part": 2,
+      "theme": "money",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2772.658,
+        "end": 2781.658
+      }
+    },
+    {
+      "id": "b3_u7p2_wage",
+      "word": "wage",
+      "description": "A wage is the amount of money you earn for working.",
+      "example": "She gets an hourly wage of $18 per hour.",
+      "zh": "工资",
+      "zhAudio": "./zh/b3_u7p2_wage.mp3",
+      "unit": 7,
+      "part": 2,
+      "theme": "money",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2791.658,
+        "end": 2802.658
+      }
+    },
+    {
+      "id": "b3_u8p1_cabin",
+      "word": "cabin",
+      "description": "A cabin is a small, simple house made of wood in a remote area.",
+      "example": "The cabin is in the woods.",
+      "zh": "小屋",
+      "zhAudio": "./zh/b3_u8p1_cabin.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 2976.206,
+        "end": 2989.206
+      }
+    },
+    {
+      "id": "b3_u8p1_cottage",
+      "word": "cottage",
+      "description": "is a small house, especially one in the country.",
+      "example": "The cottage is by the lake.",
+      "zh": "小屋",
+      "zhAudio": "./zh/b3_u8p1_cottage.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 2987.806,
+        "end": 2999.206
+      }
+    },
+    {
+      "id": "b3_u8p1_faucet",
+      "word": "faucet",
+      "description": "is a device that is used to control the flow of water from a pipe.",
+      "example": "Turn off the faucet when you are done using it.",
+      "zh": "水龙头",
+      "zhAudio": "./zh/b3_u8p1_faucet.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 3021.606,
+        "end": 3033.206
+      }
+    },
+    {
+      "id": "b3_u8p1_fountain",
+      "word": "fountain",
+      "description": "is a device that sends a stream of water into the air.",
+      "example": "The fountain is in the middle of the park.",
+      "zh": "喷泉",
+      "zhAudio": "./zh/b3_u8p1_fountain.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 3033.206,
+        "end": 3044.206
+      }
+    },
+    {
+      "id": "b3_u8p1_frame",
+      "word": "frame",
+      "description": "A frame is the part that supports and forms the basic shape of something.",
+      "example": "The frame of the house is finished.",
+      "zh": "框",
+      "zhAudio": "./zh/b3_u8p1_frame.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 3044.206,
+        "end": 3054.206
+      }
+    },
+    {
+      "id": "b3_u8p1_heat",
+      "word": "heat",
+      "description": "is the system that is used to provide warmth to a room.",
+      "example": "The heat is broken, so the house is very cold.",
+      "zh": "暖气",
+      "zhAudio": "./zh/b3_u8p1_heat.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 3054.206,
+        "end": 3065.206
+      }
+    },
+    {
+      "id": "b3_u8p1_heater",
+      "word": "heater",
+      "description": "is a machine for making air or water hotter.",
+      "example": "She is keeping warm by the heater.",
+      "zh": "加热器",
+      "zhAudio": "./zh/b3_u8p1_heater.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 3065.206,
+        "end": 3075.206
+      }
+    },
+    {
+      "id": "b3_u8p1_hut",
+      "word": "hut",
+      "description": "A hut is a small and simple house or shelter.",
+      "example": "There are many colorful huts on the beach.",
+      "zh": "小屋",
+      "zhAudio": "./zh/b3_u8p1_hut.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 3075.206,
+        "end": 3085.206
+      }
+    },
+    {
+      "id": "b3_u8p2_ladder",
+      "word": "ladder",
+      "description": "is a piece of equipment that is used for climbing to reach high places.",
+      "example": "She is climbing up the ladder.",
+      "zh": "梯子",
+      "zhAudio": "./zh/b3_u8p2_ladder.mp3",
+      "unit": 8,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3134.356,
+        "end": 3144.356
+      }
+    },
+    {
+      "id": "b3_u8p2_property",
+      "word": "property",
+      "description": "is something that is owned by a person or business.",
+      "example": "The new rule states that we cannot smoke on school property.",
+      "zh": "财产",
+      "zhAudio": "./zh/b3_u8p2_property.mp3",
+      "unit": 8,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3155.356,
+        "end": 3167.356
+      }
+    },
+    {
+      "id": "b3_u8p2_rug",
+      "word": "rug",
+      "description": "A rug is a piece of thick material used to cover part of a floor.",
+      "example": "There is a large rug on the floor of the room.",
+      "zh": "小块地毯",
+      "zhAudio": "./zh/b3_u8p2_rug.mp3",
+      "unit": 8,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3167.356,
+        "end": 3178.356
+      }
+    },
+    {
+      "id": "b3_u8p2_structure",
+      "word": "structure",
+      "description": "is a thing made up of a number of parts joined together in a certain way.",
+      "example": "The bridge is a huge structure made of steel.",
+      "zh": "结构",
+      "zhAudio": "./zh/b3_u8p2_structure.mp3",
+      "unit": 8,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3209.356,
+        "end": 3221.356
+      }
+    },
+    {
+      "id": "b3_u9p1_altogether",
+      "word": "altogether",
+      "description": "means completely or in every way.",
+      "example": "Eventually, they chose an altogether different house design.",
+      "zh": "完全地",
+      "zhAudio": "./zh/b3_u9p1_altogether.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3393.955,
+        "end": 3403.955
+      }
+    },
+    {
+      "id": "b3_u9p1_candle",
+      "word": "candle",
+      "description": "is a stick of wax with a string that you burn to give light.",
+      "example": "There are a few candles burning in the room.",
+      "zh": "蜡烛",
+      "zhAudio": "./zh/b3_u9p1_candle.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3414.955,
+        "end": 3426.955
+      }
+    },
+    {
+      "id": "b3_u9p1_closet",
+      "word": "closet",
+      "description": "is a cabinet in a room that holds clothes or other things.",
+      "example": "His closet is very neat and tidy.",
+      "zh": "壁橱",
+      "zhAudio": "./zh/b3_u9p1_closet.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3426.955,
+        "end": 3437.955
+      }
+    },
+    {
+      "id": "b3_u9p1_column",
+      "word": "column",
+      "description": "is a long post made of steel or stone that is used as a support in a building.",
+      "example": "The old building is supported by stone columns.",
+      "zh": "柱子",
+      "zhAudio": "./zh/b3_u9p1_column.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3437.955,
+        "end": 3451.955
+      }
+    },
+    {
+      "id": "b3_u9p1_concrete",
+      "word": "concrete",
+      "description": "is a hard building material made by cement.",
+      "example": "The worker is using concrete to build the structure.",
+      "zh": "混凝土",
+      "zhAudio": "./zh/b3_u9p1_concrete.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3451.955,
+        "end": 3462.955
+      }
+    },
+    {
+      "id": "b3_u9p1_condo",
+      "word": "condo",
+      "description": "A condo, condominium, is an apartment building in which each apartment is owned by the person living in it.",
+      "example": "Most of the condos in the building have a balcony.",
+      "zh": "公寓",
+      "zhAudio": "./zh/b3_u9p1_condo.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3462.955,
+        "end": 3476.955
+      }
+    },
+    {
+      "id": "b3_u9p1_construction",
+      "word": "construction",
+      "description": "is the act or process of building something.",
+      "example": "Construction of the new bridge has started.",
+      "zh": "建筑",
+      "zhAudio": "./zh/b3_u9p1_construction.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3476.955,
+        "end": 3486.955
+      }
+    },
+    {
+      "id": "b3_u9p1_counter",
+      "word": "counter",
+      "description": "is a long flat table where customers are served.",
+      "example": "The woman behind the counter works in the coffee shop.",
+      "zh": "柜台",
+      "zhAudio": "./zh/b3_u9p1_counter.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3486.955,
+        "end": 3498.955
+      }
+    },
+    {
+      "id": "b3_u9p1_decoration",
+      "word": "decoration",
+      "description": "is something used to make an object or place more attractive.",
+      "example": "The room is filled with many Christmas decorations.",
+      "zh": "装饰",
+      "zhAudio": "./zh/b3_u9p1_decoration.mp3",
+      "unit": 9,
+      "part": 1,
+      "theme": "Buildings",
+      "track": "Track43.mp3",
+      "audio": {
+        "start": 3498.955,
+        "end": 3511.955
+      }
+    },
+    {
+      "id": "b3_u9p2_fence",
+      "word": "fence",
+      "description": "A fence is a structure like a wall built outdoors, usually of wood or metal.",
+      "example": "We have a wooden fence around our yard.",
+      "zh": "篱笆",
+      "zhAudio": "./zh/b3_u9p2_fence.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3565.468,
+        "end": 3577.468
+      }
+    },
+    {
+      "id": "b3_u9p2_hammer",
+      "word": "hammer",
+      "description": "is a tool with a heavy metal part on a long handle.",
+      "example": "A hammer is used for hitting nails into wood.",
+      "zh": "锤子",
+      "zhAudio": "./zh/b3_u9p2_hammer.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3577.468,
+        "end": 3588.468
+      }
+    },
+    {
+      "id": "b3_u9p2_household",
+      "word": "household",
+      "description": "is a home and the people who live in it.",
+      "example": "My household chores are cleaning my room and walking the dog.",
+      "zh": "家庭",
+      "zhAudio": "./zh/b3_u9p2_household.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3588.468,
+        "end": 3600.468
+      }
+    },
+    {
+      "id": "b3_u9p2_interior",
+      "word": "interior",
+      "description": "The interior is the inner part or inside of something.",
+      "example": "The old hotel still has its classic interior.",
+      "zh": "内部",
+      "zhAudio": "./zh/b3_u9p2_interior.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3600.468,
+        "end": 3611.468
+      }
+    },
+    {
+      "id": "b3_u9p2_lamp",
+      "word": "lamp",
+      "description": "A lamp is a device that produces light.",
+      "example": "She is studying by the lamp.",
+      "zh": "灯",
+      "zhAudio": "./zh/b3_u9p2_lamp.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3611.468,
+        "end": 3620.468
+      }
+    },
+    {
+      "id": "b3_u9p2_monument",
+      "word": "monument",
+      "description": "is a building or statue that honors a person or event.",
+      "example": "Most researchers now agree that the pyramids were monuments for the dead.",
+      "zh": "纪念碑",
+      "zhAudio": "./zh/b3_u9p2_monument.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3632.468,
+        "end": 3645.468
+      }
+    },
+    {
+      "id": "b3_u9p2_resident",
+      "word": "resident",
+      "description": "is someone who lives in a particular place.",
+      "example": "The new residents are moving into their apartment.",
+      "zh": "居民",
+      "zhAudio": "./zh/b3_u9p2_resident.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3645.468,
+        "end": 3656.468
+      }
+    },
+    {
+      "id": "b3_u9p2_studio",
+      "word": "studio",
+      "description": "is a small apartment that has a main room, a small kitchen, and a bathroom.",
+      "example": "Studios are big enough for one person to live in.",
+      "zh": "单间公寓",
+      "zhAudio": "./zh/b3_u9p2_studio.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3656.468,
+        "end": 3668.468
+      }
+    },
+    {
+      "id": "b3_u10p1_ankle",
+      "word": "ankle",
+      "description": "An ankle is the joint between your foot and your leg.",
+      "example": "She hurt her ankle when she was running.",
+      "zh": "脚踝",
+      "zhAudio": "./zh/b3_u10p1_ankle.mp3",
+      "unit": 10,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track48.mp3",
+      "audio": {
+        "start": 3829.664,
+        "end": 3839.664
+      }
+    },
+    {
+      "id": "b3_u10p1_flu",
+      "word": "flu",
+      "description": "The flu is a common illness that makes you feel tired and weak.",
+      "example": "The whole family has the flu.",
+      "zh": "流感",
+      "zhAudio": "./zh/b3_u10p1_flu.mp3",
+      "unit": 10,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track48.mp3",
+      "audio": {
+        "start": 3886.744,
+        "end": 3896.384
+      }
+    },
+    {
+      "id": "b3_u10p1_funeral",
+      "word": "funeral",
+      "description": "is a ceremony held for a dead person.",
+      "example": "Many family members attended the funeral.",
+      "zh": "葬礼",
+      "zhAudio": "./zh/b3_u10p1_funeral.mp3",
+      "unit": 10,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track48.mp3",
+      "audio": {
+        "start": 3896.384,
+        "end": 3906.504
+      }
+    },
+    {
+      "id": "b3_u10p1_gene",
+      "word": "gene",
+      "description": "A gene is a part of a cell that controls or influences the appearance or growth of a living thing.",
+      "example": "A gene causes eye color to be passed down from parent to child.",
+      "zh": "基因",
+      "zhAudio": "./zh/b3_u10p1_gene.mp3",
+      "unit": 10,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track48.mp3",
+      "audio": {
+        "start": 3906.504,
+        "end": 3921.824
+      }
+    },
+    {
+      "id": "b3_u10p1_heel",
+      "word": "heel",
+      "description": "A heel is the curved back part of your foot.",
+      "example": "The woman's shoe gave her a sore heel.",
+      "zh": "脚后跟",
+      "zhAudio": "./zh/b3_u10p1_heel.mp3",
+      "unit": 10,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track48.mp3",
+      "audio": {
+        "start": 3921.824,
+        "end": 3930.864
+      }
+    },
+    {
+      "id": "b3_u10p1_lung",
+      "word": "lung",
+      "description": "A lung is one of the two organs in your body that you breathe with.",
+      "example": "The doctor is checking an x-ray of the person's lungs.",
+      "zh": "肺",
+      "zhAudio": "./zh/b3_u10p1_lung.mp3",
+      "unit": 10,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track48.mp3",
+      "audio": {
+        "start": 3930.864,
+        "end": 3941.504
+      }
+    },
+    {
+      "id": "b3_u10p2_obesity",
+      "word": "obesity",
+      "description": "is a condition in which someone is too fat in an unhealthy way.",
+      "example": "Eating too much junk food can lead to obesity.",
+      "zh": "肥胖",
+      "zhAudio": "./zh/b3_u10p2_obesity.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 3980.213,
+        "end": 3992.213
+      }
+    },
+    {
+      "id": "b3_u10p2_pregnant",
+      "word": "pregnant",
+      "description": "means having one or more babies growing within a mother's body.",
+      "example": "The mother is pregnant with her second child, skull.",
+      "zh": "怀孕的",
+      "zhAudio": "./zh/b3_u10p2_pregnant.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 3992.213,
+        "end": 4005.213
+      }
+    },
+    {
+      "id": "b3_u10p2_skull",
+      "word": "skull",
+      "description": "A skull is the framework of bones forming the head.",
+      "example": "Scientists found a human skull during their research.",
+      "zh": "颅骨",
+      "zhAudio": "./zh/b3_u10p2_skull.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 4003.613,
+        "end": 4015.213
+      }
+    },
+    {
+      "id": "b3_u10p2_surgery",
+      "word": "surgery",
+      "description": "is medical treatment in which a doctor cuts open someone's body.",
+      "example": "He is in surgery to repair a torn muscle in his leg.",
+      "zh": "手术",
+      "zhAudio": "./zh/b3_u10p2_surgery.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 4015.213,
+        "end": 4028.213
+      }
+    },
+    {
+      "id": "b3_u10p2_tension",
+      "word": "tension",
+      "description": "is a feeling of anxiety and stress that makes it impossible to relax.",
+      "example": "Swimming is a great way to relieve tension.",
+      "zh": "紧张",
+      "zhAudio": "./zh/b3_u10p2_tension.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 4028.213,
+        "end": 4040.213
+      }
+    },
+    {
+      "id": "b3_u10p2_thigh",
+      "word": "thigh",
+      "description": "The thigh is the part of your leg above the knee.",
+      "example": "He pulled a muscle in his thigh while he was exercising.",
+      "zh": "大腿",
+      "zhAudio": "./zh/b3_u10p2_thigh.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 4040.213,
+        "end": 4051.213
+      }
+    },
+    {
+      "id": "b3_u10p2_waist",
+      "word": "waist",
+      "description": "A waste is the area of the body just above the belly button, going all the way around the body.",
+      "example": "He is wearing a belt around his waist.",
+      "zh": "腰部",
+      "zhAudio": "./zh/b3_u10p2_waist.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 4061.213,
+        "end": 4074.213
+      }
+    },
+    {
+      "id": "b3_u10p2_wrist",
+      "word": "wrist",
+      "description": "A wrist is the part of your body where your hand joins your arm.",
+      "example": "She is wearing a new watch on her wrist.",
+      "zh": "手腕",
+      "zhAudio": "./zh/b3_u10p2_wrist.mp3",
+      "unit": 10,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track50.mp3",
+      "audio": {
+        "start": 4085.213,
+        "end": 4096.213
+      }
+    },
+    {
+      "id": "b3_u11p1_buttock",
+      "word": "buttock",
+      "description": "The buttock is the part of your body that you sit on.",
+      "example": "The mother is cleaning the baby's buttock.",
+      "zh": "臀部",
+      "zhAudio": "./zh/b3_u11p1_buttock.mp3",
+      "unit": 11,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4268.95,
+        "end": 4277.95
+      }
+    },
+    {
+      "id": "b3_u11p1_carsick",
+      "word": "carsick",
+      "description": "means feeling sick because you are traveling in a car.",
+      "example": "The child is feeling carsick.",
+      "zh": "晕车的",
+      "zhAudio": "./zh/b3_u11p1_carsick.mp3",
+      "unit": 11,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4277.95,
+        "end": 4287.95
+      }
+    },
+    {
+      "id": "b3_u11p1_depression",
+      "word": "depression",
+      "description": "is the mood of unhappiness that can last a long time.",
+      "example": "The man suffered from depression after losing his job.",
+      "zh": "抑郁",
+      "zhAudio": "./zh/b3_u11p1_depression.mp3",
+      "unit": 11,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4287.95,
+        "end": 4299.95
+      }
+    },
+    {
+      "id": "b3_u11p1_disorder",
+      "word": "disorder",
+      "description": "is a physical or mental condition that is not normal or healthy.",
+      "example": "Acne is a common skin disorder.",
+      "zh": "失调",
+      "zhAudio": "./zh/b3_u11p1_disorder.mp3",
+      "unit": 11,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4299.95,
+        "end": 4310.95
+      }
+    },
+    {
+      "id": "b3_u11p1_faint",
+      "word": "faint",
+      "description": "To faint is to become unconscious for a short time.",
+      "example": "The woman almost fainted after her exercise class.",
+      "zh": "晕倒",
+      "zhAudio": "./zh/b3_u11p1_faint.mp3",
+      "unit": 11,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4321.95,
+        "end": 4332.95
+      }
+    },
+    {
+      "id": "b3_u11p1_grave",
+      "word": "grave",
+      "description": "A grave is a place in the ground where a dead body is buried.",
+      "example": "During the funeral, she put flowers on the grave.",
+      "zh": "墓穴",
+      "zhAudio": "./zh/b3_u11p1_grave.mp3",
+      "unit": 11,
+      "part": 1,
+      "theme": "body and health",
+      "track": "Track53.mp3",
+      "audio": {
+        "start": 4332.95,
+        "end": 4343.95
+      }
+    },
+    {
+      "id": "b3_u11p2_internal",
+      "word": "internal",
+      "description": "Internal means located on the inside of your body.",
+      "example": "Your internal organs are things like your heart, lungs and brain.",
+      "zh": "内部的",
+      "zhAudio": "./zh/b3_u11p2_internal.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4416.302,
+        "end": 4428.302
+      }
+    },
+    {
+      "id": "b3_u11p2_naked",
+      "word": "naked",
+      "description": "Naked means not wearing any clothes.",
+      "example": "The naked child is going to take a bath.",
+      "zh": "裸体的",
+      "zhAudio": "./zh/b3_u11p2_naked.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4449.462,
+        "end": 4458.902
+      }
+    },
+    {
+      "id": "b3_u11p2_physician",
+      "word": "physician",
+      "description": "A physician is a doctor, especially one who practices general medicine.",
+      "example": "The physician is speaking to an older patient.",
+      "zh": "医师",
+      "zhAudio": "./zh/b3_u11p2_physician.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4459.702,
+        "end": 4469.702
+      }
+    },
+    {
+      "id": "b3_u11p2_sneeze",
+      "word": "sneeze",
+      "description": "To sneeze is to suddenly force air out through your nose and mouth.",
+      "example": "The sick couple can't stop sneezing.",
+      "zh": "打喷嚏",
+      "zhAudio": "./zh/b3_u11p2_sneeze.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4469.702,
+        "end": 4476.702
+      }
+    },
+    {
+      "id": "b3_u11p2_starve",
+      "word": "starve",
+      "description": "To starve is to suffer or die from lack of food.",
+      "example": "There are many starving children in the world.",
+      "zh": "挨饿",
+      "zhAudio": "./zh/b3_u11p2_starve.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4476.702,
+        "end": 4486.702
+      }
+    },
+    {
+      "id": "b3_u11p2_sweat",
+      "word": "sweat",
+      "description": "To sweat is to produce a clear liquid from your skin when you are hot or nervous.",
+      "example": "He sweats a lot when it's hot outside.",
+      "zh": "出汗",
+      "zhAudio": "./zh/b3_u11p2_sweat.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4500.702,
+        "end": 4511.702
+      }
+    },
+    {
+      "id": "b3_u12p1_confuse",
+      "word": "confuse",
+      "description": "is to cause somebody to be unable to think clearly or understand something.",
+      "example": "She is confused by the complicated map.",
+      "zh": "使混乱",
+      "zhAudio": "./zh/b3_u12p1_confuse.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4664.948,
+        "end": 4679.108
+      }
+    },
+    {
+      "id": "b3_u12p1_content",
+      "word": "content",
+      "description": "means pleased and satisfied.",
+      "example": "She feels the most content when she's reading a book.",
+      "zh": "满意的",
+      "zhAudio": "./zh/b3_u12p1_content.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4677.508,
+        "end": 4688.588
+      }
+    },
+    {
+      "id": "b3_u12p1_delight",
+      "word": "delight",
+      "description": "is a strong feeling of happiness.",
+      "example": "She felt delight when she played with the puppies.",
+      "zh": "高兴",
+      "zhAudio": "./zh/b3_u12p1_delight.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4687.67,
+        "end": 4698.508
+      }
+    },
+    {
+      "id": "b3_u12p1_eager",
+      "word": "eager",
+      "description": "means very excited and interested about something.",
+      "example": "The eager fans waited for the game to start.",
+      "zh": "渴望的",
+      "zhAudio": "./zh/b3_u12p1_eager.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4696.908,
+        "end": 4709.588
+      }
+    },
+    {
+      "id": "b3_u12p1_generous",
+      "word": "generous",
+      "description": "means willing to give or share.",
+      "example": "The generous man often shares his wealth with the homeless.",
+      "zh": "慷慨的",
+      "zhAudio": "./zh/b3_u12p1_generous.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4707.988,
+        "end": 4718.668
+      }
+    },
+    {
+      "id": "b3_u12p1_grateful",
+      "word": "grateful",
+      "description": "means feeling or showing thanks.",
+      "example": "The older woman was very grateful for receiving help with her groceries.",
+      "zh": "感谢的",
+      "zhAudio": "./zh/b3_u12p1_grateful.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4718.668,
+        "end": 4730.388
+      }
+    },
+    {
+      "id": "b3_u12p1_judge",
+      "word": "judge",
+      "description": "To judge is to form an opinion about something or someone.",
+      "example": "You should never judge people by how they look.",
+      "zh": "判断",
+      "zhAudio": "./zh/b3_u12p1_judge.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4757.148,
+        "end": 4767.828
+      }
+    },
+    {
+      "id": "b3_u12p1_mood",
+      "word": "mood",
+      "description": "A mood is the way you feel at a particular time.",
+      "example": "Listening to music always puts her in a good mood.",
+      "zh": "心情",
+      "zhAudio": "./zh/b3_u12p1_mood.mp3",
+      "unit": 12,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track58.mp3",
+      "audio": {
+        "start": 4767.828,
+        "end": 4778.308
+      }
+    },
+    {
+      "id": "b3_u12p2_reliable",
+      "word": "reliable",
+      "description": "means being able to be trusted to do or provide what is needed.",
+      "example": "The family only hires reliable babysitters.",
+      "zh": "可靠的",
+      "zhAudio": "./zh/b3_u12p2_reliable.mp3",
+      "unit": 12,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4864.741,
+        "end": 4876.741
+      }
+    },
+    {
+      "id": "b3_u12p2_shocking",
+      "word": "shocking",
+      "description": "means very surprising, upsetting and difficult to believe.",
+      "example": "The couple just received shocking news about their friend.",
+      "zh": "令人震惊的",
+      "zhAudio": "./zh/b3_u12p2_shocking.mp3",
+      "unit": 12,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4888.741,
+        "end": 4902.741
+      }
+    },
+    {
+      "id": "b3_u12p2_steady",
+      "word": "steady",
+      "description": "means not nervous or excited.",
+      "example": "Her voice was calm and steady during her speech.",
+      "zh": "镇定的",
+      "zhAudio": "./zh/b3_u12p2_steady.mp3",
+      "unit": 12,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4902.741,
+        "end": 4912.741
+      }
+    },
+    {
+      "id": "b3_u13p1_caring",
+      "word": "caring",
+      "description": "means thinking about what other people need or want and trying to help them.",
+      "example": "She has a very kind and caring grandmother.",
+      "zh": "有同情心的",
+      "zhAudio": "./zh/b3_u13p1_caring.mp3",
+      "unit": 13,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 5092.784,
+        "end": 5105.784
+      }
+    },
+    {
+      "id": "b3_u13p1_desire",
+      "word": "desire",
+      "description": "is a strong hope or wish.",
+      "example": "He has always had a desire to travel around the world.",
+      "zh": "渴望",
+      "zhAudio": "./zh/b3_u13p1_desire.mp3",
+      "unit": 13,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 5117.784,
+        "end": 5128.784
+      }
+    },
+    {
+      "id": "b3_u13p1_envy",
+      "word": "envy",
+      "description": "is the feeling of wanting to have what someone else has.",
+      "example": "They looked at the fashionable girl with envy.",
+      "zh": "羡慕",
+      "zhAudio": "./zh/b3_u13p1_envy.mp3",
+      "unit": 13,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 5151.784,
+        "end": 5162.784
+      }
+    },
+    {
+      "id": "b3_u13p1_frank",
+      "word": "frank",
+      "description": "means honest and truthful.",
+      "example": "The author is writing a Frank story about his childhood.",
+      "zh": "坦率的",
+      "zhAudio": "./zh/b3_u13p1_frank.mp3",
+      "unit": 13,
+      "part": 1,
+      "theme": "Emotions",
+      "track": "Track63.mp3",
+      "audio": {
+        "start": 5185.784,
+        "end": 5195.784
+      }
+    },
+    {
+      "id": "b3_u13p2_mental",
+      "word": "mental",
+      "description": "means connected with or happening in the mind.",
+      "example": "They have a mental image of what they want their new home to look like.",
+      "zh": "心智的",
+      "zhAudio": "./zh/b3_u13p2_mental.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5255.652,
+        "end": 5267.652
+      }
+    },
+    {
+      "id": "b3_u13p2_misery",
+      "word": "misery",
+      "description": "is extreme suffering or unhappiness.",
+      "example": "His misery is caused by being very poor.",
+      "zh": "痛苦",
+      "zhAudio": "./zh/b3_u13p2_misery.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5267.652,
+        "end": 5277.652
+      }
+    },
+    {
+      "id": "b3_u13p2_offence",
+      "word": "offence",
+      "description": "An offence is something that causes a person to be hurt, angry or upset.",
+      "example": "Their bad language was an offence to the girl.",
+      "zh": "冒犯",
+      "zhAudio": "./zh/b3_u13p2_offence.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5277.652,
+        "end": 5289.652
+      }
+    },
+    {
+      "id": "b3_u13p2_reputation",
+      "word": "reputation",
+      "description": "is the common opinion that people have about someone or something.",
+      "example": "The teacher has a reputation for being kind and fair.",
+      "zh": "名誉",
+      "zhAudio": "./zh/b3_u13p2_reputation.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5289.652,
+        "end": 5302.652
+      }
+    },
+    {
+      "id": "b3_u13p2_shocked",
+      "word": "shocked",
+      "description": "means feeling surprised and upset by something.",
+      "example": "They were shocked to hear the surprising news.",
+      "zh": "震撼的",
+      "zhAudio": "./zh/b3_u13p2_shocked.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5302.652,
+        "end": 5312.652
+      }
+    },
+    {
+      "id": "b3_u13p2_stress",
+      "word": "stress",
+      "description": "is pressure or worry caused by the problems in somebody's life.",
+      "example": "Most students feel stress during exams.",
+      "zh": "压力",
+      "zhAudio": "./zh/b3_u13p2_stress.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5312.652,
+        "end": 5324.652
+      }
+    },
+    {
+      "id": "b3_u13p2_stressful",
+      "word": "stressful",
+      "description": "means causing worry or anxiety.",
+      "example": "He had a very stressful day at work.",
+      "zh": "令人紧张的",
+      "zhAudio": "./zh/b3_u13p2_stressful.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5324.652,
+        "end": 5334.652
+      }
+    },
+    {
+      "id": "b3_u13p2_strict",
+      "word": "strict",
+      "description": "means demanding that people follow rules or behave in a certain way.",
+      "example": "Some children grow up with very strict parents.",
+      "zh": "严厉的",
+      "zhAudio": "./zh/b3_u13p2_strict.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5334.652,
+        "end": 5346.652
+      }
+    },
+    {
+      "id": "b3_u14p1_coffin",
+      "word": "coffin",
+      "description": "A coffin is a long box in which a person who has died is buried.",
+      "example": "They are carrying the coffin at the funeral.",
+      "zh": "棺材",
+      "zhAudio": "./zh/b3_u14p1_coffin.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5512.142,
+        "end": 5527.805
+      }
+    },
+    {
+      "id": "b3_u14p1_creed",
+      "word": "creed",
+      "description": "A creed is a set of beliefs held by a person or group.",
+      "example": "Belief in life after death is part of the creed of many religions.",
+      "zh": "信条",
+      "zhAudio": "./zh/b3_u14p1_creed.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5538.339,
+        "end": 5549.881
+      }
+    },
+    {
+      "id": "b3_u14p1_creepy",
+      "word": "creepy",
+      "description": "Creepy means causing people to feel nervous and afraid.",
+      "example": "She is telling her sister a creepy ghost story.",
+      "zh": "令人毛骨悚然的",
+      "zhAudio": "./zh/b3_u14p1_creepy.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5549.881,
+        "end": 5562.373
+      }
+    },
+    {
+      "id": "b3_u14p1_gloomy",
+      "word": "gloomy",
+      "description": "Gloomy means causing a sad or dreary feeling.",
+      "example": "It is a wet and gloomy day.",
+      "zh": "阴沉的",
+      "zhAudio": "./zh/b3_u14p1_gloomy.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5571.662,
+        "end": 5580.843
+      }
+    },
+    {
+      "id": "b3_u14p1_graveyard",
+      "word": "graveyard",
+      "description": "A graveyard is an area of ground where people are buried.",
+      "example": "The graveyard has been in our town for hundreds of years.",
+      "zh": "墓地",
+      "zhAudio": "./zh/b3_u14p1_graveyard.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5580.843,
+        "end": 5591.891
+      }
+    },
+    {
+      "id": "b3_u14p1_haunted",
+      "word": "haunted",
+      "description": "Haunted means lived in or visited by ghosts.",
+      "example": "People stay away from the old haunted house.",
+      "zh": "闹鬼的",
+      "zhAudio": "./zh/b3_u14p1_haunted.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5591.891,
+        "end": 5602.538
+      }
+    },
+    {
+      "id": "b3_u14p1_myth",
+      "word": "myth",
+      "description": "A myth is a story that many people believe but which is not true.",
+      "example": "There are many Greek myths about ancient gods and heroes.",
+      "zh": "神话",
+      "zhAudio": "./zh/b3_u14p1_myth.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5602.538,
+        "end": 5613.985
+      }
+    },
+    {
+      "id": "b3_u14p2_ritual",
+      "word": "ritual",
+      "description": "A ritual is a series of actions that are always performed in the same way, especially as part of a religious ceremony.",
+      "example": "The priest will perform the ritual.",
+      "zh": "仪式",
+      "zhAudio": "./zh/b3_u14p2_ritual.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5674.355,
+        "end": 5688.355
+      }
+    },
+    {
+      "id": "b3_u14p2_sorrow",
+      "word": "sorrow",
+      "description": "Sorrow is a feeling of great sadness.",
+      "example": "The boy felt a lot of sorrow when his dog died.",
+      "zh": "悲伤",
+      "zhAudio": "./zh/b3_u14p2_sorrow.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5688.355,
+        "end": 5698.355
+      }
+    },
+    {
+      "id": "b3_u14p2_spooky",
+      "word": "spooky",
+      "description": "means strange and frightening.",
+      "example": "The girls had trouble watching the spooky movie.",
+      "zh": "幽灵一般的",
+      "zhAudio": "./zh/b3_u14p2_spooky.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5698.355,
+        "end": 5708.355
+      }
+    },
+    {
+      "id": "b3_u14p2_tomb",
+      "word": "tomb",
+      "description": "A tomb is a structure above or below the ground where a dead person is buried.",
+      "example": "Some ancient tombs are where kings and queens are buried.",
+      "zh": "坟墓",
+      "zhAudio": "./zh/b3_u14p2_tomb.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5708.355,
+        "end": 5720.355
+      }
+    },
+    {
+      "id": "b3_u14p2_voodoo",
+      "word": "voodoo",
+      "description": "is magical beliefs and practices that are a form of religion.",
+      "example": "Some Voodoo rituals involve dolls and other objects.",
+      "zh": "伏都教",
+      "zhAudio": "./zh/b3_u14p2_voodoo.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5720.355,
+        "end": 5733.355
+      }
+    },
+    {
+      "id": "b3_u14p2_werewolf",
+      "word": "werewolf",
+      "description": "is a person who changes into a wolf every month when there's a full moon.",
+      "example": "He dressed up as a werewolf for Halloween.",
+      "zh": "狼人",
+      "zhAudio": "./zh/b3_u14p2_werewolf.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5743.355,
+        "end": 5755.355
+      }
+    },
+    {
+      "id": "b3_u14p2_witch",
+      "word": "witch",
+      "description": "A witch is a woman who is thought to have magic powers.",
+      "example": "The witch is casting a powerful spell.",
+      "zh": "巫婆",
+      "zhAudio": "./zh/b3_u14p2_witch.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5755.355,
+        "end": 5765.355
+      }
+    },
+    {
+      "id": "b3_u14p2_worship",
+      "word": "worship",
+      "description": "is to show love and respect for a god.",
+      "example": "They are worshiping their god by praying.",
+      "zh": "崇拜",
+      "zhAudio": "./zh/b3_u14p2_worship.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5765.355,
+        "end": 5776.355
+      }
+    },
+    {
+      "id": "b3_u15p1_appearance",
+      "word": "appearance",
+      "description": "is the way someone or something looks.",
+      "example": "They changed their appearance by putting on costumes.",
+      "zh": "外貌",
+      "zhAudio": "./zh/b3_u15p1_appearance.mp3",
+      "unit": 15,
+      "part": 1,
+      "theme": "Superstitions",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5929.861,
+        "end": 5940.861
+      }
+    },
+    {
+      "id": "b3_u15p1_beast",
+      "word": "beast",
+      "description": "A beast is a wild animal that is large, dangerous or unusual.",
+      "example": "The wild beast lives in the forest.",
+      "zh": "野兽",
+      "zhAudio": "./zh/b3_u15p1_beast.mp3",
+      "unit": 15,
+      "part": 1,
+      "theme": "Superstitions",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5940.861,
+        "end": 5952.861
+      }
+    },
+    {
+      "id": "b3_u15p1_crawl",
+      "word": "crawl",
+      "description": "To crawl is to move along with one's body close to the ground.",
+      "example": "The creepy spider is crawling across the wall.",
+      "zh": "爬行",
+      "zhAudio": "./zh/b3_u15p1_crawl.mp3",
+      "unit": 15,
+      "part": 1,
+      "theme": "Superstitions",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5952.861,
+        "end": 5963.861
+      }
+    },
+    {
+      "id": "b3_u15p1_crescent",
+      "word": "crescent",
+      "description": "is a curved shape that is wider in the middle and pointed at each end.",
+      "example": "The moon is shaped like a crescent in the night sky.",
+      "zh": "新月",
+      "zhAudio": "./zh/b3_u15p1_crescent.mp3",
+      "unit": 15,
+      "part": 1,
+      "theme": "Superstitions",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5963.861,
+        "end": 5976.861
+      }
+    },
+    {
+      "id": "b3_u15p1_elf",
+      "word": "elf",
+      "description": "An elf is an imaginary creature in stories that has pointed ears and magical powers.",
+      "example": "The elf is carrying a book of magical spells.",
+      "zh": "小精灵",
+      "zhAudio": "./zh/b3_u15p1_elf.mp3",
+      "unit": 15,
+      "part": 1,
+      "theme": "Superstitions",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5976.861,
+        "end": 5989.861
+      }
+    },
+    {
+      "id": "b3_u15p1_fairy",
+      "word": "fairy",
+      "description": "A fairy is an imaginary creature that looks like a small person with wings.",
+      "example": "The little girl is dressed as a fairy.",
+      "zh": "仙女",
+      "zhAudio": "./zh/b3_u15p1_fairy.mp3",
+      "unit": 15,
+      "part": 1,
+      "theme": "Superstitions",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 6000.861,
+        "end": 6012.861
+      }
+    },
+    {
+      "id": "b3_u15p2_horn",
+      "word": "horn",
+      "description": "A horn is the hard pointed thing on the head of some animals.",
+      "example": "I've never heard of a horse with a horn.",
+      "zh": "角",
+      "zhAudio": "./zh/b3_u15p2_horn.mp3",
+      "unit": 15,
+      "part": 2,
+      "theme": "Superstitions",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 6071.729,
+        "end": 6083.489
+      }
+    },
+    {
+      "id": "b3_u15p2_legend",
+      "word": "legend",
+      "description": "A legend is an old story about people and events that may not be true.",
+      "example": "In the legend, only the king can pull the sword out of the rock.",
+      "zh": "传说",
+      "zhAudio": "./zh/b3_u15p2_legend.mp3",
+      "unit": 15,
+      "part": 2,
+      "theme": "Superstitions",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 6116.929,
+        "end": 6130.049
+      }
+    },
+    {
+      "id": "b3_u15p2_mermaid",
+      "word": "mermaid",
+      "description": "A mermaid is a mythical sea creature that has a woman's head and body and a fish's tail instead of legs.",
+      "example": "The girl is dressed as a mermaid.",
+      "zh": "美人鱼",
+      "zhAudio": "./zh/b3_u15p2_mermaid.mp3",
+      "unit": 15,
+      "part": 2,
+      "theme": "Superstitions",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 6140.969,
+        "end": 6154.329
+      }
+    },
+    {
+      "id": "b3_u15p2_mythical",
+      "word": "mythical",
+      "description": "Mythical means from a story that most people think is not true.",
+      "example": "The mythical story is about a king elf who lives in the forest.",
+      "zh": "神话的",
+      "zhAudio": "./zh/b3_u15p2_mythical.mp3",
+      "unit": 15,
+      "part": 2,
+      "theme": "Superstitions",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 6167.569,
+        "end": 6181.089
+      }
+    },
+    {
+      "id": "b3_u15p2_unicorn",
+      "word": "unicorn",
+      "description": "A unicorn is an animal that looks like a white horse with a long straight horn on its head.",
+      "example": "Unicorns appear in some imaginary stories.",
+      "zh": "独角兽",
+      "zhAudio": "./zh/b3_u15p2_unicorn.mp3",
+      "unit": 15,
+      "part": 2,
+      "theme": "Superstitions",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 6181.089,
+        "end": 6192.649
+      }
+    },
+    {
+      "id": "b3_u16p1_beak",
+      "word": "beak",
+      "description": "A beak is the hard pointed mouth of a bird.",
+      "example": "A toucan is a tropical bird with a large beak.",
+      "zh": "鸟嘴",
+      "zhAudio": "./zh/b3_u16p1_beak.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6336.799,
+        "end": 6348.799
+      }
+    },
+    {
+      "id": "b3_u16p1_breed",
+      "word": "breed",
+      "description": "To breed is to mate in order to have babies.",
+      "example": "Many bird species like the blackbird breed in the spring.",
+      "zh": "繁殖",
+      "zhAudio": "./zh/b3_u16p1_breed.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6348.799,
+        "end": 6359.799
+      }
+    },
+    {
+      "id": "b3_u16p1_cattle",
+      "word": "cattle",
+      "description": "are large mammals raised on farms for their milk or meat.",
+      "example": "The cattle are grazing in the field.",
+      "zh": "牛",
+      "zhAudio": "./zh/b3_u16p1_cattle.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6359.799,
+        "end": 6369.799
+      }
+    },
+    {
+      "id": "b3_u16p1_claw",
+      "word": "claw",
+      "description": "A claw is a sharp curved part on the toe of an animal or bird.",
+      "example": "Bears have very sharp claws.",
+      "zh": "爪",
+      "zhAudio": "./zh/b3_u16p1_claw.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6369.799,
+        "end": 6380.799
+      }
+    },
+    {
+      "id": "b3_u16p1_crab",
+      "word": "crab",
+      "description": "A crab is a sea animal that has a hard shell, eight legs and two large claws.",
+      "example": "The crab is walking along the beach.",
+      "zh": "螃蟹",
+      "zhAudio": "./zh/b3_u16p1_crab.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6380.799,
+        "end": 6392.799
+      }
+    },
+    {
+      "id": "b3_u16p1_extinct",
+      "word": "extinct",
+      "description": "means that a type of animal or plant does not exist anymore.",
+      "example": "Dinosaurs have been extinct for about 65 million years.",
+      "zh": "灭绝的",
+      "zhAudio": "./zh/b3_u16p1_extinct.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6406.799,
+        "end": 6420.799
+      }
+    },
+    {
+      "id": "b3_u16p1_feather",
+      "word": "feather",
+      "description": "is one of the light soft parts that cover a bird's body.",
+      "example": "The peacock has very long bright blue and green feathers.",
+      "zh": "羽毛",
+      "zhAudio": "./zh/b3_u16p1_feather.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6420.799,
+        "end": 6432.799
+      }
+    },
+    {
+      "id": "b3_u16p1_hatch",
+      "word": "hatch",
+      "description": "Two hatches to be born by coming out of an egg.",
+      "example": "The chick hatched out of its egg this morning.",
+      "zh": "孵化",
+      "zhAudio": "./zh/b3_u16p1_hatch.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6432.799,
+        "end": 6442.799
+      }
+    },
+    {
+      "id": "b3_u16p1_jellyfish",
+      "word": "jellyfish",
+      "description": "is a sea animal that has a round, transparent body and can sting you.",
+      "example": "Most kinds of jellyfish live in the ocean.",
+      "zh": "水母",
+      "zhAudio": "./zh/b3_u16p1_jellyfish.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6442.799,
+        "end": 6455.799
+      }
+    },
+    {
+      "id": "b3_u16p2_leopard",
+      "word": "leopard",
+      "description": "is a large animal with yellow fur and black spots.",
+      "example": "Leopards live in Asia and Africa.",
+      "zh": "豹",
+      "zhAudio": "./zh/b3_u16p2_leopard.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6494.514,
+        "end": 6505.514
+      }
+    },
+    {
+      "id": "b3_u16p2_paw",
+      "word": "paw",
+      "description": "A paw is an animal's foot that has nails or claws.",
+      "example": "The cat is licking its paw.",
+      "zh": "爪",
+      "zhAudio": "./zh/b3_u16p2_paw.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6505.514,
+        "end": 6515.514
+      }
+    },
+    {
+      "id": "b3_u16p2_reindeer",
+      "word": "reindeer",
+      "description": "is a large deer with long, wide antlers.",
+      "example": "Reindeer live in cold northern regions of the world.",
+      "zh": "驯鹿",
+      "zhAudio": "./zh/b3_u16p2_reindeer.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6515.514,
+        "end": 6527.514
+      }
+    },
+    {
+      "id": "b3_u16p2_roar",
+      "word": "roar",
+      "description": "To roar is to make a deep, very loud noise.",
+      "example": "The lion's roar was very loud.",
+      "zh": "吼",
+      "zhAudio": "./zh/b3_u16p2_roar.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6527.514,
+        "end": 6537.514
+      }
+    },
+    {
+      "id": "b3_u16p2_turtle",
+      "word": "turtle",
+      "description": "is a reptile with a soft body covered by a hard shell.",
+      "example": "Turtles live in water or on land.",
+      "zh": "乌龟",
+      "zhAudio": "./zh/b3_u16p2_turtle.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6548.514,
+        "end": 6559.514
+      }
+    },
+    {
+      "id": "b3_u16p2_wildlife",
+      "word": "wildlife",
+      "description": "Wildlife refers to animals and insects that live in a natural environment.",
+      "example": "There's a lot of wildlife in Africa such as elephants, lions and leopards.",
+      "zh": "野生动植物",
+      "zhAudio": "./zh/b3_u16p2_wildlife.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6559.514,
+        "end": 6574.514
+      }
+    },
+    {
+      "id": "b3_u16p2_zookeeper",
+      "word": "zookeeper",
+      "description": "is a person who takes care of the animals in a zoo.",
+      "example": "The zookeeper is feeding the penguins at the zoo.",
+      "zh": "动物园管理员",
+      "zhAudio": "./zh/b3_u16p2_zookeeper.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6600.514,
+        "end": 6612.514
+      }
+    },
+    {
+      "id": "b3_u1p1_file",
+      "word": "file",
+      "description": "A file is a collection of computer data that forms a single unit.",
+      "example": "You should save the file once you finish your work.",
+      "zh": "文件",
+      "zhAudio": "./zh/b3_u1p1_file.mp3",
+      "unit": 1,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track03.mp3",
+      "audio": {
+        "start": 159.781,
+        "end": 170.781
+      }
+    },
+    {
+      "id": "b3_u1p2_printer",
+      "word": "printer",
+      "description": "is a machine that is used for printing documents or photographs.",
+      "example": "I bought a new printer for my home office.",
+      "zh": "打印机",
+      "zhAudio": "./zh/b3_u1p2_printer.mp3",
+      "unit": 1,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 276.218,
+        "end": 287.218
+      }
+    },
+    {
+      "id": "b3_u1p2_speaker",
+      "word": "speaker",
+      "description": "is an electronic machine that produces sound.",
+      "example": "I bought a new speaker for my stereo system.",
+      "zh": "扬声器",
+      "zhAudio": "./zh/b3_u1p2_speaker.mp3",
+      "unit": 1,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 287.218,
+        "end": 297.218
+      }
+    },
+    {
+      "id": "b3_u1p2_technique",
+      "word": "technique",
+      "description": "is a way of doing something by using special knowledge or skills.",
+      "example": "I learned some new techniques from her.",
+      "zh": "技巧",
+      "zhAudio": "./zh/b3_u1p2_technique.mp3",
+      "unit": 1,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track05.mp3",
+      "audio": {
+        "start": 308.218,
+        "end": 319.218
+      }
+    },
+    {
+      "id": "b3_u2p1_access",
+      "word": "access",
+      "description": "is a way of being able to use or get something.",
+      "example": "We have internet access in the school library.",
+      "zh": "访问",
+      "zhAudio": "./zh/b3_u2p1_access.mp3",
+      "unit": 2,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track08.mp3",
+      "audio": {
+        "start": 500.806,
+        "end": 512.806
+      }
+    },
+    {
+      "id": "b3_u2p1_electric",
+      "word": "electric",
+      "description": "means of or relating to electricity.",
+      "example": "He is good at playing the electric guitar.",
+      "zh": "电的",
+      "zhAudio": "./zh/b3_u2p1_electric.mp3",
+      "unit": 2,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track08.mp3",
+      "audio": {
+        "start": 568.806,
+        "end": 578.806
+      }
+    },
+    {
+      "id": "b3_u2p1_electricity",
+      "word": "electricity",
+      "description": "is a form of power that is used to operate machines and lights.",
+      "example": "The lights are powered by electricity.",
+      "zh": "电",
+      "zhAudio": "./zh/b3_u2p1_electricity.mp3",
+      "unit": 2,
+      "part": 1,
+      "theme": "Technology",
+      "track": "Track08.mp3",
+      "audio": {
+        "start": 578.806,
+        "end": 590.806
+      }
+    },
+    {
+      "id": "b3_u2p2_memory",
+      "word": "memory",
+      "description": "is the part of a computer that stores information.",
+      "example": "Use this device to get more memory on your computer.",
+      "zh": "内存",
+      "zhAudio": "./zh/b3_u2p2_memory.mp3",
+      "unit": 2,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track10.mp3",
+      "audio": {
+        "start": 687.527,
+        "end": 698.527
+      }
+    },
+    {
+      "id": "b3_u3p2_nuclear",
+      "word": "nuclear",
+      "description": "means relating to energy produced by changing the structure of the central part of an atom.",
+      "example": "We live near a nuclear power station.",
+      "zh": "核子的",
+      "zhAudio": "./zh/b3_u3p2_nuclear.mp3",
+      "unit": 3,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 1081.164,
+        "end": 1094.164
+      }
+    },
+    {
+      "id": "b3_u3p2_volume",
+      "word": "volume",
+      "description": "is the amount of sound that is produced by electronic devices.",
+      "example": "Turn the volume down or you will hurt your ears.",
+      "zh": "音量",
+      "zhAudio": "./zh/b3_u3p2_volume.mp3",
+      "unit": 3,
+      "part": 2,
+      "theme": "Technology",
+      "track": "Track15.mp3",
+      "audio": {
+        "start": 1163.164,
+        "end": 1175.164
+      }
+    },
+    {
+      "id": "b3_u4p2_publish",
+      "word": "publish",
+      "description": "To publish something is to prepare and produce written works for sale.",
+      "example": "The newspaper is published daily.",
+      "zh": "出版",
+      "zhAudio": "./zh/b3_u4p2_publish.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1496.262,
+        "end": 1507.046
+      }
+    },
+    {
+      "id": "b3_u4p2_release",
+      "word": "release",
+      "description": "To release something is to allow it to be shown, sold, or published.",
+      "example": "The singer will release her new song this week.",
+      "zh": "发布",
+      "zhAudio": "./zh/b3_u4p2_release.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1507.046,
+        "end": 1518.994
+      }
+    },
+    {
+      "id": "b3_u4p2_series",
+      "word": "series",
+      "description": "A series is a set of books, articles, or stories that involve the same group of characters or the same subject.",
+      "example": "Harry Potter is a popular series of books by writer J.K. Rowling.",
+      "zh": "系列",
+      "zhAudio": "./zh/b3_u4p2_series.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1538.396,
+        "end": 1556.539
+      }
+    },
+    {
+      "id": "b3_u4p2_shot",
+      "word": "shot",
+      "description": "A shot is a part of a movie that is filmed by one camera without stopping.",
+      "example": "The TV show's opening shot is of the city.",
+      "zh": "镜头",
+      "zhAudio": "./zh/b3_u4p2_shot.mp3",
+      "unit": 4,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track20.mp3",
+      "audio": {
+        "start": 1556.539,
+        "end": 1565.976
+      }
+    },
+    {
+      "id": "b3_u5p1_audience",
+      "word": "audience",
+      "description": "is a group of people who gather together to watch or listen to something.",
+      "example": "The audience is watching the rock concert.",
+      "zh": "观众",
+      "zhAudio": "./zh/b3_u5p1_audience.mp3",
+      "unit": 5,
+      "part": 1,
+      "theme": "Arts and Media",
+      "track": "Track23.mp3",
+      "audio": {
+        "start": 1757.933,
+        "end": 1768.933
+      }
+    },
+    {
+      "id": "b3_u5p2_edition",
+      "word": "edition",
+      "description": "is a particular version of a book, magazine or newspaper that is printed at one time.",
+      "example": "These editions of the books are hundreds of years old.",
+      "zh": "版本",
+      "zhAudio": "./zh/b3_u5p2_edition.mp3",
+      "unit": 5,
+      "part": 2,
+      "theme": "Arts and Media",
+      "track": "Track25.mp3",
+      "audio": {
+        "start": 1898.08,
+        "end": 1913.92
+      }
+    },
+    {
+      "id": "b3_u7p1_award",
+      "word": "award",
+      "description": "To award something is to give a reward or prize to someone.",
+      "example": "The college awards certificates to students with high grades.",
+      "zh": "授予",
+      "zhAudio": "./zh/b3_u7p1_award.mp3",
+      "unit": 7,
+      "part": 1,
+      "theme": "money",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2583.112,
+        "end": 2594.632
+      }
+    },
+    {
+      "id": "b3_u7p1_balance",
+      "word": "balance",
+      "description": "is the amount of money in a bank account.",
+      "example": "She is surprised to see that her bank balance is so low.",
+      "zh": "余额",
+      "zhAudio": "./zh/b3_u7p1_balance.mp3",
+      "unit": 7,
+      "part": 1,
+      "theme": "money",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2594.632,
+        "end": 2605.112
+      }
+    },
+    {
+      "id": "b3_u7p1_charge",
+      "word": "charge",
+      "description": "To charge is to ask for money in return for a service or activity.",
+      "example": "The cafe charges $4 for a coffee.",
+      "zh": "收费",
+      "zhAudio": "./zh/b3_u7p1_charge.mp3",
+      "unit": 7,
+      "part": 1,
+      "theme": "money",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2605.112,
+        "end": 2616.312
+      }
+    },
+    {
+      "id": "b3_u7p1_financial",
+      "word": "financial",
+      "description": "means relating to or involving money.",
+      "example": "They are having financial problems.",
+      "zh": "财政的",
+      "zhAudio": "./zh/b3_u7p1_financial.mp3",
+      "unit": 7,
+      "part": 1,
+      "theme": "money",
+      "track": "Track33.mp3",
+      "audio": {
+        "start": 2672.392,
+        "end": 2682.552
+      }
+    },
+    {
+      "id": "b3_u7p2_wealth",
+      "word": "wealth",
+      "description": "means a large amount of money and possessions.",
+      "example": "People with a lot of wealth can afford expensive things.",
+      "zh": "财富",
+      "zhAudio": "./zh/b3_u7p2_wealth.mp3",
+      "unit": 7,
+      "part": 2,
+      "theme": "money",
+      "track": "Track35.mp3",
+      "audio": {
+        "start": 2802.658,
+        "end": 2813.658
+      }
+    },
+    {
+      "id": "b3_u8p1_dust",
+      "word": "dust",
+      "description": "is very small pieces of dirt that cover surfaces inside buildings.",
+      "example": "She is cleaning the dust off the table.",
+      "zh": "灰尘",
+      "zhAudio": "./zh/b3_u8p1_dust.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 2997.806,
+        "end": 3011.206
+      }
+    },
+    {
+      "id": "b3_u8p1_facility",
+      "word": "facility",
+      "description": "is a building made or used for a particular activity.",
+      "example": "The sports facility has a soccer field and a football field.",
+      "zh": "设施",
+      "zhAudio": "./zh/b3_u8p1_facility.mp3",
+      "unit": 8,
+      "part": 1,
+      "theme": "buildings",
+      "track": "Track38.mp3",
+      "audio": {
+        "start": 3009.606,
+        "end": 3023.206
+      }
+    },
+    {
+      "id": "b3_u8p2_palace",
+      "word": "palace",
+      "description": "is the official home of a king, queen or president.",
+      "example": "The Queen of England lives in Buckingham Palace.",
+      "zh": "宫殿",
+      "zhAudio": "./zh/b3_u8p2_palace.mp3",
+      "unit": 8,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3144.356,
+        "end": 3155.356
+      }
+    },
+    {
+      "id": "b3_u8p2_ruin",
+      "word": "ruin",
+      "description": "To ruin means to destroy something completely.",
+      "example": "The house was ruined in the fire.",
+      "zh": "毁坏",
+      "zhAudio": "./zh/b3_u8p2_ruin.mp3",
+      "unit": 8,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3178.356,
+        "end": 3188.356
+      }
+    },
+    {
+      "id": "b3_u8p2_shelter",
+      "word": "shelter",
+      "description": "is a structure that covers or protects people or things.",
+      "example": "There are many bus shelters located around the city.",
+      "zh": "庇护所",
+      "zhAudio": "./zh/b3_u8p2_shelter.mp3",
+      "unit": 8,
+      "part": 2,
+      "theme": "buildings",
+      "track": "Track40.mp3",
+      "audio": {
+        "start": 3188.356,
+        "end": 3200.356
+      }
+    },
+    {
+      "id": "b3_u9p2_feature",
+      "word": "feature",
+      "description": "is a part of something that you notice because it seems important, interesting or typical.",
+      "example": "An interesting feature of the city is its colorful buildings.",
+      "zh": "特征",
+      "zhAudio": "./zh/b3_u9p2_feature.mp3",
+      "unit": 9,
+      "part": 2,
+      "theme": "Buildings",
+      "track": "Track45.mp3",
+      "audio": {
+        "start": 3550.468,
+        "end": 3565.468
+      }
+    },
+    {
+      "id": "b3_u11p2_joint",
+      "word": "joint",
+      "description": "A joint is a point where two bones meet in the body.",
+      "example": "He has pain in his elbow joint.",
+      "zh": "关节",
+      "zhAudio": "./zh/b3_u11p2_joint.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4428.302,
+        "end": 4437.542
+      }
+    },
+    {
+      "id": "b3_u11p2_survive",
+      "word": "survive",
+      "description": "To survive is to continue to live or exist.",
+      "example": "Luckily, she survived the car accident.",
+      "zh": "幸存",
+      "zhAudio": "./zh/b3_u11p2_survive.mp3",
+      "unit": 11,
+      "part": 2,
+      "theme": "body and health",
+      "track": "Track55.mp3",
+      "audio": {
+        "start": 4486.702,
+        "end": 4500.702
+      }
+    },
+    {
+      "id": "b3_u12p2_pleasure",
+      "word": "pleasure",
+      "description": "is a feeling of happiness, delight or joy.",
+      "example": "She gets a lot of pleasure from painting.",
+      "zh": "快乐",
+      "zhAudio": "./zh/b3_u12p2_pleasure.mp3",
+      "unit": 12,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4828.741,
+        "end": 4838.741
+      }
+    },
+    {
+      "id": "b3_u12p2_regret",
+      "word": "regret",
+      "description": "To regret is to feel sad or sorry about something that you did or did not do.",
+      "example": "If you don't travel now, you might regret it one day.",
+      "zh": "为...感到遗憾",
+      "zhAudio": "./zh/b3_u12p2_regret.mp3",
+      "unit": 12,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4852.741,
+        "end": 4864.741
+      }
+    },
+    {
+      "id": "b3_u12p2_violent",
+      "word": "violent",
+      "description": "means very forceful or intense.",
+      "example": "She felt sad when her parents got into a violent argument.",
+      "zh": "暴力的",
+      "zhAudio": "./zh/b3_u12p2_violent.mp3",
+      "unit": 12,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track60.mp3",
+      "audio": {
+        "start": 4924.741,
+        "end": 4936.741
+      }
+    },
+    {
+      "id": "b3_u13p2_honor",
+      "word": "honor",
+      "description": "is a type of respect or promise.",
+      "example": "It was an honour to be invited to the ceremony.",
+      "zh": "荣誉",
+      "zhAudio": "./zh/b3_u13p2_honor.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5247.652,
+        "end": 5255.652
+      }
+    },
+    {
+      "id": "b3_u13p2_truly",
+      "word": "truly",
+      "description": "means in an honest manner.",
+      "example": "His paintings are truly original.",
+      "zh": "真正地",
+      "zhAudio": "./zh/b3_u13p2_truly.mp3",
+      "unit": 13,
+      "part": 2,
+      "theme": "Emotions",
+      "track": "Track65.mp3",
+      "audio": {
+        "start": 5346.652,
+        "end": 5356.652
+      }
+    },
+    {
+      "id": "b3_u14p1_costume",
+      "word": "costume",
+      "description": "A costume is clothing worn by someone to make them look like something else.",
+      "example": "They are wearing costumes for Halloween.",
+      "zh": "服装",
+      "zhAudio": "./zh/b3_u14p1_costume.mp3",
+      "unit": 14,
+      "part": 1,
+      "theme": "superstitions",
+      "track": "Track68.mp3",
+      "audio": {
+        "start": 5527.805,
+        "end": 5538.339
+      }
+    },
+    {
+      "id": "b3_u14p2_religion",
+      "word": "religion",
+      "description": "Religion is the belief in a god or a group of gods.",
+      "example": "The Muslim woman is studying her religion of Islam.",
+      "zh": "宗教",
+      "zhAudio": "./zh/b3_u14p2_religion.mp3",
+      "unit": 14,
+      "part": 2,
+      "theme": "superstitions",
+      "track": "Track70.mp3",
+      "audio": {
+        "start": 5663.355,
+        "end": 5674.355
+      }
+    },
+    {
+      "id": "b3_u15p1_evil",
+      "word": "evil",
+      "description": "means enjoying harming others.",
+      "example": "People say that the haunted house is full of evil spirits.",
+      "zh": "邪恶的",
+      "zhAudio": "./zh/b3_u15p1_evil.mp3",
+      "unit": 15,
+      "part": 1,
+      "theme": "Superstitions",
+      "track": "Track73.mp3",
+      "audio": {
+        "start": 5989.861,
+        "end": 6000.861
+      }
+    },
+    {
+      "id": "b3_u15p2_hunt",
+      "word": "hunt",
+      "description": "To hunt means to chase animals in order to catch or kill them.",
+      "example": "I was hunted by a ghost in my dreams.",
+      "zh": "狩猎",
+      "zhAudio": "./zh/b3_u15p2_hunt.mp3",
+      "unit": 15,
+      "part": 2,
+      "theme": "Superstitions",
+      "track": "Track75.mp3",
+      "audio": {
+        "start": 6083.489,
+        "end": 6094.409
+      }
+    },
+    {
+      "id": "b3_u16p1_creature",
+      "word": "creature",
+      "description": "is anything that is living such as an animal, fish or insect.",
+      "example": "There are many wild creatures such as gorillas in the jungle.",
+      "zh": "生物",
+      "zhAudio": "./zh/b3_u16p1_creature.mp3",
+      "unit": 16,
+      "part": 1,
+      "theme": "animals",
+      "track": "Track78.mp3",
+      "audio": {
+        "start": 6392.799,
+        "end": 6406.799
+      }
+    },
+    {
+      "id": "b3_u16p2_worm",
+      "word": "worm",
+      "description": "A worm is a long, thin creature with no bones and no legs.",
+      "example": "Worms live in soil and are often found in gardens.",
+      "zh": "蠕虫",
+      "zhAudio": "./zh/b3_u16p2_worm.mp3",
+      "unit": 16,
+      "part": 2,
+      "theme": "animals",
+      "track": "Track80.mp3",
+      "audio": {
+        "start": 6588.514,
+        "end": 6600.514
+      }
+    }
+  ]
 }

@@ -1,0 +1,4486 @@
+{
+  "series": "2000",
+  "book": 2,
+  "sentences": {
+    "b2_u1p1_downtown": [
+      {
+        "en": "We walked around downtown and bought some gifts for our friends.",
+        "zh": "我们在市中心逛了逛，给朋友们买了一些礼物。"
+      },
+      {
+        "en": "The new museum is in downtown Chicago, near the river.",
+        "zh": "新博物馆位于芝加哥市中心，靠近河边。"
+      },
+      {
+        "en": "Many people work downtown, so the streets are busy on weekdays.",
+        "zh": "很多人在市中心工作，所以工作日街道很繁忙。"
+      }
+    ],
+    "b2_u1p1_guidebook": [
+      {
+        "en": "The travel guidebook has a map of the whole city.",
+        "zh": "这本旅行指南有一张整座城市的地图。"
+      },
+      {
+        "en": "I bought a small guidebook before my first trip to Japan.",
+        "zh": "我第一次去日本旅行前买了一本小指南。"
+      },
+      {
+        "en": "The guidebook tells us which restaurants are good for families.",
+        "zh": "这本指南告诉我们哪些餐厅适合家庭。"
+      }
+    ],
+    "b2_u1p1_harbor": [
+      {
+        "en": "Several fishing boats came back to the harbor before the storm.",
+        "zh": "暴风雨来临前，几艘渔船回到了港口。"
+      },
+      {
+        "en": "We sat by the harbor and watched the big ships leave.",
+        "zh": "我们坐在港口边看大船离港。"
+      },
+      {
+        "en": "The old harbor is now a popular place for evening walks.",
+        "zh": "这个老港口现在是傍晚散步的热门地点。"
+      }
+    ],
+    "b2_u1p1_lost": [
+      {
+        "en": "We got lost in the old town and asked a police officer for help.",
+        "zh": "我们在老城区迷路了，向一位警察求助。"
+      },
+      {
+        "en": "The little dog looked lost, so the girl took it home.",
+        "zh": "那只小狗看起来迷路了，于是女孩把它带回了家。"
+      },
+      {
+        "en": "If you are lost, open the map on your phone.",
+        "zh": "如果你迷路了，就打开手机上的地图。"
+      }
+    ],
+    "b2_u1p1_passport": [
+      {
+        "en": "Please check that your passport is in your bag before we leave.",
+        "zh": "出发前请检查你的护照是否在包里。"
+      },
+      {
+        "en": "The officer looked at my passport and smiled at me.",
+        "zh": "官员看了看我的护照，冲我微笑。"
+      },
+      {
+        "en": "I keep my passport in the front pocket of my backpack.",
+        "zh": "我把护照放在背包前面的口袋里。"
+      }
+    ],
+    "b2_u1p1_plane": [
+      {
+        "en": "The plane landed safely at the airport after a long flight.",
+        "zh": "经过漫长飞行，飞机安全降落在机场。"
+      },
+      {
+        "en": "My first ride on a plane made me feel a little nervous.",
+        "zh": "我第一次坐飞机时感到有点紧张。"
+      },
+      {
+        "en": "They watched the planes take off from a hill near the airport.",
+        "zh": "他们从机场附近的小山上看着飞机起飞。"
+      }
+    ],
+    "b2_u1p1_platform": [
+      {
+        "en": "The train to London will leave from platform five in ten minutes.",
+        "zh": "开往伦敦的火车将在十分钟后从五号站台出发。"
+      },
+      {
+        "en": "A lot of people were waiting on the platform with their bags.",
+        "zh": "许多人带着行李在站台上等候。"
+      },
+      {
+        "en": "We ran to the platform and got on the train just in time.",
+        "zh": "我们跑向站台，正好及时上了火车。"
+      }
+    ],
+    "b2_u1p1_railroad": [
+      {
+        "en": "The old railroad runs along the river from the city to the sea.",
+        "zh": "这条老铁路沿着河流从城市一直延伸到海边。"
+      },
+      {
+        "en": "My grandfather worked on the railroad for thirty years.",
+        "zh": "我爷爷在铁路上工作了三十年。"
+      },
+      {
+        "en": "A long train moved slowly along the railroad tracks.",
+        "zh": "一列长长的火车沿着铁轨缓缓行驶。"
+      }
+    ],
+    "b2_u1p1_scooter": [
+      {
+        "en": "My cousin rides his scooter to school every day when the weather is nice.",
+        "zh": "天气好的时候，我表哥每天骑他的小型摩托车上学。"
+      },
+      {
+        "en": "She parked her red scooter in front of the grocery store.",
+        "zh": "她把红色小摩托车停在杂货店门口。"
+      },
+      {
+        "en": "Riding a scooter without a helmet is dangerous for young children.",
+        "zh": "不戴头盔骑小型摩托车对小孩子来说很危险。"
+      }
+    ],
+    "b2_u1p1_sidewalk": [
+      {
+        "en": "The ice on the sidewalk made it hard for people to walk.",
+        "zh": "人行道上的冰让人很难行走。"
+      },
+      {
+        "en": "A little boy drew a colorful picture on the sidewalk with chalk.",
+        "zh": "一个小男孩用粉笔在人行道上画了一幅彩色的画。"
+      },
+      {
+        "en": "Please do not ride your bike on the sidewalk near the school.",
+        "zh": "请不要在学校附近的人行道上骑自行车。"
+      }
+    ],
+    "b2_u1p2_sightseeing": [
+      {
+        "en": "We spent the whole morning sightseeing around the old castle.",
+        "zh": "我们整个上午都在老城堡周围观光。"
+      },
+      {
+        "en": "Sightseeing by boat is a fun way to see the city from the water.",
+        "zh": "乘船观光是从水上看这座城市的有趣方式。"
+      },
+      {
+        "en": "My parents did a lot of sightseeing during their trip to Europe.",
+        "zh": "我父母去欧洲旅行时进行了很多观光。"
+      }
+    ],
+    "b2_u1p2_subway": [
+      {
+        "en": "The subway is faster than a bus when the roads are busy.",
+        "zh": "道路拥挤时，地铁比公交车快。"
+      },
+      {
+        "en": "She reads a book on the subway during her morning ride.",
+        "zh": "她早上坐地铁时看书。"
+      },
+      {
+        "en": "We got off the subway at the wrong station and had to go back.",
+        "zh": "我们下错了地铁站，只好返回。"
+      }
+    ],
+    "b2_u1p2_suitcase": [
+      {
+        "en": "My suitcase was so heavy that I could not carry it upstairs.",
+        "zh": "我的行李箱太重了，我提不上楼。"
+      },
+      {
+        "en": "She packed her clothes into a blue suitcase the night before the trip.",
+        "zh": "出发前一晚，她把衣服装进了一个蓝色行李箱。"
+      },
+      {
+        "en": "Please do not leave your suitcase alone at the train station.",
+        "zh": "请不要把行李箱单独留在火车站。"
+      }
+    ],
+    "b2_u1p2_taxi": [
+      {
+        "en": "We called a taxi because it was raining hard after the party.",
+        "zh": "派对结束后雨下得很大，所以我们叫了一辆出租车。"
+      },
+      {
+        "en": "The taxi driver helped me put my heavy bags in the car.",
+        "zh": "出租车司机帮我把沉重的包放进车里。"
+      },
+      {
+        "en": "It is easy to find a taxi outside the airport at night.",
+        "zh": "晚上在机场外面很容易打到出租车。"
+      }
+    ],
+    "b2_u1p2_terminal": [
+      {
+        "en": "Our bus leaves from the main terminal across the street.",
+        "zh": "我们的大巴从街对面的主客运站出发。"
+      },
+      {
+        "en": "We arrived at the airport terminal two hours before our flight.",
+        "zh": "我们在航班起飞前两小时到达了机场航站楼。"
+      },
+      {
+        "en": "The new terminal has many shops and a small garden.",
+        "zh": "新航站楼里有许多商店和一个小花园。"
+      }
+    ],
+    "b2_u1p2_ticket": [
+      {
+        "en": "He lost his train ticket, so he had to buy another one.",
+        "zh": "他弄丢了火车票，所以只好再买一张。"
+      },
+      {
+        "en": "Children under six can get a free ticket for the show.",
+        "zh": "六岁以下的儿童可以免费获得一张演出票。"
+      },
+      {
+        "en": "I bought two tickets for the movie at seven o'clock.",
+        "zh": "我买了两张七点的电影票。"
+      }
+    ],
+    "b2_u1p2_tour": [
+      {
+        "en": "We joined a bus tour and visited three famous castles.",
+        "zh": "我们参加了巴士旅游，参观了三座著名的城堡。"
+      },
+      {
+        "en": "The visitors joined a guided tour of the castle at ten.",
+        "zh": "游客们在十点参加了有导游带领的城堡游览。"
+      },
+      {
+        "en": "We learned a lot about local history on the walking tour.",
+        "zh": "在徒步游览中，我们了解了很多当地的历史。"
+      }
+    ],
+    "b2_u1p2_tourist": [
+      {
+        "en": "Every tourist in the group wanted a picture with the famous statue.",
+        "zh": "团里的每位游客都想和那座著名雕像合影。"
+      },
+      {
+        "en": "The street market is full of tourists on sunny weekends.",
+        "zh": "阳光明媚的周末，街头市场挤满了游客。"
+      },
+      {
+        "en": "A tourist asked me how to get to the nearest bank.",
+        "zh": "一位游客问我怎么去最近的银行。"
+      }
+    ],
+    "b2_u1p2_transit": [
+      {
+        "en": "The city built a new public transit line to connect the airport.",
+        "zh": "这座城市修建了一条新的公共交通线路来连接机场。"
+      },
+      {
+        "en": "Buses and trains are both important parts of public transit.",
+        "zh": "公交车和火车都是公共交通的重要组成部分。"
+      },
+      {
+        "en": "Using public transit can save money and help the environment.",
+        "zh": "使用公共交通可以省钱并且有益环境。"
+      }
+    ],
+    "b2_u1p2_traveler": [
+      {
+        "en": "The tired traveler rested on a bench and drank some water.",
+        "zh": "疲惫的旅行者坐在长椅上休息，喝了点水。"
+      },
+      {
+        "en": "Every traveler needs a good bag for carrying important things.",
+        "zh": "每位旅行者都需要一个好包来携带重要物品。"
+      },
+      {
+        "en": "This train is comfortable for both business travelers and families.",
+        "zh": "这列火车对商务旅客和家庭来说都很舒适。"
+      }
+    ],
+    "b2_u2p1_adventure": [
+      {
+        "en": "Our camping trip in the mountains turned into a real adventure.",
+        "zh": "我们的山间露营之旅变成了一场真正的冒险。"
+      },
+      {
+        "en": "The children read a story about an adventure on a desert island.",
+        "zh": "孩子们读了一个关于荒岛冒险的故事。"
+      },
+      {
+        "en": "He is not afraid of danger and loves a new adventure.",
+        "zh": "他不怕危险，喜欢新的冒险。"
+      }
+    ],
+    "b2_u2p1_arrive": [
+      {
+        "en": "We arrived at the station early and waited for our friends.",
+        "zh": "我们提前到达车站，等着朋友们。"
+      },
+      {
+        "en": "The letter arrived this morning while I was having breakfast.",
+        "zh": "这封信今天早上在我吃早饭时到了。"
+      },
+      {
+        "en": "Please call me when you arrive at the hotel.",
+        "zh": "你到酒店时请给我打电话。"
+      }
+    ],
+    "b2_u2p1_away": [
+      {
+        "en": "My neighbor is away on business this week, so I feed her cat.",
+        "zh": "我邻居这周出差不在家，所以我帮她喂猫。"
+      },
+      {
+        "en": "The bird flew away when the dog ran toward the tree.",
+        "zh": "狗朝树跑去时，鸟儿飞走了。"
+      },
+      {
+        "en": "We live far away from the sea, but we visit it every summer.",
+        "zh": "我们住在离海很远的地方，但每年夏天都去看海。"
+      }
+    ],
+    "b2_u2p1_camping": [
+      {
+        "en": "We went camping by the lake and cooked fish over a fire.",
+        "zh": "我们去湖边野营，在火上烤鱼。"
+      },
+      {
+        "en": "Camping in the mountains is exciting, but it can be cold at night.",
+        "zh": "在山里野营很刺激，但夜里可能会很冷。"
+      },
+      {
+        "en": "My father bought a new tent for our camping holiday.",
+        "zh": "我爸爸为我们的野营假期买了一顶新帐篷。"
+      }
+    ],
+    "b2_u2p1_corner": [
+      {
+        "en": "There is a small bakery on the corner of our street.",
+        "zh": "我们街角有一家小面包店。"
+      },
+      {
+        "en": "The cat likes to sleep in the corner of the living room.",
+        "zh": "那只猫喜欢睡在客厅的角落里。"
+      },
+      {
+        "en": "Turn left at the next corner, and you will see the bank.",
+        "zh": "在下一个拐角向左转，你就会看到银行。"
+      }
+    ],
+    "b2_u2p1_depart": [
+      {
+        "en": "The bus departs at eight, so please do not be late.",
+        "zh": "公交车八点出发，所以请不要迟到。"
+      },
+      {
+        "en": "All the guests departed after the birthday cake was served.",
+        "zh": "生日蛋糕端上来之后，所有客人都离开了。"
+      },
+      {
+        "en": "The train departed from the station slowly in the rain.",
+        "zh": "火车在雨中慢慢驶离车站。"
+      }
+    ],
+    "b2_u2p1_driver": [
+      {
+        "en": "The bus driver stopped the bus to let an old woman get on.",
+        "zh": "公交车司机停下车，让一位老太太上来。"
+      },
+      {
+        "en": "My mother is a careful driver and never uses her phone in the car.",
+        "zh": "我妈妈是个谨慎的司机，从不在车里用手机。"
+      },
+      {
+        "en": "The taxi driver knew every street in the old town.",
+        "zh": "出租车司机熟悉老城的每一条街道。"
+      }
+    ],
+    "b2_u2p1_helicopter": [
+      {
+        "en": "A rescue helicopter saved three fishermen from the stormy sea.",
+        "zh": "一架救援直升机从暴风雨的海上救出了三名渔民。"
+      },
+      {
+        "en": "The helicopter flew low over the river and landed on the field.",
+        "zh": "直升机低空飞过河面，降落在田野上。"
+      },
+      {
+        "en": "The children looked up when they heard the helicopter above them.",
+        "zh": "孩子们听到头顶上的直升机声时抬头看。"
+      }
+    ],
+    "b2_u2p1_highway": [
+      {
+        "en": "We drove along the highway for three hours without stopping.",
+        "zh": "我们沿着公路开了三个小时没停。"
+      },
+      {
+        "en": "The new highway makes it easier to travel between the two cities.",
+        "zh": "新公路让往返这两座城市更加方便。"
+      },
+      {
+        "en": "There was a long line of cars on the highway this morning.",
+        "zh": "今天早上公路上排着长长的车队。"
+      }
+    ],
+    "b2_u2p1_motorcycle": [
+      {
+        "en": "My brother saved money for a year to buy a motorcycle.",
+        "zh": "我哥哥存了一年的钱买了一辆摩托车。"
+      },
+      {
+        "en": "The motorcycle made a loud noise when it started.",
+        "zh": "摩托车启动时发出很大的噪音。"
+      },
+      {
+        "en": "She wore a helmet and gloves before riding her motorcycle.",
+        "zh": "她骑摩托车前戴上了头盔和手套。"
+      }
+    ],
+    "b2_u2p2_north": [
+      {
+        "en": "Bears live in the cold forests of the far north.",
+        "zh": "熊生活在遥远北方的寒冷森林里。"
+      },
+      {
+        "en": "Our town is north of the capital, about two hours by train.",
+        "zh": "我们的小镇在首府以北，坐火车大约两小时。"
+      },
+      {
+        "en": "The birds fly north in spring to build their nests.",
+        "zh": "春天鸟儿飞向北方筑巢。"
+      }
+    ],
+    "b2_u2p2_parking": [
+      {
+        "en": "The shopping mall has free parking for customers on Sundays.",
+        "zh": "这家购物中心周日为顾客提供免费停车。"
+      },
+      {
+        "en": "We drove around for twenty minutes looking for parking near the theater.",
+        "zh": "我们在剧院附近开车转了二十分钟找停车位。"
+      },
+      {
+        "en": "There is no parking in front of the school during class hours.",
+        "zh": "上课时间学校门前禁止停车。"
+      }
+    ],
+    "b2_u2p2_passenger": [
+      {
+        "en": "The passengers on the bus talked quietly while the rain fell.",
+        "zh": "雨下着的时候，公交车上的乘客安静地交谈。"
+      },
+      {
+        "en": "Every passenger must wear a seat belt in the car.",
+        "zh": "车上每位乘客都必须系好安全带。"
+      },
+      {
+        "en": "The last passenger got off at the small station near the river.",
+        "zh": "最后一位乘客在河边的小站下了车。"
+      }
+    ],
+    "b2_u2p2_south": [
+      {
+        "en": "Penguins live in the far south, close to the icy sea.",
+        "zh": "企鹅生活在遥远的南方，靠近冰冷的大海。"
+      },
+      {
+        "en": "The stadium is in the south part of the city.",
+        "zh": "体育场在城市的南部。"
+      },
+      {
+        "en": "Their farm is south of the river, near a big lake.",
+        "zh": "他们的农场在河以南，靠近一个大湖。"
+      }
+    ],
+    "b2_u2p2_stay": [
+      {
+        "en": "We stayed at my aunt's house during the holiday.",
+        "zh": "假期里我们住在姑姑家。"
+      },
+      {
+        "en": "Please stay in your seats until the bus stops completely.",
+        "zh": "请在公交车完全停稳之前待在座位上。"
+      },
+      {
+        "en": "My sister stays with our grandparents every summer.",
+        "zh": "我妹妹每年夏天都和祖父母住在一起。"
+      }
+    ],
+    "b2_u2p2_tire": [
+      {
+        "en": "The front tire of my bike went flat on the way home.",
+        "zh": "我自行车的前轮胎在回家的路上没气了。"
+      },
+      {
+        "en": "The mechanic checked every tire before the long journey.",
+        "zh": "机械师在长途旅行前检查了每个轮胎。"
+      },
+      {
+        "en": "The car stopped because one tire had no air.",
+        "zh": "车停了，因为有一个轮胎没气了。"
+      }
+    ],
+    "b2_u2p2_toward": [
+      {
+        "en": "The little boy ran toward his father with a big smile.",
+        "zh": "小男孩带着灿烂的笑容朝爸爸跑去。"
+      },
+      {
+        "en": "She walked slowly toward the window and looked outside.",
+        "zh": "她慢慢朝窗边走去，向外张望。"
+      },
+      {
+        "en": "The ship moved toward the harbor as the sun went down.",
+        "zh": "太阳落下时，船朝港口驶去。"
+      }
+    ],
+    "b2_u2p2_traffic": [
+      {
+        "en": "We were late for school because of the heavy traffic this morning.",
+        "zh": "今天早上因为交通拥堵，我们上学迟到了。"
+      },
+      {
+        "en": "Traffic in the city center is slow at five o'clock.",
+        "zh": "五点市中心车流缓慢。"
+      },
+      {
+        "en": "The new bridge helps reduce traffic on the old road.",
+        "zh": "新桥有助于减少老路上的交通量。"
+      }
+    ],
+    "b2_u2p2_vacation": [
+      {
+        "en": "My family is planning a vacation in the mountains this winter.",
+        "zh": "我家计划今年冬天去山里度假。"
+      },
+      {
+        "en": "She spent her summer vacation reading and swimming at the lake.",
+        "zh": "她暑假是在湖边看书和游泳中度过的。"
+      },
+      {
+        "en": "After the long vacation, the students were happy to see each other.",
+        "zh": "长假过后，学生们见到彼此都很高兴。"
+      }
+    ],
+    "b2_u2p2_visitor": [
+      {
+        "en": "Every visitor to the museum gets a free map at the door.",
+        "zh": "每位来博物馆的参观者都能在门口免费得到一张地图。"
+      },
+      {
+        "en": "We had visitors from Canada last weekend.",
+        "zh": "上周末我们有来自加拿大的客人。"
+      },
+      {
+        "en": "The park is open to visitors from nine in the morning.",
+        "zh": "公园从早上九点起对游客开放。"
+      }
+    ],
+    "b2_u3p1_chef": [
+      {
+        "en": "The chef cooked a big dinner for fifty guests last night.",
+        "zh": "昨晚厨师为五十位客人做了一顿丰盛的晚餐。"
+      },
+      {
+        "en": "My aunt is a chef at a famous restaurant in Paris.",
+        "zh": "我姑姑是巴黎一家著名餐厅的厨师。"
+      },
+      {
+        "en": "The chef showed the children how to make fresh bread.",
+        "zh": "厨师教孩子们怎么做新鲜面包。"
+      }
+    ],
+    "b2_u3p1_chili": [
+      {
+        "en": "This soup is too hot because my father added a red chili.",
+        "zh": "这汤太辣了，因为我爸爸加了一个红辣椒。"
+      },
+      {
+        "en": "Chilies grow well in warm, sunny places.",
+        "zh": "辣椒在温暖、阳光充足的地方长得好。"
+      },
+      {
+        "en": "She mixed green chilies with eggs for breakfast.",
+        "zh": "她早餐把青辣椒和鸡蛋炒在一起。"
+      }
+    ],
+    "b2_u3p1_cooking": [
+      {
+        "en": "Cooking is my favorite hobby because I love fresh food.",
+        "zh": "烹饪是我最喜欢的爱好，因为我喜欢新鲜的食物。"
+      },
+      {
+        "en": "My brother is learning cooking from our grandmother.",
+        "zh": "我弟弟正跟着奶奶学烹饪。"
+      },
+      {
+        "en": "Cooking dinner for the whole family takes a lot of time.",
+        "zh": "为全家人做晚饭要花很多时间。"
+      }
+    ],
+    "b2_u3p1_cracker": [
+      {
+        "en": "The little boy dipped a cracker into his warm milk.",
+        "zh": "小男孩把一块薄脆饼干蘸进热牛奶里。"
+      },
+      {
+        "en": "We took crackers and fruit with us on the long walk.",
+        "zh": "我们带着薄脆饼干和水果去长途散步。"
+      },
+      {
+        "en": "The child dropped a cracker on the floor and started to cry.",
+        "zh": "孩子把一块薄脆饼干掉在地上，哭了起来。"
+      }
+    ],
+    "b2_u3p1_fried": [
+      {
+        "en": "We had fried rice with vegetables and eggs for dinner.",
+        "zh": "我们晚饭吃了蔬菜鸡蛋炒饭。"
+      },
+      {
+        "en": "My mother does not like fried food because it has too much oil.",
+        "zh": "我妈妈不喜欢油炸食品，因为它油太多。"
+      },
+      {
+        "en": "The fish was fried until it turned golden brown.",
+        "zh": "鱼被炸成了金黄色。"
+      }
+    ],
+    "b2_u3p1_garlic": [
+      {
+        "en": "The recipe says to add two pieces of garlic to the sauce.",
+        "zh": "菜谱上说往酱汁里加两瓣大蒜。"
+      },
+      {
+        "en": "Garlic gives the soup a strong and wonderful smell.",
+        "zh": "大蒜给这汤带来浓郁美妙的香味。"
+      },
+      {
+        "en": "My father grows garlic in the garden behind our house.",
+        "zh": "我爸爸在我们屋后的花园里种大蒜。"
+      }
+    ],
+    "b2_u3p1_ginger": [
+      {
+        "en": "She added fresh ginger to the soup to give it more flavor.",
+        "zh": "她在汤里加了新鲜的姜，让它更有味道。"
+      },
+      {
+        "en": "My grandmother keeps dried ginger in a small brown jar.",
+        "zh": "我奶奶把干姜放在一个小棕罐里。"
+      },
+      {
+        "en": "Fresh ginger makes the chicken taste much better.",
+        "zh": "新鲜的姜让鸡肉味道好多了。"
+      }
+    ],
+    "b2_u3p1_ham": [
+      {
+        "en": "I made a sandwich with ham and lettuce for lunch.",
+        "zh": "我午饭做了个火腿生菜三明治。"
+      },
+      {
+        "en": "The pizza has ham, cheese and fresh tomatoes on top.",
+        "zh": "这披萨上面有火腿、奶酪和新鲜番茄。"
+      },
+      {
+        "en": "My mother bought some ham from the market this morning.",
+        "zh": "我妈妈今天早上从市场买了些火腿。"
+      }
+    ],
+    "b2_u3p1_jar": [
+      {
+        "en": "There is a jar of honey on the top shelf.",
+        "zh": "最上层架子上有一罐蜂蜜。"
+      },
+      {
+        "en": "She washed the glass jar and filled it with cookies.",
+        "zh": "她洗净玻璃罐，把它装满了饼干。"
+      },
+      {
+        "en": "Please open that jar for me; the lid is too tight.",
+        "zh": "请帮我打开那个罐子，盖子太紧了。"
+      }
+    ],
+    "b2_u3p1_make": [
+      {
+        "en": "My mother makes soup for us when the weather is cold.",
+        "zh": "天冷时我妈妈就给我们做汤。"
+      },
+      {
+        "en": "The students made a poster for the school music show.",
+        "zh": "学生们为学校音乐演出制作了一张海报。"
+      },
+      {
+        "en": "Can you show me how to make this paper boat?",
+        "zh": "你能教我怎么做这只纸船吗？"
+      }
+    ],
+    "b2_u3p2_menu": [
+      {
+        "en": "The waiter gave us the menu and asked for our drinks.",
+        "zh": "服务员把菜单递给我们，问我们要什么饮料。"
+      },
+      {
+        "en": "There are many kinds of ice cream on the menu.",
+        "zh": "菜单上有很多种冰淇淋。"
+      },
+      {
+        "en": "We looked at the menu outside the restaurant before going in.",
+        "zh": "进餐厅前我们在外面看了看菜单。"
+      }
+    ],
+    "b2_u3p2_noodle": [
+      {
+        "en": "I usually eat a bowl of hot noodles for lunch.",
+        "zh": "我午饭通常吃一碗热面条。"
+      },
+      {
+        "en": "He ordered noodles with vegetables and chicken.",
+        "zh": "他点了加蔬菜和鸡肉的面条。"
+      },
+      {
+        "en": "My father taught me how to make noodles at home.",
+        "zh": "我爸爸教我在家做面条。"
+      }
+    ],
+    "b2_u3p2_oil": [
+      {
+        "en": "This olive oil comes from a small farm in Italy.",
+        "zh": "这种橄榄油来自意大利的一个小农场。"
+      },
+      {
+        "en": "This salad tastes great with olive oil and lemon juice.",
+        "zh": "这份沙拉加了橄榄油和柠檬汁味道很棒。"
+      },
+      {
+        "en": "The oil in the bottle is almost finished.",
+        "zh": "瓶子里的油快用完了。"
+      }
+    ],
+    "b2_u3p2_pizza": [
+      {
+        "en": "We ordered two large pizzas for the class party.",
+        "zh": "我们为班级派对订了两个大披萨。"
+      },
+      {
+        "en": "My little brother likes pizza with cheese and mushrooms.",
+        "zh": "我弟弟喜欢加奶酪和蘑菇的披萨。"
+      },
+      {
+        "en": "Making pizza at home is fun for the whole family.",
+        "zh": "在家做披萨对全家人来说都很有趣。"
+      }
+    ],
+    "b2_u3p2_sandwich": [
+      {
+        "en": "I usually make a cheese sandwich for my school lunch.",
+        "zh": "我通常做一个奶酪三明治当学校午餐。"
+      },
+      {
+        "en": "She cut the sandwich into four small pieces for the children.",
+        "zh": "她把三明治切成四小块给孩子们。"
+      },
+      {
+        "en": "We ate sandwiches and drank juice in the park.",
+        "zh": "我们在公园里吃三明治、喝果汁。"
+      }
+    ],
+    "b2_u3p2_smell": [
+      {
+        "en": "I can smell fresh bread from the kitchen.",
+        "zh": "我能闻到厨房里新鲜面包的香味。"
+      },
+      {
+        "en": "The flowers in the garden smell sweet in the morning.",
+        "zh": "早晨花园里的花闻起来很香。"
+      },
+      {
+        "en": "She smelled the milk to check if it was still good.",
+        "zh": "她闻了闻牛奶，看看是否还新鲜。"
+      }
+    ],
+    "b2_u3p2_steak": [
+      {
+        "en": "My father cooked a steak on the grill for dinner.",
+        "zh": "我爸爸晚饭在烤架上烤了一块牛排。"
+      },
+      {
+        "en": "The steak was so big that I could not finish it.",
+        "zh": "这牛排太大了，我没吃完。"
+      },
+      {
+        "en": "Would you like your steak with potatoes or rice?",
+        "zh": "你的牛排要配土豆还是米饭？"
+      }
+    ],
+    "b2_u3p2_taste": [
+      {
+        "en": "Please taste the soup and tell me if it needs salt.",
+        "zh": "请尝一下这汤，告诉我需不需要加盐。"
+      },
+      {
+        "en": "The ice cream tastes sweet and creamy.",
+        "zh": "这冰淇淋尝起来又甜又滑。"
+      },
+      {
+        "en": "I tasted the cake before adding more sugar.",
+        "zh": "加更多糖之前我尝了尝蛋糕。"
+      }
+    ],
+    "b2_u3p2_toast": [
+      {
+        "en": "I had toast with jam and a glass of milk for breakfast.",
+        "zh": "我早餐吃了抹果酱的吐司和一杯牛奶。"
+      },
+      {
+        "en": "The toast was so hot that it burned my fingers.",
+        "zh": "吐司太烫了，烫到了我的手指。"
+      },
+      {
+        "en": "He likes to eat toast with eggs on Sunday mornings.",
+        "zh": "周日早上他喜欢吃吐司配鸡蛋。"
+      }
+    ],
+    "b2_u3p2_yogurt": [
+      {
+        "en": "I put fresh fruit on top of my yogurt every morning.",
+        "zh": "我每天早上都在酸奶上放新鲜水果。"
+      },
+      {
+        "en": "There are only two cups of yogurt left in the fridge.",
+        "zh": "冰箱里只剩两杯酸奶了。"
+      },
+      {
+        "en": "My sister made yogurt at home for the first time.",
+        "zh": "我姐姐第一次在家做酸奶。"
+      }
+    ],
+    "b2_u4p1_biscuit": [
+      {
+        "en": "We drank tea and ate biscuits with our neighbors.",
+        "zh": "我们和邻居一起喝茶吃饼干。"
+      },
+      {
+        "en": "My grandmother baked a plate of warm biscuits for us.",
+        "zh": "我奶奶给我们烤了一盘热腾腾的饼干。"
+      },
+      {
+        "en": "The boy put a biscuit in his pocket for later.",
+        "zh": "男孩把一块饼干放进口袋留着以后吃。"
+      }
+    ],
+    "b2_u4p1_cereal": [
+      {
+        "en": "My little brother likes sugar on his cereal.",
+        "zh": "我弟弟喜欢在谷类食品上撒糖。"
+      },
+      {
+        "en": "The supermarket has many kinds of cereal for children.",
+        "zh": "超市里有很多种儿童谷类食品。"
+      },
+      {
+        "en": "He poured too much cereal into his bowl this morning.",
+        "zh": "今天早上他往碗里倒了太多谷类食品。"
+      }
+    ],
+    "b2_u4p1_chopsticks": [
+      {
+        "en": "My Japanese friend taught me how to use chopsticks.",
+        "zh": "我的日本朋友教我怎么用筷子。"
+      },
+      {
+        "en": "It is hard for foreigners to eat rice with chopsticks.",
+        "zh": "外国人用筷子吃米饭很难。"
+      },
+      {
+        "en": "Please put a pair of chopsticks next to each plate.",
+        "zh": "请在每个盘子旁边放一双筷子。"
+      }
+    ],
+    "b2_u4p1_cream": [
+      {
+        "en": "She added cream and sugar to her tea.",
+        "zh": "她在茶里加了奶油和糖。"
+      },
+      {
+        "en": "This cake is filled with fresh cream and strawberries.",
+        "zh": "这块蛋糕里夹着新鲜奶油和草莓。"
+      },
+      {
+        "en": "The soup tastes smoother with a little cream.",
+        "zh": "加一点奶油，汤尝起来更柔滑。"
+      }
+    ],
+    "b2_u4p1_dessert": [
+      {
+        "en": "We had apple pie for dessert after dinner.",
+        "zh": "晚饭后我们吃了苹果派当甜点。"
+      },
+      {
+        "en": "The restaurant has a long list of desserts on the menu.",
+        "zh": "这家餐厅菜单上有长长的一列甜点。"
+      },
+      {
+        "en": "My mother made a fruit salad for dessert.",
+        "zh": "我妈妈做了一份水果沙拉当甜点。"
+      }
+    ],
+    "b2_u4p1_drink": [
+      {
+        "en": "You should drink plenty of water on hot days.",
+        "zh": "热天你应该多喝水。"
+      },
+      {
+        "en": "The little girl drank all her milk at breakfast.",
+        "zh": "小女孩早餐时把牛奶都喝完了。"
+      },
+      {
+        "en": "What would you like to drink with your lunch?",
+        "zh": "你午饭想喝点什么？"
+      }
+    ],
+    "b2_u4p1_flour": [
+      {
+        "en": "We need flour, eggs and milk to make this cake.",
+        "zh": "做这个蛋糕我们需要面粉、鸡蛋和牛奶。"
+      },
+      {
+        "en": "My mother keeps flour in a large box in the kitchen.",
+        "zh": "我妈妈把面粉放在厨房的一个大盒子里。"
+      },
+      {
+        "en": "The baker put flour on the table before making the bread.",
+        "zh": "面包师做面包前把面粉撒在桌上。"
+      }
+    ],
+    "b2_u4p1_jelly": [
+      {
+        "en": "The little girl spread strawberry jelly on her toast.",
+        "zh": "小女孩把草莓果酱涂在吐司上。"
+      },
+      {
+        "en": "There is a jar of apple jelly in the fridge.",
+        "zh": "冰箱里有一罐苹果果酱。"
+      },
+      {
+        "en": "He put some jelly on a biscuit and gave it to his sister.",
+        "zh": "他在饼干上抹了些果酱，递给了妹妹。"
+      }
+    ],
+    "b2_u4p1_lettuce": [
+      {
+        "en": "Wash the lettuce carefully under cold water.",
+        "zh": "在冷水下仔细清洗生菜。"
+      },
+      {
+        "en": "I added lettuce, tomatoes and cheese to my sandwich.",
+        "zh": "我在三明治里加了生菜、番茄和奶酪。"
+      },
+      {
+        "en": "The lettuce in our garden is growing very fast.",
+        "zh": "我们花园里的生菜长得非常快。"
+      }
+    ],
+    "b2_u4p1_lime": [
+      {
+        "en": "She added a slice of lime to her cold drink.",
+        "zh": "她在冷饮里加了一片青柠。"
+      },
+      {
+        "en": "The lime juice was so sour that my eyes watered.",
+        "zh": "青柠汁太酸了，我的眼睛都酸出泪了。"
+      },
+      {
+        "en": "We picked a basket of limes from the tree in the yard.",
+        "zh": "我们从院子里的树上摘了一篮青柠。"
+      }
+    ],
+    "b2_u4p2_lunchtime": [
+      {
+        "en": "At lunchtime, the children play football in the playground.",
+        "zh": "午餐时间，孩子们在操场上踢足球。"
+      },
+      {
+        "en": "I usually eat rice and vegetables at lunchtime.",
+        "zh": "午餐时我通常吃米饭和蔬菜。"
+      },
+      {
+        "en": "The shop is closed at lunchtime from twelve to one.",
+        "zh": "这家商店午餐时间十二点到一点关门。"
+      }
+    ],
+    "b2_u4p2_mug": [
+      {
+        "en": "My grandfather drinks tea from the same old mug every morning.",
+        "zh": "我爷爷每天早上都用同一个旧大杯喝茶。"
+      },
+      {
+        "en": "I put the hot chocolate in a big red mug.",
+        "zh": "我把热巧克力倒进一个大红杯里。"
+      },
+      {
+        "en": "There is a picture of a cat on his new mug.",
+        "zh": "他的新杯子上有一只猫的图案。"
+      }
+    ],
+    "b2_u4p2_nut": [
+      {
+        "en": "Squirrels hide nuts in the ground before winter comes.",
+        "zh": "冬天来临前，松鼠把坚果藏在地下。"
+      },
+      {
+        "en": "My mother puts nuts and dried fruit in my lunch box.",
+        "zh": "我妈妈把坚果和干果放进我的午餐盒。"
+      },
+      {
+        "en": "A nut fell from the tree and hit my hat.",
+        "zh": "一颗坚果从树上掉下来，砸到了我的帽子。"
+      }
+    ],
+    "b2_u4p2_omelet": [
+      {
+        "en": "I made an omelet with eggs, cheese and tomatoes.",
+        "zh": "我用鸡蛋、奶酪和番茄做了一份煎蛋卷。"
+      },
+      {
+        "en": "The omelet on the table smells wonderful.",
+        "zh": "桌上的煎蛋卷闻起来香极了。"
+      },
+      {
+        "en": "My mother taught me how to cook a simple omelet.",
+        "zh": "我妈妈教我做简单的煎蛋卷。"
+      }
+    ],
+    "b2_u4p2_plate": [
+      {
+        "en": "Please put the dirty plates in the sink after dinner.",
+        "zh": "晚饭后请把脏盘子放进水池。"
+      },
+      {
+        "en": "There are six plates and six cups on the table.",
+        "zh": "桌上有六个盘子和六个杯子。"
+      },
+      {
+        "en": "The waiter brought a big plate of fruit to our table.",
+        "zh": "服务员给我们桌端来一大盘水果。"
+      }
+    ],
+    "b2_u4p2_slice": [
+      {
+        "en": "She cut a slice of bread and put butter on it.",
+        "zh": "她切了一片面包，在上面抹了黄油。"
+      },
+      {
+        "en": "He cut the cake into slices and gave one to each child.",
+        "zh": "他把蛋糕切成片，给每个孩子分了一片。"
+      },
+      {
+        "en": "He ate two slices of pizza and drank some water.",
+        "zh": "他吃了两片披萨，喝了点水。"
+      }
+    ],
+    "b2_u4p2_straw": [
+      {
+        "en": "My brother bent the straw into a funny shape.",
+        "zh": "我弟弟把吸管弯成了一个有趣的形状。"
+      },
+      {
+        "en": "Can I have a straw for my cold drink, please?",
+        "zh": "请给我一根吸管喝冷饮好吗？"
+      },
+      {
+        "en": "The baby played with the straw in her cup.",
+        "zh": "宝宝玩着杯子里的吸管。"
+      }
+    ],
+    "b2_u4p2_strawberry": [
+      {
+        "en": "We picked a basket of strawberries at the farm.",
+        "zh": "我们在农场摘了一篮草莓。"
+      },
+      {
+        "en": "This strawberry is the sweetest one I have ever eaten.",
+        "zh": "这颗草莓是我吃过最甜的。"
+      },
+      {
+        "en": "The cake is topped with fresh strawberries and cream.",
+        "zh": "蛋糕上面铺着新鲜草莓和奶油。"
+      }
+    ],
+    "b2_u4p2_takeout": [
+      {
+        "en": "We ordered takeout because nobody wanted to cook.",
+        "zh": "因为没人想做饭，我们点了外卖。"
+      },
+      {
+        "en": "She picked up some takeout on her way home from work.",
+        "zh": "她下班回家路上买了些外卖。"
+      },
+      {
+        "en": "We ate takeout on the sofa and watched a movie.",
+        "zh": "我们在沙发上吃外卖，看了一部电影。"
+      }
+    ],
+    "b2_u4p2_watermelon": [
+      {
+        "en": "My father bought a big sweet watermelon from the market.",
+        "zh": "我爸爸从市场买了一个又大又甜的西瓜。"
+      },
+      {
+        "en": "We ate cold watermelon after dinner on a hot summer night.",
+        "zh": "炎热的夏夜，晚饭后我们吃了冰镇西瓜。"
+      },
+      {
+        "en": "She cut the watermelon into small pieces for the guests.",
+        "zh": "她把西瓜切成小块给客人们。"
+      }
+    ],
+    "b2_u5p1_ache": [
+      {
+        "en": "My legs ache after the long walk in the mountains.",
+        "zh": "在山里走了很久之后，我的腿很疼。"
+      },
+      {
+        "en": "Her back ached all night, so she went to see a doctor.",
+        "zh": "她的背疼了一整夜，所以去看了医生。"
+      },
+      {
+        "en": "My stomach aches when I eat too much ice cream.",
+        "zh": "我吃太多冰淇淋时就会胃疼。"
+      }
+    ],
+    "b2_u5p1_alive": [
+      {
+        "en": "The old tree in the park is still alive after the storm.",
+        "zh": "暴风雨过后，公园里的老树仍然活着。"
+      },
+      {
+        "en": "The doctors worked hard to keep the little boy alive.",
+        "zh": "医生们努力让小男孩活下来。"
+      },
+      {
+        "en": "A plant needs water and sunlight to stay alive.",
+        "zh": "植物需要水和阳光才能存活。"
+      }
+    ],
+    "b2_u5p1_bleed": [
+      {
+        "en": "His finger began to bleed after he cut it with a knife.",
+        "zh": "他的手指被刀划伤后开始流血。"
+      },
+      {
+        "en": "If your nose bleeds, sit down and hold your head forward.",
+        "zh": "如果流鼻血，就坐下并让头微微前倾。"
+      },
+      {
+        "en": "The cut on her knee bled a little, so she cleaned it carefully.",
+        "zh": "她膝盖上的伤口流了一点血，所以她仔细清理了一下。"
+      }
+    ],
+    "b2_u5p1_blind": [
+      {
+        "en": "My grandfather is blind, so he uses a special dog to help him.",
+        "zh": "我爷爷失明了，所以他用一只专门的狗来帮助他。"
+      },
+      {
+        "en": "The blind man learned to walk around his home without help.",
+        "zh": "那位失明的男子学会了独自在家周围走动。"
+      },
+      {
+        "en": "Some people are born blind, but they can still live happy lives.",
+        "zh": "有些人天生失明，但他们仍然可以过上幸福的生活。"
+      }
+    ],
+    "b2_u5p1_breath": [
+      {
+        "en": "He took a deep breath before he gave his speech.",
+        "zh": "演讲前他深吸了一口气。"
+      },
+      {
+        "en": "The air was so cold that we could see our breath.",
+        "zh": "空气太冷了，我们都能看到自己呼出的气。"
+      },
+      {
+        "en": "After running up the stairs, she was short of breath.",
+        "zh": "跑上楼梯后，她上气不接下气。"
+      }
+    ],
+    "b2_u5p1_condition": [
+      {
+        "en": "The old car is still in good condition.",
+        "zh": "那辆旧车状况仍然很好。"
+      },
+      {
+        "en": "The doctor said my grandmother's condition was getting better.",
+        "zh": "医生说我奶奶的状况在好转。"
+      },
+      {
+        "en": "He bought a used bike in very good condition.",
+        "zh": "他买了一辆状况非常好的二手自行车。"
+      }
+    ],
+    "b2_u5p1_cure": [
+      {
+        "en": "Doctors are still trying to find a way to cure this disease.",
+        "zh": "医生们仍在努力寻找治愈这种疾病的方法。"
+      },
+      {
+        "en": "A good rest and some medicine cured her cold in a few days.",
+        "zh": "好好休息加上一些药，几天就治好了她的感冒。"
+      },
+      {
+        "en": "There is no easy way to cure a bad toothache.",
+        "zh": "严重的牙疼没有简单的治愈办法。"
+      }
+    ],
+    "b2_u5p1_disabled": [
+      {
+        "en": "There are special seats for disabled passengers on the bus.",
+        "zh": "公交车上有为残障乘客设置的专座。"
+      },
+      {
+        "en": "My uncle is disabled, but he still enjoys playing sports.",
+        "zh": "我叔叔身有残疾，但他仍然喜欢运动。"
+      },
+      {
+        "en": "The school built a ramp for disabled students.",
+        "zh": "学校为残障学生修建了一条坡道。"
+      }
+    ],
+    "b2_u5p1_disease": [
+      {
+        "en": "Clean water helps protect people from many serious diseases.",
+        "zh": "干净的水有助于保护人们免受许多严重疾病的侵害。"
+      },
+      {
+        "en": "This disease spreads quickly in crowded places.",
+        "zh": "这种疾病在拥挤的地方传播得很快。"
+      },
+      {
+        "en": "The doctor asked about my family's history of disease.",
+        "zh": "医生询问了我家族的疾病史。"
+      }
+    ],
+    "b2_u5p1_fitness": [
+      {
+        "en": "My fitness has improved since I started riding my bike to school.",
+        "zh": "自从我开始骑自行车上学，我的体能提高了。"
+      },
+      {
+        "en": "Walking to school every day is good for your fitness.",
+        "zh": "每天步行上学对你的健康有益。"
+      },
+      {
+        "en": "The coach tested the players' fitness before the new season.",
+        "zh": "新赛季开始前，教练测试了球员的体能。"
+      }
+    ],
+    "b2_u5p2_habit": [
+      {
+        "en": "Reading before bed is a good habit for children.",
+        "zh": "睡前阅读对孩子们来说是个好习惯。"
+      },
+      {
+        "en": "He has a habit of drinking a glass of water after waking up.",
+        "zh": "他习惯起床后喝一杯水。"
+      },
+      {
+        "en": "It is hard to break the habit of checking your phone at night.",
+        "zh": "改掉晚上看手机的积习很难。"
+      }
+    ],
+    "b2_u5p2_harm": [
+      {
+        "en": "Too much sugar can harm your teeth.",
+        "zh": "吃太多糖会伤害你的牙齿。"
+      },
+      {
+        "en": "The heavy rain harmed the young plants in the field.",
+        "zh": "大雨损害了田里的幼苗。"
+      },
+      {
+        "en": "Staying up late every night may harm your health.",
+        "zh": "每晚熬夜可能会损害你的健康。"
+      }
+    ],
+    "b2_u5p2_heal": [
+      {
+        "en": "The small cut on my hand healed in a few days.",
+        "zh": "我手上的小伤口几天就愈合了。"
+      },
+      {
+        "en": "It takes time for a broken bone to heal completely.",
+        "zh": "骨折需要时间才能完全愈合。"
+      },
+      {
+        "en": "Fresh air and rest helped him heal after the illness.",
+        "zh": "新鲜空气和休息帮助他在病后康复。"
+      }
+    ],
+    "b2_u5p2_hip": [
+      {
+        "en": "She hurt her hip when she fell off her bike.",
+        "zh": "她从自行车上摔下来时伤到了髋部。"
+      },
+      {
+        "en": "My grandfather's hip hurts when the weather is cold.",
+        "zh": "天气冷的时候我爷爷的髋部就疼。"
+      },
+      {
+        "en": "The doctor told him to lie down and rest his hip.",
+        "zh": "医生让他躺下，让髋部休息。"
+      }
+    ],
+    "b2_u5p2_needle": [
+      {
+        "en": "The nurse used a clean needle to give me my medicine.",
+        "zh": "护士用一根干净的针给我打药。"
+      },
+      {
+        "en": "The nurse threw the used needle into a special box.",
+        "zh": "护士把用过的针扔进一个专门的盒子里。"
+      },
+      {
+        "en": "The needle hurt a little, but it was over quickly.",
+        "zh": "针扎得有点疼，但很快就结束了。"
+      }
+    ],
+    "b2_u5p2_often": [
+      {
+        "en": "We often walk to the park after dinner.",
+        "zh": "我们晚饭后常常去公园散步。"
+      },
+      {
+        "en": "How often do you visit your grandparents?",
+        "zh": "你多久去看一次祖父母？"
+      },
+      {
+        "en": "It often rains in this city during spring.",
+        "zh": "这座城市春天经常下雨。"
+      }
+    ],
+    "b2_u5p2_painful": [
+      {
+        "en": "The young man said the cut on his arm was very painful.",
+        "zh": "年轻人说他手臂上的伤口很痛。"
+      },
+      {
+        "en": "Waiting for the test results was a painful time for me.",
+        "zh": "等待检查结果的那段时间对我来说很痛苦。"
+      },
+      {
+        "en": "It was a painful lesson, but she never made the same mistake again.",
+        "zh": "这是个痛苦的教训，但她再也没犯同样的错误。"
+      }
+    ],
+    "b2_u5p2_result": [
+      {
+        "en": "I am happy with the result of my English test.",
+        "zh": "我对自己的英语考试成绩很满意。"
+      },
+      {
+        "en": "The doctor will call you with the results tomorrow morning.",
+        "zh": "医生明天早上会打电话告诉你检查结果。"
+      },
+      {
+        "en": "The result of the experiment surprised the whole class.",
+        "zh": "这个实验的结果让全班都很惊讶。"
+      }
+    ],
+    "b2_u5p2_tablet": [
+      {
+        "en": "Take one tablet after each meal with a glass of water.",
+        "zh": "每餐后用水服下一片药片。"
+      },
+      {
+        "en": "My mother keeps my pain tablets in a small box.",
+        "zh": "我妈妈把我的止痛药片放在一个小盒子里。"
+      },
+      {
+        "en": "The tablet tasted bitter, so she drank a lot of water.",
+        "zh": "药片很苦，所以她喝了很多水。"
+      }
+    ],
+    "b2_u5p2_treatment": [
+      {
+        "en": "The doctor said the treatment would take about two weeks.",
+        "zh": "医生说治疗大约需要两周。"
+      },
+      {
+        "en": "She is receiving treatment for her back pain at the clinic.",
+        "zh": "她正在诊所接受背痛的治疗。"
+      },
+      {
+        "en": "Rest is an important part of the treatment for a bad cold.",
+        "zh": "休息是治疗重感冒的重要部分。"
+      }
+    ],
+    "b2_u6p1_asleep": [
+      {
+        "en": "The little cat was asleep on the warm windowsill.",
+        "zh": "小猫在温暖的窗台上睡着了。"
+      },
+      {
+        "en": "Please be quiet because the baby has just fallen asleep.",
+        "zh": "请安静点，宝宝刚睡着。"
+      },
+      {
+        "en": "The tired boy fell asleep as soon as he got into bed.",
+        "zh": "疲惫的男孩一上床就睡着了。"
+      }
+    ],
+    "b2_u6p1_belly": [
+      {
+        "en": "The baby laughed when her mother touched her belly.",
+        "zh": "妈妈摸摸宝宝的肚子时，宝宝笑了起来。"
+      },
+      {
+        "en": "He lay on his belly on the floor to look under the bed.",
+        "zh": "他趴在地板上往床底下看。"
+      },
+      {
+        "en": "My belly hurts a little because I ate too fast.",
+        "zh": "我吃得太快，肚子有点疼。"
+      }
+    ],
+    "b2_u6p1_cast": [
+      {
+        "en": "The cast on his leg keeps him from walking for now.",
+        "zh": "他腿上的石膏让他暂时不能走路。"
+      },
+      {
+        "en": "The doctor will remove my cast next Monday.",
+        "zh": "医生下周一将拆掉我的石膏。"
+      },
+      {
+        "en": "Everyone at school signed the cast on his broken arm.",
+        "zh": "学校里的每个人都在他打着石膏的手臂上签了名。"
+      }
+    ],
+    "b2_u6p1_chubby": [
+      {
+        "en": "The chubby baby has round cheeks and a big smile.",
+        "zh": "那个胖乎乎的宝宝有圆圆的脸颊和灿烂的笑容。"
+      },
+      {
+        "en": "Many healthy babies look chubby, and that is quite normal.",
+        "zh": "很多健康的宝宝看起来胖乎乎的，这很正常。"
+      },
+      {
+        "en": "The puppy is chubby because it eats so much.",
+        "zh": "那只小狗胖乎乎的，因为它吃得太多。"
+      }
+    ],
+    "b2_u6p1_clinic": [
+      {
+        "en": "The clinic is busy on Monday mornings.",
+        "zh": "诊所周一早上很忙。"
+      },
+      {
+        "en": "The new clinic near our school opens at eight every morning.",
+        "zh": "我们学校附近的新诊所每天早上八点开门。"
+      },
+      {
+        "en": "There is a small clinic in the village with one doctor.",
+        "zh": "村里有一个只有一名医生的小诊所。"
+      }
+    ],
+    "b2_u6p1_cough": [
+      {
+        "en": "The old man coughed loudly during the whole meeting.",
+        "zh": "那位老人在整个会议期间大声咳嗽。"
+      },
+      {
+        "en": "My sister has a bad cough and needs to stay in bed.",
+        "zh": "我妹妹咳得很厉害，需要卧床休息。"
+      },
+      {
+        "en": "Cover your mouth with a tissue when you cough.",
+        "zh": "咳嗽时用纸巾捂住嘴。"
+      }
+    ],
+    "b2_u6p1_deaf": [
+      {
+        "en": "The boy is deaf, so he talks with his hands.",
+        "zh": "这个男孩失聪了，所以他用手语交谈。"
+      },
+      {
+        "en": "My grandfather is a little deaf and asks us to speak louder.",
+        "zh": "我爷爷有点耳聋，让我们说话大声些。"
+      },
+      {
+        "en": "The music was so loud that it almost made me deaf.",
+        "zh": "音乐声太大，差点把我震聋了。"
+      }
+    ],
+    "b2_u6p1_drug": [
+      {
+        "en": "The new drug helped many patients sleep better.",
+        "zh": "这种新药帮助许多病人睡得更好。"
+      },
+      {
+        "en": "The doctor said the drug should be taken after meals.",
+        "zh": "医生说这种药应在饭后服用。"
+      },
+      {
+        "en": "The doctor gave him a drug to stop the pain.",
+        "zh": "医生给他开了一种止痛药。"
+      }
+    ],
+    "b2_u6p1_emergency": [
+      {
+        "en": "In an emergency, call the police or an ambulance right away.",
+        "zh": "紧急情况下，立刻报警或叫救护车。"
+      },
+      {
+        "en": "The hospital has a special room for emergency cases.",
+        "zh": "医院有一间专门的急诊室。"
+      },
+      {
+        "en": "The storm caused an emergency, and people had to leave their homes.",
+        "zh": "暴风雨造成了紧急情况，人们不得不离开家。"
+      }
+    ],
+    "b2_u6p1_fever": [
+      {
+        "en": "The boy had a high fever and stayed home from school.",
+        "zh": "男孩发高烧，没去上学。"
+      },
+      {
+        "en": "Give her some water and check if her fever goes down.",
+        "zh": "给她喝点水，看看她的烧退没退。"
+      },
+      {
+        "en": "A fever is often a sign that your body is fighting a virus.",
+        "zh": "发烧往往是身体在对抗病毒的一个信号。"
+      }
+    ],
+    "b2_u6p2_forehead": [
+      {
+        "en": "She pushed her hair back from her forehead and smiled.",
+        "zh": "她把头发从额头上撩开，笑了。"
+      },
+      {
+        "en": "The ball hit her forehead, and it hurt a little.",
+        "zh": "球打中了她的额头，有点疼。"
+      },
+      {
+        "en": "She wears a blue hat to keep the sun off her forehead.",
+        "zh": "她戴着一顶蓝帽子，为额头遮挡阳光。"
+      }
+    ],
+    "b2_u6p2_hunger": [
+      {
+        "en": "After the long swim, the children felt strong hunger.",
+        "zh": "游完泳后，孩子们感到非常饿。"
+      },
+      {
+        "en": "Many people work to fight hunger around the world.",
+        "zh": "许多人致力于对抗世界各地的饥饿问题。"
+      },
+      {
+        "en": "The smell of hot soup made my hunger even stronger.",
+        "zh": "热汤的香味让我觉得更饿了。"
+      }
+    ],
+    "b2_u6p2_illness": [
+      {
+        "en": "The little girl missed a week of school because of illness.",
+        "zh": "小女孩因病缺了一周的课。"
+      },
+      {
+        "en": "Fish and vegetables can help protect you from illness.",
+        "zh": "鱼和蔬菜能帮助你预防疾病。"
+      },
+      {
+        "en": "He is still weak after his long illness.",
+        "zh": "久病之后他身体还很虚弱。"
+      }
+    ],
+    "b2_u6p2_muscle": [
+      {
+        "en": "My arm muscles hurt after I carried the heavy boxes.",
+        "zh": "搬完那些重箱子后，我的手臂肌肉疼。"
+      },
+      {
+        "en": "Playing football every day makes his leg muscles strong.",
+        "zh": "每天踢足球使他的腿部肌肉强壮。"
+      },
+      {
+        "en": "She pulled a muscle in her back while playing tennis.",
+        "zh": "她打网球时拉伤了背部的一块肌肉。"
+      }
+    ],
+    "b2_u6p2_nap": [
+      {
+        "en": "My grandfather takes a short nap after lunch every day.",
+        "zh": "我爷爷每天午饭后都小睡一会儿。"
+      },
+      {
+        "en": "The baby had a nap in the afternoon and woke up happy.",
+        "zh": "宝宝下午小睡了一会儿，醒来很开心。"
+      },
+      {
+        "en": "I felt much better after a quick nap on the sofa.",
+        "zh": "在沙发上小睡片刻后我感觉好多了。"
+      }
+    ],
+    "b2_u6p2_normal": [
+      {
+        "en": "Making mistakes is normal when you learn something new.",
+        "zh": "学习新东西时犯错误是很正常的。"
+      },
+      {
+        "en": "The doctor said my temperature was normal again.",
+        "zh": "医生说我的体温又恢复正常了。"
+      },
+      {
+        "en": "After the holiday, the streets returned to normal.",
+        "zh": "假期过后，街道恢复了正常。"
+      }
+    ],
+    "b2_u6p2_operation": [
+      {
+        "en": "The old man had an operation on his heart last week.",
+        "zh": "那位老人上周做了心脏手术。"
+      },
+      {
+        "en": "She felt nervous before the operation, but the doctors were kind.",
+        "zh": "手术前她很紧张，但医生们都很友善。"
+      },
+      {
+        "en": "It took him a month to get well after the operation.",
+        "zh": "手术后他花了一个月才康复。"
+      }
+    ],
+    "b2_u6p2_recover": [
+      {
+        "en": "It took her two weeks to recover from the flu.",
+        "zh": "她花了两个星期才从流感中恢复。"
+      },
+      {
+        "en": "My uncle is recovering slowly after his knee surgery.",
+        "zh": "我叔叔膝盖手术后正在慢慢康复。"
+      },
+      {
+        "en": "Patients need rest and good food to recover quickly.",
+        "zh": "病人需要休息和好食物才能快速康复。"
+      }
+    ],
+    "b2_u6p2_virus": [
+      {
+        "en": "A virus made half the students in our class sick.",
+        "zh": "一种病毒让我们班一半的学生生病了。"
+      },
+      {
+        "en": "Washing your hands often can stop a virus from spreading.",
+        "zh": "经常洗手可以阻止病毒传播。"
+      },
+      {
+        "en": "The doctor said my illness was caused by a virus.",
+        "zh": "医生说我的病是由病毒引起的。"
+      }
+    ],
+    "b2_u6p2_weight": [
+      {
+        "en": "The baby's weight has doubled since he was born.",
+        "zh": "这个婴儿的体重自出生以来翻了一倍。"
+      },
+      {
+        "en": "She lost some weight by eating more vegetables and walking daily.",
+        "zh": "她多吃蔬菜、每天散步，减了一些体重。"
+      },
+      {
+        "en": "Do not carry too much weight in your bag.",
+        "zh": "不要在包里装太重的东西。"
+      }
+    ],
+    "b2_u7p1_agency": [
+      {
+        "en": "The agency found a nice hotel for our family trip.",
+        "zh": "这家旅行社为我们的家庭旅行找到了一家不错的酒店。"
+      },
+      {
+        "en": "The agency helps people find jobs in other countries.",
+        "zh": "这家机构帮助人们在其他国家找工作。"
+      },
+      {
+        "en": "She works for an advertising agency in the city center.",
+        "zh": "她在市中心一家广告公司工作。"
+      }
+    ],
+    "b2_u7p1_baker": [
+      {
+        "en": "The baker gets up at four every morning to make fresh bread.",
+        "zh": "面包师每天早上四点起床做新鲜面包。"
+      },
+      {
+        "en": "My aunt is a baker, and her cakes are famous in town.",
+        "zh": "我姑姑是面包师，她做的蛋糕在镇上很有名。"
+      },
+      {
+        "en": "The baker gave the children a small piece of sweet bread.",
+        "zh": "面包师给了孩子们一小块甜面包。"
+      }
+    ],
+    "b2_u7p1_career": [
+      {
+        "en": "My sister wants to have a career in medicine.",
+        "zh": "我姐姐想在医学领域发展事业。"
+      },
+      {
+        "en": "He started his career as a teacher in a small village.",
+        "zh": "他在一个小村庄当老师开始了自己的职业生涯。"
+      },
+      {
+        "en": "A good education can help you build a successful career.",
+        "zh": "良好的教育能帮助你建立成功的事业。"
+      }
+    ],
+    "b2_u7p1_company": [
+      {
+        "en": "My father works for a big company that makes cars.",
+        "zh": "我爸爸在一家制造汽车的大公司工作。"
+      },
+      {
+        "en": "The company opened a new office in our city last year.",
+        "zh": "这家公司去年在我们城市开设了新办公室。"
+      },
+      {
+        "en": "She started her own company with two friends.",
+        "zh": "她和两个朋友一起创办了自己的公司。"
+      }
+    ],
+    "b2_u7p1_department": [
+      {
+        "en": "My mother works in the sales department of a clothing company.",
+        "zh": "我妈妈在一家服装公司的销售部门工作。"
+      },
+      {
+        "en": "The shoe department is on the second floor of the store.",
+        "zh": "商店的鞋类部在二楼。"
+      },
+      {
+        "en": "He asked the manager to move him to another department.",
+        "zh": "他向经理请求调到另一个部门。"
+      }
+    ],
+    "b2_u7p1_designer": [
+      {
+        "en": "The designer drew a picture of the new school building.",
+        "zh": "设计师画了一幅新教学楼的设计图。"
+      },
+      {
+        "en": "My cousin is a fashion designer in Shanghai.",
+        "zh": "我表姐是上海的一名服装设计师。"
+      },
+      {
+        "en": "My brother is a designer of computer games.",
+        "zh": "我哥哥是一名电脑游戏设计师。"
+      }
+    ],
+    "b2_u7p1_employer": [
+      {
+        "en": "My employer pays for my train ticket to work.",
+        "zh": "我的雇主报销我上班的火车票。"
+      },
+      {
+        "en": "She asked her employer for two days off.",
+        "zh": "她向雇主请了两天假。"
+      },
+      {
+        "en": "A good employer listens to the workers and helps them grow.",
+        "zh": "好的雇主会倾听员工并帮助他们成长。"
+      }
+    ],
+    "b2_u7p1_industry": [
+      {
+        "en": "The tourism industry brings many visitors to our city.",
+        "zh": "旅游业给我们城市带来了许多游客。"
+      },
+      {
+        "en": "The film industry has changed a lot in recent years.",
+        "zh": "电影产业近年来发生了很大变化。"
+      },
+      {
+        "en": "Many people in that town work in the fishing industry.",
+        "zh": "那个镇上的许多人从事渔业。"
+      }
+    ],
+    "b2_u7p1_librarian": [
+      {
+        "en": "The librarian helped me find a book about animals.",
+        "zh": "图书管理员帮我找到了一本关于动物的书。"
+      },
+      {
+        "en": "My aunt is a librarian at the city library.",
+        "zh": "我姑姑是市图书馆的一名图书馆员。"
+      },
+      {
+        "en": "The librarian asked us to keep our voices quiet.",
+        "zh": "图书管理员让我们保持轻声。"
+      }
+    ],
+    "b2_u7p1_manager": [
+      {
+        "en": "The manager talked to each worker about the new plan.",
+        "zh": "经理和每位员工都谈了谈新计划。"
+      },
+      {
+        "en": "My mother is the manager of a small hotel.",
+        "zh": "我妈妈是一家小旅馆的经理。"
+      },
+      {
+        "en": "The store manager helped the old woman find her size.",
+        "zh": "商店经理帮老太太找到了她的尺码。"
+      }
+    ],
+    "b2_u7p2_opportunity": [
+      {
+        "en": "Studying abroad was a great opportunity for her to learn about the world.",
+        "zh": "出国留学对她来说是了解世界的好机会。"
+      },
+      {
+        "en": "The school gave every student the opportunity to join the music club.",
+        "zh": "学校给了每个学生加入音乐社团的机会。"
+      },
+      {
+        "en": "Do not miss this opportunity to improve your English.",
+        "zh": "不要错过这个提高英语水平的机会。"
+      }
+    ],
+    "b2_u7p2_organization": [
+      {
+        "en": "My parents belong to a community organization that helps poor families.",
+        "zh": "我父母属于一个帮助贫困家庭的社区组织。"
+      },
+      {
+        "en": "The organization sent food and clothes to the village.",
+        "zh": "该组织给村里送去了食物和衣服。"
+      },
+      {
+        "en": "Many people gave money to the organization after the storm.",
+        "zh": "暴风雨过后，许多人向该组织捐款。"
+      }
+    ],
+    "b2_u7p2_professional": [
+      {
+        "en": "The professional dancer practiced for hours before the show.",
+        "zh": "这位职业舞者在演出前练习了好几个小时。"
+      },
+      {
+        "en": "The doctor gave us professional advice about healthy eating.",
+        "zh": "医生给了我们关于健康饮食的专业建议。"
+      },
+      {
+        "en": "The photo was taken by a professional photographer.",
+        "zh": "这张照片是由一位专业摄影师拍摄的。"
+      }
+    ],
+    "b2_u7p2_professor": [
+      {
+        "en": "The professor gave a talk about space travel to the students.",
+        "zh": "教授给学生们做了一场关于太空旅行的讲座。"
+      },
+      {
+        "en": "My cousin wants to be a history professor at a university.",
+        "zh": "我表哥想当一名大学历史教授。"
+      },
+      {
+        "en": "The professor answered all our questions with a smile.",
+        "zh": "教授微笑着回答了我们所有问题。"
+      }
+    ],
+    "b2_u7p2_salary": [
+      {
+        "en": "His new job offers a higher salary and longer holidays.",
+        "zh": "他的新工作提供更高的薪水和更长的假期。"
+      },
+      {
+        "en": "She saves part of her salary every month for a house.",
+        "zh": "她每月把一部分工资存起来买房。"
+      },
+      {
+        "en": "The workers asked for a better salary and safer conditions.",
+        "zh": "工人们要求更好的薪水和更安全的条件。"
+      }
+    ],
+    "b2_u7p2_secretary": [
+      {
+        "en": "The secretary booked a meeting room for the manager.",
+        "zh": "秘书为经理预订了一间会议室。"
+      },
+      {
+        "en": "My sister works as a secretary in a law office.",
+        "zh": "我姐姐在一家律师事务所当秘书。"
+      },
+      {
+        "en": "The secretary sent the letter to all the workers by email.",
+        "zh": "秘书通过电子邮件把信发给了所有员工。"
+      }
+    ],
+    "b2_u7p2_staff": [
+      {
+        "en": "The hotel staff were friendly and helped us with our bags.",
+        "zh": "酒店员工很友好，帮我们搬行李。"
+      },
+      {
+        "en": "The manager thanked the staff for their hard work.",
+        "zh": "经理感谢全体员工的辛勤工作。"
+      },
+      {
+        "en": "Our school has a large staff of teachers and nurses.",
+        "zh": "我们学校有大批教师和护士。"
+      }
+    ],
+    "b2_u7p2_trade": [
+      {
+        "en": "The two countries have traded goods for hundreds of years.",
+        "zh": "这两个国家已经进行货物贸易数百年了。"
+      },
+      {
+        "en": "The small shop trades fresh fruit with farmers in the area.",
+        "zh": "这家小店与当地农民交易新鲜水果。"
+      },
+      {
+        "en": "Many ships come to this port to trade.",
+        "zh": "许多船来这个港口进行贸易。"
+      }
+    ],
+    "b2_u7p2_training": [
+      {
+        "en": "The company offers free training to all new workers.",
+        "zh": "公司为所有新员工提供免费培训。"
+      },
+      {
+        "en": "My brother is in training for the city marathon.",
+        "zh": "我哥哥正在为城市马拉松训练。"
+      },
+      {
+        "en": "The training taught us how to use the new computer program.",
+        "zh": "这次培训教会了我们如何使用新电脑程序。"
+      }
+    ],
+    "b2_u7p2_writer": [
+      {
+        "en": "The writer spent five years working on her first book.",
+        "zh": "这位作家花了五年时间写她的第一本书。"
+      },
+      {
+        "en": "She is a writer of children's stories and poems.",
+        "zh": "她是一位儿童故事和诗歌作家。"
+      },
+      {
+        "en": "The writer visited our school and read a story to us.",
+        "zh": "作家来到我们学校，给我们读了一个故事。"
+      }
+    ],
+    "b2_u8p1_advertise": [
+      {
+        "en": "Many companies advertise their products on television and online.",
+        "zh": "许多公司在电视和网络上为产品做广告。"
+      },
+      {
+        "en": "The new bakery advertised its fresh bread with free samples.",
+        "zh": "新面包店用免费样品为新鲜面包做广告。"
+      },
+      {
+        "en": "They advertised the concert on posters all over the town.",
+        "zh": "他们在全镇的海报上为音乐会做广告。"
+      }
+    ],
+    "b2_u8p1_athlete": [
+      {
+        "en": "The young athlete practices swimming for three hours every day.",
+        "zh": "这位年轻运动员每天练习游泳三小时。"
+      },
+      {
+        "en": "My brother is a strong athlete and plays on the school team.",
+        "zh": "我哥哥是个强壮的运动员，在校队打球。"
+      },
+      {
+        "en": "The athletes wore red shirts and ran onto the field.",
+        "zh": "运动员们穿着红衣服跑上了赛场。"
+      }
+    ],
+    "b2_u8p1_benefit": [
+      {
+        "en": "Walking to school every day has many benefits for your health.",
+        "zh": "每天步行上学对健康有很多好处。"
+      },
+      {
+        "en": "The new park brings many benefits to the people in our town.",
+        "zh": "新公园给我们镇上的人带来很多好处。"
+      },
+      {
+        "en": "She told us about the benefits of reading every day.",
+        "zh": "她给我们讲了每天阅读的好处。"
+      }
+    ],
+    "b2_u8p1_business": [
+      {
+        "en": "My uncle's business sells fresh fruit to three schools.",
+        "zh": "我叔叔的生意向三所学校出售新鲜水果。"
+      },
+      {
+        "en": "He started his business in a small shop ten years ago.",
+        "zh": "十年前他在一家小店里开始了自己的生意。"
+      },
+      {
+        "en": "Good service helps a small business grow and keep its customers.",
+        "zh": "良好的服务能帮助小企业成长并留住顾客。"
+      }
+    ],
+    "b2_u8p1_deal": [
+      {
+        "en": "The two companies made a deal to share the new factory.",
+        "zh": "两家公司达成协议，共用新工厂。"
+      },
+      {
+        "en": "After a long talk, they finally made a deal.",
+        "zh": "经过长谈，他们终于达成了协议。"
+      },
+      {
+        "en": "The two leaders signed a deal to build a bridge between the towns.",
+        "zh": "两位领导人签署了在两镇之间建桥的协议。"
+      }
+    ],
+    "b2_u8p1_detective": [
+      {
+        "en": "The detective found the missing bicycle in two days.",
+        "zh": "侦探两天内找到了丢失的自行车。"
+      },
+      {
+        "en": "My favorite book is about a clever detective who solves old crimes.",
+        "zh": "我最喜欢的书讲的是一位破获旧案的聪明侦探。"
+      },
+      {
+        "en": "The detective asked the neighbors what they saw that night.",
+        "zh": "侦探询问邻居们那天晚上看到了什么。"
+      }
+    ],
+    "b2_u8p1_director": [
+      {
+        "en": "The director asked the actors to practice the scene again.",
+        "zh": "导演让演员们再排练一遍这个场景。"
+      },
+      {
+        "en": "My uncle is the director of a small theater in London.",
+        "zh": "我叔叔是伦敦一家小剧院的导演。"
+      },
+      {
+        "en": "The film director won a prize for his new movie.",
+        "zh": "这位电影导演凭借新片获奖了。"
+      }
+    ],
+    "b2_u8p1_duty": [
+      {
+        "en": "Every student has a duty to keep the classroom clean.",
+        "zh": "每个学生都有责任保持教室整洁。"
+      },
+      {
+        "en": "The nurse's main duty is to care for sick children.",
+        "zh": "护士的主要职责是照顾生病的孩子。"
+      },
+      {
+        "en": "He finished his duty at the front desk and went home.",
+        "zh": "他完成前台值勤后就回家了。"
+      }
+    ],
+    "b2_u8p1_firefighter": [
+      {
+        "en": "The firefighter carried the old woman out of the burning house.",
+        "zh": "消防员把老太太从着火的房子里抱了出来。"
+      },
+      {
+        "en": "My cousin wants to be a firefighter when he grows up.",
+        "zh": "我表哥长大后想当消防员。"
+      },
+      {
+        "en": "The firefighters worked all night to stop the fire.",
+        "zh": "消防员们工作了一整夜才扑灭大火。"
+      }
+    ],
+    "b2_u8p1_journalist": [
+      {
+        "en": "The journalist asked the mayor three questions about the new park.",
+        "zh": "记者就新公园向市长提了三个问题。"
+      },
+      {
+        "en": "My aunt is a journalist and writes for a popular newspaper.",
+        "zh": "我姑姑是记者，为一家受欢迎的报纸撰稿。"
+      },
+      {
+        "en": "The journalist traveled to the island to report on the storm.",
+        "zh": "记者前往该岛报道暴风雨的情况。"
+      }
+    ],
+    "b2_u8p2_lawyer": [
+      {
+        "en": "The lawyer explained the contract to us in simple words.",
+        "zh": "律师用简单的话向我们解释了合同。"
+      },
+      {
+        "en": "My cousin is studying hard to become a lawyer.",
+        "zh": "我表哥正在努力学习，想成为一名律师。"
+      },
+      {
+        "en": "The lawyer helped the family get their house back.",
+        "zh": "律师帮助这家人要回了房子。"
+      }
+    ],
+    "b2_u8p2_mayor": [
+      {
+        "en": "The mayor opened the new library with a short speech.",
+        "zh": "市长以简短讲话为新图书馆揭幕。"
+      },
+      {
+        "en": "Our town elected a new mayor last November.",
+        "zh": "我们镇去年十一月选出了新市长。"
+      },
+      {
+        "en": "The mayor promised to build more parks for children.",
+        "zh": "市长承诺为孩子们修建更多公园。"
+      }
+    ],
+    "b2_u8p2_mechanic": [
+      {
+        "en": "The mechanic fixed my bike in less than an hour.",
+        "zh": "机械工不到一小时就修好了我的自行车。"
+      },
+      {
+        "en": "My father is a mechanic at a car repair shop.",
+        "zh": "我爸爸是汽车修理厂的一名机械工。"
+      },
+      {
+        "en": "The mechanic told me the engine needed new oil.",
+        "zh": "机械工告诉我发动机需要换新机油。"
+      }
+    ],
+    "b2_u8p2_musician": [
+      {
+        "en": "The young musician played the piano beautifully at the concert.",
+        "zh": "这位年轻音乐家在音乐会上把钢琴弹得很动听。"
+      },
+      {
+        "en": "My sister is a musician who writes songs for children.",
+        "zh": "我姐姐是一位为孩子们写歌的音乐家。"
+      },
+      {
+        "en": "The musicians practiced together every afternoon before the show.",
+        "zh": "演出前音乐家们每天下午一起排练。"
+      }
+    ],
+    "b2_u8p2_pilot": [
+      {
+        "en": "The pilot greeted every passenger as they got on the plane.",
+        "zh": "飞行员在每位乘客登机时向他们问好。"
+      },
+      {
+        "en": "My teacher's son wants to be a pilot in the future.",
+        "zh": "我老师的儿子将来想当飞行员。"
+      },
+      {
+        "en": "The pilot told the passengers to fasten their seat belts.",
+        "zh": "飞行员让乘客系好安全带。"
+      }
+    ],
+    "b2_u8p2_pirate": [
+      {
+        "en": "The old story is about a pirate who hides gold on an island.",
+        "zh": "这个古老的故事讲的是一个把金子藏在岛上的海盗。"
+      },
+      {
+        "en": "The pirates sailed across the sea in a big wooden ship.",
+        "zh": "海盗们乘着一艘大木船横渡大海。"
+      },
+      {
+        "en": "The story says the pirate buried his gold under a big tree.",
+        "zh": "故事里说那个海盗把金子埋在一棵大树下。"
+      }
+    ],
+    "b2_u8p2_reporter": [
+      {
+        "en": "The reporter wrote a story about the school sports day.",
+        "zh": "记者写了一篇关于学校运动会的报道。"
+      },
+      {
+        "en": "My neighbor is a reporter for a local TV station.",
+        "zh": "我邻居是当地电视台的记者。"
+      },
+      {
+        "en": "The reporter asked the winner how she felt after the race.",
+        "zh": "记者问获胜者赛后感觉如何。"
+      }
+    ],
+    "b2_u8p2_salesman": [
+      {
+        "en": "The salesman showed us three different bicycles.",
+        "zh": "售货员给我们看了三辆不同的自行车。"
+      },
+      {
+        "en": "A shoe salesman helped my father find a pair of boots.",
+        "zh": "一位鞋店售货员帮我爸爸找到了一双靴子。"
+      },
+      {
+        "en": "The salesman explained how the new phone works.",
+        "zh": "售货员解释了这款新手机怎么用。"
+      }
+    ],
+    "b2_u8p2_senior": [
+      {
+        "en": "The senior doctor checked the young patient carefully.",
+        "zh": "资深医生仔细检查了这位年轻病人。"
+      },
+      {
+        "en": "She got a better job because she is now a senior engineer.",
+        "zh": "因为她现在是高级工程师，所以得到了更好的工作。"
+      },
+      {
+        "en": "New workers often ask senior staff for help.",
+        "zh": "新员工常常向资深员工求助。"
+      }
+    ],
+    "b2_u8p2_veterinarian": [
+      {
+        "en": "The veterinarian gave my cat a check-up and some medicine.",
+        "zh": "兽医给我的猫做了检查，还开了一些药。"
+      },
+      {
+        "en": "We asked the veterinarian how to keep our rabbit healthy.",
+        "zh": "我们问兽医怎样让我们的兔子保持健康。"
+      },
+      {
+        "en": "We took our sick dog to the veterinarian on Saturday morning.",
+        "zh": "周六早上我们带生病的狗去看了兽医。"
+      }
+    ],
+    "b2_u9p1_clearly": [
+      {
+        "en": "Please speak clearly so everyone in the back row can hear you.",
+        "zh": "请说清楚些，让后排的每个人都听得见你说话。"
+      },
+      {
+        "en": "The teacher wrote the new words clearly on the whiteboard.",
+        "zh": "老师把新单词清晰地写在了白板上。"
+      },
+      {
+        "en": "Our map clearly shows the way to the train station.",
+        "zh": "我们的地图清楚地标出了去火车站的路。"
+      }
+    ],
+    "b2_u9p1_comment": [
+      {
+        "en": "My sister left a nice comment under my new photo.",
+        "zh": "我姐姐在我的新照片下面留了一条好评。"
+      },
+      {
+        "en": "The coach made a comment about our hard work.",
+        "zh": "教练对我们的努力表示了赞扬。"
+      },
+      {
+        "en": "Did you read the comments under that funny video?",
+        "zh": "你读了那个搞笑视频下面的评论吗？"
+      }
+    ],
+    "b2_u9p1_context": [
+      {
+        "en": "You can often guess a new word's meaning from the context.",
+        "zh": "你常常可以根据上下文猜出一个生词的意思。"
+      },
+      {
+        "en": "The teacher showed us how to use this phrase in context.",
+        "zh": "老师向我们展示了如何在语境中使用这个短语。"
+      },
+      {
+        "en": "Without context, this sentence is hard to understand.",
+        "zh": "没有上下文，这个句子很难理解。"
+      }
+    ],
+    "b2_u9p1_conversation": [
+      {
+        "en": "I had a long conversation with my aunt on the phone.",
+        "zh": "我和我姑姑在电话里聊了很久。"
+      },
+      {
+        "en": "Their conversation stopped when the teacher walked into the room.",
+        "zh": "老师走进房间时，他们的谈话停了下来。"
+      },
+      {
+        "en": "Good friends can have a conversation about almost anything.",
+        "zh": "好朋友几乎可以就任何事情交谈。"
+      }
+    ],
+    "b2_u9p1_detail": [
+      {
+        "en": "Please check every detail of your homework before you hand it in.",
+        "zh": "交作业前请检查作业中的每一个细节。"
+      },
+      {
+        "en": "The police officer asked me to describe the car in detail.",
+        "zh": "警察让我详细描述那辆汽车。"
+      },
+      {
+        "en": "She remembered every small detail of her first day at school.",
+        "zh": "她记得上学第一天的每一个小细节。"
+      }
+    ],
+    "b2_u9p1_diary": [
+      {
+        "en": "He keeps a diary and writes in it before bed.",
+        "zh": "他每天睡前都会记日记。"
+      },
+      {
+        "en": "Her old diary holds many memories from her college years.",
+        "zh": "她的旧日记本里珍藏着许多大学时代的回忆。"
+      },
+      {
+        "en": "I forgot my diary on the train yesterday morning.",
+        "zh": "昨天早上我把日记本忘在火车上了。"
+      }
+    ],
+    "b2_u9p1_document": [
+      {
+        "en": "Please sign this document and give it back to me.",
+        "zh": "请在这份文件上签字，然后把它还给我。"
+      },
+      {
+        "en": "I saved the important document on my computer and printed a copy.",
+        "zh": "我把重要文件保存在电脑上，还打印了一份。"
+      },
+      {
+        "en": "The lawyer read every page of the document carefully.",
+        "zh": "律师仔细阅读了这份文件的每一页。"
+      }
+    ],
+    "b2_u9p1_explanation": [
+      {
+        "en": "Thank you for your clear explanation of the new rules.",
+        "zh": "谢谢你清楚地解释了新规定。"
+      },
+      {
+        "en": "The scientist gave a simple explanation for the strange light in the sky.",
+        "zh": "科学家对天空中的奇怪光现象给出了简单的解释。"
+      },
+      {
+        "en": "I still need an explanation for why you came home so late.",
+        "zh": "我还需要你解释一下为什么这么晚才回家。"
+      }
+    ],
+    "b2_u9p1_internet": [
+      {
+        "en": "We use the internet to buy tickets and watch movies.",
+        "zh": "我们用互联网买票和看电影。"
+      },
+      {
+        "en": "The internet was very slow at our hotel last night.",
+        "zh": "昨晚我们酒店的网速非常慢。"
+      },
+      {
+        "en": "Many students search the internet for ideas before writing a report.",
+        "zh": "许多学生在写报告前会到网上寻找思路。"
+      }
+    ],
+    "b2_u9p1_list": [
+      {
+        "en": "I always make a list before I go to the supermarket.",
+        "zh": "我去超市之前总是先列一张清单。"
+      },
+      {
+        "en": "Her name is at the top of the list.",
+        "zh": "她的名字在名单的最上面。"
+      },
+      {
+        "en": "Please add milk and eggs to the shopping list.",
+        "zh": "请把牛奶和鸡蛋加到购物清单里。"
+      }
+    ],
+    "b2_u9p2_meaning": [
+      {
+        "en": "Can you tell me the meaning of this word?",
+        "zh": "你能告诉我这个单词的意思吗？"
+      },
+      {
+        "en": "The meaning of her smile was clear to everyone.",
+        "zh": "每个人都能明白她微笑的含义。"
+      },
+      {
+        "en": "Some poems have a deep meaning that takes time to understand.",
+        "zh": "有些诗含义深刻，需要时间来理解。"
+      }
+    ],
+    "b2_u9p2_news": [
+      {
+        "en": "My grandmother called me with the good news about her health.",
+        "zh": "奶奶打电话告诉我关于她健康状况的好消息。"
+      },
+      {
+        "en": "I watch the news with my father every evening.",
+        "zh": "我每天晚上都和爸爸一起看新闻。"
+      },
+      {
+        "en": "The news about the storm spread quickly through the town.",
+        "zh": "关于暴风雨的消息很快传遍了整个小镇。"
+      }
+    ],
+    "b2_u9p2_note": [
+      {
+        "en": "I left a short note on the door for my roommate.",
+        "zh": "我在门上给室友留了一张短便条。"
+      },
+      {
+        "en": "She reads her notes carefully before an exam.",
+        "zh": "考试前她会认真阅读自己的笔记。"
+      },
+      {
+        "en": "The doctor's note says I should rest for three days.",
+        "zh": "医生的便条上写着我应该休息三天。"
+      }
+    ],
+    "b2_u9p2_notebook": [
+      {
+        "en": "He carries a small notebook in his bag to record ideas.",
+        "zh": "他包里带着一个小笔记本用来记录想法。"
+      },
+      {
+        "en": "I spilled coffee on my notebook this morning.",
+        "zh": "今天早上我把咖啡洒在了笔记本上。"
+      },
+      {
+        "en": "Each student needs a new notebook for art class.",
+        "zh": "每个学生上美术课都需要一个新笔记本。"
+      }
+    ],
+    "b2_u9p2_problem": [
+      {
+        "en": "Our car has a problem, so we will take the bus.",
+        "zh": "我们的车出了问题，所以我们要坐公交车。"
+      },
+      {
+        "en": "Please calm down and tell me the problem slowly.",
+        "zh": "请冷静下来，慢慢告诉我问题是什么。"
+      },
+      {
+        "en": "The hardest problem on the test was the last one.",
+        "zh": "考试中最难的题目是最后一道。"
+      }
+    ],
+    "b2_u9p2_repeat": [
+      {
+        "en": "Could you repeat the question a little more slowly?",
+        "zh": "你能把问题再慢一点重复一遍吗？"
+      },
+      {
+        "en": "The little boy likes to repeat everything his father says.",
+        "zh": "小男孩喜欢重复他爸爸说的每一句话。"
+      },
+      {
+        "en": "Try not to repeat the same word in every sentence.",
+        "zh": "尽量不要在每个句子里重复同一个词。"
+      }
+    ],
+    "b2_u9p2_shout": [
+      {
+        "en": "Please don't shout in the library because people are reading.",
+        "zh": "请不要在图书馆里大喊大叫，因为大家都在看书。"
+      },
+      {
+        "en": "She had to shout to be heard over the loud music.",
+        "zh": "音乐太响了，她不得不大声喊才能让人听见。"
+      },
+      {
+        "en": "The excited children shouted with joy when they saw the sea.",
+        "zh": "兴奋的孩子们看到大海时高兴地欢呼起来。"
+      }
+    ],
+    "b2_u9p2_show": [
+      {
+        "en": "Can you show me how to open this box?",
+        "zh": "你能给我演示一下怎么打开这个盒子吗？"
+      },
+      {
+        "en": "The guide showed the visitors around the old castle.",
+        "zh": "导游带着游客参观了那座古老的城堡。"
+      },
+      {
+        "en": "The photos show how much the city has changed.",
+        "zh": "这些照片展示了这座城市发生了多大的变化。"
+      }
+    ],
+    "b2_u9p2_speak": [
+      {
+        "en": "I was too nervous to speak in front of the class.",
+        "zh": "我太紧张了，没能在全班面前发言。"
+      },
+      {
+        "en": "Please speak more slowly because I cannot follow you.",
+        "zh": "请说慢一点，因为我跟不上你。"
+      },
+      {
+        "en": "My cousin from Canada can speak three languages fluently.",
+        "zh": "我来自加拿大的表弟能流利地说三种语言。"
+      }
+    ],
+    "b2_u9p2_write": [
+      {
+        "en": "Please write your name at the top of the paper.",
+        "zh": "请在试卷顶部写上你的名字。"
+      },
+      {
+        "en": "She writes a short poem every Sunday afternoon.",
+        "zh": "她每个星期天下午都会写一首小诗。"
+      },
+      {
+        "en": "I need to write a thank-you card to my neighbor.",
+        "zh": "我需要给邻居写一张感谢卡。"
+      }
+    ],
+    "b2_u10p1_bow": [
+      {
+        "en": "Students in Japan usually bow to their teachers at school.",
+        "zh": "在日本，学生们在学校通常会对老师鞠躬。"
+      },
+      {
+        "en": "The young actor bowed to the audience after the play.",
+        "zh": "演出结束后，这位年轻演员向观众鞠了一躬。"
+      },
+      {
+        "en": "Players from both teams bow to the fans after the game.",
+        "zh": "比赛结束后，两队球员都会向球迷鞠躬致意。"
+      }
+    ],
+    "b2_u10p1_envelope": [
+      {
+        "en": "Please put the letter in a big brown envelope.",
+        "zh": "请把信装进一个大大的棕色信封里。"
+      },
+      {
+        "en": "There is no address on the front of the envelope.",
+        "zh": "信封正面没有写地址。"
+      },
+      {
+        "en": "She opened the envelope slowly and found a birthday card.",
+        "zh": "她慢慢打开信封，发现里面有一张生日贺卡。"
+      }
+    ],
+    "b2_u10p1_forget": [
+      {
+        "en": "Don't forget to bring your umbrella tomorrow morning.",
+        "zh": "明天早上别忘了带伞。"
+      },
+      {
+        "en": "I forgot where I put my glasses again.",
+        "zh": "我又忘记把眼镜放在哪里了。"
+      },
+      {
+        "en": "He will never forget the day he met his best friend.",
+        "zh": "他永远不会忘记遇见他最好朋友的那一天。"
+      }
+    ],
+    "b2_u10p1_fully": [
+      {
+        "en": "The baby is not fully asleep, so please be quiet.",
+        "zh": "宝宝还没有完全睡着，所以请安静一点。"
+      },
+      {
+        "en": "I do not fully understand the last part of the story.",
+        "zh": "我没有完全理解故事的最后一个部分。"
+      },
+      {
+        "en": "The new road is fully open to cars and trucks.",
+        "zh": "这条新路已完全对汽车和卡车开放。"
+      }
+    ],
+    "b2_u10p1_greet": [
+      {
+        "en": "The shopkeeper greeted us with a warm smile.",
+        "zh": "店主用温暖的微笑迎接我们。"
+      },
+      {
+        "en": "My dog always greets me at the door when I come home.",
+        "zh": "我回家时，我的狗总是在门口迎接我。"
+      },
+      {
+        "en": "It is polite to greet the guests at the party.",
+        "zh": "在聚会上向客人问好是有礼貌的。"
+      }
+    ],
+    "b2_u10p1_handwriting": [
+      {
+        "en": "Her handwriting is so neat that it looks like a computer font.",
+        "zh": "她的字迹非常工整，看起来就像电脑字体。"
+      },
+      {
+        "en": "I cannot read my doctor's handwriting at all.",
+        "zh": "我完全看不懂医生的字迹。"
+      },
+      {
+        "en": "Practice your handwriting and your letters will look better.",
+        "zh": "多练习书法，你的字会写得更好看。"
+      }
+    ],
+    "b2_u10p1_ink": [
+      {
+        "en": "Be careful, or the ink from your pen will get on your hands.",
+        "zh": "小心点，不然你钢笔上的墨水会弄到手上。"
+      },
+      {
+        "en": "The artist draws beautiful flowers with black ink.",
+        "zh": "这位画家用黑色墨水画出美丽的花朵。"
+      },
+      {
+        "en": "I need to buy blue ink for my printer.",
+        "zh": "我需要为我的打印机买蓝色墨水。"
+      }
+    ],
+    "b2_u10p1_invite": [
+      {
+        "en": "We invited our neighbors to dinner on Friday evening.",
+        "zh": "我们邀请邻居们周五晚上来吃晚饭。"
+      },
+      {
+        "en": "Sarah invites me to go swimming every summer.",
+        "zh": "莎拉每年夏天都邀请我去游泳。"
+      },
+      {
+        "en": "Did you invite your classmates to your birthday party?",
+        "zh": "你邀请同学们来参加你的生日聚会了吗？"
+      }
+    ],
+    "b2_u10p1_joke": [
+      {
+        "en": "My grandpa told a funny joke, and everyone laughed.",
+        "zh": "爷爷讲了一个有趣的笑话，大家都笑了。"
+      },
+      {
+        "en": "I didn't understand his joke about the cat and the fish.",
+        "zh": "我没听懂他那个关于猫和鱼的笑话。"
+      },
+      {
+        "en": "The students love to share jokes during lunch.",
+        "zh": "学生们喜欢在午餐时间分享笑话。"
+      }
+    ],
+    "b2_u10p1_maybe": [
+      {
+        "en": "Maybe we can meet at the park after school.",
+        "zh": "也许我们放学后可以在公园见面。"
+      },
+      {
+        "en": "I am not sure, but maybe it will rain tonight.",
+        "zh": "我不确定，不过今晚也许会下雨。"
+      },
+      {
+        "en": "The new student is maybe the tallest boy in our class.",
+        "zh": "那个新同学也许是我们班最高的男生。"
+      }
+    ],
+    "b2_u10p2_meeting": [
+      {
+        "en": "The meeting starts at nine in the morning.",
+        "zh": "会议早上九点开始。"
+      },
+      {
+        "en": "Everyone was late to the meeting because of the snow.",
+        "zh": "因为下雪，大家开会都迟到了。"
+      },
+      {
+        "en": "We will talk about the plan at the meeting tomorrow.",
+        "zh": "我们将在明天的会议上讨论这个计划。"
+      }
+    ],
+    "b2_u10p2_message": [
+      {
+        "en": "I got a message from my friend asking for help.",
+        "zh": "我收到朋友发来的消息，请求我帮忙。"
+      },
+      {
+        "en": "Please leave a message if I don't answer the phone.",
+        "zh": "如果我没有接电话，请留言。"
+      },
+      {
+        "en": "The coach sent a message to the team about practice.",
+        "zh": "教练给队里发了一条关于训练的消息。"
+      }
+    ],
+    "b2_u10p2_postcard": [
+      {
+        "en": "I bought a postcard with a picture of the beach.",
+        "zh": "我买了一张印有海滩图片的明信片。"
+      },
+      {
+        "en": "She sent me a postcard from her trip to Italy.",
+        "zh": "她从意大利旅行时给我寄了一张明信片。"
+      },
+      {
+        "en": "There is no room for the address on this small postcard.",
+        "zh": "这张小明信片上没有地方写地址。"
+      }
+    ],
+    "b2_u10p2_print": [
+      {
+        "en": "Can you print two copies of this page for me?",
+        "zh": "你能帮我打印两页这个吗？"
+      },
+      {
+        "en": "The shop prints T-shirts with photos and names.",
+        "zh": "这家店可以印制带有照片和名字的T恤。"
+      },
+      {
+        "en": "I need to print my ticket before I catch the train.",
+        "zh": "我需要在赶火车前把车票打印出来。"
+      }
+    ],
+    "b2_u10p2_sorry": [
+      {
+        "en": "I felt sorry for the boy who lost his dog.",
+        "zh": "我为那个丢了狗的男孩感到难过。"
+      },
+      {
+        "en": "She was sorry that she missed her best friend's wedding.",
+        "zh": "她错过了最好朋友的婚礼，感到很遗憾。"
+      },
+      {
+        "en": "He said sorry for not returning the book on time.",
+        "zh": "他因为没有按时还书而道了歉。"
+      }
+    ],
+    "b2_u10p2_stamp": [
+      {
+        "en": "You need a stamp to send this letter to Canada.",
+        "zh": "寄这封信到加拿大需要贴一张邮票。"
+      },
+      {
+        "en": "My little brother likes to collect stamps from many countries.",
+        "zh": "我弟弟喜欢收集来自许多国家的邮票。"
+      },
+      {
+        "en": "I bought a book of stamps at the post office.",
+        "zh": "我在邮局买了一整版邮票。"
+      }
+    ],
+    "b2_u10p2_sure": [
+      {
+        "en": "Are you sure you locked the door before leaving?",
+        "zh": "你确定离开前锁门了吗？"
+      },
+      {
+        "en": "I am sure our team will win the game this Saturday.",
+        "zh": "我确信我们队会赢下本周六的比赛。"
+      },
+      {
+        "en": "I was not sure which train to take, so I asked a worker.",
+        "zh": "我不确定该坐哪趟火车，所以问了一位工作人员。"
+      }
+    ],
+    "b2_u10p2_talk": [
+      {
+        "en": "Let's sit down and talk about our weekend plans over tea.",
+        "zh": "我们坐下来边喝茶边聊聊周末的计划吧。"
+      },
+      {
+        "en": "My mother talked with my teacher for half an hour.",
+        "zh": "我妈妈和老师谈了半个小时。"
+      },
+      {
+        "en": "The two friends talk on the phone every Friday night.",
+        "zh": "这两个朋友每周五晚上都会通电话。"
+      }
+    ],
+    "b2_u10p2_tell": [
+      {
+        "en": "Please tell me when the next bus leaves.",
+        "zh": "请告诉我下一班公交车什么时候出发。"
+      },
+      {
+        "en": "My father told a funny story about his childhood.",
+        "zh": "爸爸讲了一个关于他童年的有趣故事。"
+      },
+      {
+        "en": "I can never tell whether she is happy or sad.",
+        "zh": "我永远分不清她是开心还是难过。"
+      }
+    ],
+    "b2_u10p2_welcome": [
+      {
+        "en": "The host welcomed every guest at the front door.",
+        "zh": "主人在前门迎接每一位客人。"
+      },
+      {
+        "en": "My classmates welcomed me warmly when I moved to the new school.",
+        "zh": "我转到新学校时，同学们热情地欢迎了我。"
+      },
+      {
+        "en": "Let's welcome the new students with a small party.",
+        "zh": "我们用一个小聚会来欢迎新同学吧。"
+      }
+    ],
+    "b2_u11p1_academy": [
+      {
+        "en": "She studies dance at a local academy twice a week.",
+        "zh": "她每周两次在当地的学院学习舞蹈。"
+      },
+      {
+        "en": "The police academy trains young people to become officers.",
+        "zh": "警察学院培训年轻人成为警官。"
+      },
+      {
+        "en": "My brother joined a sports academy to improve his swimming.",
+        "zh": "我哥哥加入了一所体育学院来提高游泳水平。"
+      }
+    ],
+    "b2_u11p1_campus": [
+      {
+        "en": "The university campus is green and quiet in spring.",
+        "zh": "春天，大学校园绿意盎然，十分安静。"
+      },
+      {
+        "en": "Students can ride bikes around the campus for free.",
+        "zh": "学生们可以免费骑自行车逛校园。"
+      },
+      {
+        "en": "I met my best friend at a small coffee shop on campus.",
+        "zh": "我是在校园里的一家小咖啡馆遇见我最好的朋友的。"
+      }
+    ],
+    "b2_u11p1_childhood": [
+      {
+        "en": "She spent her childhood in a small village by the sea.",
+        "zh": "她在海边的一个小村庄度过了童年。"
+      },
+      {
+        "en": "I still remember the games I loved in my childhood.",
+        "zh": "我仍然记得童年时喜爱的游戏。"
+      },
+      {
+        "en": "His childhood was full of music and books.",
+        "zh": "他的童年充满了音乐和书籍。"
+      }
+    ],
+    "b2_u11p1_course": [
+      {
+        "en": "I am taking an online course about photography this month.",
+        "zh": "这个月我在上一门关于摄影的网络课程。"
+      },
+      {
+        "en": "The writing course helped me improve my essays.",
+        "zh": "写作课程帮助我提高了写文章的水平。"
+      },
+      {
+        "en": "How long does this online course at the college last?",
+        "zh": "这所大学的这门网络课程要上多久？"
+      }
+    ],
+    "b2_u11p1_crayon": [
+      {
+        "en": "The little boy drew a red bus with a crayon.",
+        "zh": "小男孩用蜡笔画了一辆红色的公共汽车。"
+      },
+      {
+        "en": "I found a box of old crayons under the sofa.",
+        "zh": "我在沙发下面找到了一盒旧蜡笔。"
+      },
+      {
+        "en": "Please share your crayons with the child next to you.",
+        "zh": "请把你的蜡笔分享给你旁边的孩子。"
+      }
+    ],
+    "b2_u11p1_difficulty": [
+      {
+        "en": "I had difficulty finding the address on the map.",
+        "zh": "我在地图上很难找到那个地址。"
+      },
+      {
+        "en": "The old man walks with difficulty because of his bad knee.",
+        "zh": "那位老人因为膝盖不好，走路很困难。"
+      },
+      {
+        "en": "She faced many difficulties during her first year of college.",
+        "zh": "大学第一年她面临了许多困难。"
+      }
+    ],
+    "b2_u11p1_eraser": [
+      {
+        "en": "Can I borrow your eraser for a moment?",
+        "zh": "我能借用一下你的橡皮吗？"
+      },
+      {
+        "en": "He used an eraser to clean the wrong answer.",
+        "zh": "他用橡皮擦掉了错误的答案。"
+      },
+      {
+        "en": "There are two small erasers and a pencil in my bag.",
+        "zh": "我的包里有两块小橡皮和一支铅笔。"
+      }
+    ],
+    "b2_u11p1_gym": [
+      {
+        "en": "I go to the gym three times a week.",
+        "zh": "我每周去健身房三次。"
+      },
+      {
+        "en": "Our school gym was full of parents on sports day.",
+        "zh": "运动会上，我们学校的体育馆里挤满了家长。"
+      },
+      {
+        "en": "The school gym is closed this week for repairs.",
+        "zh": "学校体育馆本周因维修关闭。"
+      }
+    ],
+    "b2_u11p1_kindergarten": [
+      {
+        "en": "My little sister will start kindergarten next September.",
+        "zh": "我妹妹明年九月就要上幼儿园了。"
+      },
+      {
+        "en": "The kindergarten teachers read stories to the children every day.",
+        "zh": "幼儿园老师每天给孩子们读故事。"
+      },
+      {
+        "en": "I visited my old kindergarten and remembered my first teacher.",
+        "zh": "我回到以前的幼儿园，想起了我的第一位老师。"
+      }
+    ],
+    "b2_u11p1_learn": [
+      {
+        "en": "I want to learn how to cook simple meals.",
+        "zh": "我想学做简单的饭菜。"
+      },
+      {
+        "en": "She learned to ride a bike when she was five.",
+        "zh": "她五岁时学会了骑自行车。"
+      },
+      {
+        "en": "We learn a lot about animals at the museum.",
+        "zh": "我们在博物馆里学到了很多关于动物的知识。"
+      }
+    ],
+    "b2_u11p2_lecture": [
+      {
+        "en": "The lecture about space was interesting and easy to follow.",
+        "zh": "那场关于太空的讲座既有趣又容易听懂。"
+      },
+      {
+        "en": "I listened to a lecture on ancient history last night.",
+        "zh": "昨晚我听了一场关于古代历史的讲座。"
+      },
+      {
+        "en": "Please stop talking during the professor's long lecture today.",
+        "zh": "今天教授的长讲座期间请不要讲话。"
+      }
+    ],
+    "b2_u11p2_marker": [
+      {
+        "en": "The teacher used a red marker to fix the date on the board.",
+        "zh": "老师用红色记号笔改正了白板上的日期。"
+      },
+      {
+        "en": "I bought three colorful markers for my art project.",
+        "zh": "我为美术作业买了三支彩色记号笔。"
+      },
+      {
+        "en": "Someone left the cap off the marker, so it dried out.",
+        "zh": "有人没盖记号笔的笔帽，所以笔干了。"
+      }
+    ],
+    "b2_u11p2_purpose": [
+      {
+        "en": "What is the purpose of this small plastic box?",
+        "zh": "这个小塑料盒子是做什么用的？"
+      },
+      {
+        "en": "The teacher explained the purpose of today's group project.",
+        "zh": "老师解释了今天小组作业的目的。"
+      },
+      {
+        "en": "He joined the club for the purpose of making new friends.",
+        "zh": "他加入这个俱乐部是为了结交新朋友。"
+      }
+    ],
+    "b2_u11p2_rank": [
+      {
+        "en": "The judges ranked the paintings from best to worst.",
+        "zh": "评委们把画作从最好到最差排了名。"
+      },
+      {
+        "en": "This city ranks among the cleanest in the country.",
+        "zh": "这座城市位列全国最干净的城市之一。"
+      },
+      {
+        "en": "My brother is ranked third in his chess group.",
+        "zh": "我哥哥在他的国际象棋小组中排名第三。"
+      }
+    ],
+    "b2_u11p2_student": [
+      {
+        "en": "Every student in the class must bring a pen.",
+        "zh": "班上每个学生都必须带一支笔。"
+      },
+      {
+        "en": "The new student sat alone at lunch on her first day.",
+        "zh": "新来的学生第一天午餐时一个人坐着。"
+      },
+      {
+        "en": "Many students walk to school when the weather is nice.",
+        "zh": "天气好的时候，许多学生步行去上学。"
+      }
+    ],
+    "b2_u11p2_teach": [
+      {
+        "en": "My aunt teaches history at a high school.",
+        "zh": "我阿姨在一所中学教历史。"
+      },
+      {
+        "en": "Can you teach me how to play this card game?",
+        "zh": "你能教我玩这个纸牌游戏吗？"
+      },
+      {
+        "en": "The old farmer taught his children how to grow tomatoes.",
+        "zh": "那位老农教他的孩子们如何种西红柿。"
+      }
+    ],
+    "b2_u11p2_understand": [
+      {
+        "en": "I understand the question, but I don't know the answer.",
+        "zh": "我明白这个问题，但我不知道答案。"
+      },
+      {
+        "en": "Please speak slowly so I can understand what you mean.",
+        "zh": "请说慢一点，这样我才能听懂你的意思。"
+      },
+      {
+        "en": "The little girl doesn't understand why her friend is crying.",
+        "zh": "小女孩不明白她的朋友为什么在哭。"
+      }
+    ],
+    "b2_u11p2_university": [
+      {
+        "en": "My cousin will study engineering at a university abroad.",
+        "zh": "我表哥将去国外的一所大学学习工程学。"
+      },
+      {
+        "en": "The university has a large library and a modern sports center.",
+        "zh": "这所大学有一个大图书馆和一个现代化的体育中心。"
+      },
+      {
+        "en": "She graduated from a university in Beijing two years ago.",
+        "zh": "她两年前从北京的一所大学毕业。"
+      }
+    ],
+    "b2_u11p2_vocabulary": [
+      {
+        "en": "Reading every day helps you build a larger vocabulary.",
+        "zh": "每天阅读有助于你积累更大的词汇量。"
+      },
+      {
+        "en": "Our English teacher gave us ten new vocabulary words today.",
+        "zh": "今天英语老师给了我们十个新词汇。"
+      },
+      {
+        "en": "The vocabulary in this story is easy for beginners.",
+        "zh": "这个故事里的词汇对初学者来说很容易。"
+      }
+    ],
+    "b2_u11p2_whiteboard": [
+      {
+        "en": "The teacher wrote the new words on the whiteboard carefully.",
+        "zh": "老师仔细地把新单词写在了白板上。"
+      },
+      {
+        "en": "Please clean the whiteboard after the last class.",
+        "zh": "请在下课后把白板擦干净。"
+      },
+      {
+        "en": "The boy drew a big elephant on the whiteboard.",
+        "zh": "男孩在白板上画了一头大象。"
+      }
+    ],
+    "b2_u12p1_blackboard": [
+      {
+        "en": "The teacher wrote the date on the blackboard in chalk.",
+        "zh": "老师用粉笔把日期写在了黑板上。"
+      },
+      {
+        "en": "I couldn't see the blackboard from the back of the classroom.",
+        "zh": "从教室后面我看不清黑板。"
+      },
+      {
+        "en": "Jeff cleaned the blackboard after the math lesson.",
+        "zh": "数学课后杰夫把黑板擦干净了。"
+      }
+    ],
+    "b2_u12p1_cafeteria": [
+      {
+        "en": "We usually eat lunch in the school cafeteria at noon.",
+        "zh": "我们通常中午在学校食堂吃午饭。"
+      },
+      {
+        "en": "The cafeteria was very crowded, so we sat outside.",
+        "zh": "食堂太拥挤了，所以我们坐在了外面。"
+      },
+      {
+        "en": "My friend works in the cafeteria during the summer.",
+        "zh": "我的朋友夏天在食堂工作。"
+      }
+    ],
+    "b2_u12p1_chalk": [
+      {
+        "en": "The children drew a long river on the sidewalk with colored chalk.",
+        "zh": "孩子们用彩色粉笔在人行道上画了一条长长的河。"
+      },
+      {
+        "en": "The teacher's hands were white from writing with chalk.",
+        "zh": "老师因写粉笔字，双手都变白了。"
+      },
+      {
+        "en": "We need more white chalk for the new classroom.",
+        "zh": "新教室需要更多的白粉笔。"
+      }
+    ],
+    "b2_u12p1_check": [
+      {
+        "en": "Please check your answers before handing in the test.",
+        "zh": "交试卷前请检查你的答案。"
+      },
+      {
+        "en": "My father checks the locks on the doors every night.",
+        "zh": "我爸爸每天晚上都检查门锁。"
+      },
+      {
+        "en": "I checked my backpack and found my missing textbook.",
+        "zh": "我检查了书包，找到了不见的课本。"
+      }
+    ],
+    "b2_u12p1_classmate": [
+      {
+        "en": "My classmate shared her umbrella with me in the rain.",
+        "zh": "我的同学在雨中和我共撑一把伞。"
+      },
+      {
+        "en": "He sits next to a friendly classmate in math class.",
+        "zh": "数学课上他坐在一位友好的同学旁边。"
+      },
+      {
+        "en": "Several classmates met up at the library to study together.",
+        "zh": "几个同学在图书馆碰面，一起学习。"
+      }
+    ],
+    "b2_u12p1_club": [
+      {
+        "en": "She joined the school art club last term.",
+        "zh": "她上学期加入了学校的艺术俱乐部。"
+      },
+      {
+        "en": "The book club meets in the library every Thursday afternoon.",
+        "zh": "读书俱乐部每周四下午在图书馆聚会。"
+      },
+      {
+        "en": "My friends and I started a running club after school.",
+        "zh": "我和朋友们放学后成立了一个跑步俱乐部。"
+      }
+    ],
+    "b2_u12p1_dictionary": [
+      {
+        "en": "I always keep a small dictionary on my desk.",
+        "zh": "我总是在书桌上放一本小词典。"
+      },
+      {
+        "en": "A good dictionary can help you spell difficult words.",
+        "zh": "一本好词典能帮你拼写难词。"
+      },
+      {
+        "en": "This old dictionary once belonged to my grandfather.",
+        "zh": "这本旧词典曾经是我爷爷的。"
+      }
+    ],
+    "b2_u12p1_homework": [
+      {
+        "en": "I finished all my math homework before dinner tonight.",
+        "zh": "今晚我在晚饭前完成了所有数学作业。"
+      },
+      {
+        "en": "The history homework was long, but it was interesting.",
+        "zh": "历史作业很多，但很有趣。"
+      },
+      {
+        "en": "Our teacher does not give us homework on Fridays.",
+        "zh": "我们老师星期五不给我们布置作业。"
+      }
+    ],
+    "b2_u12p1_junior": [
+      {
+        "en": "My brother plays on the junior basketball team at school.",
+        "zh": "我弟弟在学校低年级篮球队打球。"
+      },
+      {
+        "en": "The junior students have their own reading room in the library.",
+        "zh": "低年级学生在图书馆里有自己的阅览室。"
+      },
+      {
+        "en": "She moved up from the junior class to the senior class.",
+        "zh": "她从低年级班升到了高年级班。"
+      }
+    ],
+    "b2_u12p1_line": [
+      {
+        "en": "Please draw a straight line with your ruler.",
+        "zh": "请用尺子画一条直线。"
+      },
+      {
+        "en": "A long line of cars waited outside the school gate.",
+        "zh": "一长排汽车在学校门外等着。"
+      },
+      {
+        "en": "There are five lines of text on the last page.",
+        "zh": "最后一页上有五行文字。"
+      }
+    ],
+    "b2_u12p2_mistake": [
+      {
+        "en": "I made a silly mistake on my spelling test.",
+        "zh": "我在拼写测验中犯了一个可笑的错误。"
+      },
+      {
+        "en": "Nobody is perfect, and everyone makes mistakes sometimes.",
+        "zh": "没有人是完美的，每个人有时都会犯错。"
+      },
+      {
+        "en": "The driver turned the wrong way because of a mistake on the map.",
+        "zh": "因为地图上的一个错误，司机拐错了方向。"
+      }
+    ],
+    "b2_u12p2_pe": [
+      {
+        "en": "We have PE on Tuesday and Thursday afternoons.",
+        "zh": "我们星期二和星期四下午有体育课。"
+      },
+      {
+        "en": "In PE class today, we learned how to play table tennis.",
+        "zh": "今天的体育课上，我们学习了如何打乒乓球。"
+      },
+      {
+        "en": "Our PE teacher organized a long race on the playground.",
+        "zh": "我们的体育老师在操场上组织了一场长跑比赛。"
+      }
+    ],
+    "b2_u12p2_practice": [
+      {
+        "en": "I practice the piano for thirty minutes every day.",
+        "zh": "我每天练习三十分钟钢琴。"
+      },
+      {
+        "en": "The girls practiced their dance after school yesterday.",
+        "zh": "女孩们昨天放学后练习了舞蹈。"
+      },
+      {
+        "en": "You need to practice speaking English with real people.",
+        "zh": "你需要和真人练习说英语。"
+      }
+    ],
+    "b2_u12p2_principal": [
+      {
+        "en": "The principal spoke to all the parents in the hall.",
+        "zh": "校长在大厅里对全体家长讲了话。"
+      },
+      {
+        "en": "Our principal was once a science teacher at this school.",
+        "zh": "我们校长曾经是这所学校的一名科学老师。"
+      },
+      {
+        "en": "Please go to the principal's office after class.",
+        "zh": "下课后请到校长办公室去。"
+      }
+    ],
+    "b2_u12p2_quiz": [
+      {
+        "en": "We have a short science quiz every Friday morning.",
+        "zh": "我们每周五早上都有一次简短的科学小测验。"
+      },
+      {
+        "en": "I studied hard and did well on the history quiz.",
+        "zh": "我认真复习了，历史测验考得不错。"
+      },
+      {
+        "en": "The teacher asked us three questions in the quiz.",
+        "zh": "老师在小测验中问了我们三个问题。"
+      }
+    ],
+    "b2_u12p2_remember": [
+      {
+        "en": "I remember the first day I met my best friend.",
+        "zh": "我记得遇见我最好朋友的第一天。"
+      },
+      {
+        "en": "Please remember to turn off the lights when you leave.",
+        "zh": "离开时请记得关灯。"
+      },
+      {
+        "en": "She suddenly remembered where she left her keys.",
+        "zh": "她突然想起来把钥匙落在哪儿了。"
+      }
+    ],
+    "b2_u12p2_scissors": [
+      {
+        "en": "Cut the paper along the line with these scissors.",
+        "zh": "用这把剪刀沿着线把纸剪开。"
+      },
+      {
+        "en": "Please be careful with the scissors because they are sharp.",
+        "zh": "请小心使用剪刀，因为它们很锋利。"
+      },
+      {
+        "en": "I need a pair of scissors to open this box.",
+        "zh": "我需要一把剪刀来打开这个盒子。"
+      }
+    ],
+    "b2_u12p2_study": [
+      {
+        "en": "We study English and math every day at school.",
+        "zh": "我们在学校每天学习英语和数学。"
+      },
+      {
+        "en": "She studied for the math exam until midnight last night.",
+        "zh": "她昨晚为数学考试复习到半夜。"
+      },
+      {
+        "en": "The best way to learn a language is to study it every day.",
+        "zh": "学习一门语言的最好方法就是每天学习它。"
+      }
+    ],
+    "b2_u12p2_tape": [
+      {
+        "en": "I taped the picture to the wall above my desk.",
+        "zh": "我用胶带把画贴在了书桌上方的墙上。"
+      },
+      {
+        "en": "The boy repaired his broken toy with clear tape.",
+        "zh": "男孩用透明胶带修好了坏掉的玩具。"
+      },
+      {
+        "en": "Please pass me the tape so I can wrap this gift.",
+        "zh": "请把胶带递给我，我好包这个礼物。"
+      }
+    ],
+    "b2_u12p2_textbook": [
+      {
+        "en": "Please open your English textbook to page forty-five.",
+        "zh": "请把你的英语课本翻到第四十五页。"
+      },
+      {
+        "en": "I forgot my history textbook at home today.",
+        "zh": "我今天把历史课本忘在家里了。"
+      },
+      {
+        "en": "The school gave every new student a science textbook.",
+        "zh": "学校给每个新生发了一本科学课本。"
+      }
+    ],
+    "b2_u13p1_ashamed": [
+      {
+        "en": "The boy felt ashamed after he told a lie to his mother.",
+        "zh": "男孩对妈妈撒谎后感到很惭愧。"
+      },
+      {
+        "en": "She was ashamed of her old drawing and hid it in a drawer.",
+        "zh": "她为自己以前的画感到不好意思，就把它藏在了抽屉里。"
+      },
+      {
+        "en": "Don't feel ashamed, because everyone makes mistakes when learning something new.",
+        "zh": "不要感到羞愧，因为每个人学习新事物时都会犯错。"
+      }
+    ],
+    "b2_u13p1_astonished": [
+      {
+        "en": "We were astonished when the little dog opened the door by itself.",
+        "zh": "当那只小狗自己打开门时，我们大吃一惊。"
+      },
+      {
+        "en": "The teacher was astonished by the progress of her weakest student.",
+        "zh": "老师对她最弱的那名学生的进步感到惊讶。"
+      },
+      {
+        "en": "Everyone looked astonished at the huge size of the old tree.",
+        "zh": "看到那棵古树巨大的体型，大家都显得很吃惊。"
+      }
+    ],
+    "b2_u13p1_careless": [
+      {
+        "en": "The careless driver left his lights on after parking the car.",
+        "zh": "粗心的司机停好车后忘了关车灯。"
+      },
+      {
+        "en": "One careless mistake cost our team the game.",
+        "zh": "一个粗心的失误让我们队输掉了比赛。"
+      },
+      {
+        "en": "Please don't be careless when you carry the hot pan.",
+        "zh": "端热锅的时候请不要粗心大意。"
+      }
+    ],
+    "b2_u13p1_clever": [
+      {
+        "en": "That clever monkey learned how to open the small box.",
+        "zh": "那只聪明的猴子学会了怎么打开小盒子。"
+      },
+      {
+        "en": "My little sister is clever enough to fix her own bike.",
+        "zh": "我妹妹很聪明，足够自己修好自行车。"
+      },
+      {
+        "en": "He found a clever way to carry all the bags at once.",
+        "zh": "他想出了一个巧妙的办法，一次拿完所有的包。"
+      }
+    ],
+    "b2_u13p1_congratulations": [
+      {
+        "en": "Congratulations on passing your driving test on the first try!",
+        "zh": "恭喜你第一次就通过了驾驶考试！"
+      },
+      {
+        "en": "She gave me warm congratulations after I won the race.",
+        "zh": "我赢得比赛后，她热情地向我表示祝贺。"
+      },
+      {
+        "en": "Please accept my congratulations on your new job.",
+        "zh": "请接受我对你新工作的祝贺。"
+      }
+    ],
+    "b2_u13p1_creative": [
+      {
+        "en": "The creative students used old boxes to build a small castle.",
+        "zh": "富有创造力的学生们用旧纸箱搭了一座小城堡。"
+      },
+      {
+        "en": "My grandmother is creative and can make soup from anything.",
+        "zh": "我奶奶很有创造力，能用任何食材做出汤来。"
+      },
+      {
+        "en": "Writing stories is a great way to be creative.",
+        "zh": "写故事是发挥创造力的一种好方式。"
+      }
+    ],
+    "b2_u13p1_emotional": [
+      {
+        "en": "The ending of the movie was so emotional that I cried.",
+        "zh": "电影的结尾太感人了，我哭了出来。"
+      },
+      {
+        "en": "Family photos often make my mother very emotional.",
+        "zh": "家庭照片常常让我妈妈非常动情。"
+      },
+      {
+        "en": "The singer became emotional while thanking her fans.",
+        "zh": "歌手在感谢粉丝时激动起来。"
+      }
+    ],
+    "b2_u13p1_fool": [
+      {
+        "en": "I looked like a fool when I sang the wrong words.",
+        "zh": "我唱错歌词时，看起来像个傻瓜。"
+      },
+      {
+        "en": "Only a fool would swim in that river.",
+        "zh": "只有傻瓜才会在那条河里游泳。"
+      },
+      {
+        "en": "The man in the film was a fool who trusted every stranger.",
+        "zh": "电影里的那个男人是个傻瓜，他相信每一个陌生人。"
+      }
+    ],
+    "b2_u13p1_happiness": [
+      {
+        "en": "Her face was full of happiness when she opened the gift.",
+        "zh": "她打开礼物时，脸上洋溢着幸福。"
+      },
+      {
+        "en": "Simple things like a warm meal bring him great happiness.",
+        "zh": "像一顿热饭这样简单的事情就能给他带来极大的快乐。"
+      },
+      {
+        "en": "The children ran across the field with cries of happiness.",
+        "zh": "孩子们欢呼着跑过田野。"
+      }
+    ],
+    "b2_u13p1_helpful": [
+      {
+        "en": "The map was not helpful, so we asked a police officer.",
+        "zh": "这张地图没什么用，所以我们问了一位警察。"
+      },
+      {
+        "en": "This helpful book shows beginners how to plant a garden.",
+        "zh": "这本实用的书向初学者介绍如何建花园。"
+      },
+      {
+        "en": "Thank you for being so helpful during our busy day.",
+        "zh": "谢谢你在我们忙碌的一天里帮了这么多忙。"
+      }
+    ],
+    "b2_u13p2_lazy": [
+      {
+        "en": "He is too lazy to walk to the shop to buy milk.",
+        "zh": "他太懒了，不愿走去商店买牛奶。"
+      },
+      {
+        "en": "On rainy Sundays, I enjoy a lazy morning in bed.",
+        "zh": "下雨的星期天，我喜欢在床上懒洋洋地度过早晨。"
+      },
+      {
+        "en": "The lazy cat slept by the window all afternoon.",
+        "zh": "那只懒猫一整个下午都睡在窗边。"
+      }
+    ],
+    "b2_u13p2_lovely": [
+      {
+        "en": "We had a lovely picnic by the lake last Saturday.",
+        "zh": "上周六我们在湖边愉快地野餐了。"
+      },
+      {
+        "en": "What a lovely voice your little daughter has!",
+        "zh": "你小女儿的声音真好听啊！"
+      },
+      {
+        "en": "The garden looks lovely with all those colorful flowers.",
+        "zh": "有了那些五颜六色的花，花园看起来真美。"
+      }
+    ],
+    "b2_u13p2_pleased": [
+      {
+        "en": "My parents were pleased with my report card this term.",
+        "zh": "我父母对这学期的成绩单很满意。"
+      },
+      {
+        "en": "I am pleased to meet you after all these years.",
+        "zh": "这么多年后见到你，我很高兴。"
+      },
+      {
+        "en": "She was pleased to hear that her friend was safe.",
+        "zh": "听说朋友平安无事，她很高兴。"
+      }
+    ],
+    "b2_u13p2_powerful": [
+      {
+        "en": "The engine of that old truck is very powerful.",
+        "zh": "那辆旧卡车的发动机非常强劲。"
+      },
+      {
+        "en": "The king was powerful, but he had few real friends.",
+        "zh": "国王权力很大，但他几乎没有真正的朋友。"
+      },
+      {
+        "en": "A powerful storm damaged many trees along the coast.",
+        "zh": "一场猛烈的风暴毁坏了沿海的许多树木。"
+      }
+    ],
+    "b2_u13p2_scary": [
+      {
+        "en": "The big dog next door looks scary, but he is friendly.",
+        "zh": "隔壁的大狗看起来很吓人，但它很友好。"
+      },
+      {
+        "en": "My little brother cannot watch scary movies before bed.",
+        "zh": "我弟弟睡前不能看恐怖电影。"
+      },
+      {
+        "en": "Walking alone in the forest at night can be scary.",
+        "zh": "夜里独自在森林里行走可能会很吓人。"
+      }
+    ],
+    "b2_u13p2_serious": [
+      {
+        "en": "The doctor looked serious, so we all stopped laughing.",
+        "zh": "医生表情严肃，所以我们都停止了说笑。"
+      },
+      {
+        "en": "School safety is a serious matter for every parent.",
+        "zh": "校园安全对每位家长来说都是件严肃的事情。"
+      },
+      {
+        "en": "This is a serious problem, and we need a solution soon.",
+        "zh": "这是个严重的问题，我们需要尽快找到解决办法。"
+      }
+    ],
+    "b2_u13p2_silly": [
+      {
+        "en": "The silly children put bowls on their heads and laughed.",
+        "zh": "那些傻乎乎的孩子把碗扣在头上大笑。"
+      },
+      {
+        "en": "It was silly of me to leave my phone in the taxi.",
+        "zh": "我真糊涂，把手机落在了出租车上。"
+      },
+      {
+        "en": "Please don't ask silly questions during the math test.",
+        "zh": "数学考试时请不要问傻问题。"
+      }
+    ],
+    "b2_u13p2_stupid": [
+      {
+        "en": "It was stupid of me to forget my ticket at home.",
+        "zh": "我真笨，把票忘在家里了。"
+      },
+      {
+        "en": "The man made a stupid decision and lost all his money.",
+        "zh": "那个人做了个愚蠢的决定，赔光了所有的钱。"
+      },
+      {
+        "en": "Calling him stupid will not solve the problem.",
+        "zh": "骂他愚蠢解决不了问题。"
+      }
+    ],
+    "b2_u13p2_surprised": [
+      {
+        "en": "I was surprised to see my old teacher at the market.",
+        "zh": "在市场上看到我的旧老师，我很惊讶。"
+      },
+      {
+        "en": "The children were surprised when the lights suddenly went out.",
+        "zh": "灯突然熄灭时，孩子们都吓了一跳。"
+      },
+      {
+        "en": "The ending of the book surprised everyone in our class.",
+        "zh": "这本书的结局让我们班每个人都感到意外。"
+      }
+    ],
+    "b2_u13p2_talent": [
+      {
+        "en": "The young girl has a real talent for drawing animals.",
+        "zh": "这个小女孩画动物真有天赋。"
+      },
+      {
+        "en": "My father's talent for cooking makes every family dinner special.",
+        "zh": "我爸爸的烹饪才能让每次家庭晚餐都格外特别。"
+      },
+      {
+        "en": "She used her musical talent to help children at the hospital.",
+        "zh": "她用自己的音乐才能帮助医院里的孩子们。"
+      }
+    ],
+    "b2_u14p1_attitude": [
+      {
+        "en": "A positive attitude can make hard work much easier.",
+        "zh": "积极的态度能让辛苦的工作轻松许多。"
+      },
+      {
+        "en": "His bad attitude toward homework worried his parents.",
+        "zh": "他对作业的不良态度让父母很担心。"
+      },
+      {
+        "en": "The shop clerk changed her attitude and became polite.",
+        "zh": "店员改变了态度，变得有礼貌了。"
+      }
+    ],
+    "b2_u14p1_attract": [
+      {
+        "en": "The bright colors of the flowers attract many bees.",
+        "zh": "花朵鲜艳的颜色吸引了许多蜜蜂。"
+      },
+      {
+        "en": "The museum tries to attract more young visitors.",
+        "zh": "博物馆努力吸引更多年轻游客。"
+      },
+      {
+        "en": "A bright window can attract customers into a small shop.",
+        "zh": "明亮的橱窗能把顾客吸引进小店。"
+      }
+    ],
+    "b2_u14p1_background": [
+      {
+        "en": "The students in my class have very different backgrounds.",
+        "zh": "我班上的学生背景各不相同。"
+      },
+      {
+        "en": "Her background in music made it easy to learn the violin.",
+        "zh": "她的音乐背景让她学小提琴很容易。"
+      },
+      {
+        "en": "The company welcomes workers from all kinds of backgrounds.",
+        "zh": "这家公司欢迎各种背景的员工。"
+      }
+    ],
+    "b2_u14p1_boring": [
+      {
+        "en": "The speech was so boring that several people fell asleep.",
+        "zh": "演讲太无聊了，好几个人都睡着了。"
+      },
+      {
+        "en": "I spent a boring afternoon waiting for the rain to stop.",
+        "zh": "我度过了一个无聊的下午，等着雨停。"
+      },
+      {
+        "en": "His friends think chess is boring, but I love it.",
+        "zh": "他的朋友们觉得国际象棋很无聊，但我很喜欢。"
+      }
+    ],
+    "b2_u14p1_bother": [
+      {
+        "en": "The noise from the street bothered me all night.",
+        "zh": "街上的噪音烦扰了我一整夜。"
+      },
+      {
+        "en": "Please don't bother your sister while she is studying.",
+        "zh": "你姐姐学习时请不要打扰她。"
+      },
+      {
+        "en": "The loud music from next door began to bother us.",
+        "zh": "隔壁传来的大声音乐开始让我们心烦。"
+      }
+    ],
+    "b2_u14p1_calm": [
+      {
+        "en": "The sea was calm and perfect for our small boat.",
+        "zh": "海面风平浪静，非常适合我们的小船。"
+      },
+      {
+        "en": "She stayed calm during the storm and helped the children.",
+        "zh": "暴风雨中她保持镇定，还帮助了孩子们。"
+      },
+      {
+        "en": "A cup of hot tea always makes me feel calm.",
+        "zh": "一杯热茶总能让我感到平静。"
+      }
+    ],
+    "b2_u14p1_careful": [
+      {
+        "en": "Be careful with the hot soup, or you will burn your mouth.",
+        "zh": "小心那碗热汤，否则你会烫到嘴。"
+      },
+      {
+        "en": "The careful student read every question twice before answering.",
+        "zh": "细心的学生答题前把每道题读了两遍。"
+      },
+      {
+        "en": "You must be careful when you cross the busy street.",
+        "zh": "过繁忙的街道时你必须小心。"
+      }
+    ],
+    "b2_u14p1_cheerful": [
+      {
+        "en": "The cheerful old man always says hello to everyone.",
+        "zh": "那位快活的老人总是向每个人问好。"
+      },
+      {
+        "en": "Her cheerful voice made the whole room feel brighter.",
+        "zh": "她欢快的声音让整个房间都明亮起来。"
+      },
+      {
+        "en": "The children were cheerful even though it was raining.",
+        "zh": "尽管下着雨，孩子们依然兴高采烈。"
+      }
+    ],
+    "b2_u14p1_enjoyable": [
+      {
+        "en": "We had an enjoyable afternoon walking around the old town.",
+        "zh": "我们在老城区散步，度过了一个愉快的下午。"
+      },
+      {
+        "en": "Learning to cook with my mother is always enjoyable.",
+        "zh": "和妈妈一起学做饭总是很有乐趣。"
+      },
+      {
+        "en": "The concert was enjoyable, and the tickets were not expensive.",
+        "zh": "音乐会很好听，而且票也不贵。"
+      }
+    ],
+    "b2_u14p1_excitement": [
+      {
+        "en": "She jumped up and down with excitement when she saw the gift.",
+        "zh": "看到礼物时，她兴奋得跳了起来。"
+      },
+      {
+        "en": "The whole town felt the excitement of the cup final.",
+        "zh": "全镇人都感受到了杯赛决赛的激动气氛。"
+      },
+      {
+        "en": "I could not sleep because of the excitement about my trip.",
+        "zh": "因为对旅行感到兴奋，我睡不着觉。"
+      }
+    ],
+    "b2_u14p2_feeling": [
+      {
+        "en": "I had a strange feeling that someone was watching me.",
+        "zh": "我有一种奇怪的感觉，好像有人在盯着我看。"
+      },
+      {
+        "en": "The feeling of warm sand under my feet made me happy.",
+        "zh": "脚下温暖的沙子让我感到快乐。"
+      },
+      {
+        "en": "He could not hide his feelings about moving away.",
+        "zh": "他无法掩饰自己对搬走这件事的感受。"
+      }
+    ],
+    "b2_u14p2_gentle": [
+      {
+        "en": "The nurse spoke in a gentle voice to the scared child.",
+        "zh": "护士用温柔的声音对害怕的孩子说话。"
+      },
+      {
+        "en": "Be gentle when you hold the little kitten.",
+        "zh": "抱小猫的时候要轻柔些。"
+      },
+      {
+        "en": "A gentle wind moved the leaves on the trees.",
+        "zh": "一阵微风拂动了树上的叶子。"
+      }
+    ],
+    "b2_u14p2_happily": [
+      {
+        "en": "The children played happily in the garden all morning.",
+        "zh": "孩子们整个上午都在花园里快乐地玩耍。"
+      },
+      {
+        "en": "My grandparents have lived happily in this small town for years.",
+        "zh": "我的祖父母在这个小镇上幸福地生活了很多年。"
+      },
+      {
+        "en": "She smiled happily when she found her lost ring.",
+        "zh": "找到丢失的戒指时，她开心地笑了。"
+      }
+    ],
+    "b2_u14p2_interested": [
+      {
+        "en": "My brother is interested in old cars and trains.",
+        "zh": "我弟弟对老式汽车和火车感兴趣。"
+      },
+      {
+        "en": "The students looked interested during the lesson about space.",
+        "zh": "上太空课时，学生们看起来很有兴趣。"
+      },
+      {
+        "en": "Are you interested in joining our reading club?",
+        "zh": "你有兴趣加入我们的读书俱乐部吗？"
+      }
+    ],
+    "b2_u14p2_lucky": [
+      {
+        "en": "I was lucky to find a seat on the crowded bus.",
+        "zh": "我很幸运，在拥挤的公交车上找到了一个座位。"
+      },
+      {
+        "en": "The lucky girl found a ten-dollar note on the street.",
+        "zh": "那个幸运的女孩在街上捡到一张十美元的纸币。"
+      },
+      {
+        "en": "We were lucky with the weather during our camping trip.",
+        "zh": "我们露营时天气很给力，真幸运。"
+      }
+    ],
+    "b2_u14p2_noisy": [
+      {
+        "en": "The noisy children ran into the room just as the film started.",
+        "zh": "电影刚开始，吵闹的孩子们就跑进了房间。"
+      },
+      {
+        "en": "The street outside our hotel is very noisy at night.",
+        "zh": "我们酒店外面的街道晚上非常吵。"
+      },
+      {
+        "en": "Our neighbor complained that the party was too noisy.",
+        "zh": "邻居抱怨说聚会太吵了。"
+      }
+    ],
+    "b2_u14p2_peaceful": [
+      {
+        "en": "The village is peaceful in the early morning.",
+        "zh": "清晨的村庄很宁静。"
+      },
+      {
+        "en": "We found a peaceful spot under a big tree to rest.",
+        "zh": "我们在一棵大树下找了个安静的地方休息。"
+      },
+      {
+        "en": "Soft music made the room feel warm and peaceful.",
+        "zh": "轻柔的音乐让房间显得温暖而宁静。"
+      }
+    ],
+    "b2_u14p2_realize": [
+      {
+        "en": "I didn't realize it was already so late.",
+        "zh": "我没意识到已经这么晚了。"
+      },
+      {
+        "en": "She realized she had left her bag on the bus.",
+        "zh": "她意识到自己把包落在公交车上了。"
+      },
+      {
+        "en": "Do you realize how many hours you spent on that game?",
+        "zh": "你意识到自己在那款游戏上花了多少小时吗？"
+      }
+    ],
+    "b2_u14p2_scared": [
+      {
+        "en": "My little cousin is scared of thunder and loud noises.",
+        "zh": "我的小表弟害怕打雷和巨大的声响。"
+      },
+      {
+        "en": "The scared cat hid under the bed during the storm.",
+        "zh": "暴风雨时，受惊的猫躲到了床底下。"
+      },
+      {
+        "en": "I was scared when my phone suddenly turned off.",
+        "zh": "手机突然关机时，我吓坏了。"
+      }
+    ],
+    "b2_u14p2_wish": [
+      {
+        "en": "I wish I had more time to read books.",
+        "zh": "我希望自己有更多时间读书。"
+      },
+      {
+        "en": "She made a wish before blowing out the candles.",
+        "zh": "吹蜡烛前她许了一个愿。"
+      },
+      {
+        "en": "We wished each other luck before the big race.",
+        "zh": "大赛前我们互相祝对方好运。"
+      }
+    ],
+    "b2_u15p1_average": [
+      {
+        "en": "The average price of a cup of coffee here is three dollars.",
+        "zh": "这里一杯咖啡的平均价格是三美元。"
+      },
+      {
+        "en": "On average, our class reads two books every month.",
+        "zh": "平均而言，我们班每月读两本书。"
+      },
+      {
+        "en": "His grades are above average in math and science.",
+        "zh": "他的数学和科学成绩高于平均水平。"
+      }
+    ],
+    "b2_u15p1_beautiful": [
+      {
+        "en": "The sunrise over the mountains was beautiful this morning.",
+        "zh": "今天早上山间的日出很美。"
+      },
+      {
+        "en": "The garden looks beautiful in the morning light.",
+        "zh": "晨光中的花园看起来很美。"
+      },
+      {
+        "en": "What a beautiful song the little girl sang!",
+        "zh": "这个小女孩唱的歌真动听！"
+      }
+    ],
+    "b2_u15p1_bride": [
+      {
+        "en": "The bride and groom danced with all their guests.",
+        "zh": "新娘和新郎与所有宾客一起跳舞。"
+      },
+      {
+        "en": "Her sister helped the bride put on her veil.",
+        "zh": "她的姐姐帮新娘戴上了头纱。"
+      },
+      {
+        "en": "Everyone stood up when the bride walked into the room.",
+        "zh": "新娘走进房间时，大家都站了起来。"
+      }
+    ],
+    "b2_u15p1_brother": [
+      {
+        "en": "My older brother taught me how to ride a bike.",
+        "zh": "我哥哥教我骑自行车。"
+      },
+      {
+        "en": "The two brothers share a room and a computer.",
+        "zh": "兄弟俩共用一个房间和一台电脑。"
+      },
+      {
+        "en": "I called my brother to ask if he was free for lunch.",
+        "zh": "我给哥哥打电话，问他有没有空吃午饭。"
+      }
+    ],
+    "b2_u15p1_clap": [
+      {
+        "en": "The audience clapped loudly when the singer finished her song.",
+        "zh": "歌手唱完歌时，观众热烈鼓掌。"
+      },
+      {
+        "en": "We clapped to the music and danced around the room.",
+        "zh": "我们跟着音乐拍手，在房间里跳舞。"
+      },
+      {
+        "en": "Please clap for the children after their short play.",
+        "zh": "孩子们演完短剧后请为他们鼓掌。"
+      }
+    ],
+    "b2_u15p1_couple": [
+      {
+        "en": "The young couple bought a small house near the park.",
+        "zh": "这对年轻夫妇在公园附近买了一栋小房子。"
+      },
+      {
+        "en": "An old couple sat on the bench and watched the boats.",
+        "zh": "一对老夫妇坐在长椅上看着船只。"
+      },
+      {
+        "en": "The couple celebrated their tenth anniversary with a quiet dinner.",
+        "zh": "这对夫妇用一顿安静的晚餐庆祝了十周年纪念日。"
+      }
+    ],
+    "b2_u15p1_cousin": [
+      {
+        "en": "My cousin lives in another city, so we talk online.",
+        "zh": "我表姐住在另一个城市，所以我们在网上聊天。"
+      },
+      {
+        "en": "Every summer, my cousins and I play games at the beach.",
+        "zh": "每年夏天，我和堂兄弟姐妹们都去海滩玩游戏。"
+      },
+      {
+        "en": "She is close to her cousin because they grew up together.",
+        "zh": "她和她的表妹很亲近，因为她们一起长大。"
+      }
+    ],
+    "b2_u15p1_elegant": [
+      {
+        "en": "The hotel has an elegant dining room with tall windows.",
+        "zh": "这家酒店有一间带高窗的雅致餐厅。"
+      },
+      {
+        "en": "She looked elegant in her simple black dress.",
+        "zh": "她穿着简洁的黑色连衣裙，显得优雅大方。"
+      },
+      {
+        "en": "His elegant handwriting made the invitation look special.",
+        "zh": "他优美的字迹让邀请函看起来很特别。"
+      }
+    ],
+    "b2_u15p1_engagement": [
+      {
+        "en": "The couple announced their engagement at a family dinner.",
+        "zh": "这对情侣在家庭晚餐上宣布了订婚。"
+      },
+      {
+        "en": "We celebrated my sister's engagement with a big meal.",
+        "zh": "我们吃了一顿大餐来庆祝姐姐订婚。"
+      },
+      {
+        "en": "They planned a small party to celebrate their engagement.",
+        "zh": "他们计划办一个小聚会来庆祝订婚。"
+      }
+    ],
+    "b2_u15p1_forever": [
+      {
+        "en": "Some gifts are meant to be kept forever.",
+        "zh": "有些礼物注定要被永远珍藏。"
+      },
+      {
+        "en": "I will remember this wonderful trip with my friends forever.",
+        "zh": "我会永远记住和朋友们一起的这次美妙旅行。"
+      },
+      {
+        "en": "The old tree has stood on that hill forever, people say.",
+        "zh": "人们说，那棵老树一直矗立在那座山上。"
+      }
+    ],
+    "b2_u15p2_girlfriend": [
+      {
+        "en": "He met his girlfriend when they were both in college.",
+        "zh": "他和女朋友是在上大学时认识的。"
+      },
+      {
+        "en": "My girlfriend and I like to cook dinner on Sundays.",
+        "zh": "我和女朋友喜欢在星期天做晚饭。"
+      },
+      {
+        "en": "She told her girlfriend about the new job she found.",
+        "zh": "她把找到新工作的事告诉了闺蜜。"
+      }
+    ],
+    "b2_u15p2_gown": [
+      {
+        "en": "She wore a long silk gown to the award ceremony.",
+        "zh": "她穿着一件丝绸长礼服去参加颁奖典礼。"
+      },
+      {
+        "en": "The shop has beautiful gowns for the school dance.",
+        "zh": "这家店有漂亮的礼服供学校舞会选购。"
+      },
+      {
+        "en": "Her blue gown matched the color of the sea.",
+        "zh": "她的蓝色礼服和大海的颜色很相配。"
+      }
+    ],
+    "b2_u15p2_kiss": [
+      {
+        "en": "The mother kissed her baby's forehead and turned off the light.",
+        "zh": "妈妈亲了亲宝宝的额头，然后关了灯。"
+      },
+      {
+        "en": "My aunt always kisses me on the cheek when we meet.",
+        "zh": "每次见面，阿姨都会亲一下我的脸颊。"
+      },
+      {
+        "en": "He gave his wife a kiss before leaving for work.",
+        "zh": "他上班前亲了妻子一下。"
+      }
+    ],
+    "b2_u15p2_marry": [
+      {
+        "en": "They plan to marry in a small church next year.",
+        "zh": "他们计划明年在一座小教堂结婚。"
+      },
+      {
+        "en": "She married a kind man who loves cooking.",
+        "zh": "她嫁给了一个爱做饭的善良男人。"
+      },
+      {
+        "en": "My cousin will marry her high school sweetheart in June.",
+        "zh": "我表姐将于六月和她高中时的恋人结婚。"
+      }
+    ],
+    "b2_u15p2_merry": [
+      {
+        "en": "The children had a merry time playing in the snow.",
+        "zh": "孩子们在雪地里玩得非常开心。"
+      },
+      {
+        "en": "We heard merry music coming from the street party.",
+        "zh": "我们听到街头聚会传来欢快的音乐。"
+      },
+      {
+        "en": "Everyone felt merry at the school festival last night.",
+        "zh": "昨晚的学校活动上，每个人都喜气洋洋。"
+      }
+    ],
+    "b2_u15p2_nephew": [
+      {
+        "en": "My nephew is starting primary school this year.",
+        "zh": "我侄子今年要上小学了。"
+      },
+      {
+        "en": "I bought a small toy plane for my nephew.",
+        "zh": "我给侄子买了一架玩具小飞机。"
+      },
+      {
+        "en": "Her nephew visits her every weekend and helps in the garden.",
+        "zh": "她的侄子每个周末都来看她，还帮忙整理花园。"
+      }
+    ],
+    "b2_u15p2_party": [
+      {
+        "en": "We are having a surprise party for my mother's birthday.",
+        "zh": "我们要为妈妈的生日办一个惊喜派对。"
+      },
+      {
+        "en": "There were games and cake at the party.",
+        "zh": "聚会上有游戏和蛋糕。"
+      },
+      {
+        "en": "She met many old friends at the class party.",
+        "zh": "她在班级聚会上见到了许多老朋友。"
+      }
+    ],
+    "b2_u15p2_sister": [
+      {
+        "en": "My younger sister is learning to play the guitar.",
+        "zh": "我妹妹正在学弹吉他。"
+      },
+      {
+        "en": "The two sisters look alike, but they have different hobbies.",
+        "zh": "这对姐妹长得很像，但爱好不同。"
+      },
+      {
+        "en": "My sister and I made a cake for our parents.",
+        "zh": "我和姐姐为父母做了一个蛋糕。"
+      }
+    ],
+    "b2_u15p2_stepbrother": [
+      {
+        "en": "My stepbrother is two years older than me.",
+        "zh": "我的继兄比我大两岁。"
+      },
+      {
+        "en": "We invited my stepbrother and his family to dinner.",
+        "zh": "我们邀请了我的继兄和他的家人来吃晚饭。"
+      },
+      {
+        "en": "He became my stepbrother when my parents got married.",
+        "zh": "我父母结婚后，他成了我的继兄。"
+      }
+    ],
+    "b2_u15p2_white": [
+      {
+        "en": "She painted her bedroom walls white last summer.",
+        "zh": "去年夏天她把卧室的墙刷成了白色。"
+      },
+      {
+        "en": "The white snow covered the whole garden this morning.",
+        "zh": "今天早上白雪覆盖了整个花园。"
+      },
+      {
+        "en": "My cat has soft white fur and bright green eyes.",
+        "zh": "我的猫有一身柔软的白毛和明亮的绿眼睛。"
+      }
+    ],
+    "b2_u16p1_aged": [
+      {
+        "en": "The aged woman sat by the window and watched the birds.",
+        "zh": "那位年迈的妇人坐在窗边看鸟。"
+      },
+      {
+        "en": "My aged neighbor still grows vegetables in her garden.",
+        "zh": "我年迈的邻居仍然在她的花园里种菜。"
+      },
+      {
+        "en": "The home helps aged people who cannot live alone.",
+        "zh": "这家养老院帮助那些无法独自生活的老人。"
+      }
+    ],
+    "b2_u16p1_anniversary": [
+      {
+        "en": "Our school celebrated its hundredth anniversary with a big concert.",
+        "zh": "我们学校举办了一场大型音乐会来庆祝建校一百周年。"
+      },
+      {
+        "en": "They planted a tree to mark their first anniversary.",
+        "zh": "他们种了一棵树来纪念一周年纪念日。"
+      },
+      {
+        "en": "The date of our parents' anniversary is May fifth.",
+        "zh": "我们父母结婚纪念日的日期是五月五日。"
+      }
+    ],
+    "b2_u16p1_annual": [
+      {
+        "en": "Our town holds an annual flower show in the park.",
+        "zh": "我们镇每年都在公园举办花展。"
+      },
+      {
+        "en": "The company's annual report was sent to every worker.",
+        "zh": "公司的年度报告发给了每一位员工。"
+      },
+      {
+        "en": "We look forward to the annual school trip to the zoo.",
+        "zh": "我们期待着每年一次的学校动物园之旅。"
+      }
+    ],
+    "b2_u16p1_companion": [
+      {
+        "en": "My dog is my closest companion on long walks.",
+        "zh": "我的狗是我长途散步时最亲密的伙伴。"
+      },
+      {
+        "en": "The old woman found a kind companion in her neighbor.",
+        "zh": "那位老妇人在邻居身上找到了一个善良的伴侣。"
+      },
+      {
+        "en": "They were companions on a journey through the mountains.",
+        "zh": "他们是一起穿越群山的旅伴。"
+      }
+    ],
+    "b2_u16p1_divorce": [
+      {
+        "en": "After the divorce, he moved to a small apartment near the sea.",
+        "zh": "离婚后，他搬到了海边的一间小公寓。"
+      },
+      {
+        "en": "Their divorce was difficult for the whole family.",
+        "zh": "他们的离婚对全家来说都很艰难。"
+      },
+      {
+        "en": "The film tells a story about love and divorce.",
+        "zh": "这部电影讲述了一个关于爱情与离婚的故事。"
+      }
+    ],
+    "b2_u16p1_extraordinary": [
+      {
+        "en": "The young runner showed extraordinary speed in the final race.",
+        "zh": "这位年轻跑者在决赛中展现了非凡的速度。"
+      },
+      {
+        "en": "We had an extraordinary view from the top of the tower.",
+        "zh": "从塔顶望去，我们看到了非同寻常的景色。"
+      },
+      {
+        "en": "Her extraordinary memory helps her remember every name.",
+        "zh": "她非凡的记忆力帮她记住了每一个名字。"
+      }
+    ],
+    "b2_u16p1_fatherinlaw": [
+      {
+        "en": "My father-in-law tells great stories about his youth.",
+        "zh": "我岳父讲起他年轻时的故事非常精彩。"
+      },
+      {
+        "en": "We visited my father-in-law's farm during the summer.",
+        "zh": "夏天我们去参观了岳父的农场。"
+      },
+      {
+        "en": "Her father-in-law taught her how to catch fish in the river.",
+        "zh": "她的公公教她如何在河里捕鱼。"
+      }
+    ],
+    "b2_u16p1_gender": [
+      {
+        "en": "The form asks for your name, age and gender.",
+        "zh": "这张表格要求填写你的姓名、年龄和性别。"
+      },
+      {
+        "en": "Some jobs are open to people of any gender.",
+        "zh": "有些工作对任何性别的人都开放。"
+      },
+      {
+        "en": "We should not judge a person by their gender.",
+        "zh": "我们不应该以性别来评判一个人。"
+      }
+    ],
+    "b2_u16p1_grandparent": [
+      {
+        "en": "My grandparents live in a quiet village near the river.",
+        "zh": "我的祖父母住在河边一个安静的村庄里。"
+      },
+      {
+        "en": "My grandparent on my mother's side is a retired teacher.",
+        "zh": "我外公那边的祖辈是一位退休教师。"
+      },
+      {
+        "en": "Every grandparent in the room smiled at the children's song.",
+        "zh": "房间里的每一位祖父母听到孩子们的歌都笑了。"
+      }
+    ],
+    "b2_u16p1_hug": [
+      {
+        "en": "She gave her father a big hug at the airport.",
+        "zh": "她在机场给了爸爸一个大大的拥抱。"
+      },
+      {
+        "en": "I always hug my mother before I leave for school.",
+        "zh": "我上学出门前总会抱一抱妈妈。"
+      },
+      {
+        "en": "The little boy hugged his teddy bear and fell asleep.",
+        "zh": "小男孩抱着泰迪熊睡着了。"
+      }
+    ],
+    "b2_u16p2_marriage": [
+      {
+        "en": "Their marriage has lasted for more than fifty years.",
+        "zh": "他们的婚姻已经持续了五十多年。"
+      },
+      {
+        "en": "The book is about marriage and family life.",
+        "zh": "这本书讲的是婚姻和家庭生活。"
+      },
+      {
+        "en": "A good marriage needs patience, trust and understanding.",
+        "zh": "美满的婚姻需要耐心、信任和理解。"
+      }
+    ],
+    "b2_u16p2_newborn": [
+      {
+        "en": "The newborn baby slept in her mother's arms.",
+        "zh": "新生儿在妈妈的怀里睡着了。"
+      },
+      {
+        "en": "They took their newborn daughter home from the hospital yesterday.",
+        "zh": "他们昨天把刚出生的女儿从医院接回了家。"
+      },
+      {
+        "en": "The newborn puppy opened its eyes for the first time.",
+        "zh": "刚出生的小狗第一次睁开了眼睛。"
+      }
+    ],
+    "b2_u16p2_niece": [
+      {
+        "en": "My niece loves to sing and dance at family dinners.",
+        "zh": "我侄女喜欢在家庭晚餐上唱歌跳舞。"
+      },
+      {
+        "en": "I bought a pink backpack for my niece.",
+        "zh": "我给我侄女买了一个粉色书包。"
+      },
+      {
+        "en": "Her niece came to visit her during the summer holidays.",
+        "zh": "暑假期间她的外甥女来看望她。"
+      }
+    ],
+    "b2_u16p2_pure": [
+      {
+        "en": "The water in this mountain lake is clean and pure.",
+        "zh": "这个山间湖泊里的水干净纯净。"
+      },
+      {
+        "en": "She drank a glass of pure orange juice for breakfast.",
+        "zh": "她早餐喝了一杯纯橙汁。"
+      },
+      {
+        "en": "Farmers sell pure honey from their own bees.",
+        "zh": "农民们出售自家蜜蜂产的纯蜂蜜。"
+      }
+    ],
+    "b2_u16p2_refuse": [
+      {
+        "en": "The old machine refuses to start on cold mornings.",
+        "zh": "这台旧机器在寒冷的早晨就是发动不起来。"
+      },
+      {
+        "en": "He refused to take the money from the lost wallet.",
+        "zh": "他拒绝拿走那个丢失钱包里的钱。"
+      },
+      {
+        "en": "I asked her to sing, but she kindly refused.",
+        "zh": "我请她唱歌，但她婉言拒绝了。"
+      }
+    ],
+    "b2_u16p2_reveal": [
+      {
+        "en": "The results of the test will be revealed next week.",
+        "zh": "考试结果将于下周公布。"
+      },
+      {
+        "en": "The letter revealed the truth about the missing money.",
+        "zh": "这封信揭示了那笔丢失的钱的真相。"
+      },
+      {
+        "en": "The smile on his face revealed how happy he was.",
+        "zh": "他脸上的笑容显露出他有多开心。"
+      }
+    ],
+    "b2_u16p2_seek": [
+      {
+        "en": "Many young people move to big cities to seek better jobs.",
+        "zh": "许多年轻人搬到大城市寻找更好的工作。"
+      },
+      {
+        "en": "She is seeking advice on how to learn English faster.",
+        "zh": "她正在寻求如何更快学好英语的建议。"
+      },
+      {
+        "en": "You should seek help from a doctor if the pain continues.",
+        "zh": "如果疼痛持续，你应该寻求医生的帮助。"
+      }
+    ],
+    "b2_u16p2_spouse": [
+      {
+        "en": "Workers can bring their spouse to the company dinner.",
+        "zh": "员工可以带配偶参加公司晚宴。"
+      },
+      {
+        "en": "A good spouse listens and helps at difficult times.",
+        "zh": "好的配偶在困难时刻会倾听并给予帮助。"
+      },
+      {
+        "en": "She came to the party with her spouse.",
+        "zh": "她和配偶一起来参加了聚会。"
+      }
+    ],
+    "b2_u16p2_twin": [
+      {
+        "en": "My twin brother and I were born on the same day.",
+        "zh": "我和我的双胞胎哥哥在同一天出生。"
+      },
+      {
+        "en": "The twins wore the same shirts to school.",
+        "zh": "这对双胞胎穿着同样的衬衫去上学。"
+      },
+      {
+        "en": "She is a twin, and she likes to be different from her sister.",
+        "zh": "她是双胞胎之一，她喜欢和姐姐不一样。"
+      }
+    ],
+    "b2_u16p2_widow": [
+      {
+        "en": "The widow raised five children on her own.",
+        "zh": "这位寡妇独自抚养了五个孩子。"
+      },
+      {
+        "en": "She became a widow at the age of forty.",
+        "zh": "她四十岁时成了寡妇。"
+      },
+      {
+        "en": "The kind widow next door often looks after our dog.",
+        "zh": "隔壁那位善良的寡妇常常帮我们照看狗。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1925 @@
+{
+  "book": 1,
+  "words": [
+    {
+      "id": "b1_u1p1_blood",
+      "word": "blood",
+      "zh": "血液",
+      "zhAudio": "./zh/b1_u1p1_blood.mp3"
+    },
+    {
+      "id": "b1_u1p1_body",
+      "word": "body",
+      "zh": "身体",
+      "zhAudio": "./zh/b1_u1p1_body.mp3"
+    },
+    {
+      "id": "b1_u1p1_chin",
+      "word": "chin",
+      "zh": "下巴",
+      "zhAudio": "./zh/b1_u1p1_chin.mp3"
+    },
+    {
+      "id": "b1_u1p1_dentist",
+      "word": "dentist",
+      "zh": "牙科医生",
+      "zhAudio": "./zh/b1_u1p1_dentist.mp3"
+    },
+    {
+      "id": "b1_u1p1_doctor",
+      "word": "doctor",
+      "zh": "医生",
+      "zhAudio": "./zh/b1_u1p1_doctor.mp3"
+    },
+    {
+      "id": "b1_u1p1_ease",
+      "word": "ease",
+      "zh": "减轻",
+      "zhAudio": "./zh/b1_u1p1_ease.mp3"
+    },
+    {
+      "id": "b1_u1p1_finger",
+      "word": "finger",
+      "zh": "手指",
+      "zhAudio": "./zh/b1_u1p1_finger.mp3"
+    },
+    {
+      "id": "b1_u1p1_headache",
+      "word": "headache",
+      "zh": "头痛",
+      "zhAudio": "./zh/b1_u1p1_headache.mp3"
+    },
+    {
+      "id": "b1_u1p1_healthy",
+      "word": "healthy",
+      "zh": "健康的",
+      "zhAudio": "./zh/b1_u1p1_healthy.mp3"
+    },
+    {
+      "id": "b1_u1p1_hurt",
+      "word": "hurt",
+      "zh": "伤害",
+      "zhAudio": "./zh/b1_u1p1_hurt.mp3"
+    },
+    {
+      "id": "b1_u1p2_lips",
+      "word": "lips",
+      "zh": "嘴唇",
+      "zhAudio": "./zh/b1_u1p2_lips.mp3"
+    },
+    {
+      "id": "b1_u1p2_medicine",
+      "word": "medicine",
+      "zh": "药",
+      "zhAudio": "./zh/b1_u1p2_medicine.mp3"
+    },
+    {
+      "id": "b1_u1p2_neck",
+      "word": "neck",
+      "zh": "脖子",
+      "zhAudio": "./zh/b1_u1p2_neck.mp3"
+    },
+    {
+      "id": "b1_u1p2_pain",
+      "word": "pain",
+      "zh": "疼痛",
+      "zhAudio": "./zh/b1_u1p2_pain.mp3"
+    },
+    {
+      "id": "b1_u1p2_sick",
+      "word": "sick",
+      "zh": "生病的",
+      "zhAudio": "./zh/b1_u1p2_sick.mp3"
+    },
+    {
+      "id": "b1_u1p2_skin",
+      "word": "skin",
+      "zh": "皮肤",
+      "zhAudio": "./zh/b1_u1p2_skin.mp3"
+    },
+    {
+      "id": "b1_u1p2_stomach",
+      "word": "stomach",
+      "zh": "胃",
+      "zhAudio": "./zh/b1_u1p2_stomach.mp3"
+    },
+    {
+      "id": "b1_u1p2_stomachache",
+      "word": "stomachache",
+      "zh": "胃痛",
+      "zhAudio": "./zh/b1_u1p2_stomachache.mp3"
+    },
+    {
+      "id": "b1_u1p2_tooth",
+      "word": "tooth",
+      "zh": "牙齿",
+      "zhAudio": "./zh/b1_u1p2_tooth.mp3"
+    },
+    {
+      "id": "b1_u1p2_toothache",
+      "word": "toothache",
+      "zh": "牙痛",
+      "zhAudio": "./zh/b1_u1p2_toothache.mp3"
+    },
+    {
+      "id": "b1_u2p1_accident",
+      "word": "accident",
+      "zh": "意外事件",
+      "zhAudio": "./zh/b1_u2p1_accident.mp3"
+    },
+    {
+      "id": "b1_u2p1_ambulance",
+      "word": "ambulance",
+      "zh": "救护车",
+      "zhAudio": "./zh/b1_u2p1_ambulance.mp3"
+    },
+    {
+      "id": "b1_u2p1_back",
+      "word": "back",
+      "zh": "背部",
+      "zhAudio": "./zh/b1_u2p1_back.mp3"
+    },
+    {
+      "id": "b1_u2p1_bone",
+      "word": "bone",
+      "zh": "骨头",
+      "zhAudio": "./zh/b1_u2p1_bone.mp3"
+    },
+    {
+      "id": "b1_u2p1_brain",
+      "word": "brain",
+      "zh": "大脑",
+      "zhAudio": "./zh/b1_u2p1_brain.mp3"
+    },
+    {
+      "id": "b1_u2p1_cheek",
+      "word": "cheek",
+      "zh": "脸颊",
+      "zhAudio": "./zh/b1_u2p1_cheek.mp3"
+    },
+    {
+      "id": "b1_u2p1_fat",
+      "word": "fat",
+      "zh": "胖的",
+      "zhAudio": "./zh/b1_u2p1_fat.mp3"
+    },
+    {
+      "id": "b1_u2p1_fit",
+      "word": "fit",
+      "zh": "健康的",
+      "zhAudio": "./zh/b1_u2p1_fit.mp3"
+    },
+    {
+      "id": "b1_u2p1_health",
+      "word": "health",
+      "zh": "健康",
+      "zhAudio": "./zh/b1_u2p1_health.mp3"
+    },
+    {
+      "id": "b1_u2p1_heart",
+      "word": "heart",
+      "zh": "心脏",
+      "zhAudio": "./zh/b1_u2p1_heart.mp3"
+    },
+    {
+      "id": "b1_u2p2_hospital",
+      "word": "hospital",
+      "zh": "医院",
+      "zhAudio": "./zh/b1_u2p2_hospital.mp3"
+    },
+    {
+      "id": "b1_u2p2_ill",
+      "word": "ill",
+      "zh": "生病的",
+      "zhAudio": "./zh/b1_u2p2_ill.mp3"
+    },
+    {
+      "id": "b1_u2p2_knee",
+      "word": "knee",
+      "zh": "膝盖",
+      "zhAudio": "./zh/b1_u2p2_knee.mp3"
+    },
+    {
+      "id": "b1_u2p2_nail",
+      "word": "nail",
+      "zh": "指甲",
+      "zhAudio": "./zh/b1_u2p2_nail.mp3"
+    },
+    {
+      "id": "b1_u2p2_nurse",
+      "word": "nurse",
+      "zh": "护士",
+      "zhAudio": "./zh/b1_u2p2_nurse.mp3"
+    },
+    {
+      "id": "b1_u2p2_safety",
+      "word": "safety",
+      "zh": "安全",
+      "zhAudio": "./zh/b1_u2p2_safety.mp3"
+    },
+    {
+      "id": "b1_u2p2_shoulder",
+      "word": "shoulder",
+      "zh": "肩膀",
+      "zhAudio": "./zh/b1_u2p2_shoulder.mp3"
+    },
+    {
+      "id": "b1_u2p2_slim",
+      "word": "slim",
+      "zh": "瘦的",
+      "zhAudio": "./zh/b1_u2p2_slim.mp3"
+    },
+    {
+      "id": "b1_u2p2_toe",
+      "word": "toe",
+      "zh": "脚趾",
+      "zhAudio": "./zh/b1_u2p2_toe.mp3"
+    },
+    {
+      "id": "b1_u2p2_well",
+      "word": "well",
+      "zh": "健康的",
+      "zhAudio": "./zh/b1_u2p2_well.mp3"
+    },
+    {
+      "id": "b1_u3p1_activity",
+      "word": "activity",
+      "zh": "活动",
+      "zhAudio": "./zh/b1_u3p1_activity.mp3"
+    },
+    {
+      "id": "b1_u3p1_coach",
+      "word": "coach",
+      "zh": "教练",
+      "zhAudio": "./zh/b1_u3p1_coach.mp3"
+    },
+    {
+      "id": "b1_u3p1_final",
+      "word": "final",
+      "zh": "最后的",
+      "zhAudio": "./zh/b1_u3p1_final.mp3"
+    },
+    {
+      "id": "b1_u3p1_meter",
+      "word": "meter",
+      "zh": "米",
+      "zhAudio": "./zh/b1_u3p1_meter.mp3"
+    },
+    {
+      "id": "b1_u3p1_move",
+      "word": "move",
+      "zh": "移动",
+      "zhAudio": "./zh/b1_u3p1_move.mp3"
+    },
+    {
+      "id": "b1_u3p1_net",
+      "word": "net",
+      "zh": "球网",
+      "zhAudio": "./zh/b1_u3p1_net.mp3"
+    },
+    {
+      "id": "b1_u3p1_park",
+      "word": "park",
+      "zh": "公园",
+      "zhAudio": "./zh/b1_u3p1_park.mp3"
+    },
+    {
+      "id": "b1_u3p1_pool",
+      "word": "pool",
+      "zh": "泳池",
+      "zhAudio": "./zh/b1_u3p1_pool.mp3"
+    },
+    {
+      "id": "b1_u3p1_prize",
+      "word": "prize",
+      "zh": "奖品",
+      "zhAudio": "./zh/b1_u3p1_prize.mp3"
+    },
+    {
+      "id": "b1_u3p1_race",
+      "word": "race",
+      "zh": "赛跑",
+      "zhAudio": "./zh/b1_u3p1_race.mp3"
+    },
+    {
+      "id": "b1_u3p2_skate",
+      "word": "skate",
+      "zh": "冰鞋",
+      "zhAudio": "./zh/b1_u3p2_skate.mp3"
+    },
+    {
+      "id": "b1_u3p2_sled",
+      "word": "sled",
+      "zh": "雪橇",
+      "zhAudio": "./zh/b1_u3p2_sled.mp3"
+    },
+    {
+      "id": "b1_u3p2_snowball",
+      "word": "snowball",
+      "zh": "雪球",
+      "zhAudio": "./zh/b1_u3p2_snowball.mp3"
+    },
+    {
+      "id": "b1_u3p2_snowboard",
+      "word": "snowboard",
+      "zh": "滑雪板",
+      "zhAudio": "./zh/b1_u3p2_snowboard.mp3"
+    },
+    {
+      "id": "b1_u3p2_snowman",
+      "word": "snowman",
+      "zh": "雪人",
+      "zhAudio": "./zh/b1_u3p2_snowman.mp3"
+    },
+    {
+      "id": "b1_u3p2_swing",
+      "word": "swing",
+      "zh": "秋千",
+      "zhAudio": "./zh/b1_u3p2_swing.mp3"
+    },
+    {
+      "id": "b1_u3p2_team",
+      "word": "team",
+      "zh": "队",
+      "zhAudio": "./zh/b1_u3p2_team.mp3"
+    },
+    {
+      "id": "b1_u3p2_touch",
+      "word": "touch",
+      "zh": "触摸",
+      "zhAudio": "./zh/b1_u3p2_touch.mp3"
+    },
+    {
+      "id": "b1_u3p2_win",
+      "word": "win",
+      "zh": "赢得",
+      "zhAudio": "./zh/b1_u3p2_win.mp3"
+    },
+    {
+      "id": "b1_u3p2_winner",
+      "word": "winner",
+      "zh": "胜利者",
+      "zhAudio": "./zh/b1_u3p2_winner.mp3"
+    },
+    {
+      "id": "b1_u4p1_chess",
+      "word": "chess",
+      "zh": "国际象棋",
+      "zhAudio": "./zh/b1_u4p1_chess.mp3"
+    },
+    {
+      "id": "b1_u4p1_climbing",
+      "word": "climbing",
+      "zh": "攀登",
+      "zhAudio": "./zh/b1_u4p1_climbing.mp3"
+    },
+    {
+      "id": "b1_u4p1_field",
+      "word": "field",
+      "zh": "场地",
+      "zhAudio": "./zh/b1_u4p1_field.mp3"
+    },
+    {
+      "id": "b1_u4p1_fishing",
+      "word": "fishing",
+      "zh": "钓鱼",
+      "zhAudio": "./zh/b1_u4p1_fishing.mp3"
+    },
+    {
+      "id": "b1_u4p1_game",
+      "word": "game",
+      "zh": "比赛",
+      "zhAudio": "./zh/b1_u4p1_game.mp3"
+    },
+    {
+      "id": "b1_u4p1_goal",
+      "word": "goal",
+      "zh": "得分",
+      "zhAudio": "./zh/b1_u4p1_goal.mp3"
+    },
+    {
+      "id": "b1_u4p1_golf",
+      "word": "golf",
+      "zh": "高尔夫球",
+      "zhAudio": "./zh/b1_u4p1_golf.mp3"
+    },
+    {
+      "id": "b1_u4p1_hit",
+      "word": "hit",
+      "zh": "打",
+      "zhAudio": "./zh/b1_u4p1_hit.mp3"
+    },
+    {
+      "id": "b1_u4p1_play",
+      "word": "play",
+      "zh": "玩",
+      "zhAudio": "./zh/b1_u4p1_play.mp3"
+    },
+    {
+      "id": "b1_u4p1_player",
+      "word": "player",
+      "zh": "运动员",
+      "zhAudio": "./zh/b1_u4p1_player.mp3"
+    },
+    {
+      "id": "b1_u4p2_puzzle",
+      "word": "puzzle",
+      "zh": "拼图",
+      "zhAudio": "./zh/b1_u4p2_puzzle.mp3"
+    },
+    {
+      "id": "b1_u4p2_racket",
+      "word": "racket",
+      "zh": "球拍",
+      "zhAudio": "./zh/b1_u4p2_racket.mp3"
+    },
+    {
+      "id": "b1_u4p2_runner",
+      "word": "runner",
+      "zh": "跑步者",
+      "zhAudio": "./zh/b1_u4p2_runner.mp3"
+    },
+    {
+      "id": "b1_u4p2_running",
+      "word": "running",
+      "zh": "跑步",
+      "zhAudio": "./zh/b1_u4p2_running.mp3"
+    },
+    {
+      "id": "b1_u4p2_sailing",
+      "word": "sailing",
+      "zh": "帆船运动",
+      "zhAudio": "./zh/b1_u4p2_sailing.mp3"
+    },
+    {
+      "id": "b1_u4p2_skateboard",
+      "word": "skateboard",
+      "zh": "溜冰板",
+      "zhAudio": "./zh/b1_u4p2_skateboard.mp3"
+    },
+    {
+      "id": "b1_u4p2_soccer",
+      "word": "soccer",
+      "zh": "足球",
+      "zhAudio": "./zh/b1_u4p2_soccer.mp3"
+    },
+    {
+      "id": "b1_u4p2_surfing",
+      "word": "surfing",
+      "zh": "冲浪运动",
+      "zhAudio": "./zh/b1_u4p2_surfing.mp3"
+    },
+    {
+      "id": "b1_u4p2_tennis",
+      "word": "tennis",
+      "zh": "网球",
+      "zhAudio": "./zh/b1_u4p2_tennis.mp3"
+    },
+    {
+      "id": "b1_u4p2_volleyball",
+      "word": "volleyball",
+      "zh": "排球",
+      "zhAudio": "./zh/b1_u4p2_volleyball.mp3"
+    },
+    {
+      "id": "b1_u5p1_backyard",
+      "word": "backyard",
+      "zh": "后院",
+      "zhAudio": "./zh/b1_u5p1_backyard.mp3"
+    },
+    {
+      "id": "b1_u5p1_basement",
+      "word": "basement",
+      "zh": "地下室",
+      "zhAudio": "./zh/b1_u5p1_basement.mp3"
+    },
+    {
+      "id": "b1_u5p1_bathtub",
+      "word": "bathtub",
+      "zh": "浴缸",
+      "zhAudio": "./zh/b1_u5p1_bathtub.mp3"
+    },
+    {
+      "id": "b1_u5p1_blanket",
+      "word": "blanket",
+      "zh": "毛毯",
+      "zhAudio": "./zh/b1_u5p1_blanket.mp3"
+    },
+    {
+      "id": "b1_u5p1_ceiling",
+      "word": "ceiling",
+      "zh": "天花板",
+      "zhAudio": "./zh/b1_u5p1_ceiling.mp3"
+    },
+    {
+      "id": "b1_u5p1_couch",
+      "word": "couch",
+      "zh": "长沙发",
+      "zhAudio": "./zh/b1_u5p1_couch.mp3"
+    },
+    {
+      "id": "b1_u5p1_cupboard",
+      "word": "cupboard",
+      "zh": "橱柜",
+      "zhAudio": "./zh/b1_u5p1_cupboard.mp3"
+    },
+    {
+      "id": "b1_u5p1_cushion",
+      "word": "cushion",
+      "zh": "垫子",
+      "zhAudio": "./zh/b1_u5p1_cushion.mp3"
+    },
+    {
+      "id": "b1_u5p1_downstairs",
+      "word": "downstairs",
+      "zh": "楼下",
+      "zhAudio": "./zh/b1_u5p1_downstairs.mp3"
+    },
+    {
+      "id": "b1_u5p1_drawer",
+      "word": "drawer",
+      "zh": "抽屉",
+      "zhAudio": "./zh/b1_u5p1_drawer.mp3"
+    },
+    {
+      "id": "b1_u5p2_garage",
+      "word": "garage",
+      "zh": "车库",
+      "zhAudio": "./zh/b1_u5p2_garage.mp3"
+    },
+    {
+      "id": "b1_u5p2_hall",
+      "word": "hall",
+      "zh": "走廊",
+      "zhAudio": "./zh/b1_u5p2_hall.mp3"
+    },
+    {
+      "id": "b1_u5p2_livingroom",
+      "word": "living room",
+      "zh": "客厅",
+      "zhAudio": "./zh/b1_u5p2_livingroom.mp3"
+    },
+    {
+      "id": "b1_u5p2_napkin",
+      "word": "napkin",
+      "zh": "餐巾",
+      "zhAudio": "./zh/b1_u5p2_napkin.mp3"
+    },
+    {
+      "id": "b1_u5p2_roof",
+      "word": "roof",
+      "zh": "屋顶",
+      "zhAudio": "./zh/b1_u5p2_roof.mp3"
+    },
+    {
+      "id": "b1_u5p2_sink",
+      "word": "sink",
+      "zh": "水槽",
+      "zhAudio": "./zh/b1_u5p2_sink.mp3"
+    },
+    {
+      "id": "b1_u5p2_tile",
+      "word": "tile",
+      "zh": "瓷砖",
+      "zhAudio": "./zh/b1_u5p2_tile.mp3"
+    },
+    {
+      "id": "b1_u5p2_toilet",
+      "word": "toilet",
+      "zh": "厕所",
+      "zhAudio": "./zh/b1_u5p2_toilet.mp3"
+    },
+    {
+      "id": "b1_u5p2_toothbrush",
+      "word": "toothbrush",
+      "zh": "牙刷",
+      "zhAudio": "./zh/b1_u5p2_toothbrush.mp3"
+    },
+    {
+      "id": "b1_u5p2_upstairs",
+      "word": "upstairs",
+      "zh": "楼上",
+      "zhAudio": "./zh/b1_u5p2_upstairs.mp3"
+    },
+    {
+      "id": "b1_u6p1_bedding",
+      "word": "bedding",
+      "zh": "被褥",
+      "zhAudio": "./zh/b1_u6p1_bedding.mp3"
+    },
+    {
+      "id": "b1_u6p1_bedroom",
+      "word": "bedroom",
+      "zh": "卧室",
+      "zhAudio": "./zh/b1_u6p1_bedroom.mp3"
+    },
+    {
+      "id": "b1_u6p1_build",
+      "word": "build",
+      "zh": "建立",
+      "zhAudio": "./zh/b1_u6p1_build.mp3"
+    },
+    {
+      "id": "b1_u6p1_carpet",
+      "word": "carpet",
+      "zh": "地毯",
+      "zhAudio": "./zh/b1_u6p1_carpet.mp3"
+    },
+    {
+      "id": "b1_u6p1_cleaner",
+      "word": "cleaner",
+      "zh": "清洁剂",
+      "zhAudio": "./zh/b1_u6p1_cleaner.mp3"
+    },
+    {
+      "id": "b1_u6p1_curtain",
+      "word": "curtain",
+      "zh": "窗帘",
+      "zhAudio": "./zh/b1_u6p1_curtain.mp3"
+    },
+    {
+      "id": "b1_u6p1_dresser",
+      "word": "dresser",
+      "zh": "五斗柜",
+      "zhAudio": "./zh/b1_u6p1_dresser.mp3"
+    },
+    {
+      "id": "b1_u6p1_floor",
+      "word": "floor",
+      "zh": "地板",
+      "zhAudio": "./zh/b1_u6p1_floor.mp3"
+    },
+    {
+      "id": "b1_u6p1_furniture",
+      "word": "furniture",
+      "zh": "家具",
+      "zhAudio": "./zh/b1_u6p1_furniture.mp3"
+    },
+    {
+      "id": "b1_u6p1_live",
+      "word": "live",
+      "zh": "居住",
+      "zhAudio": "./zh/b1_u6p1_live.mp3"
+    },
+    {
+      "id": "b1_u6p2_mat",
+      "word": "mat",
+      "zh": "垫",
+      "zhAudio": "./zh/b1_u6p2_mat.mp3"
+    },
+    {
+      "id": "b1_u6p2_mattress",
+      "word": "mattress",
+      "zh": "床垫",
+      "zhAudio": "./zh/b1_u6p2_mattress.mp3"
+    },
+    {
+      "id": "b1_u6p2_pillow",
+      "word": "pillow",
+      "zh": "枕头",
+      "zhAudio": "./zh/b1_u6p2_pillow.mp3"
+    },
+    {
+      "id": "b1_u6p2_seat",
+      "word": "seat",
+      "zh": "座位",
+      "zhAudio": "./zh/b1_u6p2_seat.mp3"
+    },
+    {
+      "id": "b1_u6p2_shelf",
+      "word": "shelf",
+      "zh": "架子",
+      "zhAudio": "./zh/b1_u6p2_shelf.mp3"
+    },
+    {
+      "id": "b1_u6p2_stair",
+      "word": "stair",
+      "zh": "梯级",
+      "zhAudio": "./zh/b1_u6p2_stair.mp3"
+    },
+    {
+      "id": "b1_u6p2_tool",
+      "word": "tool",
+      "zh": "工具",
+      "zhAudio": "./zh/b1_u6p2_tool.mp3"
+    },
+    {
+      "id": "b1_u6p2_wall",
+      "word": "wall",
+      "zh": "墙",
+      "zhAudio": "./zh/b1_u6p2_wall.mp3"
+    },
+    {
+      "id": "b1_u6p2_wallpaper",
+      "word": "wallpaper",
+      "zh": "壁纸",
+      "zhAudio": "./zh/b1_u6p2_wallpaper.mp3"
+    },
+    {
+      "id": "b1_u6p2_wood",
+      "word": "wood",
+      "zh": "木材",
+      "zhAudio": "./zh/b1_u6p2_wood.mp3"
+    },
+    {
+      "id": "b1_u7p1_address",
+      "word": "address",
+      "zh": "住址",
+      "zhAudio": "./zh/b1_u7p1_address.mp3"
+    },
+    {
+      "id": "b1_u7p1_building",
+      "word": "building",
+      "zh": "建筑物",
+      "zhAudio": "./zh/b1_u7p1_building.mp3"
+    },
+    {
+      "id": "b1_u7p1_cafe",
+      "word": "cafe",
+      "zh": "咖啡馆",
+      "zhAudio": "./zh/b1_u7p1_cafe.mp3"
+    },
+    {
+      "id": "b1_u7p1_cathedral",
+      "word": "cathedral",
+      "zh": "大教堂",
+      "zhAudio": "./zh/b1_u7p1_cathedral.mp3"
+    },
+    {
+      "id": "b1_u7p1_center",
+      "word": "center",
+      "zh": "中心",
+      "zhAudio": "./zh/b1_u7p1_center.mp3"
+    },
+    {
+      "id": "b1_u7p1_church",
+      "word": "church",
+      "zh": "教堂",
+      "zhAudio": "./zh/b1_u7p1_church.mp3"
+    },
+    {
+      "id": "b1_u7p1_elevator",
+      "word": "elevator",
+      "zh": "电梯",
+      "zhAudio": "./zh/b1_u7p1_elevator.mp3"
+    },
+    {
+      "id": "b1_u7p1_entrance",
+      "word": "entrance",
+      "zh": "入口",
+      "zhAudio": "./zh/b1_u7p1_entrance.mp3"
+    },
+    {
+      "id": "b1_u7p1_exit",
+      "word": "exit",
+      "zh": "出口",
+      "zhAudio": "./zh/b1_u7p1_exit.mp3"
+    },
+    {
+      "id": "b1_u7p1_gallery",
+      "word": "gallery",
+      "zh": "画廊",
+      "zhAudio": "./zh/b1_u7p1_gallery.mp3"
+    },
+    {
+      "id": "b1_u7p2_gate",
+      "word": "gate",
+      "zh": "大门",
+      "zhAudio": "./zh/b1_u7p2_gate.mp3"
+    },
+    {
+      "id": "b1_u7p2_guesthouse",
+      "word": "guest house",
+      "zh": "宾馆",
+      "zhAudio": "./zh/b1_u7p2_guesthouse.mp3"
+    },
+    {
+      "id": "b1_u7p2_hotel",
+      "word": "hotel",
+      "zh": "旅馆",
+      "zhAudio": "./zh/b1_u7p2_hotel.mp3"
+    },
+    {
+      "id": "b1_u7p2_library",
+      "word": "library",
+      "zh": "图书馆",
+      "zhAudio": "./zh/b1_u7p2_library.mp3"
+    },
+    {
+      "id": "b1_u7p2_museum",
+      "word": "museum",
+      "zh": "博物馆",
+      "zhAudio": "./zh/b1_u7p2_museum.mp3"
+    },
+    {
+      "id": "b1_u7p2_outside",
+      "word": "outside",
+      "zh": "外面",
+      "zhAudio": "./zh/b1_u7p2_outside.mp3"
+    },
+    {
+      "id": "b1_u7p2_restaurant",
+      "word": "restaurant",
+      "zh": "餐馆",
+      "zhAudio": "./zh/b1_u7p2_restaurant.mp3"
+    },
+    {
+      "id": "b1_u7p2_stadium",
+      "word": "stadium",
+      "zh": "露天大型运动场",
+      "zhAudio": "./zh/b1_u7p2_stadium.mp3"
+    },
+    {
+      "id": "b1_u7p2_theater",
+      "word": "theater",
+      "zh": "戏院",
+      "zhAudio": "./zh/b1_u7p2_theater.mp3"
+    },
+    {
+      "id": "b1_u7p2_villa",
+      "word": "villa",
+      "zh": "别墅",
+      "zhAudio": "./zh/b1_u7p2_villa.mp3"
+    },
+    {
+      "id": "b1_u8p1_bacon",
+      "word": "bacon",
+      "zh": "熏猪肉",
+      "zhAudio": "./zh/b1_u8p1_bacon.mp3"
+    },
+    {
+      "id": "b1_u8p1_butter",
+      "word": "butter",
+      "zh": "黄油",
+      "zhAudio": "./zh/b1_u8p1_butter.mp3"
+    },
+    {
+      "id": "b1_u8p1_chop",
+      "word": "chop",
+      "zh": "切碎",
+      "zhAudio": "./zh/b1_u8p1_chop.mp3"
+    },
+    {
+      "id": "b1_u8p1_coffee",
+      "word": "coffee",
+      "zh": "咖啡",
+      "zhAudio": "./zh/b1_u8p1_coffee.mp3"
+    },
+    {
+      "id": "b1_u8p1_cup",
+      "word": "cup",
+      "zh": "杯子",
+      "zhAudio": "./zh/b1_u8p1_cup.mp3"
+    },
+    {
+      "id": "b1_u8p1_eat",
+      "word": "eat",
+      "zh": "吃",
+      "zhAudio": "./zh/b1_u8p1_eat.mp3"
+    },
+    {
+      "id": "b1_u8p1_fork",
+      "word": "fork",
+      "zh": "叉子",
+      "zhAudio": "./zh/b1_u8p1_fork.mp3"
+    },
+    {
+      "id": "b1_u8p1_have",
+      "word": "have",
+      "zh": "吃喝",
+      "zhAudio": "./zh/b1_u8p1_have.mp3"
+    },
+    {
+      "id": "b1_u8p1_honey",
+      "word": "honey",
+      "zh": "蜂蜜",
+      "zhAudio": "./zh/b1_u8p1_honey.mp3"
+    },
+    {
+      "id": "b1_u8p1_jam",
+      "word": "jam",
+      "zh": "果酱",
+      "zhAudio": "./zh/b1_u8p1_jam.mp3"
+    },
+    {
+      "id": "b1_u8p2_marshmallow",
+      "word": "marshmallow",
+      "zh": "棉花糖",
+      "zhAudio": "./zh/b1_u8p2_marshmallow.mp3"
+    },
+    {
+      "id": "b1_u8p2_mushroom",
+      "word": "mushroom",
+      "zh": "蘑菇",
+      "zhAudio": "./zh/b1_u8p2_mushroom.mp3"
+    },
+    {
+      "id": "b1_u8p2_pepper",
+      "word": "pepper",
+      "zh": "胡椒粉",
+      "zhAudio": "./zh/b1_u8p2_pepper.mp3"
+    },
+    {
+      "id": "b1_u8p2_salt",
+      "word": "salt",
+      "zh": "盐",
+      "zhAudio": "./zh/b1_u8p2_salt.mp3"
+    },
+    {
+      "id": "b1_u8p2_sausage",
+      "word": "sausage",
+      "zh": "香肠",
+      "zhAudio": "./zh/b1_u8p2_sausage.mp3"
+    },
+    {
+      "id": "b1_u8p2_soup",
+      "word": "soup",
+      "zh": "汤",
+      "zhAudio": "./zh/b1_u8p2_soup.mp3"
+    },
+    {
+      "id": "b1_u8p2_stove",
+      "word": "stove",
+      "zh": "炉灶",
+      "zhAudio": "./zh/b1_u8p2_stove.mp3"
+    },
+    {
+      "id": "b1_u8p2_tea",
+      "word": "tea",
+      "zh": "茶",
+      "zhAudio": "./zh/b1_u8p2_tea.mp3"
+    },
+    {
+      "id": "b1_u8p2_vanilla",
+      "word": "vanilla",
+      "zh": "香草",
+      "zhAudio": "./zh/b1_u8p2_vanilla.mp3"
+    },
+    {
+      "id": "b1_u8p2_vegetable",
+      "word": "vegetable",
+      "zh": "蔬菜",
+      "zhAudio": "./zh/b1_u8p2_vegetable.mp3"
+    },
+    {
+      "id": "b1_u9p1_avocado",
+      "word": "avocado",
+      "zh": "鳄梨",
+      "zhAudio": "./zh/b1_u9p1_avocado.mp3"
+    },
+    {
+      "id": "b1_u9p1_barbecue",
+      "word": "barbecue",
+      "zh": "烤肉",
+      "zhAudio": "./zh/b1_u9p1_barbecue.mp3"
+    },
+    {
+      "id": "b1_u9p1_bagel",
+      "word": "bagel",
+      "zh": "百吉饼",
+      "zhAudio": "./zh/b1_u9p1_bagel.mp3"
+    },
+    {
+      "id": "b1_u9p1_cheese",
+      "word": "cheese",
+      "zh": "奶酪",
+      "zhAudio": "./zh/b1_u9p1_cheese.mp3"
+    },
+    {
+      "id": "b1_u9p1_cook",
+      "word": "cook",
+      "zh": "做饭",
+      "zhAudio": "./zh/b1_u9p1_cook.mp3"
+    },
+    {
+      "id": "b1_u9p1_cookie",
+      "word": "cookie",
+      "zh": "饼干",
+      "zhAudio": "./zh/b1_u9p1_cookie.mp3"
+    },
+    {
+      "id": "b1_u9p1_full",
+      "word": "full",
+      "zh": "饱的",
+      "zhAudio": "./zh/b1_u9p1_full.mp3"
+    },
+    {
+      "id": "b1_u9p1_grapefruit",
+      "word": "grapefruit",
+      "zh": "葡萄柚",
+      "zhAudio": "./zh/b1_u9p1_grapefruit.mp3"
+    },
+    {
+      "id": "b1_u9p1_hamburger",
+      "word": "hamburger",
+      "zh": "汉堡包",
+      "zhAudio": "./zh/b1_u9p1_hamburger.mp3"
+    },
+    {
+      "id": "b1_u9p1_ketchup",
+      "word": "ketchup",
+      "zh": "蕃茄酱",
+      "zhAudio": "./zh/b1_u9p1_ketchup.mp3"
+    },
+    {
+      "id": "b1_u9p2_lemon",
+      "word": "lemon",
+      "zh": "柠檬",
+      "zhAudio": "./zh/b1_u9p2_lemon.mp3"
+    },
+    {
+      "id": "b1_u9p2_melon",
+      "word": "melon",
+      "zh": "瓜",
+      "zhAudio": "./zh/b1_u9p2_melon.mp3"
+    },
+    {
+      "id": "b1_u9p2_milkshake",
+      "word": "milkshake",
+      "zh": "奶昔",
+      "zhAudio": "./zh/b1_u9p2_milkshake.mp3"
+    },
+    {
+      "id": "b1_u9p2_orange",
+      "word": "orange",
+      "zh": "橙子",
+      "zhAudio": "./zh/b1_u9p2_orange.mp3"
+    },
+    {
+      "id": "b1_u9p2_pasta",
+      "word": "pasta",
+      "zh": "意大利面食",
+      "zhAudio": "./zh/b1_u9p2_pasta.mp3"
+    },
+    {
+      "id": "b1_u9p2_salad",
+      "word": "salad",
+      "zh": "沙拉",
+      "zhAudio": "./zh/b1_u9p2_salad.mp3"
+    },
+    {
+      "id": "b1_u9p2_shrimp",
+      "word": "shrimp",
+      "zh": "虾",
+      "zhAudio": "./zh/b1_u9p2_shrimp.mp3"
+    },
+    {
+      "id": "b1_u9p2_snack",
+      "word": "snack",
+      "zh": "小吃",
+      "zhAudio": "./zh/b1_u9p2_snack.mp3"
+    },
+    {
+      "id": "b1_u9p2_supper",
+      "word": "supper",
+      "zh": "晚餐",
+      "zhAudio": "./zh/b1_u9p2_supper.mp3"
+    },
+    {
+      "id": "b1_u9p2_thirsty",
+      "word": "thirsty",
+      "zh": "口渴的",
+      "zhAudio": "./zh/b1_u9p2_thirsty.mp3"
+    },
+    {
+      "id": "b1_u10p1_among",
+      "word": "among",
+      "zh": "在……之中",
+      "zhAudio": "./zh/b1_u10p1_among.mp3"
+    },
+    {
+      "id": "b1_u10p1_both",
+      "word": "both",
+      "zh": "两者",
+      "zhAudio": "./zh/b1_u10p1_both.mp3"
+    },
+    {
+      "id": "b1_u10p1_buyer",
+      "word": "buyer",
+      "zh": "买主",
+      "zhAudio": "./zh/b1_u10p1_buyer.mp3"
+    },
+    {
+      "id": "b1_u10p1_cart",
+      "word": "cart",
+      "zh": "购物车",
+      "zhAudio": "./zh/b1_u10p1_cart.mp3"
+    },
+    {
+      "id": "b1_u10p1_customer",
+      "word": "customer",
+      "zh": "消费者",
+      "zhAudio": "./zh/b1_u10p1_customer.mp3"
+    },
+    {
+      "id": "b1_u10p1_else",
+      "word": "else",
+      "zh": "别的",
+      "zhAudio": "./zh/b1_u10p1_else.mp3"
+    },
+    {
+      "id": "b1_u10p1_expensive",
+      "word": "expensive",
+      "zh": "贵的",
+      "zhAudio": "./zh/b1_u10p1_expensive.mp3"
+    },
+    {
+      "id": "b1_u10p1_find",
+      "word": "find",
+      "zh": "找到",
+      "zhAudio": "./zh/b1_u10p1_find.mp3"
+    },
+    {
+      "id": "b1_u10p1_gold",
+      "word": "gold",
+      "zh": "金的",
+      "zhAudio": "./zh/b1_u10p1_gold.mp3"
+    },
+    {
+      "id": "b1_u10p1_look",
+      "word": "look",
+      "zh": "看",
+      "zhAudio": "./zh/b1_u10p1_look.mp3"
+    },
+    {
+      "id": "b1_u10p2_neat",
+      "word": "neat",
+      "zh": "整洁的",
+      "zhAudio": "./zh/b1_u10p2_neat.mp3"
+    },
+    {
+      "id": "b1_u10p2_parkinglot",
+      "word": "parking lot",
+      "zh": "停车场",
+      "zhAudio": "./zh/b1_u10p2_parkinglot.mp3"
+    },
+    {
+      "id": "b1_u10p2_pick",
+      "word": "pick",
+      "zh": "挑选",
+      "zhAudio": "./zh/b1_u10p2_pick.mp3"
+    },
+    {
+      "id": "b1_u10p2_price",
+      "word": "price",
+      "zh": "价格",
+      "zhAudio": "./zh/b1_u10p2_price.mp3"
+    },
+    {
+      "id": "b1_u10p2_sell",
+      "word": "sell",
+      "zh": "卖",
+      "zhAudio": "./zh/b1_u10p2_sell.mp3"
+    },
+    {
+      "id": "b1_u10p2_shop",
+      "word": "shop",
+      "zh": "商店",
+      "zhAudio": "./zh/b1_u10p2_shop.mp3"
+    },
+    {
+      "id": "b1_u10p2_shopper",
+      "word": "shopper",
+      "zh": "购物者",
+      "zhAudio": "./zh/b1_u10p2_shopper.mp3"
+    },
+    {
+      "id": "b1_u10p2_supermarket",
+      "word": "supermarket",
+      "zh": "超级市场",
+      "zhAudio": "./zh/b1_u10p2_supermarket.mp3"
+    },
+    {
+      "id": "b1_u10p2_try",
+      "word": "try",
+      "zh": "试",
+      "zhAudio": "./zh/b1_u10p2_try.mp3"
+    },
+    {
+      "id": "b1_u10p2_wonderful",
+      "word": "wonderful",
+      "zh": "精彩的",
+      "zhAudio": "./zh/b1_u10p2_wonderful.mp3"
+    },
+    {
+      "id": "b1_u11p1_afford",
+      "word": "afford",
+      "zh": "买得起",
+      "zhAudio": "./zh/b1_u11p1_afford.mp3"
+    },
+    {
+      "id": "b1_u11p1_around",
+      "word": "around",
+      "zh": "四处",
+      "zhAudio": "./zh/b1_u11p1_around.mp3"
+    },
+    {
+      "id": "b1_u11p1_bookstore",
+      "word": "bookstore",
+      "zh": "书店",
+      "zhAudio": "./zh/b1_u11p1_bookstore.mp3"
+    },
+    {
+      "id": "b1_u11p1_card",
+      "word": "card",
+      "zh": "银行卡",
+      "zhAudio": "./zh/b1_u11p1_card.mp3"
+    },
+    {
+      "id": "b1_u11p1_chain",
+      "word": "chain",
+      "zh": "连锁店",
+      "zhAudio": "./zh/b1_u11p1_chain.mp3"
+    },
+    {
+      "id": "b1_u11p1_choose",
+      "word": "choose",
+      "zh": "选择",
+      "zhAudio": "./zh/b1_u11p1_choose.mp3"
+    },
+    {
+      "id": "b1_u11p1_closed",
+      "word": "closed",
+      "zh": "关闭的",
+      "zhAudio": "./zh/b1_u11p1_closed.mp3"
+    },
+    {
+      "id": "b1_u11p1_discount",
+      "word": "discount",
+      "zh": "折扣",
+      "zhAudio": "./zh/b1_u11p1_discount.mp3"
+    },
+    {
+      "id": "b1_u11p1_dress",
+      "word": "dress",
+      "zh": "连衣裙",
+      "zhAudio": "./zh/b1_u11p1_dress.mp3"
+    },
+    {
+      "id": "b1_u11p1_fashionable",
+      "word": "fashionable",
+      "zh": "时髦的",
+      "zhAudio": "./zh/b1_u11p1_fashionable.mp3"
+    },
+    {
+      "id": "b1_u11p2_get",
+      "word": "get",
+      "zh": "得到",
+      "zhAudio": "./zh/b1_u11p2_get.mp3"
+    },
+    {
+      "id": "b1_u11p2_instead",
+      "word": "instead",
+      "zh": "作为替代",
+      "zhAudio": "./zh/b1_u11p2_instead.mp3"
+    },
+    {
+      "id": "b1_u11p2_jewelry",
+      "word": "jewelry",
+      "zh": "珠宝",
+      "zhAudio": "./zh/b1_u11p2_jewelry.mp3"
+    },
+    {
+      "id": "b1_u11p2_label",
+      "word": "label",
+      "zh": "标签",
+      "zhAudio": "./zh/b1_u11p2_label.mp3"
+    },
+    {
+      "id": "b1_u11p2_mall",
+      "word": "mall",
+      "zh": "商场",
+      "zhAudio": "./zh/b1_u11p2_mall.mp3"
+    },
+    {
+      "id": "b1_u11p2_piece",
+      "word": "piece",
+      "zh": "块",
+      "zhAudio": "./zh/b1_u11p2_piece.mp3"
+    },
+    {
+      "id": "b1_u11p2_receipt",
+      "word": "receipt",
+      "zh": "收据",
+      "zhAudio": "./zh/b1_u11p2_receipt.mp3"
+    },
+    {
+      "id": "b1_u11p2_return",
+      "word": "return",
+      "zh": "退还",
+      "zhAudio": "./zh/b1_u11p2_return.mp3"
+    },
+    {
+      "id": "b1_u11p2_style",
+      "word": "style",
+      "zh": "风格",
+      "zhAudio": "./zh/b1_u11p2_style.mp3"
+    },
+    {
+      "id": "b1_u11p2_take",
+      "word": "take",
+      "zh": "拿",
+      "zhAudio": "./zh/b1_u11p2_take.mp3"
+    },
+    {
+      "id": "b1_u12p1_belt",
+      "word": "belt",
+      "zh": "带子",
+      "zhAudio": "./zh/b1_u12p1_belt.mp3"
+    },
+    {
+      "id": "b1_u12p1_cardigan",
+      "word": "cardigan",
+      "zh": "开襟毛衣",
+      "zhAudio": "./zh/b1_u12p1_cardigan.mp3"
+    },
+    {
+      "id": "b1_u12p1_clothes",
+      "word": "clothes",
+      "zh": "衣服",
+      "zhAudio": "./zh/b1_u12p1_clothes.mp3"
+    },
+    {
+      "id": "b1_u12p1_denim",
+      "word": "denim",
+      "zh": "斜纹粗棉布",
+      "zhAudio": "./zh/b1_u12p1_denim.mp3"
+    },
+    {
+      "id": "b1_u12p1_glasses",
+      "word": "glasses",
+      "zh": "眼镜",
+      "zhAudio": "./zh/b1_u12p1_glasses.mp3"
+    },
+    {
+      "id": "b1_u12p1_jacket",
+      "word": "jacket",
+      "zh": "夹克",
+      "zhAudio": "./zh/b1_u12p1_jacket.mp3"
+    },
+    {
+      "id": "b1_u12p1_jeans",
+      "word": "jeans",
+      "zh": "牛仔裤",
+      "zhAudio": "./zh/b1_u12p1_jeans.mp3"
+    },
+    {
+      "id": "b1_u12p1_pajamas",
+      "word": "pajamas",
+      "zh": "睡衣",
+      "zhAudio": "./zh/b1_u12p1_pajamas.mp3"
+    },
+    {
+      "id": "b1_u12p1_pants",
+      "word": "pants",
+      "zh": "裤子",
+      "zhAudio": "./zh/b1_u12p1_pants.mp3"
+    },
+    {
+      "id": "b1_u12p1_pocket",
+      "word": "pocket",
+      "zh": "口袋",
+      "zhAudio": "./zh/b1_u12p1_pocket.mp3"
+    },
+    {
+      "id": "b1_u12p2_ring",
+      "word": "ring",
+      "zh": "戒指",
+      "zhAudio": "./zh/b1_u12p2_ring.mp3"
+    },
+    {
+      "id": "b1_u12p2_sleeve",
+      "word": "sleeve",
+      "zh": "袖子",
+      "zhAudio": "./zh/b1_u12p2_sleeve.mp3"
+    },
+    {
+      "id": "b1_u12p2_suit",
+      "word": "suit",
+      "zh": "套装",
+      "zhAudio": "./zh/b1_u12p2_suit.mp3"
+    },
+    {
+      "id": "b1_u12p2_sweater",
+      "word": "sweater",
+      "zh": "毛衣",
+      "zhAudio": "./zh/b1_u12p2_sweater.mp3"
+    },
+    {
+      "id": "b1_u12p2_sweatshirt",
+      "word": "sweatshirt",
+      "zh": "园领长袖运动衫",
+      "zhAudio": "./zh/b1_u12p2_sweatshirt.mp3"
+    },
+    {
+      "id": "b1_u12p2_tie",
+      "word": "tie",
+      "zh": "领带",
+      "zhAudio": "./zh/b1_u12p2_tie.mp3"
+    },
+    {
+      "id": "b1_u12p2_tights",
+      "word": "tights",
+      "zh": "紧身衣裤",
+      "zhAudio": "./zh/b1_u12p2_tights.mp3"
+    },
+    {
+      "id": "b1_u12p2_tshirt",
+      "word": "t-shirt",
+      "zh": "T恤",
+      "zhAudio": "./zh/b1_u12p2_tshirt.mp3"
+    },
+    {
+      "id": "b1_u12p2_uniform",
+      "word": "uniform",
+      "zh": "制服",
+      "zhAudio": "./zh/b1_u12p2_uniform.mp3"
+    },
+    {
+      "id": "b1_u12p2_wear",
+      "word": "wear",
+      "zh": "穿着",
+      "zhAudio": "./zh/b1_u12p2_wear.mp3"
+    },
+    {
+      "id": "b1_u13p1_backpack",
+      "word": "backpack",
+      "zh": "背包",
+      "zhAudio": "./zh/b1_u13p1_backpack.mp3"
+    },
+    {
+      "id": "b1_u13p1_blouse",
+      "word": "blouse",
+      "zh": "女衬衫",
+      "zhAudio": "./zh/b1_u13p1_blouse.mp3"
+    },
+    {
+      "id": "b1_u13p1_boot",
+      "word": "boot",
+      "zh": "靴子",
+      "zhAudio": "./zh/b1_u13p1_boot.mp3"
+    },
+    {
+      "id": "b1_u13p1_clothing",
+      "word": "clothing",
+      "zh": "衣服",
+      "zhAudio": "./zh/b1_u13p1_clothing.mp3"
+    },
+    {
+      "id": "b1_u13p1_coat",
+      "word": "coat",
+      "zh": "外套",
+      "zhAudio": "./zh/b1_u13p1_coat.mp3"
+    },
+    {
+      "id": "b1_u13p1_cotton",
+      "word": "cotton",
+      "zh": "棉布",
+      "zhAudio": "./zh/b1_u13p1_cotton.mp3"
+    },
+    {
+      "id": "b1_u13p1_earring",
+      "word": "earring",
+      "zh": "耳环",
+      "zhAudio": "./zh/b1_u13p1_earring.mp3"
+    },
+    {
+      "id": "b1_u13p1_glove",
+      "word": "glove",
+      "zh": "手套",
+      "zhAudio": "./zh/b1_u13p1_glove.mp3"
+    },
+    {
+      "id": "b1_u13p1_knit",
+      "word": "knit",
+      "zh": "编织",
+      "zhAudio": "./zh/b1_u13p1_knit.mp3"
+    },
+    {
+      "id": "b1_u13p1_necklace",
+      "word": "necklace",
+      "zh": "项链",
+      "zhAudio": "./zh/b1_u13p1_necklace.mp3"
+    },
+    {
+      "id": "b1_u13p2_purse",
+      "word": "purse",
+      "zh": "手提包",
+      "zhAudio": "./zh/b1_u13p2_purse.mp3"
+    },
+    {
+      "id": "b1_u13p2_raincoat",
+      "word": "raincoat",
+      "zh": "雨衣",
+      "zhAudio": "./zh/b1_u13p2_raincoat.mp3"
+    },
+    {
+      "id": "b1_u13p2_sandal",
+      "word": "sandal",
+      "zh": "凉鞋",
+      "zhAudio": "./zh/b1_u13p2_sandal.mp3"
+    },
+    {
+      "id": "b1_u13p2_scarf",
+      "word": "scarf",
+      "zh": "围巾",
+      "zhAudio": "./zh/b1_u13p2_scarf.mp3"
+    },
+    {
+      "id": "b1_u13p2_shorts",
+      "word": "shorts",
+      "zh": "短裤",
+      "zhAudio": "./zh/b1_u13p2_shorts.mp3"
+    },
+    {
+      "id": "b1_u13p2_skirt",
+      "word": "skirt",
+      "zh": "裙子",
+      "zhAudio": "./zh/b1_u13p2_skirt.mp3"
+    },
+    {
+      "id": "b1_u13p2_sunglasses",
+      "word": "sunglasses",
+      "zh": "太阳镜",
+      "zhAudio": "./zh/b1_u13p2_sunglasses.mp3"
+    },
+    {
+      "id": "b1_u13p2_swimsuit",
+      "word": "swimsuit",
+      "zh": "游泳衣",
+      "zhAudio": "./zh/b1_u13p2_swimsuit.mp3"
+    },
+    {
+      "id": "b1_u13p2_umbrella",
+      "word": "umbrella",
+      "zh": "伞",
+      "zhAudio": "./zh/b1_u13p2_umbrella.mp3"
+    },
+    {
+      "id": "b1_u13p2_underwear",
+      "word": "underwear",
+      "zh": "内衣",
+      "zhAudio": "./zh/b1_u13p2_underwear.mp3"
+    },
+    {
+      "id": "b1_u14p1_album",
+      "word": "album",
+      "zh": "专辑",
+      "zhAudio": "./zh/b1_u14p1_album.mp3"
+    },
+    {
+      "id": "b1_u14p1_band",
+      "word": "band",
+      "zh": "乐队",
+      "zhAudio": "./zh/b1_u14p1_band.mp3"
+    },
+    {
+      "id": "b1_u14p1_channel",
+      "word": "channel",
+      "zh": "频道",
+      "zhAudio": "./zh/b1_u14p1_channel.mp3"
+    },
+    {
+      "id": "b1_u14p1_concert",
+      "word": "concert",
+      "zh": "音乐会",
+      "zhAudio": "./zh/b1_u14p1_concert.mp3"
+    },
+    {
+      "id": "b1_u14p1_dancer",
+      "word": "dancer",
+      "zh": "舞蹈演员",
+      "zhAudio": "./zh/b1_u14p1_dancer.mp3"
+    },
+    {
+      "id": "b1_u14p1_drum",
+      "word": "drum",
+      "zh": "鼓",
+      "zhAudio": "./zh/b1_u14p1_drum.mp3"
+    },
+    {
+      "id": "b1_u14p1_instrument",
+      "word": "instrument",
+      "zh": "乐器",
+      "zhAudio": "./zh/b1_u14p1_instrument.mp3"
+    },
+    {
+      "id": "b1_u14p1_jazz",
+      "word": "jazz",
+      "zh": "爵士乐",
+      "zhAudio": "./zh/b1_u14p1_jazz.mp3"
+    },
+    {
+      "id": "b1_u14p1_musical",
+      "word": "musical",
+      "zh": "音乐片",
+      "zhAudio": "./zh/b1_u14p1_musical.mp3"
+    },
+    {
+      "id": "b1_u14p1_opera",
+      "word": "opera",
+      "zh": "歌剧",
+      "zhAudio": "./zh/b1_u14p1_opera.mp3"
+    },
+    {
+      "id": "b1_u14p2_painting",
+      "word": "painting",
+      "zh": "画",
+      "zhAudio": "./zh/b1_u14p2_painting.mp3"
+    },
+    {
+      "id": "b1_u14p2_pop",
+      "word": "pop",
+      "zh": "流行音乐",
+      "zhAudio": "./zh/b1_u14p2_pop.mp3"
+    },
+    {
+      "id": "b1_u14p2_rap",
+      "word": "rap",
+      "zh": "说唱",
+      "zhAudio": "./zh/b1_u14p2_rap.mp3"
+    },
+    {
+      "id": "b1_u14p2_record",
+      "word": "record",
+      "zh": "录制",
+      "zhAudio": "./zh/b1_u14p2_record.mp3"
+    },
+    {
+      "id": "b1_u14p2_recording",
+      "word": "recording",
+      "zh": "录音",
+      "zhAudio": "./zh/b1_u14p2_recording.mp3"
+    },
+    {
+      "id": "b1_u14p2_singer",
+      "word": "singer",
+      "zh": "歌手",
+      "zhAudio": "./zh/b1_u14p2_singer.mp3"
+    },
+    {
+      "id": "b1_u14p2_singing",
+      "word": "singing",
+      "zh": "歌唱",
+      "zhAudio": "./zh/b1_u14p2_singing.mp3"
+    },
+    {
+      "id": "b1_u14p2_stage",
+      "word": "stage",
+      "zh": "舞台",
+      "zhAudio": "./zh/b1_u14p2_stage.mp3"
+    },
+    {
+      "id": "b1_u14p2_video",
+      "word": "video",
+      "zh": "影像",
+      "zhAudio": "./zh/b1_u14p2_video.mp3"
+    },
+    {
+      "id": "b1_u14p2_violin",
+      "word": "violin",
+      "zh": "小提琴",
+      "zhAudio": "./zh/b1_u14p2_violin.mp3"
+    },
+    {
+      "id": "b1_u15p1_actor",
+      "word": "actor",
+      "zh": "男演员",
+      "zhAudio": "./zh/b1_u15p1_actor.mp3"
+    },
+    {
+      "id": "b1_u15p1_actress",
+      "word": "actress",
+      "zh": "女演员",
+      "zhAudio": "./zh/b1_u15p1_actress.mp3"
+    },
+    {
+      "id": "b1_u15p1_advertisement",
+      "word": "advertisement",
+      "zh": "广告",
+      "zhAudio": "./zh/b1_u15p1_advertisement.mp3"
+    },
+    {
+      "id": "b1_u15p1_art",
+      "word": "art",
+      "zh": "艺术",
+      "zhAudio": "./zh/b1_u15p1_art.mp3"
+    },
+    {
+      "id": "b1_u15p1_cartoon",
+      "word": "cartoon",
+      "zh": "卡通画",
+      "zhAudio": "./zh/b1_u15p1_cartoon.mp3"
+    },
+    {
+      "id": "b1_u15p1_chapter",
+      "word": "chapter",
+      "zh": "章",
+      "zhAudio": "./zh/b1_u15p1_chapter.mp3"
+    },
+    {
+      "id": "b1_u15p1_cinema",
+      "word": "cinema",
+      "zh": "电影",
+      "zhAudio": "./zh/b1_u15p1_cinema.mp3"
+    },
+    {
+      "id": "b1_u15p1_circus",
+      "word": "circus",
+      "zh": "马戏团",
+      "zhAudio": "./zh/b1_u15p1_circus.mp3"
+    },
+    {
+      "id": "b1_u15p1_comicbook",
+      "word": "comic book",
+      "zh": "连环漫画册",
+      "zhAudio": "./zh/b1_u15p1_comicbook.mp3"
+    },
+    {
+      "id": "b1_u15p1_fiction",
+      "word": "fiction",
+      "zh": "小说",
+      "zhAudio": "./zh/b1_u15p1_fiction.mp3"
+    },
+    {
+      "id": "b1_u15p2_film",
+      "word": "film",
+      "zh": "电影",
+      "zhAudio": "./zh/b1_u15p2_film.mp3"
+    },
+    {
+      "id": "b1_u15p2_magazine",
+      "word": "magazine",
+      "zh": "杂志",
+      "zhAudio": "./zh/b1_u15p2_magazine.mp3"
+    },
+    {
+      "id": "b1_u15p2_magic",
+      "word": "magic",
+      "zh": "魔术",
+      "zhAudio": "./zh/b1_u15p2_magic.mp3"
+    },
+    {
+      "id": "b1_u15p2_movie",
+      "word": "movie",
+      "zh": "电影",
+      "zhAudio": "./zh/b1_u15p2_movie.mp3"
+    },
+    {
+      "id": "b1_u15p2_painter",
+      "word": "painter",
+      "zh": "画家",
+      "zhAudio": "./zh/b1_u15p2_painter.mp3"
+    },
+    {
+      "id": "b1_u15p2_photograph",
+      "word": "photograph",
+      "zh": "相片",
+      "zhAudio": "./zh/b1_u15p2_photograph.mp3"
+    },
+    {
+      "id": "b1_u15p2_picture",
+      "word": "picture",
+      "zh": "图画",
+      "zhAudio": "./zh/b1_u15p2_picture.mp3"
+    },
+    {
+      "id": "b1_u15p2_present",
+      "word": "present",
+      "zh": "上演",
+      "zhAudio": "./zh/b1_u15p2_present.mp3"
+    },
+    {
+      "id": "b1_u15p2_program",
+      "word": "program",
+      "zh": "节目",
+      "zhAudio": "./zh/b1_u15p2_program.mp3"
+    },
+    {
+      "id": "b1_u15p2_soul",
+      "word": "soul",
+      "zh": "灵魂乐",
+      "zhAudio": "./zh/b1_u15p2_soul.mp3"
+    },
+    {
+      "id": "b1_u16p1_below",
+      "word": "below",
+      "zh": "在下面",
+      "zhAudio": "./zh/b1_u16p1_below.mp3"
+    },
+    {
+      "id": "b1_u16p1_cave",
+      "word": "cave",
+      "zh": "洞",
+      "zhAudio": "./zh/b1_u16p1_cave.mp3"
+    },
+    {
+      "id": "b1_u16p1_cloud",
+      "word": "cloud",
+      "zh": "云",
+      "zhAudio": "./zh/b1_u16p1_cloud.mp3"
+    },
+    {
+      "id": "b1_u16p1_countryside",
+      "word": "countryside",
+      "zh": "乡下地方",
+      "zhAudio": "./zh/b1_u16p1_countryside.mp3"
+    },
+    {
+      "id": "b1_u16p1_dirt",
+      "word": "dirt",
+      "zh": "灰尘",
+      "zhAudio": "./zh/b1_u16p1_dirt.mp3"
+    },
+    {
+      "id": "b1_u16p1_fog",
+      "word": "fog",
+      "zh": "雾",
+      "zhAudio": "./zh/b1_u16p1_fog.mp3"
+    },
+    {
+      "id": "b1_u16p1_gas",
+      "word": "gas",
+      "zh": "气体",
+      "zhAudio": "./zh/b1_u16p1_gas.mp3"
+    },
+    {
+      "id": "b1_u16p1_hike",
+      "word": "hike",
+      "zh": "步行",
+      "zhAudio": "./zh/b1_u16p1_hike.mp3"
+    },
+    {
+      "id": "b1_u16p1_jungle",
+      "word": "jungle",
+      "zh": "丛林",
+      "zhAudio": "./zh/b1_u16p1_jungle.mp3"
+    },
+    {
+      "id": "b1_u16p1_lightning",
+      "word": "lightning",
+      "zh": "闪电",
+      "zhAudio": "./zh/b1_u16p1_lightning.mp3"
+    },
+    {
+      "id": "b1_u16p2_place",
+      "word": "place",
+      "zh": "地方",
+      "zhAudio": "./zh/b1_u16p2_place.mp3"
+    },
+    {
+      "id": "b1_u16p2_seed",
+      "word": "seed",
+      "zh": "种子",
+      "zhAudio": "./zh/b1_u16p2_seed.mp3"
+    },
+    {
+      "id": "b1_u16p2_snake",
+      "word": "snake",
+      "zh": "蛇",
+      "zhAudio": "./zh/b1_u16p2_snake.mp3"
+    },
+    {
+      "id": "b1_u16p2_snow",
+      "word": "snow",
+      "zh": "雪",
+      "zhAudio": "./zh/b1_u16p2_snow.mp3"
+    },
+    {
+      "id": "b1_u16p2_steam",
+      "word": "steam",
+      "zh": "蒸汽",
+      "zhAudio": "./zh/b1_u16p2_steam.mp3"
+    },
+    {
+      "id": "b1_u16p2_sunset",
+      "word": "sunset",
+      "zh": "日落",
+      "zhAudio": "./zh/b1_u16p2_sunset.mp3"
+    },
+    {
+      "id": "b1_u16p2_sunshine",
+      "word": "sunshine",
+      "zh": "阳光",
+      "zhAudio": "./zh/b1_u16p2_sunshine.mp3"
+    },
+    {
+      "id": "b1_u16p2_temperature",
+      "word": "temperature",
+      "zh": "温度",
+      "zhAudio": "./zh/b1_u16p2_temperature.mp3"
+    },
+    {
+      "id": "b1_u16p2_thunder",
+      "word": "thunder",
+      "zh": "雷",
+      "zhAudio": "./zh/b1_u16p2_thunder.mp3"
+    },
+    {
+      "id": "b1_u16p2_wind",
+      "word": "wind",
+      "zh": "风",
+      "zhAudio": "./zh/b1_u16p2_wind.mp3"
+    }
+  ]
+}

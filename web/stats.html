@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <link rel="icon" href="./paw-hd.ico">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>学习记录</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="stats-page" data-page="stats">
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <p class="brand-mark">学习记录</p>
+      <p class="brand-sub">Study Log</p>
+    </div>
+    <div class="topbar-actions">
+      <a class="nav-link" href="./index.html">听读</a>
+      <a class="nav-link" href="./words.html">单词表</a>
+      <a class="nav-link" href="./cards.html">翻卡</a>
+      <a class="nav-link" href="./review.html">复习</a>
+      <a class="nav-link" href="./roots.html">词根</a>
+      <a class="nav-link current" href="./stats.html" aria-current="page">记录</a>
+      <a class="notebook-launch" href="./notebook.html">生词本</a>
+    </div>
+  </header>
+
+  <main class="stats-stage">
+    <div class="stats-head">
+      <div>
+        <h1 id="pageTitle">学习记录</h1>
+        <p id="pageLead">有效学习时长 = 页面可见且 90 秒内有操作，或正在播放音频；中途停顿超过 5 分钟算新的一段。</p>
+      </div>
+      <button type="button" class="btn ghost" id="statsRefresh">刷新</button>
+    </div>
+
+    <section class="study-panel" id="statsToday" aria-label="今日学习">
+      <p class="study-panel-title">今天</p>
+      <p class="study-loading">正在读取学习记录…</p>
+    </section>
+
+    <section class="study-panel" aria-label="最近 7 天">
+      <p class="study-panel-title">最近 7 天</p>
+      <div id="statsWeek" class="study-week"></div>
+    </section>
+
+    <section class="study-panel" aria-label="当天明细">
+      <div class="study-detail-head">
+        <p class="study-panel-title">学习明细</p>
+        <label class="study-date-pick">
+          日期
+          <input type="date" id="statsDate" />
+        </label>
+      </div>
+      <div id="statsDetail" class="study-detail"></div>
+    </section>
+  </main>
+
+  <script src="./stats.js" type="module"></script>
+  <script src="./suffix-tip.js" defer></script>
+</body>
+</html>

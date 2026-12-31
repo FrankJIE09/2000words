@@ -1,0 +1,5767 @@
+{
+  "series": "4000",
+  "book": 4,
+  "title": "4000 Essential English Words 4",
+  "width": 1280,
+  "height": 720,
+  "scenes": [
+    {
+      "id": "nw_e4b4_u1p1_accountable",
+      "title": "Unit 1 · accountable",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_accountable.jpg",
+      "words": [
+        "accountable"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_addictive",
+      "title": "Unit 1 · addictive",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_addictive.jpg",
+      "words": [
+        "addictive"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_agenda",
+      "title": "Unit 1 · agenda",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_agenda.jpg",
+      "words": [
+        "agenda"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_coin",
+      "title": "Unit 1 · coin",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_coin.jpg",
+      "words": [
+        "coin"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_correlate",
+      "title": "Unit 1 · correlate",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_correlate.jpg",
+      "words": [
+        "correlate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_depression",
+      "title": "Unit 1 · depression",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_depression.jpg",
+      "words": [
+        "depression"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_digital",
+      "title": "Unit 1 · digital",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_digital.jpg",
+      "words": [
+        "digital"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_importance",
+      "title": "Unit 1 · importance",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_importance.jpg",
+      "words": [
+        "importance"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_keyboard",
+      "title": "Unit 1 · keyboard",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_keyboard.jpg",
+      "words": [
+        "keyboard"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p1_loneliness",
+      "title": "Unit 1 · loneliness",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p1_loneliness.jpg",
+      "words": [
+        "loneliness"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_media",
+      "title": "Unit 1 · media",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_media.jpg",
+      "words": [
+        "media"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_platform",
+      "title": "Unit 1 · platform",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_platform.jpg",
+      "words": [
+        "platform"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_poor",
+      "title": "Unit 1 · poor",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_poor.jpg",
+      "words": [
+        "poor"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_presence",
+      "title": "Unit 1 · presence",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_presence.jpg",
+      "words": [
+        "presence"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_subject",
+      "title": "Unit 1 · subject",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_subject.jpg",
+      "words": [
+        "subject"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_surge",
+      "title": "Unit 1 · surge",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_surge.jpg",
+      "words": [
+        "surge"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_survey",
+      "title": "Unit 1 · survey",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_survey.jpg",
+      "words": [
+        "survey"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_target",
+      "title": "Unit 1 · target",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_target.jpg",
+      "words": [
+        "target"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_trend",
+      "title": "Unit 1 · trend",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_trend.jpg",
+      "words": [
+        "trend"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u1p2_validate",
+      "title": "Unit 1 · validate",
+      "units": [
+        1
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u1p2_validate.jpg",
+      "words": [
+        "validate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_carbon",
+      "title": "Unit 2 · carbon",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_carbon.jpg",
+      "words": [
+        "carbon"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_carbondioxide",
+      "title": "Unit 2 · carbon dioxide",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_carbondioxide.jpg",
+      "words": [
+        "carbon dioxide"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_dust",
+      "title": "Unit 2 · dust",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_dust.jpg",
+      "words": [
+        "dust"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_emit",
+      "title": "Unit 2 · emit",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_emit.jpg",
+      "words": [
+        "emit"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_enable",
+      "title": "Unit 2 · enable",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_enable.jpg",
+      "words": [
+        "enable"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_grind",
+      "title": "Unit 2 · grind",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_grind.jpg",
+      "words": [
+        "grind"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_heal",
+      "title": "Unit 2 · heal",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_heal.jpg",
+      "words": [
+        "heal"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_integrate",
+      "title": "Unit 2 · integrate",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_integrate.jpg",
+      "words": [
+        "integrate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_leading",
+      "title": "Unit 2 · leading",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_leading.jpg",
+      "words": [
+        "leading"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p1_moreover",
+      "title": "Unit 2 · moreover",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p1_moreover.jpg",
+      "words": [
+        "moreover"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_object",
+      "title": "Unit 2 · object",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_object.jpg",
+      "words": [
+        "object"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_pollutant",
+      "title": "Unit 2 · pollutant",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_pollutant.jpg",
+      "words": [
+        "pollutant"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_powder",
+      "title": "Unit 2 · powder",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_powder.jpg",
+      "words": [
+        "powder"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_prompt",
+      "title": "Unit 2 · prompt",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_prompt.jpg",
+      "words": [
+        "prompt"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_reject",
+      "title": "Unit 2 · reject",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_reject.jpg",
+      "words": [
+        "reject"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_skeptic",
+      "title": "Unit 2 · skeptic",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_skeptic.jpg",
+      "words": [
+        "skeptic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_substance",
+      "title": "Unit 2 · substance",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_substance.jpg",
+      "words": [
+        "substance"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_substantially",
+      "title": "Unit 2 · substantially",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_substantially.jpg",
+      "words": [
+        "substantially"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_ton",
+      "title": "Unit 2 · ton",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_ton.jpg",
+      "words": [
+        "ton"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u2p2_transport",
+      "title": "Unit 2 · transport",
+      "units": [
+        2
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u2p2_transport.jpg",
+      "words": [
+        "transport"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_align",
+      "title": "Unit 3 · align",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_align.jpg",
+      "words": [
+        "align"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_authority",
+      "title": "Unit 3 · authority",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_authority.jpg",
+      "words": [
+        "authority"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_barn",
+      "title": "Unit 3 · barn",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_barn.jpg",
+      "words": [
+        "barn"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_betray",
+      "title": "Unit 3 · betray",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_betray.jpg",
+      "words": [
+        "betray"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_bible",
+      "title": "Unit 3 · bible",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_bible.jpg",
+      "words": [
+        "bible"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_catholic",
+      "title": "Unit 3 · catholic",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_catholic.jpg",
+      "words": [
+        "catholic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_cooperate",
+      "title": "Unit 3 · cooperate",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_cooperate.jpg",
+      "words": [
+        "cooperate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_detain",
+      "title": "Unit 3 · detain",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_detain.jpg",
+      "words": [
+        "detain"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_exit",
+      "title": "Unit 3 · exit",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_exit.jpg",
+      "words": [
+        "exit"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p1_exceptional",
+      "title": "Unit 3 · exceptional",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p1_exceptional.jpg",
+      "words": [
+        "exceptional"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_flee",
+      "title": "Unit 3 · flee",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_flee.jpg",
+      "words": [
+        "flee"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_network",
+      "title": "Unit 3 · network",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_network.jpg",
+      "words": [
+        "network"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_outrage",
+      "title": "Unit 3 · outrage",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_outrage.jpg",
+      "words": [
+        "outrage"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_parish",
+      "title": "Unit 3 · parish",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_parish.jpg",
+      "words": [
+        "parish"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_passage",
+      "title": "Unit 3 · passage",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_passage.jpg",
+      "words": [
+        "passage"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_pastor",
+      "title": "Unit 3 · pastor",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_pastor.jpg",
+      "words": [
+        "pastor"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_patrol",
+      "title": "Unit 3 · patrol",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_patrol.jpg",
+      "words": [
+        "patrol"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_raid",
+      "title": "Unit 3 · raid",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_raid.jpg",
+      "words": [
+        "raid"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_rail",
+      "title": "Unit 3 · rail",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_rail.jpg",
+      "words": [
+        "rail"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u3p2_tunnel",
+      "title": "Unit 3 · tunnel",
+      "units": [
+        3
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u3p2_tunnel.jpg",
+      "words": [
+        "tunnel"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_comfortable",
+      "title": "Unit 4 · comfortable",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_comfortable.jpg",
+      "words": [
+        "comfortable"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_education",
+      "title": "Unit 4 · education",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_education.jpg",
+      "words": [
+        "education"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_encouragement",
+      "title": "Unit 4 · encouragement",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_encouragement.jpg",
+      "words": [
+        "encouragement"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_endorse",
+      "title": "Unit 4 · endorse",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_endorse.jpg",
+      "words": [
+        "endorse"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_equal",
+      "title": "Unit 4 · equal",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_equal.jpg",
+      "words": [
+        "equal"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_face",
+      "title": "Unit 4 · face",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_face.jpg",
+      "words": [
+        "face"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_field",
+      "title": "Unit 4 · field",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_field.jpg",
+      "words": [
+        "field"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_foster",
+      "title": "Unit 4 · foster",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_foster.jpg",
+      "words": [
+        "foster"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_guidance",
+      "title": "Unit 4 · guidance",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_guidance.jpg",
+      "words": [
+        "guidance"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p1_hold",
+      "title": "Unit 4 · hold",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p1_hold.jpg",
+      "words": [
+        "hold"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_inclusion",
+      "title": "Unit 4 · inclusion",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_inclusion.jpg",
+      "words": [
+        "inclusion"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_inspire",
+      "title": "Unit 4 · inspire",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_inspire.jpg",
+      "words": [
+        "inspire"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_mere",
+      "title": "Unit 4 · mere",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_mere.jpg",
+      "words": [
+        "mere"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_position",
+      "title": "Unit 4 · position",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_position.jpg",
+      "words": [
+        "position"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_power",
+      "title": "Unit 4 · power",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_power.jpg",
+      "words": [
+        "power"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_responsibility",
+      "title": "Unit 4 · responsibility",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_responsibility.jpg",
+      "words": [
+        "responsibility"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_soar",
+      "title": "Unit 4 · soar",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_soar.jpg",
+      "words": [
+        "soar"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_tool",
+      "title": "Unit 4 · tool",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_tool.jpg",
+      "words": [
+        "tool"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_vocal",
+      "title": "Unit 4 · vocal",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_vocal.jpg",
+      "words": [
+        "vocal"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u4p2_workplace",
+      "title": "Unit 4 · workplace",
+      "units": [
+        4
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u4p2_workplace.jpg",
+      "words": [
+        "workplace"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_academic",
+      "title": "Unit 5 · academic",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_academic.jpg",
+      "words": [
+        "academic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_acceptance",
+      "title": "Unit 5 · acceptance",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_acceptance.jpg",
+      "words": [
+        "acceptance"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_array",
+      "title": "Unit 5 · array",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_array.jpg",
+      "words": [
+        "array"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_blur",
+      "title": "Unit 5 · blur",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_blur.jpg",
+      "words": [
+        "blur"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_cafe",
+      "title": "Unit 5 · café",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_cafe.jpg",
+      "words": [
+        "café"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_canvas",
+      "title": "Unit 5 · canvas",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_canvas.jpg",
+      "words": [
+        "canvas"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_cinema",
+      "title": "Unit 5 · cinema",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_cinema.jpg",
+      "words": [
+        "cinema"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_class",
+      "title": "Unit 5 · class",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_class.jpg",
+      "words": [
+        "class"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_distinctive",
+      "title": "Unit 5 · distinctive",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_distinctive.jpg",
+      "words": [
+        "distinctive"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p1_key",
+      "title": "Unit 5 · key",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p1_key.jpg",
+      "words": [
+        "key"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_movement",
+      "title": "Unit 5 · movement",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_movement.jpg",
+      "words": [
+        "movement"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_practice",
+      "title": "Unit 5 · practice",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_practice.jpg",
+      "words": [
+        "practice"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_realistic",
+      "title": "Unit 5 · realistic",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_realistic.jpg",
+      "words": [
+        "realistic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_reflection",
+      "title": "Unit 5 · reflection",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_reflection.jpg",
+      "words": [
+        "reflection"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_rule",
+      "title": "Unit 5 · rule",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_rule.jpg",
+      "words": [
+        "rule"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_stroke",
+      "title": "Unit 5 · stroke",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_stroke.jpg",
+      "words": [
+        "stroke"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_sunlight",
+      "title": "Unit 5 · sunlight",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_sunlight.jpg",
+      "words": [
+        "sunlight"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_traditional",
+      "title": "Unit 5 · traditional",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_traditional.jpg",
+      "words": [
+        "traditional"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_unlike",
+      "title": "Unit 5 · unlike",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_unlike.jpg",
+      "words": [
+        "unlike"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u5p2_width",
+      "title": "Unit 5 · width",
+      "units": [
+        5
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u5p2_width.jpg",
+      "words": [
+        "width"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_anthem",
+      "title": "Unit 6 · anthem",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_anthem.jpg",
+      "words": [
+        "anthem"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_beyond",
+      "title": "Unit 6 · beyond",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_beyond.jpg",
+      "words": [
+        "beyond"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_determination",
+      "title": "Unit 6 · determination",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_determination.jpg",
+      "words": [
+        "determination"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_fighting",
+      "title": "Unit 6 · fighting",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_fighting.jpg",
+      "words": [
+        "fighting"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_joint",
+      "title": "Unit 6 · joint",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_joint.jpg",
+      "words": [
+        "joint"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_landing",
+      "title": "Unit 6 · landing",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_landing.jpg",
+      "words": [
+        "landing"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_mark",
+      "title": "Unit 6 · mark",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_mark.jpg",
+      "words": [
+        "mark"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_mobilize",
+      "title": "Unit 6 · mobilize",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_mobilize.jpg",
+      "words": [
+        "mobilize"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_nation",
+      "title": "Unit 6 · nation",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_nation.jpg",
+      "words": [
+        "nation"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p1_originally",
+      "title": "Unit 6 · originally",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p1_originally.jpg",
+      "words": [
+        "originally"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_outbreak",
+      "title": "Unit 6 · outbreak",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_outbreak.jpg",
+      "words": [
+        "outbreak"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_pray",
+      "title": "Unit 6 · pray",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_pray.jpg",
+      "words": [
+        "pray"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_prisoner",
+      "title": "Unit 6 · prisoner",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_prisoner.jpg",
+      "words": [
+        "prisoner"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_sacrifice",
+      "title": "Unit 6 · sacrifice",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_sacrifice.jpg",
+      "words": [
+        "sacrifice"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_silence",
+      "title": "Unit 6 · silence",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_silence.jpg",
+      "words": [
+        "silence"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_thus",
+      "title": "Unit 6 · thus",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_thus.jpg",
+      "words": [
+        "thus"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_tribute",
+      "title": "Unit 6 · tribute",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_tribute.jpg",
+      "words": [
+        "tribute"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_victory",
+      "title": "Unit 6 · victory",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_victory.jpg",
+      "words": [
+        "victory"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_wild",
+      "title": "Unit 6 · wild",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_wild.jpg",
+      "words": [
+        "wild"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u6p2_wound",
+      "title": "Unit 6 · wound",
+      "units": [
+        6
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u6p2_wound.jpg",
+      "words": [
+        "wound"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_assimilate",
+      "title": "Unit 7 · assimilate",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_assimilate.jpg",
+      "words": [
+        "assimilate"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_attempt",
+      "title": "Unit 7 · attempt",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_attempt.jpg",
+      "words": [
+        "attempt"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_case",
+      "title": "Unit 7 · case",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_case.jpg",
+      "words": [
+        "case"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_cease",
+      "title": "Unit 7 · cease",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_cease.jpg",
+      "words": [
+        "cease"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_danger",
+      "title": "Unit 7 · danger",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_danger.jpg",
+      "words": [
+        "danger"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_devastating",
+      "title": "Unit 7 · devastating",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_devastating.jpg",
+      "words": [
+        "devastating"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_diversity",
+      "title": "Unit 7 · diversity",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_diversity.jpg",
+      "words": [
+        "diversity"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_earthquake",
+      "title": "Unit 7 · earthquake",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_earthquake.jpg",
+      "words": [
+        "earthquake"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_endangered",
+      "title": "Unit 7 · endangered",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_endangered.jpg",
+      "words": [
+        "endangered"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p1_extinction",
+      "title": "Unit 7 · extinction",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p1_extinction.jpg",
+      "words": [
+        "extinction"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_forever",
+      "title": "Unit 7 · forever",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_forever.jpg",
+      "words": [
+        "forever"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_generally",
+      "title": "Unit 7 · generally",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_generally.jpg",
+      "words": [
+        "generally"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_genocide",
+      "title": "Unit 7 · genocide",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_genocide.jpg",
+      "words": [
+        "genocide"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_hit",
+      "title": "Unit 7 · hit",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_hit.jpg",
+      "words": [
+        "hit"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_lose",
+      "title": "Unit 7 · lose",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_lose.jpg",
+      "words": [
+        "lose"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_native",
+      "title": "Unit 7 · native",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_native.jpg",
+      "words": [
+        "native"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_percent",
+      "title": "Unit 7 · percent",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_percent.jpg",
+      "words": [
+        "percent"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_reason",
+      "title": "Unit 7 · reason",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_reason.jpg",
+      "words": [
+        "reason"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_reference",
+      "title": "Unit 7 · reference",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_reference.jpg",
+      "words": [
+        "reference"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u7p2_urban",
+      "title": "Unit 7 · urban",
+      "units": [
+        7
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u7p2_urban.jpg",
+      "words": [
+        "urban"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_burn",
+      "title": "Unit 8 · burn",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_burn.jpg",
+      "words": [
+        "burn"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_check",
+      "title": "Unit 8 · check",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_check.jpg",
+      "words": [
+        "check"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_coconut",
+      "title": "Unit 8 · coconut",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_coconut.jpg",
+      "words": [
+        "coconut"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_epilepsy",
+      "title": "Unit 8 · epilepsy",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_epilepsy.jpg",
+      "words": [
+        "epilepsy"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_fat",
+      "title": "Unit 8 · fat",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_fat.jpg",
+      "words": [
+        "fat"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_gain",
+      "title": "Unit 8 · gain",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_gain.jpg",
+      "words": [
+        "gain"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_glucose",
+      "title": "Unit 8 · glucose",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_glucose.jpg",
+      "words": [
+        "glucose"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_high",
+      "title": "Unit 8 · high",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_high.jpg",
+      "words": [
+        "high"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_keep",
+      "title": "Unit 8 · keep",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_keep.jpg",
+      "words": [
+        "keep"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p1_known",
+      "title": "Unit 8 · known",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p1_known.jpg",
+      "words": [
+        "known"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p2_liver",
+      "title": "Unit 8 · liver",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p2_liver.jpg",
+      "words": [
+        "liver"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p2_low",
+      "title": "Unit 8 · low",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p2_low.jpg",
+      "words": [
+        "low"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p2_management",
+      "title": "Unit 8 · management",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p2_management.jpg",
+      "words": [
+        "management"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p2_metabolic",
+      "title": "Unit 8 · metabolic",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p2_metabolic.jpg",
+      "words": [
+        "metabolic"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "nw_e4b4_u8p2_oil",
+      "title": "Unit 8 · oil",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4-new/e4b4_u8p2_oil.jpg",
+      "words": [
+        "oil"
+      ],
+      "boxes": {}
+    },
+    {
+      "id": "unit_u08",
+      "title": "Unit 8 · The Ketogenic Diet 总图",
+      "units": [
+        8
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u08.jpg",
+      "words": [
+        "olive",
+        "performance",
+        "powerful",
+        "starch",
+        "summary"
+      ],
+      "boxes": {
+        "burn": [
+          440,
+          240,
+          680,
+          400
+        ],
+        "check": [
+          40,
+          80,
+          390,
+          305
+        ],
+        "coconut": [
+          0,
+          440,
+          220,
+          640
+        ],
+        "epilepsy": [
+          0,
+          10,
+          310,
+          295
+        ],
+        "fat": [
+          300,
+          560,
+          500,
+          700
+        ],
+        "gain": [
+          1140,
+          75,
+          1250,
+          245
+        ],
+        "glucose": [
+          420,
+          500,
+          560,
+          640
+        ],
+        "high": [
+          160,
+          140,
+          390,
+          305
+        ],
+        "keep": [
+          300,
+          200,
+          540,
+          420
+        ],
+        "known": [
+          95,
+          5,
+          310,
+          170
+        ],
+        "liver": [
+          620,
+          400,
+          860,
+          600
+        ],
+        "low": [
+          525,
+          540,
+          665,
+          635
+        ],
+        "management": [
+          0,
+          310,
+          410,
+          505
+        ],
+        "metabolic": [
+          860,
+          500,
+          1040,
+          700
+        ],
+        "oil": [
+          280,
+          440,
+          420,
+          640
+        ],
+        "olive": [
+          40,
+          560,
+          240,
+          716
+        ],
+        "performance": [
+          1040,
+          40,
+          1276,
+          240
+        ],
+        "powerful": [
+          860,
+          500,
+          1276,
+          716
+        ],
+        "starch": [
+          400,
+          400,
+          640,
+          560
+        ],
+        "summary": [
+          1040,
+          480,
+          1276,
+          716
+        ]
+      },
+      "notes": {
+        "burn": "人炒菜，火焰和锅烧食物 → burn（烧）。",
+        "gain": "人在跑步，逐渐获得 → gain（得到）。",
+        "high": "医生手持注射器面对女孩，体温偏高需治疗 → high（高度、高的）。",
+        "keep": "小女孩专注炒菜，保持状态 → keep（保持）。",
+        "liver": "肝脏在切开的面包旁边 → liver（肝脏）。",
+        "management": "医生为绿衣女孩检查手臂，管理健康 → management（经营、管理）。",
+        "metabolic": "肝脏和植物，代谢概念 → metabolic（变化的、新陈代谢的）。",
+        "performance": "人在跑步，表现性能 → performance（表演、表现）。",
+        "powerful": "发光人体轮廓和能量线条，强大 → powerful（有力的）。",
+        "starch": "图里是淀粉类食物 → starch（淀粉）。",
+        "summary": "发光人体轮廓和光芒，概括总结 → summary（摘要）。"
+      }
+    },
+    {
+      "id": "unit_u09",
+      "title": "Unit 9 · The Bachelor's Lesson 总图",
+      "units": [
+        9
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u09.jpg",
+      "words": [
+        "analytic",
+        "area",
+        "bachelor",
+        "cognitive",
+        "collision",
+        "competent",
+        "diploma",
+        "excel",
+        "geology",
+        "integral",
+        "intellect",
+        "job",
+        "keen",
+        "minimum",
+        "psychology",
+        "radioactive",
+        "relativity",
+        "sociology",
+        "theoretical",
+        "weak"
+      ],
+      "boxes": {
+        "analytic": [
+          240,
+          20,
+          640,
+          200
+        ],
+        "area": [
+          235,
+          310,
+          500,
+          510
+        ],
+        "bachelor": [
+          1030,
+          55,
+          1165,
+          280
+        ],
+        "cognitive": [
+          5,
+          0,
+          225,
+          135
+        ],
+        "collision": [
+          550,
+          335,
+          690,
+          425
+        ],
+        "competent": [
+          680,
+          400,
+          920,
+          680
+        ],
+        "diploma": [
+          620,
+          580,
+          800,
+          716
+        ],
+        "excel": [
+          1014,
+          0,
+          1266,
+          315
+        ],
+        "geology": [
+          970,
+          390,
+          1270,
+          615
+        ],
+        "integral": [
+          560,
+          320,
+          760,
+          500
+        ],
+        "intellect": [
+          0,
+          110,
+          220,
+          345
+        ],
+        "job": [
+          1000,
+          170,
+          1100,
+          280
+        ],
+        "keen": [
+          10,
+          335,
+          295,
+          625
+        ],
+        "minimum": [
+          560,
+          600,
+          680,
+          700
+        ],
+        "psychology": [
+          0,
+          0,
+          225,
+          265
+        ],
+        "radioactive": [
+          720,
+          280,
+          920,
+          480
+        ],
+        "relativity": [
+          750,
+          0,
+          1015,
+          225
+        ],
+        "sociology": [
+          1000,
+          300,
+          1276,
+          520
+        ],
+        "theoretical": [
+          640,
+          20,
+          1040,
+          260
+        ],
+        "weak": [
+          400,
+          500,
+          640,
+          700
+        ]
+      },
+      "notes": {
+        "bachelor": "穿学士服的人走出门，单身男子 → bachelor（单身汉）。",
+        "collision": "双手将蓝色拼图块按入地图，拼图碰撞 → collision（碰撞）。",
+        "competent": "女孩专注用显微镜做实验，能干 → competent（能干的）。",
+        "excel": "穿学士服的人背对镜头拿公文包，胜过他人 → excel（胜过）。",
+        "geology": "雪山、镐头与微缩村庄模型，地质研究 → geology（地质学）。",
+        "integral": "人拼图，拼图块是整体重要部分 → integral（整体、不可缺少的）。",
+        "intellect": "人物用放大镜观察物体，用智力理解 → intellect（智力）。",
+        "job": "半开的木门透出暖黄灯光，通向工作 → job（工作）。",
+        "keen": "学生仔细观察岩石解决数学题，敏锐 → keen（锋利的、敏锐的）。",
+        "minimum": "一块小石头，代表最小量 → minimum（最小的）。",
+        "radioactive": "人使用显微镜，结合放射性物质 → radioactive（放射性的）。",
+        "sociology": "人站在火车旁，观察社会 → sociology（社会学）。",
+        "weak": "女孩趴在桌上睡觉，身体虚弱 → weak（不牢固的、虚弱的）。"
+      }
+    },
+    {
+      "id": "unit_u10",
+      "title": "Unit 10 · The Corrupt Administrator 总图",
+      "units": [
+        10
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u10.jpg",
+      "words": [
+        "administrator",
+        "affluent",
+        "audit",
+        "automate",
+        "bribe",
+        "corrupt",
+        "dispose",
+        "headquarters",
+        "incentive",
+        "infrastructure",
+        "legislate",
+        "legitimate",
+        "manipulate",
+        "merchandise",
+        "retail",
+        "revenue",
+        "rubbish",
+        "subsidy",
+        "transaction",
+        "violate"
+      ],
+      "boxes": {
+        "administrator": [
+          240,
+          240,
+          500,
+          520
+        ],
+        "affluent": [
+          520,
+          80,
+          760,
+          280
+        ],
+        "audit": [
+          480,
+          400,
+          760,
+          640
+        ],
+        "automate": [
+          0,
+          10,
+          365,
+          300
+        ],
+        "bribe": [
+          50,
+          495,
+          370,
+          716
+        ],
+        "corrupt": [
+          300,
+          470,
+          510,
+          680
+        ],
+        "dispose": [
+          0,
+          290,
+          175,
+          565
+        ],
+        "headquarters": [
+          400,
+          40,
+          640,
+          240
+        ],
+        "incentive": [
+          315,
+          458,
+          395,
+          540
+        ],
+        "infrastructure": [
+          640,
+          40,
+          960,
+          240
+        ],
+        "legislate": [
+          720,
+          480,
+          1040,
+          700
+        ],
+        "legitimate": [
+          880,
+          360,
+          1180,
+          700
+        ],
+        "manipulate": [
+          1000,
+          0,
+          1240,
+          240
+        ],
+        "merchandise": [
+          1120,
+          80,
+          1276,
+          520
+        ],
+        "retail": [
+          1035,
+          160,
+          1276,
+          320
+        ],
+        "revenue": [
+          300,
+          450,
+          500,
+          575
+        ],
+        "rubbish": [
+          0,
+          415,
+          130,
+          565
+        ],
+        "subsidy": [
+          360,
+          400,
+          520,
+          500
+        ],
+        "transaction": [
+          480,
+          219,
+          585,
+          400
+        ],
+        "violate": [
+          800,
+          320,
+          1040,
+          520
+        ]
+      },
+      "notes": {
+        "administrator": "人坐桌前数钱，管理钱财 → administrator（管理人）。",
+        "affluent": "人物穿西装，正式有地位，富有 → affluent（丰富的、富裕的）。",
+        "audit": "人坐桌前看书和文件，审计账目 → audit（查、审计）。",
+        "automate": "人在操作机器，用机器自动化 → automate（自动化）。",
+        "bribe": "一人把金币递给另一人 → bribe（贿赂）。",
+        "corrupt": "人物与人交换金币，金钱交易腐败 → corrupt（腐败的）。",
+        "dispose": "两个绿色垃圾桶和两个黑色垃圾袋，丢弃处理 → dispose（处理、丢弃）。",
+        "headquarters": "女人和男人握手，像公司总部 → headquarters（总部）。",
+        "infrastructure": "人物交流互动，像基础设施服务 → infrastructure（基础结构）。",
+        "legislate": "法官敲槌，立法决定性时刻 → legislate（制定法律）。",
+        "legitimate": "法官敲槌，象征法律权威合法 → legitimate（合法的）。",
+        "manipulate": "人在拉绳子，操纵物品 → manipulate（操纵）。",
+        "merchandise": "人在柜台前拿罐子，选择商品 → merchandise（商品）。",
+        "retail": "人在柜台前拿物品，零售购买 → retail（零售）。",
+        "violate": "法官敲法槌，违反法律 → violate（违犯）。"
+      }
+    },
+    {
+      "id": "unit_u11",
+      "title": "Unit 11 · A Famous Accident 总图",
+      "units": [
+        11
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u11.jpg",
+      "words": [
+        "assess",
+        "astonish",
+        "commence",
+        "essence",
+        "extract",
+        "fabulous",
+        "haste",
+        "impulse",
+        "inhibit",
+        "latter",
+        "molecule",
+        "ongoing",
+        "precise",
+        "proximity",
+        "publicity",
+        "remedy",
+        "significance",
+        "subsequent",
+        "synthetic",
+        "terminal"
+      ],
+      "boxes": {
+        "assess": [
+          148,
+          188,
+          292,
+          400
+        ],
+        "astonish": [
+          8,
+          176,
+          152,
+          372
+        ],
+        "commence": [
+          40,
+          48,
+          168,
+          212
+        ],
+        "essence": [
+          368,
+          360,
+          488,
+          520
+        ],
+        "extract": [
+          320,
+          172,
+          536,
+          420
+        ],
+        "fabulous": [
+          336,
+          328,
+          532,
+          572
+        ],
+        "haste": [
+          148,
+          60,
+          268,
+          224
+        ],
+        "impulse": [
+          548,
+          168,
+          704,
+          368
+        ],
+        "inhibit": [
+          520,
+          65,
+          700,
+          400
+        ],
+        "latter": [
+          752,
+          284,
+          838,
+          416
+        ],
+        "molecule": [
+          680,
+          424,
+          832,
+          568
+        ],
+        "ongoing": [
+          80,
+          500,
+          760,
+          716
+        ],
+        "precise": [
+          1036,
+          284,
+          1276,
+          556
+        ],
+        "proximity": [
+          716,
+          24,
+          988,
+          228
+        ],
+        "publicity": [
+          1080,
+          24,
+          1276,
+          276
+        ],
+        "remedy": [
+          720,
+          24,
+          880,
+          188
+        ],
+        "significance": [
+          512,
+          328,
+          692,
+          516
+        ],
+        "subsequent": [
+          888,
+          116,
+          1176,
+          336
+        ],
+        "synthetic": [
+          1080,
+          536,
+          1276,
+          716
+        ],
+        "terminal": [
+          808,
+          64,
+          988,
+          228
+        ]
+      },
+      "notes": {
+        "assess": "两人讨论球体物体，评估判断 → assess（估定）。",
+        "astonish": "男人双手捂脸，表情非常惊讶 → astonish（使惊讶）。",
+        "commence": "人物奔跑，开始活动 → commence（开始）。",
+        "essence": "紫色晶体在玻璃罩中发光，重要品质 → essence（实质）。",
+        "extract": "人用工具从透明容器取出紫色宝石 → extract（取出）。",
+        "fabulous": "紫色水晶宝石，白袍人细线触碰，极好 → fabulous（传说的、极好的）。",
+        "impulse": "人物做决定，瓶子象征冲动来源 → impulse（冲动）。",
+        "inhibit": "人物阻止或抑制某事发展 → inhibit（禁止、抑制）。",
+        "latter": "图里没有明显后者线索 → latter（后者的）。",
+        "molecule": "分子模型由多个球和杆组成 → molecule（分子）。",
+        "precise": "人专注使用工具，精确 → precise（精确的）。",
+        "proximity": "护士给病人喂药，距离接近 → proximity（接近）。",
+        "publicity": "人拿扫帚做公共活动，吸引注意 → publicity（宣传）。",
+        "remedy": "红十字护士给卧床病人倒水，提供医疗照顾 → remedy（药物、治疗）。",
+        "terminal": "病人卧床，护士照顾，孩子旁伴，病情严重 → terminal（航站楼、晚期的）。"
+      }
+    },
+    {
+      "id": "unit_u12",
+      "title": "Unit 12 · Beethoven's Gift 总图",
+      "units": [
+        12
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u12.jpg",
+      "words": [
+        "acute",
+        "aggression",
+        "biography",
+        "boost",
+        "clap",
+        "classical",
+        "compel",
+        "creation",
+        "dominance",
+        "gorgeous",
+        "inevitable",
+        "legacy",
+        "masterpiece",
+        "multiple",
+        "narrate",
+        "notorious",
+        "overall",
+        "partiality",
+        "spontaneous",
+        "virtue"
+      ],
+      "boxes": {
+        "acute": [
+          800,
+          288,
+          928,
+          408
+        ],
+        "aggression": [
+          380,
+          460,
+          650,
+          615
+        ],
+        "biography": [
+          336,
+          232,
+          428,
+          344
+        ],
+        "boost": [
+          852,
+          32,
+          1072,
+          200
+        ],
+        "clap": [
+          0,
+          280,
+          176,
+          508
+        ],
+        "classical": [
+          1120,
+          150,
+          1255,
+          350
+        ],
+        "compel": [
+          280,
+          336,
+          432,
+          560
+        ],
+        "creation": [
+          1105,
+          355,
+          1276,
+          716
+        ],
+        "dominance": [
+          848,
+          32,
+          1072,
+          360
+        ],
+        "gorgeous": [
+          980,
+          0,
+          1276,
+          180
+        ],
+        "inevitable": [
+          4,
+          4,
+          192,
+          284
+        ],
+        "legacy": [
+          985,
+          410,
+          1205,
+          668
+        ],
+        "masterpiece": [
+          930,
+          390,
+          1276,
+          716
+        ],
+        "multiple": [
+          636,
+          176,
+          1216,
+          348
+        ],
+        "narrate": [
+          300,
+          192,
+          432,
+          424
+        ],
+        "notorious": [
+          300,
+          420,
+          540,
+          710
+        ],
+        "overall": [
+          560,
+          0,
+          1276,
+          360
+        ],
+        "partiality": [
+          1085,
+          560,
+          1210,
+          716
+        ],
+        "spontaneous": [
+          528,
+          336,
+          688,
+          564
+        ],
+        "virtue": [
+          192,
+          312,
+          432,
+          584
+        ]
+      },
+      "notes": {
+        "acute": "人物打电话专注紧张，情况严重 → acute（尖锐的、急性的）。",
+        "biography": "人物正在阅读一本书，读传记 → biography（传记）。",
+        "boost": "人物举起双手指挥表演，提升 → boost（推进、提高）。",
+        "compel": "人物手势示意指挥他人，强迫 → compel（强迫）。",
+        "creation": "人物创作肖像画，创造 → creation（创造）。",
+        "gorgeous": "金色雕花大厅里指挥家背对观众举手，场面华丽 → gorgeous（华丽的）。",
+        "legacy": "画家在画架前绘制贝多芬侧面像，留下传承作品 → legacy（祖先传下来之物）。",
+        "masterpiece": "画家在画架上绘制贝多芬肖像，旁有人观看 → masterpiece（杰作）。",
+        "multiple": "多个人物在演奏乐器 → multiple（倍数、多个的）。",
+        "narrate": "人物阅读一本书，讲述故事 → narrate（说故事）。",
+        "notorious": "两个小男孩打斗，因坏事出名 → notorious（声名狼藉的）。",
+        "overall": "人物指挥乐队，整体考虑 → overall（罩衫、总体上）。",
+        "partiality": "一只手握画笔在画布上作画，显出偏好 → partiality（偏心）。",
+        "virtue": "老人弯腰向男孩道歉，美德 → virtue（德行）。"
+      }
+    },
+    {
+      "id": "unit_u13",
+      "title": "Unit 13 · A Day Without Sight 总图",
+      "units": [
+        13
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u13.jpg",
+      "words": [
+        "aspect",
+        "asset",
+        "assignment",
+        "awareness",
+        "bud",
+        "coordinate",
+        "credit",
+        "disprove",
+        "humanitarian",
+        "hypothesis",
+        "informative",
+        "optic",
+        "premise",
+        "rack",
+        "renaissance",
+        "spatial",
+        "specify",
+        "tie",
+        "undertake",
+        "wax"
+      ],
+      "boxes": {
+        "aspect": [
+          88,
+          500,
+          272,
+          708
+        ],
+        "asset": [
+          320,
+          400,
+          512,
+          540
+        ],
+        "assignment": [
+          985,
+          315,
+          1210,
+          595
+        ],
+        "awareness": [
+          304,
+          216,
+          512,
+          400
+        ],
+        "bud": [
+          1144,
+          352,
+          1276,
+          552
+        ],
+        "coordinate": [
+          380,
+          80,
+          684,
+          304
+        ],
+        "credit": [
+          500,
+          184,
+          584,
+          276
+        ],
+        "disprove": [
+          300,
+          200,
+          590,
+          600
+        ],
+        "humanitarian": [
+          220,
+          96,
+          436,
+          364
+        ],
+        "hypothesis": [
+          792,
+          8,
+          984,
+          224
+        ],
+        "informative": [
+          984,
+          192,
+          1232,
+          400
+        ],
+        "optic": [
+          72,
+          368,
+          280,
+          700
+        ],
+        "premise": [
+          200,
+          440,
+          408,
+          628
+        ],
+        "rack": [
+          0,
+          0,
+          288,
+          164
+        ],
+        "renaissance": [
+          500,
+          0,
+          896,
+          256
+        ],
+        "spatial": [
+          200,
+          400,
+          652,
+          712
+        ],
+        "specify": [
+          1088,
+          200,
+          1276,
+          384
+        ],
+        "tie": [
+          20,
+          196,
+          188,
+          384
+        ],
+        "undertake": [
+          280,
+          200,
+          520,
+          500
+        ],
+        "wax": [
+          8,
+          384,
+          92,
+          708
+        ]
+      },
+      "notes": {
+        "awareness": "人物表情姿态显示对某事的感知 → awareness（意识）。",
+        "coordinate": "人物帮助另一人完成任务，协调合作 → coordinate（协调）。",
+        "credit": "穿深色外套白衬衫的人与另一人交流，像信用往来 → credit（信用）。",
+        "disprove": "蒙眼男孩在成人搀扶下触摸木块，验证对错 → disprove（证明...是不对的）。",
+        "humanitarian": "图里没有直接人道主义行为，用帮助他人的善意记 humanitarian（人道主义者）。",
+        "hypothesis": "人物思考，像在做实验观察提假设 → hypothesis（假设）。",
+        "informative": "人物观察带信息的物体 → informative（提供消息的）。",
+        "optic": "人物用绳子操作带眼球结构的金属球 → optic（眼睛的）。",
+        "rack": "架子上放着许多药瓶 → rack（架）。",
+        "renaissance": "人物穿中世纪衣服，背景柱子树木，像文艺复兴时期 → renaissance（复活、文艺复兴）。",
+        "specify": "人指着地图，详细说明位置 → specify（详列、具体说明）。",
+        "tie": "人物用绳子系住腰带，把东西绑在一起 → tie（领带、系）。",
+        "undertake": "人物主动承担任务 → undertake（试图、承担）。"
+      }
+    },
+    {
+      "id": "unit_u14",
+      "title": "Unit 14 · The History of Parachutes 总图",
+      "units": [
+        14
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u14.jpg",
+      "words": [
+        "addict",
+        "archeological",
+        "archeology",
+        "brainstorm",
+        "budget",
+        "chaotic",
+        "cite",
+        "correspond",
+        "courtyard",
+        "estate",
+        "fraud",
+        "hydrogen",
+        "integrity",
+        "outlook",
+        "parachute",
+        "prehistoric",
+        "proponent",
+        "refine",
+        "restrict",
+        "team"
+      ],
+      "boxes": {
+        "addict": [
+          1040,
+          360,
+          1276,
+          708
+        ],
+        "archeological": [
+          190,
+          465,
+          555,
+          680
+        ],
+        "archeology": [
+          570,
+          460,
+          785,
+          690
+        ],
+        "brainstorm": [
+          50,
+          185,
+          445,
+          535
+        ],
+        "budget": [
+          0,
+          424,
+          148,
+          548
+        ],
+        "chaotic": [
+          855,
+          185,
+          975,
+          335
+        ],
+        "cite": [
+          80,
+          200,
+          260,
+          400
+        ],
+        "correspond": [
+          80,
+          340,
+          300,
+          508
+        ],
+        "courtyard": [
+          260,
+          192,
+          968,
+          552
+        ],
+        "estate": [
+          156,
+          0,
+          524,
+          284
+        ],
+        "fraud": [
+          700,
+          288,
+          900,
+          500
+        ],
+        "hydrogen": [
+          632,
+          0,
+          904,
+          224
+        ],
+        "integrity": [
+          216,
+          248,
+          360,
+          440
+        ],
+        "outlook": [
+          996,
+          172,
+          1168,
+          404
+        ],
+        "parachute": [
+          395,
+          5,
+          700,
+          365
+        ],
+        "prehistoric": [
+          0,
+          72,
+          180,
+          300
+        ],
+        "proponent": [
+          508,
+          252,
+          684,
+          484
+        ],
+        "refine": [
+          888,
+          348,
+          1104,
+          628
+        ],
+        "restrict": [
+          704,
+          72,
+          920,
+          230
+        ],
+        "team": [
+          225,
+          235,
+          450,
+          370
+        ]
+      },
+      "notes": {
+        "addict": "人在空中跳跃，沉溺于动作 → addict（使沉溺、成瘾者）。",
+        "archeological": "人挖掘头骨，考古学的 → archeological（考古学的）。",
+        "archeology": "卷发男子蹲在地上扶看几何纹饰陶罐，考古研究 → archeology（考古学）。",
+        "brainstorm": "四人围桌看降落伞图纸热烈讨论，头脑风暴 → brainstorm（集体讨论）。",
+        "chaotic": "人物表情姿态混乱，像在争执争吵 → chaotic（混乱的）。",
+        "cite": "人物指着某个方向解释说明，引用例子 → cite（引用）。",
+        "correspond": "人物指着图纸上的设计，与说明相符 → correspond（符合）。",
+        "courtyard": "白衣女人跳舞，红衣男人观看 → courtyard（庭院）。",
+        "estate": "人物指向建筑物和大伞状结构 → estate（不动产）。",
+        "fraud": "人在扔东西，像进行欺诈行为 → fraud（欺骗）。",
+        "hydrogen": "人物穿白衣在热气球上，热气球用氢气 → hydrogen（氢）。",
+        "integrity": "人物指着某物解释讨论，为人正直 → integrity（正直）。",
+        "outlook": "人物观察远处风景，思考形成观点 → outlook（观点）。",
+        "parachute": "人使用降落伞安全下降 → parachute（降落伞）。",
+        "proponent": "这个人支持一个想法或计划 → proponent（建议者、支持者）。",
+        "refine": "女士整理衣物，精炼改进 → refine（精炼、改进）。",
+        "restrict": "热气球被绳子固定在空中，不能飞更高 → restrict（限制）。",
+        "team": "一名男子手指前方，两名老者坐着聆听，组成团队 → team（队）。"
+      }
+    },
+    {
+      "id": "unit_u15",
+      "title": "Unit 15 · Microchips 总图",
+      "units": [
+        15
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u15.jpg",
+      "words": [
+        "aggregate",
+        "antibiotic",
+        "circuit",
+        "complement",
+        "compress",
+        "database",
+        "equivalent",
+        "immune",
+        "input",
+        "intimate",
+        "magnet",
+        "metabolism",
+        "microchip",
+        "phase",
+        "pinch",
+        "prevalent",
+        "quantum",
+        "ratio",
+        "spiral",
+        "viral"
+      ],
+      "boxes": {
+        "aggregate": [
+          980,
+          280,
+          1124,
+          408
+        ],
+        "antibiotic": [
+          400,
+          536,
+          620,
+          708
+        ],
+        "circuit": [
+          192,
+          392,
+          640,
+          568
+        ],
+        "complement": [
+          1012,
+          92,
+          1276,
+          284
+        ],
+        "compress": [
+          760,
+          72,
+          1008,
+          348
+        ],
+        "database": [
+          0,
+          25,
+          200,
+          130
+        ],
+        "equivalent": [
+          1116,
+          288,
+          1256,
+          408
+        ],
+        "immune": [
+          880,
+          400,
+          1140,
+          716
+        ],
+        "input": [
+          72,
+          152,
+          364,
+          408
+        ],
+        "intimate": [
+          300,
+          80,
+          560,
+          348
+        ],
+        "magnet": [
+          280,
+          552,
+          488,
+          708
+        ],
+        "metabolism": [
+          800,
+          80,
+          980,
+          260
+        ],
+        "microchip": [
+          8,
+          452,
+          252,
+          602
+        ],
+        "phase": [
+          1032,
+          8,
+          1252,
+          188
+        ],
+        "pinch": [
+          1008,
+          556,
+          1240,
+          716
+        ],
+        "prevalent": [
+          480,
+          15,
+          710,
+          205
+        ],
+        "quantum": [
+          215,
+          0,
+          480,
+          170
+        ],
+        "ratio": [
+          980,
+          276,
+          1256,
+          412
+        ],
+        "spiral": [
+          812,
+          132,
+          980,
+          328
+        ],
+        "viral": [
+          330,
+          85,
+          700,
+          290
+        ]
+      },
+      "notes": {
+        "aggregate": "一堆石头由小块石头组成 → aggregate（合计、聚集）。",
+        "circuit": "电路板和电子元件 → circuit（电路）。",
+        "complement": "三个孩子专注阅读，互相补充知识 → complement（补充）。",
+        "compress": "人使用压缩机压缩 → compress（压缩）。",
+        "magnet": "磁铁吸引散落在地板上的钉子 → magnet（磁铁）。",
+        "metabolism": "穿绿衣棕围裙的男子低头操作桌上螺旋装置，新陈代谢 → metabolism（新陈代谢）。",
+        "microchip": "小型电路板，像微芯片 → microchip（微型集成电路片）。",
+        "phase": "六个月相，是月相的不同阶段 → phase（时期、阶段）。",
+        "pinch": "护士捏住女孩胳膊打疫苗 → pinch（捏）。",
+        "quantum": "复杂星系图案，量子研究原子粒子 → quantum（量）。",
+        "ratio": "一堆煤炭和一叠金币，数量比例关系 → ratio（比）。",
+        "spiral": "人在操作螺旋弹簧 → spiral（螺旋形之物）。",
+        "viral": "人物照顾卧床孩子，医生检查，墙上病毒画 → viral（病毒的）。"
+      }
+    },
+    {
+      "id": "unit_u16",
+      "title": "Unit 16 · The New Bioco 总图",
+      "units": [
+        16
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u16.jpg",
+      "words": [
+        "acid",
+        "administration",
+        "administrative",
+        "biotechnology",
+        "cholesterol",
+        "coalition",
+        "deceptive",
+        "diabetes",
+        "eliminate",
+        "erosion",
+        "ethics",
+        "explicit",
+        "framework",
+        "manufacture",
+        "mechanism",
+        "minimize",
+        "nectar",
+        "notion",
+        "regime",
+        "straightforward"
+      ],
+      "boxes": {
+        "acid": [
+          272,
+          312,
+          528,
+          648
+        ],
+        "administration": [
+          0,
+          440,
+          410,
+          615
+        ],
+        "administrative": [
+          800,
+          140,
+          1040,
+          264
+        ],
+        "biotechnology": [
+          375,
+          0,
+          705,
+          250
+        ],
+        "cholesterol": [
+          640,
+          168,
+          812,
+          420
+        ],
+        "coalition": [
+          0,
+          32,
+          408,
+          168
+        ],
+        "deceptive": [
+          552,
+          0,
+          808,
+          248
+        ],
+        "diabetes": [
+          500,
+          600,
+          708,
+          716
+        ],
+        "eliminate": [
+          612,
+          312,
+          808,
+          568
+        ],
+        "erosion": [
+          0,
+          155,
+          215,
+          395
+        ],
+        "ethics": [
+          1080,
+          5,
+          1276,
+          200
+        ],
+        "explicit": [
+          992,
+          232,
+          1248,
+          408
+        ],
+        "framework": [
+          692,
+          272,
+          908,
+          448
+        ],
+        "manufacture": [
+          272,
+          12,
+          724,
+          368
+        ],
+        "mechanism": [
+          612,
+          512,
+          828,
+          716
+        ],
+        "minimize": [
+          496,
+          632,
+          628,
+          716
+        ],
+        "nectar": [
+          1072,
+          532,
+          1276,
+          716
+        ],
+        "notion": [
+          1005,
+          385,
+          1235,
+          580
+        ],
+        "regime": [
+          848,
+          8,
+          972,
+          148
+        ],
+        "straightforward": [
+          205,
+          158,
+          395,
+          290
+        ]
+      },
+      "notes": {
+        "acid": "人倒液体，酸能溶解其他物质 → acid（酸）。",
+        "administration": "人坐在桌旁工作，像行政管理工作 → administration（行政）。",
+        "administrative": "人物穿西装拿盒子，进行管理活动 → administrative（管理的）。",
+        "cholesterol": "人体器官切面图，有肝脏心脏 → cholesterol（胆固醇）。",
+        "coalition": "一群工人手牵手站悬崖上，团结合作 → coalition（结合体、联盟）。",
+        "deceptive": "穿紫色西装的人，可能在欺骗别人 → deceptive（迷惑的）。",
+        "eliminate": "垃圾桶里的垃圾袋被丢弃，完全除去 → eliminate（除去）。",
+        "ethics": "天平左盘放幼苗、右盘放煤炭，衡量道德 → ethics（道德规范）。",
+        "explicit": "人在黑板前讲解人体结构，清楚明确 → explicit（详述的）。",
+        "framework": "人体内部器官插图，像结构框架 → framework（结构）。",
+        "manufacture": "人在工厂操作机器，制造产品 → manufacture（制造）。",
+        "nectar": "蜜蜂在花上采蜜，花蜜 → nectar（神酒、花蜜）。",
+        "notion": "两个人物和一个灯泡，表示想法概念 → notion（概念）。",
+        "regime": "穿西装的人站平台上，背景有人操作设备，像政权管理 → regime（政权）。"
+      }
+    },
+    {
+      "id": "unit_u17",
+      "title": "Unit 17 · The Resourceful Landlord 总图",
+      "units": [
+        17
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u17.jpg",
+      "words": [
+        "bankrupt",
+        "conform",
+        "employ",
+        "expel",
+        "extension",
+        "forthcoming",
+        "furnish",
+        "hygiene",
+        "hygienic",
+        "landlord",
+        "lease",
+        "mandatory",
+        "mend",
+        "mortgage",
+        "personnel",
+        "plumbing",
+        "quote",
+        "tenant",
+        "utility",
+        "whereby"
+      ],
+      "boxes": {
+        "bankrupt": [
+          152,
+          412,
+          368,
+          708
+        ],
+        "conform": [
+          220,
+          232,
+          456,
+          400
+        ],
+        "employ": [
+          400,
+          252,
+          608,
+          428
+        ],
+        "expel": [
+          0,
+          272,
+          96,
+          528
+        ],
+        "extension": [
+          0,
+          0,
+          168,
+          288
+        ],
+        "forthcoming": [
+          280,
+          172,
+          528,
+          368
+        ],
+        "furnish": [
+          432,
+          156,
+          768,
+          408
+        ],
+        "hygiene": [
+          672,
+          72,
+          848,
+          288
+        ],
+        "hygienic": [
+          668,
+          36,
+          964,
+          324
+        ],
+        "landlord": [
+          188,
+          188,
+          268,
+          328
+        ],
+        "lease": [
+          1040,
+          115,
+          1235,
+          275
+        ],
+        "mandatory": [
+          1084,
+          76,
+          1264,
+          204
+        ],
+        "mend": [
+          900,
+          368,
+          1108,
+          648
+        ],
+        "mortgage": [
+          952,
+          4,
+          1188,
+          204
+        ],
+        "personnel": [
+          70,
+          45,
+          205,
+          400
+        ],
+        "plumbing": [
+          1070,
+          310,
+          1276,
+          570
+        ],
+        "quote": [
+          292,
+          312,
+          456,
+          544
+        ],
+        "tenant": [
+          244,
+          200,
+          336,
+          348
+        ],
+        "utility": [
+          1090,
+          420,
+          1276,
+          620
+        ],
+        "whereby": [
+          785,
+          510,
+          1276,
+          716
+        ]
+      },
+      "notes": {
+        "bankrupt": "老人坐长椅，姿态暗示经济困难 → bankrupt（破产者）。",
+        "conform": "人物遵守规则 → conform（使一致、遵守）。",
+        "employ": "人物把钥匙给另一人，雇用 → employ（雇用）。",
+        "expel": "男人背行李箱，被驱逐离开 → expel（驱逐）。",
+        "forthcoming": "人从门里走出，即将发生 → forthcoming（即将来临的）。",
+        "furnish": "人在洗手，图与布置家具关联弱，把供给装备记 furnish（供给、布置）。",
+        "hygiene": "人在洗手，保持卫生 → hygiene（卫生保健）。",
+        "hygienic": "人在洗手清洁，卫生的 → hygienic（卫生学的）。",
+        "landlord": "人站在门口开门，像房东 → landlord（房东）。",
+        "lease": "男子微笑着把钥匙递给老妇，出租房屋 → lease（出租）。",
+        "mandatory": "人拿着一根链条，象征法律强制 → mandatory（命令的、强制的）。",
+        "mend": "人用工具修理椅子 → mend（修改、修补）。",
+        "mortgage": "人物拿钥匙，旁边花盆，像房屋抵押 → mortgage（抵押）。",
+        "personnel": "穿工作服的人站在户外，员工 → personnel（人员）。",
+        "plumbing": "工人伸手操作墙上的电箱、管道和仪表 → plumbing（管道系统）。",
+        "quote": "人坐在长椅上，像引用某人说的话 → quote（引用）。",
+        "tenant": "人站门口与不在画面的人交谈，像租客 → tenant（承租人）。",
+        "utility": "蓝裤工人旁有管道、阀门和仪表，公用设施 → utility（功用、公用事业）。",
+        "whereby": "粗管道向石槽排水，靠管道完成排水 → whereby（靠什么、凭此）。"
+      }
+    },
+    {
+      "id": "unit_u18",
+      "title": "Unit 18 · The First Organ Transplant 总图",
+      "units": [
+        18
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u18.jpg",
+      "words": [
+        "adapt",
+        "biological",
+        "cellular",
+        "dynamic",
+        "fantasy",
+        "heredity",
+        "internal",
+        "minimal",
+        "pioneer",
+        "prescribe",
+        "respective",
+        "rigid",
+        "sequence",
+        "similar",
+        "substitute",
+        "surgeon",
+        "therapy",
+        "transfer",
+        "transition",
+        "transplant"
+      ],
+      "boxes": {
+        "adapt": [
+          552,
+          8,
+          768,
+          288
+        ],
+        "biological": [
+          692,
+          172,
+          928,
+          368
+        ],
+        "cellular": [
+          752,
+          8,
+          988,
+          208
+        ],
+        "dynamic": [
+          1065,
+          35,
+          1215,
+          145
+        ],
+        "fantasy": [
+          1000,
+          0,
+          1276,
+          270
+        ],
+        "heredity": [
+          0,
+          272,
+          248,
+          508
+        ],
+        "internal": [
+          0,
+          452,
+          168,
+          716
+        ],
+        "minimal": [
+          176,
+          556,
+          300,
+          684
+        ],
+        "pioneer": [
+          272,
+          392,
+          508,
+          716
+        ],
+        "prescribe": [
+          412,
+          352,
+          688,
+          568
+        ],
+        "respective": [
+          792,
+          512,
+          1208,
+          716
+        ],
+        "rigid": [
+          980,
+          318,
+          1095,
+          478
+        ],
+        "sequence": [
+          1090,
+          318,
+          1276,
+          452
+        ],
+        "similar": [
+          1032,
+          412,
+          1276,
+          568
+        ],
+        "substitute": [
+          904,
+          288,
+          1056,
+          536
+        ],
+        "surgeon": [
+          0,
+          10,
+          350,
+          270
+        ],
+        "therapy": [
+          388,
+          496,
+          565,
+          716
+        ],
+        "transfer": [
+          540,
+          496,
+          712,
+          716
+        ],
+        "transition": [
+          952,
+          272,
+          1160,
+          428
+        ],
+        "transplant": [
+          132,
+          32,
+          368,
+          228
+        ]
+      },
+      "notes": {
+        "adapt": "老人用拐杖走路，适应新情况 → adapt（适应）。",
+        "biological": "图里展示生命过程，生物学的 → biological（生物学的）。",
+        "dynamic": "穿飞行服的小男孩在飞机上飞，活泼有创意 → dynamic（动态的）。",
+        "fantasy": "男孩躺床梦见驾飞机飞天空 → fantasy（幻想）。",
+        "internal": "人体模型展示肺和肠道，内部器官 → internal（内部的）。",
+        "minimal": "创可贴非常小 → minimal（最小的）。",
+        "respective": "人拿着装心脏的盒子，不同人和物品分别对应 → respective（分别的）。",
+        "rigid": "一盆只有两片叶子的小绿植，形态僵硬 → rigid（坚硬的）。",
+        "sequence": "盆栽绿植与攀爬木架的藤蔓，展示生长顺序 → sequence（序列）。",
+        "similar": "两个女孩在医院，表情穿着相似 → similar（相似的）。",
+        "substitute": "人坐餐桌前面对食物，用食物替代 → substitute（代理、替代）。",
+        "therapy": "病人坐轮椅旁有护士，接受治疗 → therapy（治疗）。",
+        "transition": "老人和小孩互动，从童年到成年的转变 → transition（转变）。",
+        "transplant": "医生手术台操作装心脏容器，器官移植 → transplant（使移居、移植）。"
+      }
+    },
+    {
+      "id": "unit_u19",
+      "title": "Unit 19 · The North Star 总图",
+      "units": [
+        19
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u19.jpg",
+      "words": [
+        "astrology",
+        "couple",
+        "deviate",
+        "differentiate",
+        "disrupt",
+        "equation",
+        "err",
+        "erroneous",
+        "frantic",
+        "inadvertent",
+        "improvise",
+        "latitude",
+        "mariner",
+        "multitude",
+        "nuisance",
+        "permanence",
+        "revolve",
+        "soothe",
+        "stranded",
+        "technique"
+      ],
+      "boxes": {
+        "astrology": [
+          0,
+          192,
+          228,
+          508
+        ],
+        "couple": [
+          372,
+          232,
+          548,
+          428
+        ],
+        "deviate": [
+          1020,
+          450,
+          1276,
+          610
+        ],
+        "differentiate": [
+          490,
+          385,
+          720,
+          570
+        ],
+        "disrupt": [
+          692,
+          212,
+          1108,
+          488
+        ],
+        "equation": [
+          500,
+          400,
+          650,
+          550
+        ],
+        "err": [
+          545,
+          545,
+          690,
+          660
+        ],
+        "erroneous": [
+          556,
+          556,
+          808,
+          716
+        ],
+        "frantic": [
+          400,
+          500,
+          548,
+          716
+        ],
+        "inadvertent": [
+          200,
+          32,
+          420,
+          220
+        ],
+        "improvise": [
+          280,
+          32,
+          508,
+          228
+        ],
+        "latitude": [
+          930,
+          185,
+          1065,
+          315
+        ],
+        "mariner": [
+          172,
+          232,
+          408,
+          428
+        ],
+        "multitude": [
+          392,
+          0,
+          1108,
+          208
+        ],
+        "nuisance": [
+          712,
+          532,
+          908,
+          688
+        ],
+        "permanence": [
+          595,
+          35,
+          715,
+          150
+        ],
+        "revolve": [
+          552,
+          8,
+          728,
+          168
+        ],
+        "soothe": [
+          272,
+          452,
+          548,
+          716
+        ],
+        "stranded": [
+          1088,
+          400,
+          1276,
+          568
+        ],
+        "technique": [
+          892,
+          280,
+          1080,
+          460
+        ]
+      },
+      "notes": {
+        "couple": "两人紧紧相拥，像夫妻一对 → couple（夫妻、一对）。",
+        "deviate": "小船偏离正确航线 → deviate（脱离）。",
+        "differentiate": "天平用来比较区分重量 → differentiate（区别）。",
+        "disrupt": "人在船上拿东西，打断工作 → disrupt（使分裂、扰乱）。",
+        "erroneous": "地图上小人和箭头指向，可能指错方向 → erroneous（错误的）。",
+        "inadvertent": "人在船上拉布，没意识到自己在做什么 → inadvertent（漫不经心的）。",
+        "improvise": "人在船上拉布，临时凑合 → improvise（即席创作）。",
+        "latitude": "星空晚霞与海浪，借星辰判断纬度 → latitude（纬度）。",
+        "mariner": "人物操作航海设备，是水手 → mariner（水手）。",
+        "multitude": "一群人站在船上，背景星空，数量众多 → multitude（多数）。",
+        "nuisance": "地图上有小海龟和面包，像讨厌的麻烦 → nuisance（讨厌的东西）。",
+        "permanence": "明亮恒星象征永恒持久 → permanence（永久）。",
+        "revolve": "明亮星星在夜空旋转，围绕中心 → revolve（旋转）。",
+        "soothe": "母亲轻抚哭泣孩子的脸，安抚 → soothe（缓和、安慰）。",
+        "stranded": "一个人困在小船上 → stranded（处于困境的）。",
+        "technique": "人物使用航海仪器，有技巧 → technique（技巧）。"
+      }
+    },
+    {
+      "id": "unit_u20",
+      "title": "Unit 20 · Dressed to Excess 总图",
+      "units": [
+        20
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u20.jpg",
+      "words": [
+        "absurd",
+        "aristocracy",
+        "aristocrat",
+        "attire",
+        "craze",
+        "denote",
+        "enlarge",
+        "excess",
+        "feminine",
+        "hierarchy",
+        "pad",
+        "partner",
+        "predominant",
+        "protocol",
+        "reputable",
+        "signify",
+        "strap",
+        "style",
+        "tangle",
+        "vanity"
+      ],
+      "boxes": {
+        "absurd": [
+          165,
+          0,
+          355,
+          200
+        ],
+        "aristocracy": [
+          830,
+          25,
+          1280,
+          400
+        ],
+        "aristocrat": [
+          905,
+          135,
+          1015,
+          285
+        ],
+        "attire": [
+          76,
+          72,
+          368,
+          528
+        ],
+        "craze": [
+          310,
+          135,
+          445,
+          405
+        ],
+        "denote": [
+          492,
+          196,
+          708,
+          364
+        ],
+        "enlarge": [
+          0,
+          25,
+          115,
+          405
+        ],
+        "excess": [
+          140,
+          460,
+          700,
+          716
+        ],
+        "feminine": [
+          1060,
+          135,
+          1240,
+          400
+        ],
+        "hierarchy": [
+          745,
+          145,
+          985,
+          415
+        ],
+        "pad": [
+          396,
+          336,
+          764,
+          564
+        ],
+        "partner": [
+          296,
+          292,
+          568,
+          528
+        ],
+        "predominant": [
+          100,
+          0,
+          395,
+          405
+        ],
+        "protocol": [
+          756,
+          76,
+          1104,
+          284
+        ],
+        "reputable": [
+          1036,
+          8,
+          1204,
+          204
+        ],
+        "signify": [
+          636,
+          36,
+          764,
+          144
+        ],
+        "strap": [
+          4,
+          500,
+          176,
+          716
+        ],
+        "style": [
+          996,
+          196,
+          1276,
+          564
+        ],
+        "tangle": [
+          0,
+          455,
+          185,
+          625
+        ],
+        "vanity": [
+          15,
+          110,
+          230,
+          405
+        ]
+      },
+      "notes": {
+        "absurd": "人物戴水果羽毛头饰，夸张不寻常 → absurd（荒谬的）。",
+        "aristocrat": "人物穿华丽服装戴皇冠头饰，高贵显赫 → aristocrat（贵族）。",
+        "attire": "人物穿华丽服装戴水果花朵帽 → attire（服装）。",
+        "craze": "人物穿华丽衣服戴花冠拿镜子，一时狂热 → craze（狂热）。",
+        "denote": "人物用手势表示指示 → denote（指示）。",
+        "enlarge": "放大的水果冠紫袍男子微笑侧影 → enlarge（扩大）。",
+        "feminine": "人物穿华丽服装，体现女性气质 → feminine（女性的）。",
+        "hierarchy": "花饰女子站在台阶上，身后几人在楼梯上下，等级分明 → hierarchy（等级制度）。",
+        "pad": "人物穿厚软材料衣服保护自己 → pad（填补、垫子）。",
+        "partner": "穿华丽衣服的人与他人互动，像合伙人 → partner（合伙人）。",
+        "reputable": "人物穿华丽服装，高贵有威严，受好评 → reputable（受好评的）。",
+        "signify": "人物戴华丽皇冠，象征皇权 → signify（象征）。",
+        "style": "人物穿华丽服装，体现时尚风格 → style（风格）。",
+        "vanity": "人物装扮和镜中反射，表现虚荣 → vanity（虚荣心）。"
+      }
+    },
+    {
+      "id": "unit_u21",
+      "title": "Unit 21 · Amazing Komodo Dragons 总图",
+      "units": [
+        21
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u21.jpg",
+      "words": [
+        "ashore",
+        "contradict",
+        "counterpart",
+        "devoid",
+        "diverge",
+        "embryo",
+        "finally",
+        "gazette",
+        "homogeneous",
+        "individual",
+        "major",
+        "obstruct",
+        "plunge",
+        "prolong",
+        "publicize",
+        "surplus",
+        "survive",
+        "theorize",
+        "verify",
+        "vigorous"
+      ],
+      "boxes": {
+        "ashore": [
+          0,
+          268,
+          448,
+          512
+        ],
+        "contradict": [
+          960,
+          330,
+          1260,
+          550
+        ],
+        "counterpart": [
+          1100,
+          125,
+          1280,
+          360
+        ],
+        "devoid": [
+          300,
+          600,
+          720,
+          716
+        ],
+        "diverge": [
+          988,
+          140,
+          1252,
+          280
+        ],
+        "embryo": [
+          428,
+          488,
+          576,
+          640
+        ],
+        "finally": [
+          742,
+          504,
+          1028,
+          716
+        ],
+        "gazette": [
+          1080,
+          610,
+          1270,
+          716
+        ],
+        "homogeneous": [
+          688,
+          424,
+          912,
+          568
+        ],
+        "individual": [
+          468,
+          248,
+          640,
+          340
+        ],
+        "major": [
+          688,
+          76,
+          1124,
+          212
+        ],
+        "obstruct": [
+          548,
+          344,
+          868,
+          500
+        ],
+        "plunge": [
+          255,
+          150,
+          430,
+          270
+        ],
+        "prolong": [
+          288,
+          448,
+          724,
+          716
+        ],
+        "publicize": [
+          770,
+          520,
+          920,
+          700
+        ],
+        "surplus": [
+          1032,
+          548,
+          1244,
+          688
+        ],
+        "survive": [
+          4,
+          508,
+          268,
+          680
+        ],
+        "theorize": [
+          925,
+          320,
+          1110,
+          530
+        ],
+        "verify": [
+          1000,
+          400,
+          1260,
+          585
+        ],
+        "vigorous": [
+          294,
+          72,
+          511,
+          232
+        ]
+      },
+      "notes": {
+        "contradict": "两人研究蜥蜴，一人放大镜一人记录，互相反驳 → contradict（反驳）。",
+        "counterpart": "蜥蜴的动作与另一只相似，都是对应物 → counterpart（副本）。",
+        "diverge": "蜥蜴张嘴像发声，与另一只不同 → diverge（分歧）。",
+        "embryo": "圆形生物结构在生长，像胚胎 → embryo（胚胎）。",
+        "homogeneous": "四只蜥蜴看起来相似，同一种 → homogeneous（同种的）。",
+        "individual": "一只蜥蜴单独行动，是个体 → individual（人、个体）。",
+        "major": "两条巨蜥在岩石休息，很重要突出 → major（主修课、主要的）。",
+        "obstruct": "巨蜥挡住海滩上的木头 → obstruct（阻隔）。",
+        "prolong": "蛋埋在沙子里，周围蜥蜴，让时间延长 → prolong（延长）。",
+        "publicize": "人拿相机拍摄，做宣传 → publicize（宣传）。",
+        "survive": "蜥蜴站在沙滩坚强活着，幸存 → survive（幸存）。",
+        "theorize": "人物思考讨论书本笔记，建立理论 → theorize（建立理论）。",
+        "verify": "人拿放大镜和打开的书，检查验证 → verify（证明）。"
+      }
+    },
+    {
+      "id": "unit_u22",
+      "title": "Unit 22 · Greek Magical Papyri 总图",
+      "units": [
+        22
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u22.jpg",
+      "words": [
+        "altar",
+        "arthritis",
+        "botany",
+        "credible",
+        "deceased",
+        "deception",
+        "document",
+        "dung",
+        "dusk",
+        "gratify",
+        "hone",
+        "interpret",
+        "motive",
+        "pneumonia",
+        "psychic",
+        "psychotic",
+        "scope",
+        "sinister",
+        "strife",
+        "text"
+      ],
+      "boxes": {
+        "altar": [
+          36,
+          216,
+          404,
+          512
+        ],
+        "arthritis": [
+          40,
+          196,
+          216,
+          428
+        ],
+        "botany": [
+          168,
+          268,
+          300,
+          392
+        ],
+        "credible": [
+          276,
+          88,
+          420,
+          400
+        ],
+        "deceased": [
+          292,
+          388,
+          568,
+          564
+        ],
+        "deception": [
+          1036,
+          288,
+          1212,
+          508
+        ],
+        "document": [
+          915,
+          320,
+          1072,
+          405
+        ],
+        "dung": [
+          292,
+          632,
+          436,
+          716
+        ],
+        "dusk": [
+          825,
+          25,
+          1125,
+          130
+        ],
+        "gratify": [
+          470,
+          140,
+          640,
+          390
+        ],
+        "hone": [
+          596,
+          292,
+          852,
+          508
+        ],
+        "interpret": [
+          876,
+          276,
+          1104,
+          512
+        ],
+        "motive": [
+          1048,
+          360,
+          1196,
+          500
+        ],
+        "pneumonia": [
+          716,
+          496,
+          928,
+          716
+        ],
+        "psychic": [
+          856,
+          536,
+          1104,
+          716
+        ],
+        "psychotic": [
+          1076,
+          396,
+          1276,
+          692
+        ],
+        "scope": [
+          788,
+          16,
+          1148,
+          360
+        ],
+        "sinister": [
+          1136,
+          44,
+          1276,
+          328
+        ],
+        "strife": [
+          816,
+          132,
+          1032,
+          352
+        ],
+        "text": [
+          36,
+          12,
+          220,
+          248
+        ]
+      },
+      "notes": {
+        "altar": "人点燃蜡烛，像教堂圣坛 → altar（圣坛）。",
+        "arthritis": "老人坐桌前，桌上有蜡烛植物，关节痛 → arthritis（关节炎）。",
+        "botany": "人物研究植物 → botany（植物学）。",
+        "credible": "长袍人讲话，另一人旁听，值得相信 → credible（可信的）。",
+        "deception": "手在桌上摆放金币，像欺骗 → deception（欺骗）。",
+        "dusk": "人物指向远方，时间接近黄昏 → dusk（薄暮）。",
+        "gratify": "两人交谈商讨满足某人需求 → gratify（使满足）。",
+        "hone": "人使用磨刀石磨刀，磨练提升 → hone（用磨刀石磨）。",
+        "interpret": "人拿木板解释说明 → interpret（解释）。",
+        "motive": "手数金币，金钱是动机 → motive（动机）。",
+        "pneumonia": "人物捂嘴咳嗽，肺炎 → pneumonia（肺炎）。",
+        "psychic": "她手拿透明球体，有神秘预知能力 → psychic（灵魂的、通灵的）。",
+        "psychotic": "人物看起来困惑，精神异常 → psychotic（精神病的）。",
+        "scope": "画面只有一个人物，范围有限 → scope（范围）。",
+        "sinister": "戴金色面具的人，神秘氛围 → sinister（不吉利的、邪恶的）。",
+        "strife": "两人面对面手指对方争吵 → strife（争吵）。"
+      }
+    },
+    {
+      "id": "unit_u23",
+      "title": "Unit 23 · Dangerous Bites 总图",
+      "units": [
+        23
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u23.jpg",
+      "words": [
+        "artery",
+        "deterioration",
+        "elusive",
+        "ensure",
+        "induce",
+        "inseparable",
+        "invalid",
+        "magnify",
+        "mainstream",
+        "microbe",
+        "minor",
+        "negligible",
+        "paralysis",
+        "pest",
+        "prevail",
+        "pursuit",
+        "rupture",
+        "savage",
+        "stun",
+        "susceptible"
+      ],
+      "boxes": {
+        "artery": [
+          88,
+          36,
+          268,
+          368
+        ],
+        "deterioration": [
+          0,
+          336,
+          228,
+          716
+        ],
+        "elusive": [
+          352,
+          72,
+          508,
+          208
+        ],
+        "ensure": [
+          348,
+          268,
+          456,
+          400
+        ],
+        "induce": [
+          780,
+          25,
+          900,
+          250
+        ],
+        "inseparable": [
+          456,
+          276,
+          648,
+          528
+        ],
+        "invalid": [
+          396,
+          492,
+          588,
+          716
+        ],
+        "magnify": [
+          612,
+          456,
+          860,
+          716
+        ],
+        "mainstream": [
+          575,
+          95,
+          800,
+          245
+        ],
+        "microbe": [
+          748,
+          500,
+          980,
+          716
+        ],
+        "minor": [
+          640,
+          456,
+          780,
+          620
+        ],
+        "negligible": [
+          548,
+          500,
+          640,
+          620
+        ],
+        "paralysis": [
+          632,
+          276,
+          828,
+          512
+        ],
+        "pest": [
+          136,
+          436,
+          368,
+          684
+        ],
+        "prevail": [
+          985,
+          465,
+          1165,
+          716
+        ],
+        "pursuit": [
+          985,
+          140,
+          1155,
+          510
+        ],
+        "rupture": [
+          980,
+          0,
+          1276,
+          170
+        ],
+        "savage": [
+          1015,
+          495,
+          1140,
+          630
+        ],
+        "stun": [
+          855,
+          55,
+          995,
+          270
+        ],
+        "susceptible": [
+          1000,
+          540,
+          1280,
+          720
+        ]
+      },
+      "notes": {
+        "artery": "解剖图中动脉被突出显示，箭头指向心脏 → artery（动脉）。",
+        "elusive": "蛇在草丛中隐秘爬行，不易发现 → elusive（难懂的）。",
+        "ensure": "人拉上拉链，确保关好 → ensure（确定、确保）。",
+        "induce": "白大褂医生搀扶面色发黄的痛苦病人 → induce（引诱、引起）。",
+        "inseparable": "两人紧紧相依，无法分开 → inseparable（不能分的）。",
+        "invalid": "红色 X 表示不正确 → invalid（病人、无效的）。",
+        "magnify": "手拿放大镜放大伤口 → magnify（放大）。",
+        "mainstream": "河边聚集的一大群人，代表主流人群 → mainstream（主流）。",
+        "microbe": "放大镜展示显微镜下微生物样本 → microbe（微生物）。",
+        "minor": "腿和膝盖上轻微小伤口 → minor（次要的、轻微的）。",
+        "paralysis": "人坐在轮椅上，瘫痪 → paralysis（麻痹）。",
+        "pest": "老鼠在笼子里，讨厌的害兽 → pest（令人讨厌之物、害虫）。",
+        "prevail": "野猪张嘴露獠牙站在草丛中，占据优势 → prevail（获胜）。",
+        "pursuit": "戴帽男子弯腰持棍追赶老鼠等猎物 → pursuit（追踪）。",
+        "rupture": "球状细胞膜破裂，红色血管向外分支 → rupture（破裂）。",
+        "savage": "野猪张嘴露锋利牙齿，凶猛 → savage（未开化的、凶猛的）。",
+        "stun": "穿格子衬衫的男子神情痛苦被人搀扶，震惊发愣 → stun（使昏迷、使震惊）。"
+      }
+    },
+    {
+      "id": "unit_u24",
+      "title": "Unit 24 · The Lydian King 总图",
+      "units": [
+        24
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u24.jpg",
+      "words": [
+        "advocate",
+        "albeit",
+        "authorize",
+        "civilian",
+        "commodity",
+        "communicate",
+        "conquest",
+        "disclose",
+        "dynamics",
+        "enroll",
+        "envious",
+        "festive",
+        "indicate",
+        "lentil",
+        "marshal",
+        "morale",
+        "mood",
+        "prophecy",
+        "senate",
+        "unrest"
+      ],
+      "boxes": {
+        "advocate": [
+          250,
+          240,
+          430,
+          500
+        ],
+        "albeit": [
+          240,
+          150,
+          400,
+          300
+        ],
+        "authorize": [
+          60,
+          100,
+          300,
+          300
+        ],
+        "civilian": [
+          0,
+          400,
+          280,
+          716
+        ],
+        "commodity": [
+          330,
+          495,
+          565,
+          650
+        ],
+        "communicate": [
+          960,
+          280,
+          1180,
+          490
+        ],
+        "conquest": [
+          505,
+          145,
+          690,
+          445
+        ],
+        "disclose": [
+          1025,
+          235,
+          1150,
+          380
+        ],
+        "dynamics": [
+          640,
+          160,
+          880,
+          400
+        ],
+        "enroll": [
+          500,
+          460,
+          720,
+          680
+        ],
+        "envious": [
+          95,
+          495,
+          255,
+          625
+        ],
+        "festive": [
+          840,
+          430,
+          1180,
+          640
+        ],
+        "indicate": [
+          680,
+          115,
+          985,
+          400
+        ],
+        "lentil": [
+          860,
+          460,
+          965,
+          565
+        ],
+        "marshal": [
+          640,
+          200,
+          800,
+          430
+        ],
+        "morale": [
+          950,
+          110,
+          1180,
+          265
+        ],
+        "mood": [
+          1130,
+          250,
+          1210,
+          365
+        ],
+        "prophecy": [
+          690,
+          125,
+          900,
+          330
+        ],
+        "senate": [
+          40,
+          0,
+          500,
+          150
+        ],
+        "unrest": [
+          900,
+          380,
+          1276,
+          700
+        ]
+      },
+      "notes": {
+        "advocate": "红金长袍男子侧身站立、双手微抬发言 → advocate（主张、拥护）。",
+        "albeit": "一人伸手指点、卷发男子抬头仰望，尽管有异议 → albeit（尽管）。",
+        "authorize": "人物坐宝座讲话指示，授权 → authorize（授权）。",
+        "civilian": "人物穿平民服装，没有军事装备 → civilian（平民的）。",
+        "communicate": "人用手势表达情感，交流 → communicate（交流、传达）。",
+        "conquest": "人物举起手臂指挥讲话，征服 → conquest（战胜、征服）。",
+        "disclose": "人物举起右手，揭露信息 → disclose（揭露）。",
+        "dynamics": "人物举手示意指挥，群体互动动力学 → dynamics（动力学）。",
+        "enroll": "人在桌前写字填表，登记报名 → enroll（登记）。",
+        "envious": "戴金冠紫袍男子侧身回望，神情羡慕 → envious（嫉妒的）。",
+        "festive": "四名男子围在摆满食物的桌旁交谈，节日宴饮 → festive（庆祝的）。",
+        "indicate": "人物用手势表示想法意图 → indicate（显示、指出）。",
+        "lentil": "戴花环男子身旁摆放盛满食物的碗碟，其中有兵豆 → lentil（兵豆）。",
+        "marshal": "罗马士兵排列整齐，整理队伍 → marshal（整理）。",
+        "morale": "三名罗马士兵中一人举剑向前，鼓舞士气 → morale（士气）。",
+        "mood": "头戴荆棘冠的须发男子神情痛苦地望向左上 → mood（心情）。",
+        "prophecy": "人物做预言动作 → prophecy（预言）。",
+        "senate": "七位长者坐在阳台上，参议院 → senate（参议院）。",
+        "unrest": "戴花环的男子围在餐桌旁激烈争论，气氛不安 → unrest（不安的状态）。"
+      }
+    },
+    {
+      "id": "unit_u25",
+      "title": "Unit 25 · The End of Smallpox 总图",
+      "units": [
+        25
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u25.jpg",
+      "words": [
+        "certify",
+        "coherent",
+        "collaborate",
+        "compile",
+        "curb",
+        "diagnose",
+        "enact",
+        "federation",
+        "gross",
+        "humane",
+        "needy",
+        "onset",
+        "pledge",
+        "prohibit",
+        "render",
+        "smallpox",
+        "transform",
+        "transmit",
+        "vow",
+        "widespread"
+      ],
+      "boxes": {
+        "certify": [
+          280,
+          300,
+          620,
+          680
+        ],
+        "coherent": [
+          555,
+          410,
+          745,
+          595
+        ],
+        "collaborate": [
+          500,
+          200,
+          820,
+          420
+        ],
+        "compile": [
+          650,
+          470,
+          810,
+          600
+        ],
+        "curb": [
+          925,
+          145,
+          1090,
+          310
+        ],
+        "diagnose": [
+          295,
+          50,
+          480,
+          405
+        ],
+        "enact": [
+          545,
+          315,
+          710,
+          530
+        ],
+        "federation": [
+          760,
+          15,
+          1275,
+          145
+        ],
+        "gross": [
+          110,
+          180,
+          255,
+          400
+        ],
+        "humane": [
+          175,
+          200,
+          300,
+          330
+        ],
+        "needy": [
+          0,
+          140,
+          220,
+          480
+        ],
+        "onset": [
+          40,
+          140,
+          200,
+          360
+        ],
+        "pledge": [
+          1005,
+          540,
+          1160,
+          670
+        ],
+        "prohibit": [
+          840,
+          320,
+          1060,
+          445
+        ],
+        "render": [
+          185,
+          330,
+          335,
+          455
+        ],
+        "smallpox": [
+          105,
+          115,
+          340,
+          405
+        ],
+        "transform": [
+          900,
+          480,
+          1180,
+          716
+        ],
+        "transmit": [
+          140,
+          80,
+          280,
+          280
+        ],
+        "vow": [
+          615,
+          380,
+          750,
+          500
+        ],
+        "widespread": [
+          500,
+          80,
+          900,
+          280
+        ]
+      },
+      "notes": {
+        "certify": "人物在文件上签字盖章，证明内容属实 → certify（证明）。",
+        "coherent": "多份文件与红色印章相互呼应、前后一致 → coherent（连贯的、一致的）。",
+        "collaborate": "两人面对面坐在一起讨论做事 → collaborate（合作）。",
+        "compile": "人在桌前把一堆文件整理归拢 → compile（收集、汇编）。",
+        "curb": "人物伸手拦住、控制某种行为 → curb（抑制、控制）。",
+        "diagnose": "医生检查并处理孩子的病情，判断病因 → diagnose（诊断）。",
+        "enact": "人物签署正式文件，使之成为法律 → enact（制定法律）。",
+        "federation": "多面不同颜色的旗帜在旗杆上飘扬，联合在一起 → federation（联邦、联盟）。",
+        "gross": "老人表情痛苦、孩子身上起疹子，令人不适 → gross（恶心的、总的）。",
+        "humane": "医生温柔地给孩子接种，体现仁慈 → humane（人道的、仁慈的）。",
+        "needy": "生病的孩子需要别人帮助 → needy（贫困的、需要帮助的）。",
+        "onset": "孩子身上出疹子，是疾病开始发作 → onset（开始、发作）。",
+        "pledge": "两人握手，郑重许下承诺 → pledge（保证、许诺）。",
+        "prohibit": "人物被挡住、制止的动作 → prohibit（禁止）。",
+        "render": "人物通过动作让事物变成另一种状态 → render（使成为、使变得）。",
+        "smallpox": "护士给小女孩接种疫苗，预防天花 → smallpox（天花）。",
+        "transform": "握手前后两人关系或状态明显改变 → transform（使转变）。",
+        "transmit": "医生把疫苗注入孩子体内 → transmit（传播、传输）。",
+        "vow": "戴眼镜男子身穿黄色西装，手持印章在文件上盖章立誓 → vow（起誓）。",
+        "widespread": "疾病或影响扩散到各处 → widespread（广泛的、普遍的）。"
+      }
+    },
+    {
+      "id": "unit_u26",
+      "title": "Unit 26 · Epidemic in Zimbabwe 总图",
+      "units": [
+        26
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u26.jpg",
+      "words": [
+        "adhere",
+        "administer",
+        "compassionate",
+        "contaminate",
+        "deficiency",
+        "emphasis",
+        "epidemic",
+        "hazard",
+        "imperative",
+        "intestines",
+        "manifest",
+        "overcrowded",
+        "practitioner",
+        "provision",
+        "replenish",
+        "reverse",
+        "sterile",
+        "upgrade",
+        "viable",
+        "voluntary"
+      ],
+      "boxes": {
+        "adhere": [
+          35,
+          360,
+          230,
+          570
+        ],
+        "administer": [
+          300,
+          120,
+          555,
+          405
+        ],
+        "compassionate": [
+          0,
+          40,
+          200,
+          400
+        ],
+        "contaminate": [
+          610,
+          235,
+          710,
+          375
+        ],
+        "deficiency": [
+          235,
+          355,
+          335,
+          590
+        ],
+        "emphasis": [
+          335,
+          185,
+          450,
+          300
+        ],
+        "epidemic": [
+          235,
+          350,
+          565,
+          640
+        ],
+        "hazard": [
+          600,
+          225,
+          770,
+          425
+        ],
+        "imperative": [
+          505,
+          80,
+          700,
+          345
+        ],
+        "intestines": [
+          1000,
+          520,
+          1160,
+          700
+        ],
+        "manifest": [
+          330,
+          410,
+          565,
+          615
+        ],
+        "overcrowded": [
+          125,
+          80,
+          375,
+          245
+        ],
+        "practitioner": [
+          215,
+          125,
+          440,
+          405
+        ],
+        "provision": [
+          620,
+          455,
+          980,
+          716
+        ],
+        "replenish": [
+          815,
+          210,
+          1065,
+          370
+        ],
+        "reverse": [
+          1045,
+          245,
+          1276,
+          495
+        ],
+        "sterile": [
+          45,
+          540,
+          340,
+          635
+        ],
+        "upgrade": [
+          805,
+          30,
+          985,
+          265
+        ],
+        "viable": [
+          850,
+          365,
+          1065,
+          490
+        ],
+        "voluntary": [
+          400,
+          130,
+          540,
+          405
+        ]
+      },
+      "notes": {
+        "adhere": "一块肥皂、水滴和气泡，黏附清洁 → adhere（粘附、遵守）。",
+        "administer": "医生用听诊器检查坐着的男子，护士在旁协助 → administer（管理、执行）。",
+        "compassionate": "女性温柔抱着婴儿，流露同情 → compassionate（慈悲的、同情的）。",
+        "contaminate": "孩子在水边拿着桶，把脏东西带入水中 → contaminate（污染）。",
+        "deficiency": "小男孩饥饿、营养不良 → deficiency（缺乏、不足）。",
+        "emphasis": "医生用听诊器重点检查男子胸部 → emphasis（强调、重点）。",
+        "epidemic": "满身斑点的男孩坐着，旁边站着瘦弱男孩，疾病蔓延 → epidemic（传染病、流行病）。",
+        "hazard": "卷发男孩双手扶着横杆，身处危险边缘 → hazard（危险、危害）。",
+        "imperative": "白大褂女性伸手指向远方，紧急指挥众人 → imperative（必要的、紧急的）。",
+        "manifest": "小男孩的神情和姿态让症状显现出来 → manifest（显示、显现）。",
+        "overcrowded": "画面中许多人挤在一起接受检查 → overcrowded（拥挤的）。",
+        "practitioner": "穿白大褂的医生用听诊器为男子检查 → practitioner（从业者、医生）。",
+        "provision": "人物把食物提供给需要的小孩 → provision（供应、提供）。",
+        "replenish": "人在水井旁操作水泵，把水重新装满 → replenish（重新补足）。",
+        "reverse": "头巾女子推着装有蓝色罐子的木轮车 → reverse（使颠倒、倒退）。",
+        "sterile": "画架画布上画着肥皂和泡沫，洁净无菌 → sterile（无菌的、干净的）。",
+        "upgrade": "人把水桶往上抬高，提升物品 → upgrade（使升级、提升）。",
+        "viable": "人在水井边打水，井水能维持生存 → viable（可行的、能存活的）。",
+        "voluntary": "疲惫消瘦的男子站在人群前，仍自愿前来 → voluntary（自愿的）。"
+      }
+    },
+    {
+      "id": "unit_u27",
+      "title": "Unit 27 · Seizures Then and Now 总图",
+      "units": [
+        27
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u27.jpg",
+      "words": [
+        "airway",
+        "almighty",
+        "advent",
+        "cycle",
+        "definitive",
+        "equate",
+        "found",
+        "ideology",
+        "inhale",
+        "invoke",
+        "lunar",
+        "novelty",
+        "outmoded",
+        "personalize",
+        "psychiatric",
+        "psychiatry",
+        "reflex",
+        "seizure",
+        "session",
+        "utensil"
+      ],
+      "boxes": {
+        "airway": [
+          760,
+          310,
+          900,
+          450
+        ],
+        "almighty": [
+          295,
+          145,
+          415,
+          310
+        ],
+        "advent": [
+          635,
+          280,
+          860,
+          520
+        ],
+        "cycle": [
+          480,
+          20,
+          780,
+          140
+        ],
+        "definitive": [
+          1000,
+          295,
+          1145,
+          385
+        ],
+        "equate": [
+          395,
+          310,
+          535,
+          535
+        ],
+        "found": [
+          0,
+          40,
+          215,
+          285
+        ],
+        "ideology": [
+          80,
+          80,
+          280,
+          400
+        ],
+        "inhale": [
+          1025,
+          205,
+          1220,
+          370
+        ],
+        "invoke": [
+          330,
+          160,
+          450,
+          330
+        ],
+        "lunar": [
+          220,
+          20,
+          340,
+          140
+        ],
+        "novelty": [
+          970,
+          285,
+          1150,
+          485
+        ],
+        "outmoded": [
+          0,
+          375,
+          285,
+          610
+        ],
+        "personalize": [
+          680,
+          495,
+          945,
+          716
+        ],
+        "psychiatric": [
+          690,
+          300,
+          900,
+          470
+        ],
+        "psychiatry": [
+          650,
+          300,
+          820,
+          470
+        ],
+        "reflex": [
+          640,
+          520,
+          820,
+          716
+        ],
+        "seizure": [
+          780,
+          340,
+          1125,
+          580
+        ],
+        "session": [
+          640,
+          280,
+          1150,
+          620
+        ],
+        "utensil": [
+          760,
+          540,
+          860,
+          640
+        ]
+      },
+      "notes": {
+        "airway": "医生双手托住病人下颌检查口腔与气道 → airway（气道）。",
+        "almighty": "男子举起右手仰望晚霞山峦，指向全能的神 → almighty（万能的、全能者）。",
+        "advent": "病人躺在病床上，医生到来检查 → advent（到来、出现）。",
+        "cycle": "月亮从新月到满月再到残月，循环一圈 → cycle（循环、周期）。",
+        "definitive": "医疗设备屏幕上给出明确结果 → definitive（确定的、决定性的）。",
+        "equate": "两名长袍男子双手捧物相对站立，将二者等同 → equate（使相等、等同）。",
+        "found": "古老的石柱建筑遗迹矗立在山间，建立基业 → found（建立、创办）。",
+        "ideology": "四个穿传统服饰的人姿态一致，共有信仰体系 → ideology（意识形态）。",
+        "inhale": "男子双手将氧气面罩罩在口鼻处吸气 → inhale（吸入）。",
+        "invoke": "男子头戴布巾双臂高举仰望，向天祈求 → invoke（祈求、援引）。",
+        "novelty": "画面中崭新的医疗设备，新奇少见 → novelty（新奇、新奇事物）。",
+        "outmoded": "古老石台上的金色面具、陶罐和蜡烛，过时老式 → outmoded（过时的、老式的）。",
+        "personalize": "医生用叩诊锤检查男孩膝盖，针对个人检查 → personalize（使个性化）。",
+        "psychiatric": "医生戴听诊器俯身检查躺着的男子，评估精神状态 → psychiatric（精神病学的）。",
+        "psychiatry": "医生俯身检查卧床病人头部，诊治精神疾病 → psychiatry（精神病学）。",
+        "reflex": "医生敲击男孩膝盖，男孩小腿自动弹起 → reflex（反射）。",
+        "seizure": "男子躺在蓝色垫子上，医生托其下巴并监护，癫痫发作 → seizure（发作、癫痫）。",
+        "session": "医生与病人进行一次诊疗时段 → session（一段时间、会期）。",
+        "utensil": "医生拿着的听诊器属于器具 → utensil（器具、器皿）。"
+      }
+    },
+    {
+      "id": "unit_u28",
+      "title": "Unit 28 · The Ice House 总图",
+      "units": [
+        28
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u28.jpg",
+      "words": [
+        "allocate",
+        "appetizing",
+        "assign",
+        "cavity",
+        "clockwise",
+        "concentric",
+        "courtesy",
+        "crisp",
+        "discord",
+        "generate",
+        "item",
+        "interchange",
+        "multicultural",
+        "omission",
+        "oversee",
+        "pierce",
+        "select",
+        "structure",
+        "visual",
+        "wavy"
+      ],
+      "boxes": {
+        "allocate": [
+          240,
+          315,
+          395,
+          505
+        ],
+        "appetizing": [
+          420,
+          520,
+          680,
+          716
+        ],
+        "assign": [
+          147,
+          170,
+          430,
+          365
+        ],
+        "cavity": [
+          535,
+          460,
+          680,
+          560
+        ],
+        "clockwise": [
+          985,
+          30,
+          1165,
+          120
+        ],
+        "concentric": [
+          390,
+          385,
+          730,
+          590
+        ],
+        "courtesy": [
+          860,
+          370,
+          1276,
+          680
+        ],
+        "crisp": [
+          260,
+          520,
+          400,
+          640
+        ],
+        "discord": [
+          770,
+          145,
+          1060,
+          425
+        ],
+        "generate": [
+          640,
+          80,
+          860,
+          360
+        ],
+        "item": [
+          285,
+          400,
+          385,
+          480
+        ],
+        "interchange": [
+          660,
+          145,
+          920,
+          375
+        ],
+        "multicultural": [
+          140,
+          145,
+          1065,
+          380
+        ],
+        "omission": [
+          775,
+          545,
+          920,
+          615
+        ],
+        "oversee": [
+          175,
+          5,
+          315,
+          130
+        ],
+        "pierce": [
+          600,
+          350,
+          740,
+          490
+        ],
+        "select": [
+          180,
+          565,
+          330,
+          680
+        ],
+        "structure": [
+          0,
+          50,
+          560,
+          180
+        ],
+        "visual": [
+          400,
+          245,
+          620,
+          450
+        ],
+        "wavy": [
+          1100,
+          0,
+          1276,
+          130
+        ]
+      },
+      "notes": {
+        "allocate": "女子双手捧着一块巨大的透明冰块，分派搬运 → allocate（分配、分派）。",
+        "appetizing": "食物看起来色香味俱全 → appetizing（开胃的、诱人的）。",
+        "assign": "戴白头巾的工人伸手指向右侧，分派工作 → assign（分配、指派）。",
+        "cavity": "切冰块后在冰上留下空洞 → cavity（洞、腔）。",
+        "clockwise": "风向标的指针沿顺时针方向旋转 → clockwise（顺时针方向的）。",
+        "concentric": "冰块形成围绕同一中心的层层结构 → concentric（同中心的）。",
+        "courtesy": "两人面带微笑、礼貌地交谈 → courtesy（礼貌、谦恭）。",
+        "discord": "两人手势激烈地争论，意见不合 → discord（不和、争论）。",
+        "generate": "人物转动大轮子加工冰块，产生新物品 → generate（产生、生成）。",
+        "item": "一只手托举着用绳子捆好的长方体冰块，单件物品 → item（物品、一件）。",
+        "interchange": "两人面对面交流彼此的想法 → interchange（交换、交流）。",
+        "multicultural": "画面中不同文化背景的人在一起 → multicultural（多元文化的）。",
+        "omission": "餐桌上的空盘子，缺少本该有的食物 → omission（遗漏、省略）。",
+        "oversee": "人物站在上方监督指导下方的工人 → oversee（监督、俯瞰）。",
+        "pierce": "人物用工具在冰块上刺出孔洞 → pierce（刺穿、穿透）。",
+        "select": "从一碗食物中仔细挑出想要的那份 → select（选择、挑选）。",
+        "structure": "木制上层回廊与横梁结构 → structure（结构）。",
+        "visual": "工人俯身观察冰块制作过程，视觉观察 → visual（视觉的）。",
+        "wavy": "风向标上的线条弯曲起伏 → wavy（波浪形的）。"
+      }
+    },
+    {
+      "id": "unit_u29",
+      "title": "Unit 29 · Preparing for Future 总图",
+      "units": [
+        29
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u29.jpg",
+      "words": [
+        "conversion",
+        "cram",
+        "defer",
+        "export",
+        "fume",
+        "habitual",
+        "justify",
+        "notwithstanding",
+        "output",
+        "overpopulation",
+        "patent",
+        "penalize",
+        "petroleum",
+        "region",
+        "scrap",
+        "sector",
+        "subscribe",
+        "subsist",
+        "suspend",
+        "synthesis"
+      ],
+      "boxes": {
+        "conversion": [
+          910,
+          190,
+          1085,
+          265
+        ],
+        "cram": [
+          640,
+          300,
+          900,
+          520
+        ],
+        "defer": [
+          250,
+          380,
+          400,
+          680
+        ],
+        "export": [
+          680,
+          100,
+          900,
+          240
+        ],
+        "fume": [
+          360,
+          40,
+          520,
+          160
+        ],
+        "habitual": [
+          0,
+          400,
+          180,
+          640
+        ],
+        "justify": [
+          985,
+          155,
+          1185,
+          355
+        ],
+        "notwithstanding": [
+          500,
+          280,
+          660,
+          380
+        ],
+        "output": [
+          360,
+          150,
+          620,
+          300
+        ],
+        "overpopulation": [
+          560,
+          260,
+          780,
+          380
+        ],
+        "patent": [
+          1100,
+          80,
+          1276,
+          280
+        ],
+        "penalize": [
+          975,
+          295,
+          1220,
+          415
+        ],
+        "petroleum": [
+          250,
+          120,
+          420,
+          320
+        ],
+        "region": [
+          0,
+          50,
+          280,
+          330
+        ],
+        "scrap": [
+          400,
+          400,
+          700,
+          585
+        ],
+        "sector": [
+          0,
+          420,
+          270,
+          680
+        ],
+        "subscribe": [
+          700,
+          540,
+          900,
+          716
+        ],
+        "subsist": [
+          900,
+          560,
+          1200,
+          716
+        ],
+        "suspend": [
+          860,
+          10,
+          1105,
+          205
+        ],
+        "synthesis": [
+          545,
+          500,
+          710,
+          718
+        ]
+      },
+      "notes": {
+        "conversion": "太阳能板把光能转变成电能 → conversion（转变、转换）。",
+        "cram": "人们挤在公交车里，塞得满满当当 → cram（塞满、挤满）。",
+        "defer": "人物在小路上停步，把事情推到以后再办 → defer（推迟、延期）。",
+        "export": "货船满载货物驶向海外 → export（出口、输出）。",
+        "fume": "工厂烟囱冒出滚滚黑烟 → fume（烟雾、废气）。",
+        "habitual": "人物每天在田间劳作，形成习惯 → habitual（习惯性的）。",
+        "justify": "法官举起法槌，证明判决正当 → justify（证明…正当）。",
+        "notwithstanding": "画面前后对照，尽管如此仍继续 → notwithstanding（尽管）。",
+        "output": "工人在生产线上工作，工厂产出产品 → output（产量、输出）。",
+        "overpopulation": "大量工人聚集在同一片区域 → overpopulation（人口过剩）。",
+        "patent": "人物举手宣布新发明，取得专利权 → patent（专利权）。",
+        "penalize": "法官敲下法槌，对违法者作出处罚 → penalize（处罚、惩罚）。",
+        "region": "画面分出工业区和农业区，各是一块区域 → region（地区、区域）。",
+        "scrap": "地上堆着一堆废弃木料碎片 → scrap（碎片、废料）。",
+        "sector": "人物在农田里劳作，代表农业部门 → sector（部门、行业）。",
+        "subscribe": "人物专注作画，表示赞同这种做法 → subscribe（赞同、订阅）。",
+        "subsist": "一家人围坐餐桌吃饭，维持生存 → subsist（维持生活、生存）。",
+        "suspend": "起重机把重物悬吊在半空 → suspend（悬挂、暂停）。",
+        "synthesis": "三位画家不同风格融合成一幅风景画 → synthesis（综合、合成）。"
+      }
+    },
+    {
+      "id": "unit_u30",
+      "title": "Unit 30 · Hundred Plays 总图",
+      "units": [
+        30
+      ],
+      "image": "scenes/eew4000-book4/unit/unit_u30.jpg",
+      "words": [
+        "acrobat",
+        "advocacy",
+        "communal",
+        "fluid",
+        "harmonize",
+        "industrious",
+        "inventive",
+        "mandarin",
+        "metropolitan",
+        "mimic",
+        "misguided",
+        "rehearse",
+        "resourceful",
+        "scorn",
+        "sensory",
+        "statute",
+        "technical",
+        "veteran",
+        "villain",
+        "vine"
+      ],
+      "boxes": {
+        "acrobat": [
+          385,
+          10,
+          535,
+          175
+        ],
+        "advocacy": [
+          88,
+          235,
+          215,
+          545
+        ],
+        "communal": [
+          185,
+          440,
+          620,
+          716
+        ],
+        "fluid": [
+          310,
+          305,
+          615,
+          525
+        ],
+        "harmonize": [
+          610,
+          110,
+          865,
+          275
+        ],
+        "industrious": [
+          645,
+          468,
+          845,
+          716
+        ],
+        "inventive": [
+          700,
+          535,
+          835,
+          685
+        ],
+        "mandarin": [
+          80,
+          200,
+          280,
+          480
+        ],
+        "metropolitan": [
+          480,
+          50,
+          615,
+          200
+        ],
+        "mimic": [
+          610,
+          340,
+          745,
+          565
+        ],
+        "misguided": [
+          1040,
+          180,
+          1200,
+          400
+        ],
+        "rehearse": [
+          305,
+          305,
+          530,
+          445
+        ],
+        "resourceful": [
+          980,
+          200,
+          1145,
+          330
+        ],
+        "scorn": [
+          860,
+          400,
+          1120,
+          716
+        ],
+        "sensory": [
+          280,
+          530,
+          505,
+          675
+        ],
+        "statute": [
+          1021,
+          492,
+          1273,
+          716
+        ],
+        "technical": [
+          330,
+          0,
+          560,
+          200
+        ],
+        "veteran": [
+          990,
+          315,
+          1145,
+          485
+        ],
+        "villain": [
+          900,
+          40,
+          1040,
+          220
+        ],
+        "vine": [
+          1095,
+          35,
+          1255,
+          250
+        ]
+      },
+      "notes": {
+        "advocacy": "人物用手势公开表示支持 → advocacy（拥护、倡导）。",
+        "communal": "一群人围坐在一起共同进餐 → communal（公共的、共有的）。",
+        "fluid": "台上舞者翩翩起舞，白鹤伫立，姿态流畅 → fluid（流畅的、液体）。",
+        "harmonize": "人物弹奏琵琶，让不同音协调 → harmonize（协调、使和谐）。",
+        "industrious": "人物专注地制作物品，非常勤奋 → industrious（勤勉的）。",
+        "inventive": "男子在案板上处理红色禽鸟造型，动手制作 → inventive（善于创造的）。",
+        "mandarin": "人物穿传统中式服装，指向中国官话 → mandarin（普通话）。",
+        "metropolitan": "黄昏下的现代城市天际线，高楼林立 → metropolitan（大都市的）。",
+        "mimic": "黄衣发髻女子抬臂仰望，姿态舒展模仿 → mimic（模仿）。",
+        "misguided": "人物被另一个人带着化妆，受到错误引导 → misguided（被误导的）。",
+        "rehearse": "一群人跳舞，为正式演出排练 → rehearse（排练、预演）。",
+        "resourceful": "戴蓝头巾的长须老者专注看向右侧，巧妙化妆 → resourceful（足智多谋的、资源丰富的）。",
+        "scorn": "人物表情严肃，轻蔑地看向旁边的人 → scorn（轻蔑、鄙视）。",
+        "sensory": "人们用餐和交谈，动用多种感官 → sensory（感官的、知觉的）。",
+        "statute": "古代人物画像旁有卷轴和印章，代表成文法 → statute（法令、法规）。",
+        "technical": "人物倒立需要控制技巧 → technical（技术上的）。",
+        "veteran": "蓝衣长须老者专注为女子整理妆容，经验老到 → veteran（老手、有经验的人）。",
+        "villain": "黑袍人手持武器威胁别人 → villain（坏人、恶棍）。",
+        "vine": "人物头上戴着绿色藤蔓 → vine（藤本植物）。"
+      }
+    }
+  ],
+  "count": 178,
+  "imageVersion": "new"
+}

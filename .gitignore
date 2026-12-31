@@ -41,3 +41,50 @@ Thumbs.db
 
 # local agent scratch
 .agents/
+
+# --- Local book content, media, images, and scratch intermediates ---
+# Images / media / documents / large source data (kept local only)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.bmp
+*.mp4
+*.mov
+*.webm
+*.m4v
+*.ogg
+*.flac
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.csv
+*.gz
+*.7z
+*.rar
+*.tmp
+
+# Book source content
+4000-essential/
+books/eew4000/
+
+# Generated / staging intermediates
+data/native_parts/
+sentences/parts/
+hints copy*/
+roots/*/
+!roots/series.json
+scenes/*/
+scenes/_tmp*
+scripts/_*
+_extract_*.py
+
+# Local personal notes & shortcuts
+*.lnk
+划线单词*.txt
+已经划线的单词.txt
