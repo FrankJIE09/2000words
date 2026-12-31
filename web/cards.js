@@ -1186,6 +1186,16 @@ function renderCard({ play = false } = {}) {
         <p class="card-hint">${open ? "空格回到配图顶部" : "空格翻卡"} · 按 Ctrl 加星 · 左右键换词</p>
       </div>
     `;
+    cardMedia.querySelectorAll(".scene-viewport img").forEach((img) => {
+      img.addEventListener("error", () => {
+        const viewport = img.closest(".scene-viewport");
+        if (!viewport) return;
+        viewport.outerHTML = `<div class="scene-fallback">
+          <p class="scene-fallback-kicker">${escapeHtml(item.theme || `Unit ${item.unit || ""}`)}</p>
+          <p class="scene-fallback-note">这一册暂无配图</p>
+        </div>`;
+      }, { once: true });
+    });
   }
   cardFront.innerHTML = `
     <div class="card-copy">
