@@ -2618,3 +2618,14 @@ body.stats-page { padding-right: 0; }
   .study-week-row { grid-template-columns: 54px minmax(0, 1fr) 84px 44px; gap: 8px; }
   .today-card-sub { margin-left: 0; width: 100%; }
 }
+
+/* Narrow windows: keep the flip card readable instead of collapsing to zero width */
+@media (max-width: 980px) {
+  body.cards-page.cards-desk { height: auto; min-height: 100vh; overflow: auto; }
+  .cards-page.cards-desk .card-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+  .cards-page.cards-desk .card-main { min-height: 62vh; }
+  .cards-page.cards-desk .sentence-panel { display: none; }
+}
